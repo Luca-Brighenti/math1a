@@ -12,6 +12,7 @@ import { C3_AUTHORED_OVERLAYS } from "./content_overlays/c3.mjs";
 import { C4_AUTHORED_OVERLAYS } from "./content_overlays/c4.mjs";
 import { C5_AUTHORED_OVERLAYS, c5QuestionScenario } from "./content_overlays/c5.mjs";
 import { C6_AUTHORED_OVERLAYS, c6QuestionScenario } from "./content_overlays/c6.mjs";
+import { C7_AUTHORED_OVERLAYS, c7QuestionScenario } from "./content_overlays/c7.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -5132,6 +5133,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildC6Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "C7") {
+    return buildC7Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -5368,6 +5373,24 @@ function buildC6Question(entry, id, entryIndex, questionIndex) {
     scenario,
     tag: "authored-c6-practice",
     titleSuffix: "C6 answer help"
+  });
+}
+
+function buildC7Question(entry, id, entryIndex, questionIndex) {
+  const scenario = c7QuestionScenario(entry, id, questionIndex, {
+    latex: c7Latex,
+    mcq: c7Mcq,
+    numeric: c7Numeric,
+    step: c7Step
+  });
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-c7-practice",
+    titleSuffix: "C7 answer help"
   });
 }
 
@@ -6877,6 +6900,125 @@ function c6Step({
   };
 }
 
+function c7Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: c7Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c7Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: c7Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c7Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: c7Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c7Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: c7Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -6955,6 +7097,13 @@ function c6Hints(entry) {
   return [
     `Use the C6 method from ${entry.section}: check one-to-one behaviour, domain, and range before writing an inverse.`,
     "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+  ];
+}
+
+function c7Hints(entry) {
+  return [
+    `Use the C7 method from ${entry.section}: identify the coordinate representation before choosing asymptote, parameter, or polar tools.`,
+    "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
   ];
 }
 
@@ -7510,6 +7659,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "C6" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    c7AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "C7" && entry.authoredOverlay
+    ).length,
+    c7AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "C7" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -7554,7 +7711,7 @@ export const fullCourseWorkedExamples: WorkedExample[] = ${json(records.workedEx
 
 export const fullCoursePracticeSets: PracticeSet[] = ${json(records.practiceSets)};
 
-export const fullCourseQuestions: Question[] = ${json(records.questions)};
+${renderChunkedArrayExport("fullCourseQuestions", "Question", records.questions)}
 
 export const fullCourseQuestionGroups: QuestionGroup[] = ${json(records.questionGroups)};
 
@@ -7589,6 +7746,19 @@ export const fullCoursePracticeSetsByTopicId = fullCoursePracticeSets.reduce<Rec
   byTopicId[practiceSet.topicId] = [...(byTopicId[practiceSet.topicId] ?? []), practiceSet];
   return byTopicId;
 }, {});
+`;
+}
+
+function renderChunkedArrayExport(name, typeName, items, chunkSize = 200) {
+  const pushes = [];
+  for (let index = 0; index < items.length; index += chunkSize) {
+    pushes.push(
+      `${name}.push(...(${json(items.slice(index, index + chunkSize))} as ${typeName}[]));`
+    );
+  }
+
+  return `export const ${name}: ${typeName}[] = [];
+${pushes.join("\n")}
 `;
 }
 
@@ -7689,7 +7859,8 @@ function authoredOverlayFor(entry) {
     C3_AUTHORED_OVERLAYS[entry.leafKey] ??
     C4_AUTHORED_OVERLAYS[entry.leafKey] ??
     C5_AUTHORED_OVERLAYS[entry.leafKey] ??
-    C6_AUTHORED_OVERLAYS[entry.leafKey]
+    C6_AUTHORED_OVERLAYS[entry.leafKey] ??
+    C7_AUTHORED_OVERLAYS[entry.leafKey]
   );
 }
 

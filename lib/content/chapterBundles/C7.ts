@@ -90,7 +90,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002603"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "For a Cartesian curve $y=f(x)$, build the sketch from structural information before drawing. The notes' checklist is: domain, symmetry, intercepts, vertical asymptotes, behaviour as $x\\to\\pm\\infty$, and calculus features such as stationary points, monotonicity, concavity, and tangents. A good exam sketch labels the evidence used to place the curve."
     },
     {
       id: "00000003-0000-4000-8000-000000000262",
@@ -119,7 +119,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002615"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "A vertical asymptote occurs when the curve becomes unbounded near a vertical line $x=a$. A horizontal asymptote records a finite long-run value. An oblique asymptote is a non-horizontal line $y=ax+b$ with $a\\ne0$ such that\n\n$$\\lim_{x\\to\\infty}(f(x)-(ax+b))=0.$$\n\nTurning points come from derivative sign changes. Concavity features come from the sign of $f''$ or from geometric reasoning."
     },
     {
       id: "00000003-0000-4000-8000-000000000263",
@@ -148,7 +148,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002625"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. checklist for sketching curves from a Cartesian equation. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "The Cartesian checklist becomes efficient when each feature has a purpose. Domain catches holes and vertical asymptotes. Symmetry reduces work: $f(-x)=f(x)$ gives even symmetry about the $y$-axis, while $f(-x)=-f(x)$ gives odd symmetry about the origin. Intercepts anchor the sketch. First and second derivatives refine turning points, monotonicity, and concavity."
     },
     {
       id: "00000003-0000-4000-8000-000000000264",
@@ -177,7 +177,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002635"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. oblique asymptotes and long-run linear behaviour. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "For rational functions where the numerator degree is one more than the denominator degree, polynomial division often reveals an oblique asymptote. For\n\n$$f(x)=\\frac{x^2-4}{x+1},$$\n\nwe rewrite\n\n$$f(x)=x-1-\\frac{3}{x+1}.$$\n\nThe remainder term tends to $0$, so $y=x-1$ is the oblique asymptote, while $x=-1$ is a vertical asymptote."
     },
     {
       id: "00000003-0000-4000-8000-000000000265",
@@ -206,7 +206,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002645"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch Cartesian curves from calculus data. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "A worked Cartesian sketch should combine algebraic anchors with derivative information. For $f(x)=xe^{-x^2}$, the function is odd and has intercept $(0,0)$. L'Hopital or dominance of $e^{x^2}$ gives $y=0$ as a horizontal asymptote. The derivative\n\n$$f'(x)=(1-2x^2)e^{-x^2}$$\n\nplaces stationary points at $x=\\pm1/\\sqrt2$."
     },
     {
       id: "00000003-0000-4000-8000-000000000266",
@@ -235,7 +235,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002655"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parametric curve; parameter; parametrisation of conics. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "A parametric curve gives both coordinates as functions of a parameter:\n\n$$x=x(t),\\qquad y=y(t).$$\n\nThe parameter can represent time, angle, or another variable. Unlike a Cartesian equation alone, a parametrisation records direction of motion and where the point is at each parameter value."
     },
     {
       id: "00000003-0000-4000-8000-000000000267",
@@ -262,7 +262,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002663"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parametrisation of conic sections. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "The notes give standard parametrisations for conics. An ellipse\n\n$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$$\n\ncan be parametrised by\n\n$$x=a\\cos t,qquad y=b\\sin t,qquad 0\\le t\\le2\\pi.$$\n\nThis works because $\\cos^2t+\\sin^2t=1$."
     },
     {
       id: "00000003-0000-4000-8000-000000000268",
@@ -291,7 +291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002675"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. calculus and parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "For a smooth parametric curve, the gradient can be found without eliminating the parameter. If $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}=\\frac{y'(t)}{x'(t)}.$$\n\nThis formula comes from the chain rule applied to $y=f(x(t))$."
     },
     {
       id: "00000003-0000-4000-8000-000000000269",
@@ -321,7 +321,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002685"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dy/dx and higher derivative relationships for parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "The parametric derivative proposition states: if $x(t)$ and $y(t)$ are differentiable and $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}.$$\n\nFor higher derivatives, differentiate $dy/dx$ with respect to $t$ and divide by $dx/dt$ again. Always find the parameter value for the requested point before substituting."
     },
     {
       id: "00000003-0000-4000-8000-000000000270",
@@ -350,7 +350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002695"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. cycloid and curve of fastest descent context. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "The cycloid is traced by a point on the rim of a circle rolling without slipping. For a circle of radius $r$ rolling along the $x$-axis, the locus is\n\n$$x=r(t-\\sin t),qquad y=r(1-\\cos t),qquad t\\ge0.$$\n\nThe notes connect the cycloid to the brachistochrone, the curve of fastest descent under gravity."
     },
     {
       id: "00000003-0000-4000-8000-000000000271",
@@ -379,7 +379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002705"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Parametric sketches can be built from known shapes, parameter tables, and derivative information. The spiral example\n\n$$x=t^2\\cos t,qquad y=t^2\\sin t$$\n\nhas angle $t$ and radius $t^2$, so the point rotates while moving farther from the origin. Tables at $t=0,\\pi/2,\\pi,3\\pi/2,\\ldots$ anchor the sketch."
     },
     {
       id: "00000003-0000-4000-8000-000000000272",
@@ -408,7 +408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002715"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. polar coordinates; polar curve r=f(theta). Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Polar coordinates describe a point by distance from the origin and angle from the positive $x$-axis. The conversion formulae are\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,$$\n\n$$r=\\sqrt{x^2+y^2},qquad \\tan\\theta=\\frac{y}{x}$$\n\nwith quadrant care. Polar coordinates are not unique because adding $2\\pi$ to the angle gives the same point."
     },
     {
       id: "00000003-0000-4000-8000-000000000273",
@@ -437,7 +437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002725"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. basic sketches of polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "A polar curve $r=f(\\theta)$ can often be sketched by first plotting $r$ against $\\theta$. Constant $r$ gives a circle centred at the origin. Constant $\\theta$ gives a ray from the origin. Symmetry checks help: if $f(-\\theta)=f(\\theta)$, the polar curve is symmetric about the $x$-axis."
     },
     {
       id: "00000003-0000-4000-8000-000000000274",
@@ -466,7 +466,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002735"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. sketching polar curves using calculus. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "A polar curve can be treated as a parametric curve with parameter $\\theta$:\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta.$$\n\nDifferentiating gives\n\n$$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}.$$\n\nUse this to locate horizontal and vertical tangents after a basic sketch is already understood."
     },
     {
       id: "00000003-0000-4000-8000-000000000275",
@@ -496,7 +496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002745"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Cartesian-polar conversion and calculus features for polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "The key polar formulae are the Cartesian conversions\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,qquad r^2=x^2+y^2,$$\n\nand the polar slope formula derived from parametric differentiation. Rather than memorising it alone, derive it from $x=r\\cos\\theta$ and $y=r\\sin\\theta$ so signs are correct."
     },
     {
       id: "00000003-0000-4000-8000-000000000276",
@@ -525,7 +525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002755"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch basic polar curves; use calculus to analyze polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "For a polar worked example, first understand the $r$-values, symmetry, and zeros. Then use calculus only if the sketch needs tangent accuracy. For $r=1-\\sin\\theta$, $r=0$ at $\\theta=\\pi/2$ and $r=2$ at $\\theta=3\\pi/2$, giving a cardioid with a cusp at the origin."
     },
     {
       id: "00000003-0000-4000-8000-000000000277",
@@ -552,7 +552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002763"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple plotting for Cartesian, parametric, and polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.4 Maple notes and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Maple can plot Cartesian, parametric, and polar curves. Parametric plots use a list such as\n\n$$\\texttt{plot}([3*\\texttt{sec}(t),2*\\texttt{tan}(t),t=-Pi/2..3*Pi/2]).$$\n\nPolar plots use the option\n\n$$\\texttt{coords=polar}.$$\n\nThe notes warn that Maple allows negative $r$, so polar plots may include features that need interpretation."
     },
     {
       id: "00000003-0000-4000-8000-000000000278",
@@ -580,7 +580,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002773"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.P Problems for Chapter 7 and is included as an exam-ready study unit for C7. Curve Sketching."
+        "C7 practice is about choosing the correct representation. Cartesian curves need domain, symmetry, intercepts, asymptotes, and derivative features. Parametric curves need parameter values, direction, and $dy/dx$. Polar curves need conversion formulae, $r$-value anchors, symmetry, and occasionally the polar slope formula. The final sketch must label the mathematical evidence."
     }
   ],
   lessonBlocks: [
@@ -593,10 +593,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000261",
       inventoryCode: "C7.1-T",
       kind: "application",
-      title: "C7.1-T Topic",
+      title: "C7.1 Cartesian Curve-Sketching Overview",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "model\\to result",
+        "For a Cartesian curve $y=f(x)$, build the sketch from structural information before drawing. The notes' checklist is: domain, symmetry, intercepts, vertical asymptotes, behaviour as $x\\to\\pm\\infty$, and calculus features such as stationary points, monotonicity, concavity, and tangents. A good exam sketch labels the evidence used to place the curve.",
+      bodyLatex:
+        "\\text{domain}\\to\\text{symmetry}\\to\\text{intercepts}\\to\\text{asymptotes}\\to\\text{calculus features}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -622,10 +623,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000262",
       inventoryCode: "C7.1-D",
       kind: "definition",
-      title: "C7.1-D Definitions",
+      title: "C7.1 Sketching Features and Asymptotes",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A vertical asymptote occurs when the curve becomes unbounded near a vertical line $x=a$. A horizontal asymptote records a finite long-run value. An oblique asymptote is a non-horizontal line $y=ax+b$ with $a\\ne0$ such that\n\n$$\\lim_{x\\to\\infty}(f(x)-(ax+b))=0.$$\n\nTurning points come from derivative sign changes. Concavity features come from the sign of $f''$ or from geometric reasoning.",
+      bodyLatex: "\\lim_{x\\to\\infty}(f(x)-(ax+b))=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -653,10 +654,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000263",
       inventoryCode: "C7.1-T",
       kind: "application",
-      title: "C7.1-T Subtopic",
+      title: "C7.1 Cartesian Sketching Checklist",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. checklist for sketching curves from a Cartesian equation. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "model\\to result",
+        "The Cartesian checklist becomes efficient when each feature has a purpose. Domain catches holes and vertical asymptotes. Symmetry reduces work: $f(-x)=f(x)$ gives even symmetry about the $y$-axis, while $f(-x)=-f(x)$ gives odd symmetry about the origin. Intercepts anchor the sketch. First and second derivatives refine turning points, monotonicity, and concavity.",
+      bodyLatex: "f(-x)=f(x),\\qquad f(-x)=-f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -684,10 +685,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000264",
       inventoryCode: "C7.1-T",
       kind: "definition",
-      title: "C7.1-T Subtopic",
+      title: "C7.1 Oblique Asymptotes",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. oblique asymptotes and long-run linear behaviour. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "For rational functions where the numerator degree is one more than the denominator degree, polynomial division often reveals an oblique asymptote. For\n\n$$f(x)=\\frac{x^2-4}{x+1},$$\n\nwe rewrite\n\n$$f(x)=x-1-\\frac{3}{x+1}.$$\n\nThe remainder term tends to $0$, so $y=x-1$ is the oblique asymptote, while $x=-1$ is a vertical asymptote.",
+      bodyLatex: "\\frac{x^2-4}{x+1}=x-1-\\frac{3}{x+1}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -715,10 +716,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000265",
       inventoryCode: "C7.1-C",
       kind: "computation",
-      title: "C7.1-C Worked examples",
+      title: "C7.1 Cartesian Worked Sketches",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch Cartesian curves from calculus data. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "answer",
+        "A worked Cartesian sketch should combine algebraic anchors with derivative information. For $f(x)=xe^{-x^2}$, the function is odd and has intercept $(0,0)$. L'Hopital or dominance of $e^{x^2}$ gives $y=0$ as a horizontal asymptote. The derivative\n\n$$f'(x)=(1-2x^2)e^{-x^2}$$\n\nplaces stationary points at $x=\\pm1/\\sqrt2$.",
+      bodyLatex: "f(x)=xe^{-x^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -746,10 +747,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000266",
       inventoryCode: "C7.2-D",
       kind: "definition",
-      title: "C7.2-D Definitions",
+      title: "C7.2 Parametric Curves",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parametric curve; parameter; parametrisation of conics. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A parametric curve gives both coordinates as functions of a parameter:\n\n$$x=x(t),\\qquad y=y(t).$$\n\nThe parameter can represent time, angle, or another variable. Unlike a Cartesian equation alone, a parametrisation records direction of motion and where the point is at each parameter value.",
+      bodyLatex: "(x(t),y(t))",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -777,10 +778,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000267",
       inventoryCode: "C7.2-T",
       kind: "definition",
-      title: "C7.2-T Subtopic",
+      title: "C7.2 Parametrising Conic Sections",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parametrisation of conic sections. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The notes give standard parametrisations for conics. An ellipse\n\n$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$$\n\ncan be parametrised by\n\n$$x=a\\cos t,qquad y=b\\sin t,qquad 0\\le t\\le2\\pi.$$\n\nThis works because $\\cos^2t+\\sin^2t=1$.",
+      bodyLatex: "x=a\\cos t,\\qquad y=b\\sin t",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -806,10 +807,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000268",
       inventoryCode: "C7.2-T",
       kind: "application",
-      title: "C7.2-T Subtopic",
+      title: "C7.2 Calculus with Parametric Curves",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. calculus and parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "model\\to result",
+        "For a smooth parametric curve, the gradient can be found without eliminating the parameter. If $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}=\\frac{y'(t)}{x'(t)}.$$\n\nThis formula comes from the chain rule applied to $y=f(x(t))$.",
+      bodyLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -837,10 +838,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000269",
       inventoryCode: "C7.2-H",
       kind: "theorem",
-      title: "C7.2-H Theorem/proposition family",
+      title: "C7.2 Parametric Derivative Formula",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dy/dx and higher derivative relationships for parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The parametric derivative proposition states: if $x(t)$ and $y(t)$ are differentiable and $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}.$$\n\nFor higher derivatives, differentiate $dy/dx$ with respect to $t$ and divide by $dx/dt$ again. Always find the parameter value for the requested point before substituting.",
+      bodyLatex: "\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -868,10 +869,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000270",
       inventoryCode: "C7.2-A",
       kind: "application",
-      title: "C7.2-A Application",
+      title: "C7.2 Cycloid and Brachistochrone Context",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. cycloid and curve of fastest descent context. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "model\\to result",
+        "The cycloid is traced by a point on the rim of a circle rolling without slipping. For a circle of radius $r$ rolling along the $x$-axis, the locus is\n\n$$x=r(t-\\sin t),qquad y=r(1-\\cos t),qquad t\\ge0.$$\n\nThe notes connect the cycloid to the brachistochrone, the curve of fastest descent under gravity.",
+      bodyLatex: "x=r(t-\\sin t),\\qquad y=r(1-\\cos t)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -899,10 +900,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000271",
       inventoryCode: "C7.2-C",
       kind: "computation",
-      title: "C7.2-C Worked examples",
+      title: "C7.2 Parametric Worked Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "answer",
+        "Parametric sketches can be built from known shapes, parameter tables, and derivative information. The spiral example\n\n$$x=t^2\\cos t,qquad y=t^2\\sin t$$\n\nhas angle $t$ and radius $t^2$, so the point rotates while moving farther from the origin. Tables at $t=0,\\pi/2,\\pi,3\\pi/2,\\ldots$ anchor the sketch.",
+      bodyLatex: "x=t^2\\cos t,\\qquad y=t^2\\sin t",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -930,10 +931,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000272",
       inventoryCode: "C7.3-D",
       kind: "definition",
-      title: "C7.3-D Definitions",
+      title: "C7.3 Polar Coordinates",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. polar coordinates; polar curve r=f(theta). Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "Polar coordinates describe a point by distance from the origin and angle from the positive $x$-axis. The conversion formulae are\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,$$\n\n$$r=\\sqrt{x^2+y^2},qquad \\tan\\theta=\\frac{y}{x}$$\n\nwith quadrant care. Polar coordinates are not unique because adding $2\\pi$ to the angle gives the same point.",
+      bodyLatex: "x=r\\cos\\theta,\\qquad y=r\\sin\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -961,10 +962,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000273",
       inventoryCode: "C7.3-T",
       kind: "application",
-      title: "C7.3-T Subtopic",
+      title: "C7.3 Basic Polar Sketches",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. basic sketches of polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "model\\to result",
+        "A polar curve $r=f(\\theta)$ can often be sketched by first plotting $r$ against $\\theta$. Constant $r$ gives a circle centred at the origin. Constant $\\theta$ gives a ray from the origin. Symmetry checks help: if $f(-\\theta)=f(\\theta)$, the polar curve is symmetric about the $x$-axis.",
+      bodyLatex: "r=f(\\theta)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -992,10 +993,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000274",
       inventoryCode: "C7.3-T",
       kind: "application",
-      title: "C7.3-T Subtopic",
+      title: "C7.3 Polar Curves with Calculus",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. sketching polar curves using calculus. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "model\\to result",
+        "A polar curve can be treated as a parametric curve with parameter $\\theta$:\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta.$$\n\nDifferentiating gives\n\n$$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}.$$\n\nUse this to locate horizontal and vertical tangents after a basic sketch is already understood.",
+      bodyLatex:
+        "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1023,10 +1025,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000275",
       inventoryCode: "C7.3-H",
       kind: "theorem",
-      title: "C7.3-H Theorem/formula family",
+      title: "C7.3 Polar Conversion and Slope Formulae",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Cartesian-polar conversion and calculus features for polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The key polar formulae are the Cartesian conversions\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,qquad r^2=x^2+y^2,$$\n\nand the polar slope formula derived from parametric differentiation. Rather than memorising it alone, derive it from $x=r\\cos\\theta$ and $y=r\\sin\\theta$ so signs are correct.",
+      bodyLatex: "x=r\\cos\\theta,\\quad y=r\\sin\\theta,\\quad r^2=x^2+y^2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1054,10 +1056,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000276",
       inventoryCode: "C7.3-C",
       kind: "computation",
-      title: "C7.3-C Worked examples",
+      title: "C7.3 Polar Worked Sketches",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch basic polar curves; use calculus to analyze polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "answer",
+        "For a polar worked example, first understand the $r$-values, symmetry, and zeros. Then use calculus only if the sketch needs tangent accuracy. For $r=1-\\sin\\theta$, $r=0$ at $\\theta=\\pi/2$ and $r=2$ at $\\theta=3\\pi/2$, giving a cardioid with a cusp at the origin.",
+      bodyLatex: "r=1-\\sin\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1085,10 +1087,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000277",
       inventoryCode: "C7.4-A",
       kind: "application",
-      title: "C7.4-A Application",
+      title: "C7.4 Maple Plotting for Curves",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple plotting for Cartesian, parametric, and polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.4 Maple notes and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "model\\to result",
+        "Maple can plot Cartesian, parametric, and polar curves. Parametric plots use a list such as\n\n$$\\texttt{plot}([3*\\texttt{sec}(t),2*\\texttt{tan}(t),t=-Pi/2..3*Pi/2]).$$\n\nPolar plots use the option\n\n$$\\texttt{coords=polar}.$$\n\nThe notes warn that Maple allows negative $r$, so polar plots may include features that need interpretation.",
+      bodyLatex: "\\texttt{coords=polar}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1114,10 +1116,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000278",
       inventoryCode: "C7.P-Q",
       kind: "computation",
-      title: "C7.P-Q Practice categories",
+      title: "C7 Practice Strategy",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.P Problems for Chapter 7 and is included as an exam-ready study unit for C7. Curve Sketching.",
-      bodyLatex: "answer",
+        "C7 practice is about choosing the correct representation. Cartesian curves need domain, symmetry, intercepts, asymptotes, and derivative features. Parametric curves need parameter values, direction, and $dy/dx$. Polar curves need conversion formulae, $r$-value anchors, symmetry, and occasionally the polar slope formula. The final sketch must label the mathematical evidence.",
+      bodyLatex:
+        "\\text{coordinate form}\\to\\text{features}\\to\\text{derivatives}\\to\\text{labelled sketch}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1144,18 +1147,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000261",
       inventoryCode: "C7.1-T",
-      title: "Worked example for C7.1-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes.",
+      title: "Plan a sketch before drawing",
+      promptMarkdown: "List the first decisions for sketching a Cartesian curve.",
       stepsMarkdown: [
-        "Identify the item as a application task from C7.1 Cartesian curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Find the domain and excluded points.",
+        "Check symmetry and intercepts.",
+        "Find asymptotes before using derivatives for local shape."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The reliable order is domain, symmetry/intercepts, asymptotes, then derivative information.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1173,18 +1173,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000262",
       inventoryCode: "C7.1-D",
-      title: "Worked example for C7.1-D",
+      title: "Identify an oblique asymptote",
       promptMarkdown:
-        "Use the notes' definitions material to handle: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features.",
+        "Show that $y=x+1$ is an oblique asymptote for $f(x)=x+1+\\frac{2}{x-2}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C7.1 Cartesian curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Compute the difference $f(x)-(x+1)=\\frac{2}{x-2}$.",
+        "Take the limit as $x\\to\\infty$.",
+        "The difference tends to $0$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Therefore $y=x+1$ is an oblique asymptote.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1202,18 +1199,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000263",
       inventoryCode: "C7.1-T",
-      title: "Worked example for C7.1-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: checklist for sketching curves from a Cartesian equation.",
+      title: "Use odd symmetry",
+      promptMarkdown: "Explain why $f(x)=xe^{-x^2}$ is odd.",
       stepsMarkdown: [
-        "Identify the item as a application task from C7.1 Cartesian curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Substitute $-x$ into the formula.",
+        "$f(-x)=(-x)e^{-(-x)^2}=-xe^{-x^2}$.",
+        "Compare with $-f(x)$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Since $f(-x)=-f(x)$, the graph has origin symmetry.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1231,18 +1224,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000264",
       inventoryCode: "C7.1-T",
-      title: "Worked example for C7.1-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: oblique asymptotes and long-run linear behaviour.",
+      title: "Find the oblique asymptote by division",
+      promptMarkdown: "Find the oblique asymptote of $f(x)=\\frac{x^2-4}{x+1}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C7.1 Cartesian curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Divide $x^2-4$ by $x+1$.",
+        "Get quotient $x-1$ and remainder $-3$.",
+        "The remainder term $-3/(x+1)$ tends to $0$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The oblique asymptote is $y=x-1$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1260,18 +1249,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000265",
       inventoryCode: "C7.1-C",
-      title: "Worked example for C7.1-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: sketch Cartesian curves from calculus data.",
+      title: "Sketch $xe^{-x^2}$",
+      promptMarkdown: "Identify the main sketching features of $f(x)=xe^{-x^2}$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C7.1 Cartesian curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Domain is all real numbers and the function is odd.",
+        "The only intercept is $(0,0)$.",
+        "$f'(x)=0$ at $x=\\pm1/\\sqrt2$, and $y=0$ is a horizontal asymptote."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The sketch has origin symmetry, approaches the $x$-axis at both ends, and has one positive peak and one negative trough.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1289,18 +1275,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000266",
       inventoryCode: "C7.2-D",
-      title: "Worked example for C7.2-D",
+      title: "Eliminate the parameter in projectile motion",
       promptMarkdown:
-        "Use the notes' definitions material to handle: parametric curve; parameter; parametrisation of conics.",
+        "Given $x(t)=20t$ and $y(t)=50-5t^2$, find the Cartesian equation.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C7.2 Parametric curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "From $x=20t$, get $t=x/20$.",
+        "Substitute into $y=50-5t^2$.",
+        "Simplify the square."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The trajectory is $y=50-\\frac{x^2}{80}$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1318,18 +1301,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000267",
       inventoryCode: "C7.2-T",
-      title: "Worked example for C7.2-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: parametrisation of conic sections.",
+      title: "Verify an ellipse parametrisation",
+      promptMarkdown: "Show that $x=a\\cos t$, $y=b\\sin t$ lies on the ellipse.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C7.2 Parametric curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Compute $x^2/a^2=\\cos^2t$.",
+        "Compute $y^2/b^2=\\sin^2t$.",
+        "Add the two expressions."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$x^2/a^2+y^2/b^2=1$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1347,18 +1326,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000268",
       inventoryCode: "C7.2-T",
-      title: "Worked example for C7.2-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: calculus and parametric curves.",
+      title: "Use a parameter to find a tangent slope",
+      promptMarkdown: "For $x=t^2-1$, $y=t^3+2t$, find $dy/dx$.",
       stepsMarkdown: [
-        "Identify the item as a application task from C7.2 Parametric curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Differentiate $x$ and $y$ with respect to $t$.",
+        "$x'(t)=2t$ and $y'(t)=3t^2+2$.",
+        "Divide $y'(t)$ by $x'(t)$ where $t\\ne0$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\frac{dy}{dx}=\\frac{3t^2+2}{2t}$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1376,18 +1351,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000269",
       inventoryCode: "C7.2-H",
-      title: "Worked example for C7.2-H",
-      promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: dy/dx and higher derivative relationships for parametric curves.",
+      title: "Find a tangent at a specified point",
+      promptMarkdown: "Find the tangent to $x=t^2-1$, $y=t^3+2t$ at $(0,3)$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C7.2 Parametric curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "The point $(0,3)$ occurs at $t=1$.",
+        "$dy/dx=(3t^2+2)/(2t)$.",
+        "At $t=1$, the slope is $5/2$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The tangent is $y=\\frac52x+3$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1405,18 +1376,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000270",
       inventoryCode: "C7.2-A",
-      title: "Worked example for C7.2-A",
+      title: "Write the cycloid parametrisation",
       promptMarkdown:
-        "Use the notes' application material to handle: cycloid and curve of fastest descent context.",
+        "State the cycloid parametrisation for a rolling circle of radius $r$.",
       stepsMarkdown: [
-        "Identify the item as a application task from C7.2 Parametric curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "A rolling distance of $rt$ moves the centre horizontally.",
+        "The point on the rim contributes $-r\\sin t$ horizontally.",
+        "The vertical displacement after shifting up is $r(1-\\cos t)$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$x=r(t-\\sin t)$ and $y=r(1-\\cos t)$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1434,18 +1402,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000271",
       inventoryCode: "C7.2-C",
-      title: "Worked example for C7.2-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids.",
+      title: "Recognise a spiral from polar-style parametrics",
+      promptMarkdown: "Explain why $x=t^2\\cos t$, $y=t^2\\sin t$ gives a spiral.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C7.2 Parametric curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Compare with $x=r\\cos t$, $y=r\\sin t$.",
+        "Here the radius is $r=t^2$.",
+        "As $t$ increases, the angle turns and the radius grows."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The curve winds around the origin while moving outward.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1463,18 +1427,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000272",
       inventoryCode: "C7.3-D",
-      title: "Worked example for C7.3-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: polar coordinates; polar curve r=f(theta).",
+      title: "Convert from polar to Cartesian",
+      promptMarkdown: "Convert $(2,\\pi/4)$ to Cartesian coordinates.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C7.3 Polar curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Use $x=2\\cos(\\pi/4)$.",
+        "Use $y=2\\sin(\\pi/4)$.",
+        "Simplify the square-root values."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The point is $(\\sqrt2,\\sqrt2)$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1492,18 +1452,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000273",
       inventoryCode: "C7.3-T",
-      title: "Worked example for C7.3-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: basic sketches of polar curves.",
+      title: "Convert a simple polar circle",
+      promptMarkdown: "Show that $r=2\\sin\\theta$ is a circle.",
       stepsMarkdown: [
-        "Identify the item as a application task from C7.3 Polar curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Multiply by $r$ to get $r^2=2r\\sin\\theta$.",
+        "Use $r^2=x^2+y^2$ and $r\\sin\\theta=y$.",
+        "Complete the square."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$x^2+(y-1)^2=1$, a circle centred at $(0,1)$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1521,18 +1477,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000274",
       inventoryCode: "C7.3-T",
-      title: "Worked example for C7.3-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: sketching polar curves using calculus.",
+      title: "Set up the derivative for a cardioid",
+      promptMarkdown: "For $r=1-\\sin\\theta$, write $x(\\theta)$ and $y(\\theta)$.",
       stepsMarkdown: [
-        "Identify the item as a application task from C7.3 Polar curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Use $x=r\\cos\\theta$.",
+        "Use $y=r\\sin\\theta$.",
+        "Substitute $r=1-\\sin\\theta$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "$x=(1-\\sin\\theta)\\cos\\theta$ and $y=(1-\\sin\\theta)\\sin\\theta$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1550,18 +1503,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000275",
       inventoryCode: "C7.3-H",
-      title: "Worked example for C7.3-H",
+      title: "Derive the polar slope numerator and denominator",
       promptMarkdown:
-        "Use the notes' theorem/formula family material to handle: Cartesian-polar conversion and calculus features for polar curves.",
+        "Differentiate $x=r\\cos\\theta$ and $y=r\\sin\\theta$ with respect to $\\theta$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C7.3 Polar curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "$dx/d\\theta=(dr/d\\theta)\\cos\\theta-r\\sin\\theta$.",
+        "$dy/d\\theta=(dr/d\\theta)\\sin\\theta+r\\cos\\theta$.",
+        "Divide $dy/d\\theta$ by $dx/d\\theta$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1579,18 +1530,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000276",
       inventoryCode: "C7.3-C",
-      title: "Worked example for C7.3-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: sketch basic polar curves; use calculus to analyze polar curves.",
+      title: "Sketch a cardioid from values",
+      promptMarkdown: "Find the key $r$-values for $r=1-\\sin\\theta$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C7.3 Polar curves.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "At $\\theta=0$, $r=1$.",
+        "At $\\theta=\\pi/2$, $r=0$.",
+        "At $\\theta=3\\pi/2$, $r=2$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "These anchors produce a downward cardioid with a cusp at the origin.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1608,18 +1556,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000277",
       inventoryCode: "C7.4-A",
-      title: "Worked example for C7.4-A",
-      promptMarkdown:
-        "Use the notes' application material to handle: Maple plotting for Cartesian, parametric, and polar curves.",
+      title: "Select the polar plotting option",
+      promptMarkdown: "What Maple option requests polar coordinates in a plot?",
       stepsMarkdown: [
-        "Identify the item as a application task from C7.4 Maple notes.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Write the radial expression and angle range.",
+        "Pass the coordinate system as a plot option.",
+        "Remember that Maple may plot negative $r$ values."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Use $\\texttt{coords=polar}$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1637,18 +1581,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000278",
       inventoryCode: "C7.P-Q",
-      title: "Worked example for C7.P-Q",
-      promptMarkdown:
-        "Use the notes' practice categories material to handle: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple.",
+      title: "Choose a sketching workflow",
+      promptMarkdown: "Write a chapter-wide curve-sketching checklist.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C7.P Problems for Chapter 7.",
-        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
-        "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Build a sign/feature table before drawing the curve."
+        "Identify whether the curve is Cartesian, parametric, or polar.",
+        "Find anchors: domain, intercepts, parameter values, or polar radii.",
+        "Use derivatives to refine slope, turning points, and tangents."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A polished sketch is evidence-driven: every visible feature should come from a calculation or symmetry.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2130,21 +2071,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000261",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-T: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.1-T: Type the definition condition for an oblique asymptote.",
+      promptLatex: "y=ax+b",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\lim_{x\\to\\infty}(f(x)-(ax+b))=0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "The graph approaches the line when the vertical difference tends to zero.",
+      solutionLatex: "\\lim_{x\\to\\infty}(f(x)-(ax+b))=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2153,7 +2093,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "application", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "application",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2164,21 +2111,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000261",
       kind: "numeric",
       difficulty: 2,
-      promptMarkdown:
-        "Exam-style computation. C7.1-T: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "17",
+      promptMarkdown: "C7.1-T: Enter the $x$-value of the vertical asymptote.",
+      promptLatex: "f(x)=\\frac{x^2-4}{x+1}",
       validation: {
         kind: "numeric",
-        expected: 17,
+        expected: -1,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-T as a application study unit: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "17",
+      solutionMarkdown: "The denominator is zero at $x=-1$.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2187,7 +2132,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "application", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "application",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2198,40 +2150,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000261",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C7.1-T: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.1-T: Choose the safest first step for a Cartesian sketch.",
+      promptLatex: "y=f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002603-3",
+          id: "00000007-0000-4000-8000-000000002603-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "Find the domain before intercepts, asymptotes, or calculus features."
         },
         {
-          id: "00000007-0000-4000-8000-000000002603-4",
+          id: "00000007-0000-4000-8000-000000002603-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Differentiate before checking where the formula is defined."
         },
         {
-          id: "00000007-0000-4000-8000-000000002603-5",
+          id: "00000007-0000-4000-8000-000000002603-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Draw the curve first, then choose asymptotes to match it."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002603-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002603-a"]
       },
       hints: [
-        "Use the application role and the section C7.1 Cartesian curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "Domain restrictions control holes, endpoints, and vertical asymptotes.",
+      solutionLatex: "\\text{find the domain first}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2240,7 +2189,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "application", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "application",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2251,21 +2207,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000262",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-D: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.1-D: Type the definition condition for an oblique asymptote.",
+      promptLatex: "y=ax+b",
       validation: {
         kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\lim_{x\\to\\infty}(f(x)-(ax+b))=0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+        "The graph approaches the line when the vertical difference tends to zero.",
+      solutionLatex: "\\lim_{x\\to\\infty}(f(x)-(ax+b))=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2274,7 +2229,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-D"
         }
       ],
-      tags: ["C7", "C7.1", "definition", "C7.1-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "definition",
+        "C7.1-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2285,21 +2247,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000262",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C7.1-D: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+      promptMarkdown: "C7.1-D: Enter the $x$-value of the vertical asymptote.",
+      promptLatex: "f(x)=\\frac{x^2-4}{x+1}",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: -1,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "The denominator is zero at $x=-1$.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2308,7 +2268,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-D"
         }
       ],
-      tags: ["C7", "C7.1", "definition", "C7.1-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "definition",
+        "C7.1-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2319,40 +2286,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000262",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.1-D: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.1-D: Choose the safest first step for a Cartesian sketch.",
+      promptLatex: "y=f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002613-3",
+          id: "00000007-0000-4000-8000-000000002613-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "Find the domain before intercepts, asymptotes, or calculus features."
         },
         {
-          id: "00000007-0000-4000-8000-000000002613-4",
+          id: "00000007-0000-4000-8000-000000002613-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Differentiate before checking where the formula is defined."
         },
         {
-          id: "00000007-0000-4000-8000-000000002613-5",
+          id: "00000007-0000-4000-8000-000000002613-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Draw the curve first, then choose asymptotes to match it."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002613-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002613-a"]
       },
       hints: [
-        "Use the definition role and the section C7.1 Cartesian curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+        "Domain restrictions control holes, endpoints, and vertical asymptotes.",
+      solutionLatex: "\\text{find the domain first}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2361,7 +2325,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-D"
         }
       ],
-      tags: ["C7", "C7.1", "definition", "C7.1-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "definition",
+        "C7.1-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2370,23 +2341,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000262",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-D: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.1-D: Fill the oblique-asymptote calculation.",
+      promptLatex: "\\frac{x^2-4}{x+1}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000026291",
+            promptMarkdown: "Rewritten expression.",
+            acceptedLatex: ["x-1-\\frac{3}{x+1}"],
+            hintMarkdown: "Divide $x^2-4$ by $x+1$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026292",
+            promptMarkdown: "Limit of the remainder term.",
+            acceptedLatex: ["0"],
+            hintMarkdown: "Take the limit of $-3/(x+1)$ as $x\\to\\infty$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026293",
+            promptMarkdown: "Oblique asymptote.",
+            acceptedLatex: ["y=x-1"],
+            hintMarkdown: "Use the quotient part as the asymptote."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+      solutionMarkdown: "The remainder tends to zero, so the line is asymptotic.",
+      solutionLatex: "y=x-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2395,7 +2382,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-D"
         }
       ],
-      tags: ["C7", "C7.1", "definition", "C7.1-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "definition",
+        "C7.1-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2406,21 +2400,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000262",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-D: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.1-D: Type the symmetry condition for an odd function.",
+      promptLatex: "\\text{odd function}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["f(-x)=-f(x)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+      solutionMarkdown: "Odd graphs have origin symmetry.",
+      solutionLatex: "f(-x)=-f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2429,7 +2421,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-D"
         }
       ],
-      tags: ["C7", "C7.1", "definition", "C7.1-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "definition",
+        "C7.1-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2440,21 +2439,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000263",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-T: checklist for sketching curves from a Cartesian equation. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.1-T: Type the definition condition for an oblique asymptote.",
+      promptLatex: "y=ax+b",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\lim_{x\\to\\infty}(f(x)-(ax+b))=0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "The graph approaches the line when the vertical difference tends to zero.",
+      solutionLatex: "\\lim_{x\\to\\infty}(f(x)-(ax+b))=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2463,7 +2461,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "application", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "application",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2474,21 +2479,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000263",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C7.1-T: checklist for sketching curves from a Cartesian equation. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+      promptMarkdown: "C7.1-T: Enter the $x$-value of the vertical asymptote.",
+      promptLatex: "f(x)=\\frac{x^2-4}{x+1}",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: -1,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "The denominator is zero at $x=-1$.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2497,7 +2500,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "application", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "application",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2508,40 +2518,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000263",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.1-T: checklist for sketching curves from a Cartesian equation. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.1-T: Choose the safest first step for a Cartesian sketch.",
+      promptLatex: "y=f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002623-3",
+          id: "00000007-0000-4000-8000-000000002623-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "Find the domain before intercepts, asymptotes, or calculus features."
         },
         {
-          id: "00000007-0000-4000-8000-000000002623-4",
+          id: "00000007-0000-4000-8000-000000002623-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Differentiate before checking where the formula is defined."
         },
         {
-          id: "00000007-0000-4000-8000-000000002623-5",
+          id: "00000007-0000-4000-8000-000000002623-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Draw the curve first, then choose asymptotes to match it."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002623-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002623-a"]
       },
       hints: [
-        "Use the application role and the section C7.1 Cartesian curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "Domain restrictions control holes, endpoints, and vertical asymptotes.",
+      solutionLatex: "\\text{find the domain first}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2550,7 +2557,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "application", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "application",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2559,23 +2573,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000263",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-T: checklist for sketching curves from a Cartesian equation. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.1-T: Fill the oblique-asymptote calculation.",
+      promptLatex: "\\frac{x^2-4}{x+1}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000026391",
+            promptMarkdown: "Rewritten expression.",
+            acceptedLatex: ["x-1-\\frac{3}{x+1}"],
+            hintMarkdown: "Divide $x^2-4$ by $x+1$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026392",
+            promptMarkdown: "Limit of the remainder term.",
+            acceptedLatex: ["0"],
+            hintMarkdown: "Take the limit of $-3/(x+1)$ as $x\\to\\infty$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026393",
+            promptMarkdown: "Oblique asymptote.",
+            acceptedLatex: ["y=x-1"],
+            hintMarkdown: "Use the quotient part as the asymptote."
+          }
+        ]
       },
       hints: [
-        "Use the application role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "The remainder tends to zero, so the line is asymptotic.",
+      solutionLatex: "y=x-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2584,7 +2614,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "application", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "application",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2595,21 +2632,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000263",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-T: checklist for sketching curves from a Cartesian equation. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.1-T: Type the symmetry condition for an odd function.",
+      promptLatex: "\\text{odd function}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["f(-x)=-f(x)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "Odd graphs have origin symmetry.",
+      solutionLatex: "f(-x)=-f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2618,7 +2653,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "application", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "application",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2629,21 +2671,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000264",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-T: oblique asymptotes and long-run linear behaviour. Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.1-T: Type the definition condition for an oblique asymptote.",
+      promptLatex: "y=ax+b",
       validation: {
         kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\lim_{x\\to\\infty}(f(x)-(ax+b))=0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+        "The graph approaches the line when the vertical difference tends to zero.",
+      solutionLatex: "\\lim_{x\\to\\infty}(f(x)-(ax+b))=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2652,7 +2693,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "definition", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "definition",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2661,23 +2709,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000264",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. C7.1-T: oblique asymptotes and long-run linear behaviour. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "C7.1-T: Enter the $x$-value of the vertical asymptote.",
+      promptLatex: "f(x)=\\frac{x^2-4}{x+1}",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 14],
+        kind: "numeric",
+        expected: -1,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,14)",
+      solutionMarkdown: "The denominator is zero at $x=-1$.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2686,7 +2732,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "definition", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "definition",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2697,40 +2750,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000264",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.1-T: oblique asymptotes and long-run linear behaviour. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.1-T: Choose the safest first step for a Cartesian sketch.",
+      promptLatex: "y=f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002633-3",
+          id: "00000007-0000-4000-8000-000000002633-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "Find the domain before intercepts, asymptotes, or calculus features."
         },
         {
-          id: "00000007-0000-4000-8000-000000002633-4",
+          id: "00000007-0000-4000-8000-000000002633-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Differentiate before checking where the formula is defined."
         },
         {
-          id: "00000007-0000-4000-8000-000000002633-5",
+          id: "00000007-0000-4000-8000-000000002633-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Draw the curve first, then choose asymptotes to match it."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002633-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002633-a"]
       },
       hints: [
-        "Use the definition role and the section C7.1 Cartesian curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+        "Domain restrictions control holes, endpoints, and vertical asymptotes.",
+      solutionLatex: "\\text{find the domain first}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2739,7 +2789,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "definition", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "definition",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2748,23 +2805,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000264",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. C7.1-T: oblique asymptotes and long-run linear behaviour. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "C7.1-T: Fill the oblique-asymptote calculation.",
+      promptLatex: "\\frac{x^2-4}{x+1}",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 14],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000026491",
+            promptMarkdown: "Rewritten expression.",
+            acceptedLatex: ["x-1-\\frac{3}{x+1}"],
+            hintMarkdown: "Divide $x^2-4$ by $x+1$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026492",
+            promptMarkdown: "Limit of the remainder term.",
+            acceptedLatex: ["0"],
+            hintMarkdown: "Take the limit of $-3/(x+1)$ as $x\\to\\infty$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026493",
+            promptMarkdown: "Oblique asymptote.",
+            acceptedLatex: ["y=x-1"],
+            hintMarkdown: "Use the quotient part as the asymptote."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,14)",
+      solutionMarkdown: "The remainder tends to zero, so the line is asymptotic.",
+      solutionLatex: "y=x-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2773,7 +2846,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "definition", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "definition",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2782,23 +2862,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000264",
-      kind: "vector",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. C7.1-T: oblique asymptotes and long-run linear behaviour. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "C7.1-T: Type the symmetry condition for an odd function.",
+      promptLatex: "\\text{odd function}",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 14],
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["f(-x)=-f(x)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,14)",
+      solutionMarkdown: "Odd graphs have origin symmetry.",
+      solutionLatex: "f(-x)=-f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2807,7 +2885,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-T"
         }
       ],
-      tags: ["C7", "C7.1", "definition", "C7.1-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "definition",
+        "C7.1-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2818,21 +2903,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000265",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-C: sketch Cartesian curves from calculus data. Build a sign/feature table before drawing the curve.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.1-C: Type the definition condition for an oblique asymptote.",
+      promptLatex: "y=ax+b",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\lim_{x\\to\\infty}(f(x)-(ax+b))=0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "The graph approaches the line when the vertical difference tends to zero.",
+      solutionLatex: "\\lim_{x\\to\\infty}(f(x)-(ax+b))=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2841,7 +2925,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-C"
         }
       ],
-      tags: ["C7", "C7.1", "computation", "C7.1-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "computation",
+        "C7.1-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2852,21 +2943,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000265",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C7.1-C: sketch Cartesian curves from calculus data. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+      promptMarkdown: "C7.1-C: Enter the $x$-value of the vertical asymptote.",
+      promptLatex: "f(x)=\\frac{x^2-4}{x+1}",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: -1,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "The denominator is zero at $x=-1$.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2875,7 +2964,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-C"
         }
       ],
-      tags: ["C7", "C7.1", "computation", "C7.1-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "computation",
+        "C7.1-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2886,40 +2982,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000265",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.1-C: sketch Cartesian curves from calculus data. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.1-C: Choose the safest first step for a Cartesian sketch.",
+      promptLatex: "y=f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002643-3",
+          id: "00000007-0000-4000-8000-000000002643-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "Find the domain before intercepts, asymptotes, or calculus features."
         },
         {
-          id: "00000007-0000-4000-8000-000000002643-4",
+          id: "00000007-0000-4000-8000-000000002643-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Differentiate before checking where the formula is defined."
         },
         {
-          id: "00000007-0000-4000-8000-000000002643-5",
+          id: "00000007-0000-4000-8000-000000002643-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Draw the curve first, then choose asymptotes to match it."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002643-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002643-a"]
       },
       hints: [
-        "Use the computation role and the section C7.1 Cartesian curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "Domain restrictions control holes, endpoints, and vertical asymptotes.",
+      solutionLatex: "\\text{find the domain first}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2928,7 +3021,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-C"
         }
       ],
-      tags: ["C7", "C7.1", "computation", "C7.1-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "computation",
+        "C7.1-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2937,23 +3037,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000265",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-C: sketch Cartesian curves from calculus data. Build a sign/feature table before drawing the curve.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.1-C: Fill the oblique-asymptote calculation.",
+      promptLatex: "\\frac{x^2-4}{x+1}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000026591",
+            promptMarkdown: "Rewritten expression.",
+            acceptedLatex: ["x-1-\\frac{3}{x+1}"],
+            hintMarkdown: "Divide $x^2-4$ by $x+1$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026592",
+            promptMarkdown: "Limit of the remainder term.",
+            acceptedLatex: ["0"],
+            hintMarkdown: "Take the limit of $-3/(x+1)$ as $x\\to\\infty$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026593",
+            promptMarkdown: "Oblique asymptote.",
+            acceptedLatex: ["y=x-1"],
+            hintMarkdown: "Use the quotient part as the asymptote."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The remainder tends to zero, so the line is asymptotic.",
+      solutionLatex: "y=x-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2962,7 +3078,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-C"
         }
       ],
-      tags: ["C7", "C7.1", "computation", "C7.1-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "computation",
+        "C7.1-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -2973,21 +3096,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000265",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.1-C: sketch Cartesian curves from calculus data. Build a sign/feature table before drawing the curve.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.1-C: Type the symmetry condition for an odd function.",
+      promptLatex: "\\text{odd function}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["f(-x)=-f(x)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C7.1 Cartesian curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Odd graphs have origin symmetry.",
+      solutionLatex: "f(-x)=-f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2996,7 +3117,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.1-C"
         }
       ],
-      tags: ["C7", "C7.1", "computation", "C7.1-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.1",
+        "computation",
+        "C7.1-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3007,21 +3135,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000266",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-D: parametric curve; parameter; parametrisation of conics. Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.2-D: Type the parametric derivative formula.",
+      promptLatex: "x=x(t),\\ y=y(t)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+      solutionMarkdown: "Use this when $dx/dt\\ne0$.",
+      solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3030,7 +3156,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-D"
         }
       ],
-      tags: ["C7", "C7.2", "definition", "C7.2-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "definition",
+        "C7.2-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3042,20 +3175,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C7.2-D: parametric curve; parameter; parametrisation of conics. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+        "C7.2-D: Enter $y$ when $t=\\pi/2$ for $x=4\\cos t$, $y=5\\sin t$.",
+      promptLatex: "x=4\\cos t,\\quad y=5\\sin t",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3064,7 +3196,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-D"
         }
       ],
-      tags: ["C7", "C7.2", "definition", "C7.2-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "definition",
+        "C7.2-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3075,40 +3214,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000266",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.2-D: parametric curve; parameter; parametrisation of conics. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.2-D: Choose the advantage of parametric form.",
+      promptLatex: "(x(t),y(t))",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002653-3",
+          id: "00000007-0000-4000-8000-000000002653-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "A parametrisation can record direction and timing, not just the geometric path."
         },
         {
-          id: "00000007-0000-4000-8000-000000002653-4",
+          id: "00000007-0000-4000-8000-000000002653-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A parametrisation always hides the direction of motion."
         },
         {
-          id: "00000007-0000-4000-8000-000000002653-5",
+          id: "00000007-0000-4000-8000-000000002653-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian equation always gives the time at each point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002653-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002653-a"]
       },
       hints: [
-        "Use the definition role and the section C7.2 Parametric curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+      solutionMarkdown: "The parameter often describes how the curve is traced.",
+      solutionLatex: "\\text{path plus parameter information}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3117,7 +3252,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-D"
         }
       ],
-      tags: ["C7", "C7.2", "definition", "C7.2-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "definition",
+        "C7.2-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3126,23 +3268,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000266",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-D: parametric curve; parameter; parametrisation of conics. Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.2-D: Fill the tangent calculation at $(0,3)$.",
+      promptLatex: "x=t^2-1,\\quad y=t^3+2t",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000026691",
+            promptMarkdown: "Parameter value.",
+            acceptedLatex: ["1"],
+            hintMarkdown: "Solve $t^2-1=0$ and $t^3+2t=3$ together."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026692",
+            promptMarkdown: "Formula for $dy/dx$.",
+            acceptedLatex: ["\\frac{3t^2+2}{2t}"],
+            hintMarkdown: "Divide $dy/dt$ by $dx/dt$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026693",
+            promptMarkdown: "Slope at the point.",
+            acceptedLatex: ["\\frac52", "5/2"],
+            hintMarkdown: "Substitute $t=1$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+      solutionMarkdown: "The tangent through $(0,3)$ has slope $5/2$.",
+      solutionLatex: "y=\\frac52x+3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3151,7 +3309,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-D"
         }
       ],
-      tags: ["C7", "C7.2", "definition", "C7.2-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "definition",
+        "C7.2-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3162,21 +3327,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000266",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-D: parametric curve; parameter; parametrisation of conics. Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.2-D: Type the standard cycloid parametrisation.",
+      promptLatex: "\\text{cycloid}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x=r(t-\\sin t),\\ y=r(1-\\cos t)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+        "This is the path of a point on a rolling circle of radius $r$.",
+      solutionLatex: "x=r(t-\\sin t),\\ y=r(1-\\cos t)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3185,7 +3349,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-D"
         }
       ],
-      tags: ["C7", "C7.2", "definition", "C7.2-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "definition",
+        "C7.2-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3196,21 +3367,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000267",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-T: parametrisation of conic sections. Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.2-T: Type the parametric derivative formula.",
+      promptLatex: "x=x(t),\\ y=y(t)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-T as a definition study unit: parametrisation of conic sections. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+      solutionMarkdown: "Use this when $dx/dt\\ne0$.",
+      solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3219,7 +3388,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-T"
         }
       ],
-      tags: ["C7", "C7.2", "definition", "C7.2-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "definition",
+        "C7.2-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3231,20 +3407,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C7.2-T: parametrisation of conic sections. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "17",
+        "C7.2-T: Enter $y$ when $t=\\pi/2$ for $x=4\\cos t$, $y=5\\sin t$.",
+      promptLatex: "x=4\\cos t,\\quad y=5\\sin t",
       validation: {
         kind: "numeric",
-        expected: 17,
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-T as a definition study unit: parametrisation of conic sections. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "17",
+      solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3253,7 +3428,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-T"
         }
       ],
-      tags: ["C7", "C7.2", "definition", "C7.2-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "definition",
+        "C7.2-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3264,40 +3446,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000267",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C7.2-T: parametrisation of conic sections. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.2-T: Choose the advantage of parametric form.",
+      promptLatex: "(x(t),y(t))",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002663-3",
+          id: "00000007-0000-4000-8000-000000002663-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "A parametrisation can record direction and timing, not just the geometric path."
         },
         {
-          id: "00000007-0000-4000-8000-000000002663-4",
+          id: "00000007-0000-4000-8000-000000002663-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A parametrisation always hides the direction of motion."
         },
         {
-          id: "00000007-0000-4000-8000-000000002663-5",
+          id: "00000007-0000-4000-8000-000000002663-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian equation always gives the time at each point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002663-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002663-a"]
       },
       hints: [
-        "Use the definition role and the section C7.2 Parametric curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-T as a definition study unit: parametrisation of conic sections. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+      solutionMarkdown: "The parameter often describes how the curve is traced.",
+      solutionLatex: "\\text{path plus parameter information}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3306,7 +3484,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-T"
         }
       ],
-      tags: ["C7", "C7.2", "definition", "C7.2-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "definition",
+        "C7.2-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3317,21 +3502,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000268",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-T: calculus and parametric curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.2-T: Type the parametric derivative formula.",
+      promptLatex: "x=x(t),\\ y=y(t)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "Use this when $dx/dt\\ne0$.",
+      solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3340,7 +3523,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-T"
         }
       ],
-      tags: ["C7", "C7.2", "application", "C7.2-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "application",
+        "C7.2-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3352,20 +3542,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C7.2-T: calculus and parametric curves. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+        "C7.2-T: Enter $y$ when $t=\\pi/2$ for $x=4\\cos t$, $y=5\\sin t$.",
+      promptLatex: "x=4\\cos t,\\quad y=5\\sin t",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3374,7 +3563,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-T"
         }
       ],
-      tags: ["C7", "C7.2", "application", "C7.2-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "application",
+        "C7.2-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3385,40 +3581,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000268",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.2-T: calculus and parametric curves. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.2-T: Choose the advantage of parametric form.",
+      promptLatex: "(x(t),y(t))",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002673-3",
+          id: "00000007-0000-4000-8000-000000002673-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "A parametrisation can record direction and timing, not just the geometric path."
         },
         {
-          id: "00000007-0000-4000-8000-000000002673-4",
+          id: "00000007-0000-4000-8000-000000002673-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A parametrisation always hides the direction of motion."
         },
         {
-          id: "00000007-0000-4000-8000-000000002673-5",
+          id: "00000007-0000-4000-8000-000000002673-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian equation always gives the time at each point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002673-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002673-a"]
       },
       hints: [
-        "Use the application role and the section C7.2 Parametric curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "The parameter often describes how the curve is traced.",
+      solutionLatex: "\\text{path plus parameter information}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3427,7 +3619,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-T"
         }
       ],
-      tags: ["C7", "C7.2", "application", "C7.2-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "application",
+        "C7.2-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3436,23 +3635,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000268",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-T: calculus and parametric curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.2-T: Fill the tangent calculation at $(0,3)$.",
+      promptLatex: "x=t^2-1,\\quad y=t^3+2t",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000026891",
+            promptMarkdown: "Parameter value.",
+            acceptedLatex: ["1"],
+            hintMarkdown: "Solve $t^2-1=0$ and $t^3+2t=3$ together."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026892",
+            promptMarkdown: "Formula for $dy/dx$.",
+            acceptedLatex: ["\\frac{3t^2+2}{2t}"],
+            hintMarkdown: "Divide $dy/dt$ by $dx/dt$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026893",
+            promptMarkdown: "Slope at the point.",
+            acceptedLatex: ["\\frac52", "5/2"],
+            hintMarkdown: "Substitute $t=1$."
+          }
+        ]
       },
       hints: [
-        "Use the application role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "The tangent through $(0,3)$ has slope $5/2$.",
+      solutionLatex: "y=\\frac52x+3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3461,7 +3676,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-T"
         }
       ],
-      tags: ["C7", "C7.2", "application", "C7.2-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "application",
+        "C7.2-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3472,21 +3694,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000268",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-T: calculus and parametric curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.2-T: Type the standard cycloid parametrisation.",
+      promptLatex: "\\text{cycloid}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x=r(t-\\sin t),\\ y=r(1-\\cos t)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "This is the path of a point on a rolling circle of radius $r$.",
+      solutionLatex: "x=r(t-\\sin t),\\ y=r(1-\\cos t)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3495,7 +3716,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-T"
         }
       ],
-      tags: ["C7", "C7.2", "application", "C7.2-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "application",
+        "C7.2-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3506,21 +3734,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000269",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-H: dy/dx and higher derivative relationships for parametric curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C7.2-H: Type the parametric derivative formula.",
+      promptLatex: "x=x(t),\\ y=y(t)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["P\\Rightarrow Q", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "Use this when $dx/dt\\ne0$.",
+      solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3529,7 +3755,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-H"
         }
       ],
-      tags: ["C7", "C7.2", "theorem", "C7.2-H", "exam-style"],
+      tags: ["C7", "C7.2", "theorem", "C7.2-H", "exam-style", "authored-c7-practice"],
       isExtension: false
     },
     {
@@ -3541,20 +3767,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C7.2-H: dy/dx and higher derivative relationships for parametric curves. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+        "C7.2-H: Enter $y$ when $t=\\pi/2$ for $x=4\\cos t$, $y=5\\sin t$.",
+      promptLatex: "x=4\\cos t,\\quad y=5\\sin t",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3563,7 +3788,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-H"
         }
       ],
-      tags: ["C7", "C7.2", "theorem", "C7.2-H", "exam-style"],
+      tags: ["C7", "C7.2", "theorem", "C7.2-H", "exam-style", "authored-c7-practice"],
       isExtension: false
     },
     {
@@ -3574,40 +3799,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000269",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.2-H: dy/dx and higher derivative relationships for parametric curves. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C7.2-H: Choose the advantage of parametric form.",
+      promptLatex: "(x(t),y(t))",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002683-3",
+          id: "00000007-0000-4000-8000-000000002683-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "A parametrisation can record direction and timing, not just the geometric path."
         },
         {
-          id: "00000007-0000-4000-8000-000000002683-4",
+          id: "00000007-0000-4000-8000-000000002683-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A parametrisation always hides the direction of motion."
         },
         {
-          id: "00000007-0000-4000-8000-000000002683-5",
+          id: "00000007-0000-4000-8000-000000002683-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian equation always gives the time at each point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002683-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002683-a"]
       },
       hints: [
-        "Use the theorem role and the section C7.2 Parametric curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The parameter often describes how the curve is traced.",
+      solutionLatex: "\\text{path plus parameter information}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3616,7 +3837,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-H"
         }
       ],
-      tags: ["C7", "C7.2", "theorem", "C7.2-H", "exam-style"],
+      tags: ["C7", "C7.2", "theorem", "C7.2-H", "exam-style", "authored-c7-practice"],
       isExtension: false
     },
     {
@@ -3627,33 +3848,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000269",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C7.2-H: dy/dx and higher derivative relationships for parametric curves. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C7.2-H: Fill the tangent calculation at $(0,3)$.",
+      promptLatex: "x=t^2-1,\\quad y=t^3+2t",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000014031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000026991",
+            promptMarkdown: "Parameter value.",
+            acceptedLatex: ["1"],
+            hintMarkdown: "Solve $t^2-1=0$ and $t^3+2t=3$ together."
           },
           {
-            id: "00000012-0000-4000-8000-000000014032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000026992",
+            promptMarkdown: "Formula for $dy/dx$.",
+            acceptedLatex: ["\\frac{3t^2+2}{2t}"],
+            hintMarkdown: "Divide $dy/dt$ by $dx/dt$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000026993",
+            promptMarkdown: "Slope at the point.",
+            acceptedLatex: ["\\frac52", "5/2"],
+            hintMarkdown: "Substitute $t=1$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The tangent through $(0,3)$ has slope $5/2$.",
+      solutionLatex: "y=\\frac52x+3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3662,7 +3887,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-H"
         }
       ],
-      tags: ["C7", "C7.2", "theorem", "C7.2-H", "exam-style"],
+      tags: ["C7", "C7.2", "theorem", "C7.2-H", "exam-style", "authored-c7-practice"],
       isExtension: false
     },
     {
@@ -3671,35 +3896,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000269",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C7.2-H: dy/dx and higher derivative relationships for parametric curves. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C7.2-H: Type the standard cycloid parametrisation.",
+      promptLatex: "\\text{cycloid}",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000014041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000014042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["x=r(t-\\sin t),\\ y=r(1-\\cos t)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "This is the path of a point on a rolling circle of radius $r$.",
+      solutionLatex: "x=r(t-\\sin t),\\ y=r(1-\\cos t)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3708,7 +3920,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-H"
         }
       ],
-      tags: ["C7", "C7.2", "theorem", "C7.2-H", "exam-style"],
+      tags: ["C7", "C7.2", "theorem", "C7.2-H", "exam-style", "authored-c7-practice"],
       isExtension: false
     },
     {
@@ -3719,21 +3931,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000270",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-A: cycloid and curve of fastest descent context. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.2-A: Type the parametric derivative formula.",
+      promptLatex: "x=x(t),\\ y=y(t)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "Use this when $dx/dt\\ne0$.",
+      solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3742,7 +3952,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-A"
         }
       ],
-      tags: ["C7", "C7.2", "application", "C7.2-A", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "application",
+        "C7.2-A",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3754,20 +3971,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C7.2-A: cycloid and curve of fastest descent context. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+        "C7.2-A: Enter $y$ when $t=\\pi/2$ for $x=4\\cos t$, $y=5\\sin t$.",
+      promptLatex: "x=4\\cos t,\\quad y=5\\sin t",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3776,7 +3992,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-A"
         }
       ],
-      tags: ["C7", "C7.2", "application", "C7.2-A", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "application",
+        "C7.2-A",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3787,40 +4010,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000270",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.2-A: cycloid and curve of fastest descent context. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.2-A: Choose the advantage of parametric form.",
+      promptLatex: "(x(t),y(t))",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002693-3",
+          id: "00000007-0000-4000-8000-000000002693-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "A parametrisation can record direction and timing, not just the geometric path."
         },
         {
-          id: "00000007-0000-4000-8000-000000002693-4",
+          id: "00000007-0000-4000-8000-000000002693-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A parametrisation always hides the direction of motion."
         },
         {
-          id: "00000007-0000-4000-8000-000000002693-5",
+          id: "00000007-0000-4000-8000-000000002693-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian equation always gives the time at each point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002693-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002693-a"]
       },
       hints: [
-        "Use the application role and the section C7.2 Parametric curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "The parameter often describes how the curve is traced.",
+      solutionLatex: "\\text{path plus parameter information}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3829,7 +4048,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-A"
         }
       ],
-      tags: ["C7", "C7.2", "application", "C7.2-A", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "application",
+        "C7.2-A",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3838,23 +4064,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000270",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-A: cycloid and curve of fastest descent context. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.2-A: Fill the tangent calculation at $(0,3)$.",
+      promptLatex: "x=t^2-1,\\quad y=t^3+2t",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000027091",
+            promptMarkdown: "Parameter value.",
+            acceptedLatex: ["1"],
+            hintMarkdown: "Solve $t^2-1=0$ and $t^3+2t=3$ together."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027092",
+            promptMarkdown: "Formula for $dy/dx$.",
+            acceptedLatex: ["\\frac{3t^2+2}{2t}"],
+            hintMarkdown: "Divide $dy/dt$ by $dx/dt$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027093",
+            promptMarkdown: "Slope at the point.",
+            acceptedLatex: ["\\frac52", "5/2"],
+            hintMarkdown: "Substitute $t=1$."
+          }
+        ]
       },
       hints: [
-        "Use the application role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "The tangent through $(0,3)$ has slope $5/2$.",
+      solutionLatex: "y=\\frac52x+3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3863,7 +4105,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-A"
         }
       ],
-      tags: ["C7", "C7.2", "application", "C7.2-A", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "application",
+        "C7.2-A",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3874,21 +4123,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000270",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-A: cycloid and curve of fastest descent context. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.2-A: Type the standard cycloid parametrisation.",
+      promptLatex: "\\text{cycloid}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x=r(t-\\sin t),\\ y=r(1-\\cos t)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "This is the path of a point on a rolling circle of radius $r$.",
+      solutionLatex: "x=r(t-\\sin t),\\ y=r(1-\\cos t)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3897,7 +4145,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-A"
         }
       ],
-      tags: ["C7", "C7.2", "application", "C7.2-A", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "application",
+        "C7.2-A",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3908,21 +4163,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000271",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-C: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Build a sign/feature table before drawing the curve.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.2-C: Type the parametric derivative formula.",
+      promptLatex: "x=x(t),\\ y=y(t)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Use this when $dx/dt\\ne0$.",
+      solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3931,7 +4184,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-C"
         }
       ],
-      tags: ["C7", "C7.2", "computation", "C7.2-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "computation",
+        "C7.2-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3943,20 +4203,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C7.2-C: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+        "C7.2-C: Enter $y$ when $t=\\pi/2$ for $x=4\\cos t$, $y=5\\sin t$.",
+      promptLatex: "x=4\\cos t,\\quad y=5\\sin t",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3965,7 +4224,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-C"
         }
       ],
-      tags: ["C7", "C7.2", "computation", "C7.2-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "computation",
+        "C7.2-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -3976,40 +4242,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000271",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.2-C: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.2-C: Choose the advantage of parametric form.",
+      promptLatex: "(x(t),y(t))",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002703-3",
+          id: "00000007-0000-4000-8000-000000002703-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "A parametrisation can record direction and timing, not just the geometric path."
         },
         {
-          id: "00000007-0000-4000-8000-000000002703-4",
+          id: "00000007-0000-4000-8000-000000002703-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A parametrisation always hides the direction of motion."
         },
         {
-          id: "00000007-0000-4000-8000-000000002703-5",
+          id: "00000007-0000-4000-8000-000000002703-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian equation always gives the time at each point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002703-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002703-a"]
       },
       hints: [
-        "Use the computation role and the section C7.2 Parametric curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The parameter often describes how the curve is traced.",
+      solutionLatex: "\\text{path plus parameter information}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4018,7 +4280,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-C"
         }
       ],
-      tags: ["C7", "C7.2", "computation", "C7.2-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "computation",
+        "C7.2-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4027,23 +4296,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000271",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-C: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Build a sign/feature table before drawing the curve.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.2-C: Fill the tangent calculation at $(0,3)$.",
+      promptLatex: "x=t^2-1,\\quad y=t^3+2t",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000027191",
+            promptMarkdown: "Parameter value.",
+            acceptedLatex: ["1"],
+            hintMarkdown: "Solve $t^2-1=0$ and $t^3+2t=3$ together."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027192",
+            promptMarkdown: "Formula for $dy/dx$.",
+            acceptedLatex: ["\\frac{3t^2+2}{2t}"],
+            hintMarkdown: "Divide $dy/dt$ by $dx/dt$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027193",
+            promptMarkdown: "Slope at the point.",
+            acceptedLatex: ["\\frac52", "5/2"],
+            hintMarkdown: "Substitute $t=1$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The tangent through $(0,3)$ has slope $5/2$.",
+      solutionLatex: "y=\\frac52x+3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4052,7 +4337,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-C"
         }
       ],
-      tags: ["C7", "C7.2", "computation", "C7.2-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "computation",
+        "C7.2-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4063,21 +4355,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000271",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.2-C: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Build a sign/feature table before drawing the curve.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.2-C: Type the standard cycloid parametrisation.",
+      promptLatex: "\\text{cycloid}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x=r(t-\\sin t),\\ y=r(1-\\cos t)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C7.2 Parametric curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "This is the path of a point on a rolling circle of radius $r$.",
+      solutionLatex: "x=r(t-\\sin t),\\ y=r(1-\\cos t)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4086,7 +4377,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.2-C"
         }
       ],
-      tags: ["C7", "C7.2", "computation", "C7.2-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.2",
+        "computation",
+        "C7.2-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4097,21 +4395,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000272",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.3-D: polar coordinates; polar curve r=f(theta). Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.3-D: Type the polar-to-Cartesian conversion formulae.",
+      promptLatex: "(r,\\theta)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x=r\\cos\\theta,\\ y=r\\sin\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+        "Use a diagram to choose the correct quadrant when converting back.",
+      solutionLatex: "x=r\\cos\\theta,\\ y=r\\sin\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4120,7 +4417,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-D"
         }
       ],
-      tags: ["C7", "C7.3", "definition", "C7.3-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "definition",
+        "C7.3-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4132,20 +4436,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C7.3-D: polar coordinates; polar curve r=f(theta). Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+        "C7.3-D: For the polar curve $r=3$, enter the radius of the circle.",
+      promptLatex: "r=3",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "All points are distance $3$ from the origin.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4154,7 +4457,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-D"
         }
       ],
-      tags: ["C7", "C7.3", "definition", "C7.3-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "definition",
+        "C7.3-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4165,40 +4475,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000272",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.3-D: polar coordinates; polar curve r=f(theta). Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.3-D: Choose the Cartesian interpretation.",
+      promptLatex: "r=2\\sin\\theta",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002713-3",
+          id: "00000007-0000-4000-8000-000000002713-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+          bodyMarkdown: "$r=2\\sin\\theta$ is the circle $x^2+(y-1)^2=1$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002713-4",
+          id: "00000007-0000-4000-8000-000000002713-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$r=2\\sin\\theta$ is the vertical line $y=2$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002713-5",
+          id: "00000007-0000-4000-8000-000000002713-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$r=2\\sin\\theta$ is a circle centred at $(1,0)$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002713-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002713-a"]
       },
       hints: [
-        "Use the definition role and the section C7.3 Polar curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+      solutionMarkdown: "Multiply by $r$ and use $r^2=x^2+y^2$, $r\\sin\\theta=y$.",
+      solutionLatex: "x^2+(y-1)^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4207,7 +4512,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-D"
         }
       ],
-      tags: ["C7", "C7.3", "definition", "C7.3-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "definition",
+        "C7.3-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4216,23 +4528,40 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000272",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C7.3-D: polar coordinates; polar curve r=f(theta). Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C7.3-D: Fill the conversion of $r=2\\sin\\theta$ to Cartesian form.",
+      promptLatex: "r=2\\sin\\theta",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000027291",
+            promptMarkdown: "Equation after multiplying by $r$.",
+            acceptedLatex: ["r^2=2r\\sin\\theta"],
+            hintMarkdown: "Multiply both sides by $r$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027292",
+            promptMarkdown: "Cartesian equation before completing the square.",
+            acceptedLatex: ["x^2+y^2=2y"],
+            hintMarkdown: "Use $r^2=x^2+y^2$ and $r\\sin\\theta=y$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027293",
+            promptMarkdown: "Circle equation.",
+            acceptedLatex: ["x^2+(y-1)^2=1"],
+            hintMarkdown: "Complete the square in $y$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+      solutionMarkdown: "The curve is a circle centred at $(0,1)$ with radius $1$.",
+      solutionLatex: "x^2+(y-1)^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4241,7 +4570,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-D"
         }
       ],
-      tags: ["C7", "C7.3", "definition", "C7.3-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "definition",
+        "C7.3-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4252,21 +4588,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000272",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.3-D: polar coordinates; polar curve r=f(theta). Build a sign/feature table before drawing the curve.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C7.3-D: Type the polar slope formula.",
+      promptLatex: "r=f(\\theta)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+        "This follows by treating the polar curve as a parametric curve.",
+      solutionLatex:
+        "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4275,7 +4613,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-D"
         }
       ],
-      tags: ["C7", "C7.3", "definition", "C7.3-D", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "definition",
+        "C7.3-D",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4286,21 +4631,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000273",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.3-T: basic sketches of polar curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.3-T: Type the polar-to-Cartesian conversion formulae.",
+      promptLatex: "(r,\\theta)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x=r\\cos\\theta,\\ y=r\\sin\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "Use a diagram to choose the correct quadrant when converting back.",
+      solutionLatex: "x=r\\cos\\theta,\\ y=r\\sin\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4309,7 +4653,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-T"
         }
       ],
-      tags: ["C7", "C7.3", "application", "C7.3-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "application",
+        "C7.3-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4321,20 +4672,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C7.3-T: basic sketches of polar curves. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+        "C7.3-T: For the polar curve $r=3$, enter the radius of the circle.",
+      promptLatex: "r=3",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "All points are distance $3$ from the origin.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4343,7 +4693,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-T"
         }
       ],
-      tags: ["C7", "C7.3", "application", "C7.3-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "application",
+        "C7.3-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4354,40 +4711,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000273",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.3-T: basic sketches of polar curves. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.3-T: Choose the Cartesian interpretation.",
+      promptLatex: "r=2\\sin\\theta",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002723-3",
+          id: "00000007-0000-4000-8000-000000002723-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+          bodyMarkdown: "$r=2\\sin\\theta$ is the circle $x^2+(y-1)^2=1$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002723-4",
+          id: "00000007-0000-4000-8000-000000002723-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$r=2\\sin\\theta$ is the vertical line $y=2$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002723-5",
+          id: "00000007-0000-4000-8000-000000002723-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$r=2\\sin\\theta$ is a circle centred at $(1,0)$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002723-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002723-a"]
       },
       hints: [
-        "Use the application role and the section C7.3 Polar curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "Multiply by $r$ and use $r^2=x^2+y^2$, $r\\sin\\theta=y$.",
+      solutionLatex: "x^2+(y-1)^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4396,7 +4748,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-T"
         }
       ],
-      tags: ["C7", "C7.3", "application", "C7.3-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "application",
+        "C7.3-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4405,23 +4764,40 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000273",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C7.3-T: basic sketches of polar curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+        "C7.3-T: Fill the conversion of $r=2\\sin\\theta$ to Cartesian form.",
+      promptLatex: "r=2\\sin\\theta",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000027391",
+            promptMarkdown: "Equation after multiplying by $r$.",
+            acceptedLatex: ["r^2=2r\\sin\\theta"],
+            hintMarkdown: "Multiply both sides by $r$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027392",
+            promptMarkdown: "Cartesian equation before completing the square.",
+            acceptedLatex: ["x^2+y^2=2y"],
+            hintMarkdown: "Use $r^2=x^2+y^2$ and $r\\sin\\theta=y$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027393",
+            promptMarkdown: "Circle equation.",
+            acceptedLatex: ["x^2+(y-1)^2=1"],
+            hintMarkdown: "Complete the square in $y$."
+          }
+        ]
       },
       hints: [
-        "Use the application role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "The curve is a circle centred at $(0,1)$ with radius $1$.",
+      solutionLatex: "x^2+(y-1)^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4430,7 +4806,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-T"
         }
       ],
-      tags: ["C7", "C7.3", "application", "C7.3-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "application",
+        "C7.3-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4441,21 +4824,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000273",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.3-T: basic sketches of polar curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.3-T: Type the polar slope formula.",
+      promptLatex: "r=f(\\theta)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "This follows by treating the polar curve as a parametric curve.",
+      solutionLatex:
+        "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4464,7 +4849,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-T"
         }
       ],
-      tags: ["C7", "C7.3", "application", "C7.3-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "application",
+        "C7.3-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4475,21 +4867,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000274",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.3-T: sketching polar curves using calculus. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.3-T: Type the polar-to-Cartesian conversion formulae.",
+      promptLatex: "(r,\\theta)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x=r\\cos\\theta,\\ y=r\\sin\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "Use a diagram to choose the correct quadrant when converting back.",
+      solutionLatex: "x=r\\cos\\theta,\\ y=r\\sin\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4498,7 +4889,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-T"
         }
       ],
-      tags: ["C7", "C7.3", "application", "C7.3-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "application",
+        "C7.3-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4510,20 +4908,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C7.3-T: sketching polar curves using calculus. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+        "C7.3-T: For the polar curve $r=3$, enter the radius of the circle.",
+      promptLatex: "r=3",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "All points are distance $3$ from the origin.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4532,7 +4929,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-T"
         }
       ],
-      tags: ["C7", "C7.3", "application", "C7.3-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "application",
+        "C7.3-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4543,40 +4947,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000274",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.3-T: sketching polar curves using calculus. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.3-T: Choose the Cartesian interpretation.",
+      promptLatex: "r=2\\sin\\theta",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002733-3",
+          id: "00000007-0000-4000-8000-000000002733-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+          bodyMarkdown: "$r=2\\sin\\theta$ is the circle $x^2+(y-1)^2=1$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002733-4",
+          id: "00000007-0000-4000-8000-000000002733-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$r=2\\sin\\theta$ is the vertical line $y=2$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002733-5",
+          id: "00000007-0000-4000-8000-000000002733-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$r=2\\sin\\theta$ is a circle centred at $(1,0)$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002733-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002733-a"]
       },
       hints: [
-        "Use the application role and the section C7.3 Polar curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "Multiply by $r$ and use $r^2=x^2+y^2$, $r\\sin\\theta=y$.",
+      solutionLatex: "x^2+(y-1)^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4585,7 +4984,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-T"
         }
       ],
-      tags: ["C7", "C7.3", "application", "C7.3-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "application",
+        "C7.3-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4594,23 +5000,40 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000274",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C7.3-T: sketching polar curves using calculus. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+        "C7.3-T: Fill the conversion of $r=2\\sin\\theta$ to Cartesian form.",
+      promptLatex: "r=2\\sin\\theta",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000027491",
+            promptMarkdown: "Equation after multiplying by $r$.",
+            acceptedLatex: ["r^2=2r\\sin\\theta"],
+            hintMarkdown: "Multiply both sides by $r$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027492",
+            promptMarkdown: "Cartesian equation before completing the square.",
+            acceptedLatex: ["x^2+y^2=2y"],
+            hintMarkdown: "Use $r^2=x^2+y^2$ and $r\\sin\\theta=y$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027493",
+            promptMarkdown: "Circle equation.",
+            acceptedLatex: ["x^2+(y-1)^2=1"],
+            hintMarkdown: "Complete the square in $y$."
+          }
+        ]
       },
       hints: [
-        "Use the application role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "The curve is a circle centred at $(0,1)$ with radius $1$.",
+      solutionLatex: "x^2+(y-1)^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4619,7 +5042,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-T"
         }
       ],
-      tags: ["C7", "C7.3", "application", "C7.3-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "application",
+        "C7.3-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4630,21 +5060,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000274",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.3-T: sketching polar curves using calculus. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.3-T: Type the polar slope formula.",
+      promptLatex: "r=f(\\theta)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "This follows by treating the polar curve as a parametric curve.",
+      solutionLatex:
+        "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4653,7 +5085,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-T"
         }
       ],
-      tags: ["C7", "C7.3", "application", "C7.3-T", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "application",
+        "C7.3-T",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4664,21 +5103,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000275",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.3-H: Cartesian-polar conversion and calculus features for polar curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C7.3-H: Type the polar-to-Cartesian conversion formulae.",
+      promptLatex: "(r,\\theta)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["P\\Rightarrow Q", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x=r\\cos\\theta,\\ y=r\\sin\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "Use a diagram to choose the correct quadrant when converting back.",
+      solutionLatex: "x=r\\cos\\theta,\\ y=r\\sin\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4687,7 +5125,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-H"
         }
       ],
-      tags: ["C7", "C7.3", "theorem", "C7.3-H", "exam-style"],
+      tags: ["C7", "C7.3", "theorem", "C7.3-H", "exam-style", "authored-c7-practice"],
       isExtension: false
     },
     {
@@ -4699,20 +5137,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C7.3-H: Cartesian-polar conversion and calculus features for polar curves. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+        "C7.3-H: For the polar curve $r=3$, enter the radius of the circle.",
+      promptLatex: "r=3",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "All points are distance $3$ from the origin.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4721,7 +5158,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-H"
         }
       ],
-      tags: ["C7", "C7.3", "theorem", "C7.3-H", "exam-style"],
+      tags: ["C7", "C7.3", "theorem", "C7.3-H", "exam-style", "authored-c7-practice"],
       isExtension: false
     },
     {
@@ -4732,40 +5169,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000275",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.3-H: Cartesian-polar conversion and calculus features for polar curves. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C7.3-H: Choose the Cartesian interpretation.",
+      promptLatex: "r=2\\sin\\theta",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002743-3",
+          id: "00000007-0000-4000-8000-000000002743-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+          bodyMarkdown: "$r=2\\sin\\theta$ is the circle $x^2+(y-1)^2=1$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002743-4",
+          id: "00000007-0000-4000-8000-000000002743-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$r=2\\sin\\theta$ is the vertical line $y=2$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002743-5",
+          id: "00000007-0000-4000-8000-000000002743-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$r=2\\sin\\theta$ is a circle centred at $(1,0)$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002743-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002743-a"]
       },
       hints: [
-        "Use the theorem role and the section C7.3 Polar curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "Multiply by $r$ and use $r^2=x^2+y^2$, $r\\sin\\theta=y$.",
+      solutionLatex: "x^2+(y-1)^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4774,7 +5206,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-H"
         }
       ],
-      tags: ["C7", "C7.3", "theorem", "C7.3-H", "exam-style"],
+      tags: ["C7", "C7.3", "theorem", "C7.3-H", "exam-style", "authored-c7-practice"],
       isExtension: false
     },
     {
@@ -4786,32 +5218,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C7.3-H: Cartesian-polar conversion and calculus features for polar curves. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C7.3-H: Fill the conversion of $r=2\\sin\\theta$ to Cartesian form.",
+      promptLatex: "r=2\\sin\\theta",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000014031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000027591",
+            promptMarkdown: "Equation after multiplying by $r$.",
+            acceptedLatex: ["r^2=2r\\sin\\theta"],
+            hintMarkdown: "Multiply both sides by $r$."
           },
           {
-            id: "00000012-0000-4000-8000-000000014032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000027592",
+            promptMarkdown: "Cartesian equation before completing the square.",
+            acceptedLatex: ["x^2+y^2=2y"],
+            hintMarkdown: "Use $r^2=x^2+y^2$ and $r\\sin\\theta=y$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027593",
+            promptMarkdown: "Circle equation.",
+            acceptedLatex: ["x^2+(y-1)^2=1"],
+            hintMarkdown: "Complete the square in $y$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The curve is a circle centred at $(0,1)$ with radius $1$.",
+      solutionLatex: "x^2+(y-1)^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4820,7 +5257,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-H"
         }
       ],
-      tags: ["C7", "C7.3", "theorem", "C7.3-H", "exam-style"],
+      tags: ["C7", "C7.3", "theorem", "C7.3-H", "exam-style", "authored-c7-practice"],
       isExtension: false
     },
     {
@@ -4829,35 +5266,25 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000275",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C7.3-H: Cartesian-polar conversion and calculus features for polar curves. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C7.3-H: Type the polar slope formula.",
+      promptLatex: "r=f(\\theta)",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000014041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000014042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: [
+          "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "This follows by treating the polar curve as a parametric curve.",
+      solutionLatex:
+        "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4866,7 +5293,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-H"
         }
       ],
-      tags: ["C7", "C7.3", "theorem", "C7.3-H", "exam-style"],
+      tags: ["C7", "C7.3", "theorem", "C7.3-H", "exam-style", "authored-c7-practice"],
       isExtension: false
     },
     {
@@ -4877,21 +5304,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000276",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.3-C: sketch basic polar curves; use calculus to analyze polar curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.3-C: Type the polar-to-Cartesian conversion formulae.",
+      promptLatex: "(r,\\theta)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x=r\\cos\\theta,\\ y=r\\sin\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "Use a diagram to choose the correct quadrant when converting back.",
+      solutionLatex: "x=r\\cos\\theta,\\ y=r\\sin\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4900,7 +5326,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-C"
         }
       ],
-      tags: ["C7", "C7.3", "computation", "C7.3-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "computation",
+        "C7.3-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4912,20 +5345,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C7.3-C: sketch basic polar curves; use calculus to analyze polar curves. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "16",
+        "C7.3-C: For the polar curve $r=3$, enter the radius of the circle.",
+      promptLatex: "r=3",
       validation: {
         kind: "numeric",
-        expected: 16,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "16",
+      solutionMarkdown: "All points are distance $3$ from the origin.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4934,7 +5366,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-C"
         }
       ],
-      tags: ["C7", "C7.3", "computation", "C7.3-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "computation",
+        "C7.3-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4945,40 +5384,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000276",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C7.3-C: sketch basic polar curves; use calculus to analyze polar curves. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.3-C: Choose the Cartesian interpretation.",
+      promptLatex: "r=2\\sin\\theta",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002753-3",
+          id: "00000007-0000-4000-8000-000000002753-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+          bodyMarkdown: "$r=2\\sin\\theta$ is the circle $x^2+(y-1)^2=1$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002753-4",
+          id: "00000007-0000-4000-8000-000000002753-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$r=2\\sin\\theta$ is the vertical line $y=2$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002753-5",
+          id: "00000007-0000-4000-8000-000000002753-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$r=2\\sin\\theta$ is a circle centred at $(1,0)$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002753-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002753-a"]
       },
       hints: [
-        "Use the computation role and the section C7.3 Polar curves.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Multiply by $r$ and use $r^2=x^2+y^2$, $r\\sin\\theta=y$.",
+      solutionLatex: "x^2+(y-1)^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4987,7 +5421,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-C"
         }
       ],
-      tags: ["C7", "C7.3", "computation", "C7.3-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "computation",
+        "C7.3-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -4996,23 +5437,40 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000014",
       subTopicId: "00000003-0000-4000-8000-000000000276",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C7.3-C: sketch basic polar curves; use calculus to analyze polar curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "answer",
+        "C7.3-C: Fill the conversion of $r=2\\sin\\theta$ to Cartesian form.",
+      promptLatex: "r=2\\sin\\theta",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000027691",
+            promptMarkdown: "Equation after multiplying by $r$.",
+            acceptedLatex: ["r^2=2r\\sin\\theta"],
+            hintMarkdown: "Multiply both sides by $r$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027692",
+            promptMarkdown: "Cartesian equation before completing the square.",
+            acceptedLatex: ["x^2+y^2=2y"],
+            hintMarkdown: "Use $r^2=x^2+y^2$ and $r\\sin\\theta=y$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000027693",
+            promptMarkdown: "Circle equation.",
+            acceptedLatex: ["x^2+(y-1)^2=1"],
+            hintMarkdown: "Complete the square in $y$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The curve is a circle centred at $(0,1)$ with radius $1$.",
+      solutionLatex: "x^2+(y-1)^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5021,7 +5479,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-C"
         }
       ],
-      tags: ["C7", "C7.3", "computation", "C7.3-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "computation",
+        "C7.3-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -5032,21 +5497,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000276",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.3-C: sketch basic polar curves; use calculus to analyze polar curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.3-C: Type the polar slope formula.",
+      promptLatex: "r=f(\\theta)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C7.3 Polar curves.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "This follows by treating the polar curve as a parametric curve.",
+      solutionLatex:
+        "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5055,7 +5522,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.3-C"
         }
       ],
-      tags: ["C7", "C7.3", "computation", "C7.3-C", "exam-style"],
+      tags: [
+        "C7",
+        "C7.3",
+        "computation",
+        "C7.3-C",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -5066,21 +5540,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000277",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.4-A: Maple plotting for Cartesian, parametric, and polar curves. Build a sign/feature table before drawing the curve.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.4-A: Type the Maple plot option for polar coordinates.",
+      promptLatex: "\\text{Maple polar plot}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["model\\to result", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\texttt{coords=polar}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C7.4 Maple notes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.4 Maple notes: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.4-A as a application study unit: Maple plotting for Cartesian, parametric, and polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+      solutionMarkdown: "The notes use this option for polar plotting.",
+      solutionLatex: "\\texttt{coords=polar}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5089,7 +5561,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.4-A"
         }
       ],
-      tags: ["C7", "C7.4", "application", "C7.4-A", "exam-style"],
+      tags: [
+        "C7",
+        "C7.4",
+        "application",
+        "C7.4-A",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -5101,20 +5580,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C7.4-A: Maple plotting for Cartesian, parametric, and polar curves. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "17",
+        "C7.4-A: Enter $1$ if Maple allows negative $r$ in polar plots, and $0$ otherwise.",
+      promptLatex: "r<0",
       validation: {
         kind: "numeric",
-        expected: 17,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C7.4 Maple notes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.4 Maple notes: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.4-A as a application study unit: Maple plotting for Cartesian, parametric, and polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "17",
+      solutionMarkdown: "The notes explicitly warn that Maple allows $r<0$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5123,7 +5601,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.4-A"
         }
       ],
-      tags: ["C7", "C7.4", "application", "C7.4-A", "exam-style"],
+      tags: [
+        "C7",
+        "C7.4",
+        "application",
+        "C7.4-A",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -5134,40 +5619,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000277",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C7.4-A: Maple plotting for Cartesian, parametric, and polar curves. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C7.4-A: Choose the correct Maple parametric plotting habit.",
+      promptLatex: "\\texttt{plot}([x(t),y(t),t=a..b])",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002763-3",
+          id: "00000007-0000-4000-8000-000000002763-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "Use a list with $x(t)$, $y(t)$, and the parameter range for parametric plotting."
         },
         {
-          id: "00000007-0000-4000-8000-000000002763-4",
+          id: "00000007-0000-4000-8000-000000002763-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Use `coords=polar` for every parametric curve."
         },
         {
-          id: "00000007-0000-4000-8000-000000002763-5",
+          id: "00000007-0000-4000-8000-000000002763-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Omit the parameter range and let Maple infer it."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002763-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002763-a"]
       },
       hints: [
-        "Use the application role and the section C7.4 Maple notes.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.4 Maple notes: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.4-A as a application study unit: Maple plotting for Cartesian, parametric, and polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "model\\to result",
+        "Parametric plots need both coordinate functions and a parameter range.",
+      solutionLatex: "\\texttt{plot}([x(t),y(t),t=a..b])",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5176,7 +5658,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.4-A"
         }
       ],
-      tags: ["C7", "C7.4", "application", "C7.4-A", "exam-style"],
+      tags: [
+        "C7",
+        "C7.4",
+        "application",
+        "C7.4-A",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -5187,21 +5676,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000278",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C7.P-Q: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Build a sign/feature table before drawing the curve.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.P-Q: Type the C7 curve-sketching checklist.",
+      promptLatex: "C7\\text{ checklist}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\text{coordinate form}\\to\\text{features}\\to\\text{derivatives}\\to\\text{sketch}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C7.P Problems for Chapter 7.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.P Problems for Chapter 7: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.P-Q as a computation study unit: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "Start from the representation, compute anchors, then refine with calculus.",
+      solutionLatex:
+        "\\text{coordinate form}\\to\\text{features}\\to\\text{derivatives}\\to\\text{sketch}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5210,7 +5701,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.P-Q"
         }
       ],
-      tags: ["C7", "C7.P", "computation", "C7.P-Q", "exam-style"],
+      tags: [
+        "C7",
+        "C7.P",
+        "computation",
+        "C7.P-Q",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -5222,20 +5720,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C7.P-Q: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "17",
+        "C7.P-Q: As a C7 review, enter $dy/dx$ at $t=1$ for $x=t^2-1$, $y=t^3+2t$.",
+      promptLatex: "x=t^2-1,\\quad y=t^3+2t,\\quad t=1",
       validation: {
         kind: "numeric",
-        expected: 17,
+        expected: 2.5,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C7.P Problems for Chapter 7.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C7 method from C7.P Problems for Chapter 7: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
-      solutionMarkdown:
-        "Use C7.P-Q as a computation study unit: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "17",
+      solutionMarkdown: "$dy/dx=(3t^2+2)/(2t)$, so the value at $t=1$ is $5/2$.",
+      solutionLatex: "\\frac52",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5244,7 +5741,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.P-Q"
         }
       ],
-      tags: ["C7", "C7.P", "computation", "C7.P-Q", "exam-style"],
+      tags: [
+        "C7",
+        "C7.P",
+        "computation",
+        "C7.P-Q",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     },
     {
@@ -5255,40 +5759,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000278",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C7.P-Q: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C7.P-Q: Choose the safest C7 exam habit.",
+      promptLatex: "\\text{curve sketching}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002773-3",
+          id: "00000007-0000-4000-8000-000000002773-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch."
+            "Choose Cartesian, parametric, or polar tools based on how the curve is given."
         },
         {
-          id: "00000007-0000-4000-8000-000000002773-4",
+          id: "00000007-0000-4000-8000-000000002773-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Convert every curve to Cartesian form before doing anything else."
         },
         {
-          id: "00000007-0000-4000-8000-000000002773-5",
+          id: "00000007-0000-4000-8000-000000002773-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Use the polar slope formula for all C7 sketches."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002773-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002773-a"]
       },
       hints: [
-        "Use the computation role and the section C7.P Problems for Chapter 7.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C7 method from C7.P Problems for Chapter 7: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
+        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
-        "Use C7.P-Q as a computation study unit: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "The representation determines whether asymptotes, parameter derivatives, or polar anchors come first.",
+      solutionLatex: "\\text{match tools to representation}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5297,7 +5799,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C7.P-Q"
         }
       ],
-      tags: ["C7", "C7.P", "computation", "C7.P-Q", "exam-style"],
+      tags: [
+        "C7",
+        "C7.P",
+        "computation",
+        "C7.P-Q",
+        "exam-style",
+        "authored-c7-practice"
+      ],
       isExtension: false
     }
   ],
@@ -5448,7 +5957,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002601",
-      title: "C7.1-T answer help",
+      title: "C7.1-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5469,7 +5978,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002602",
-      title: "C7.1-T answer help",
+      title: "C7.1-T C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5489,7 +5998,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002603",
-      title: "C7.1-T answer help",
+      title: "C7.1-T C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5509,7 +6018,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002611",
-      title: "C7.1-D answer help",
+      title: "C7.1-D C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5530,7 +6039,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002612",
-      title: "C7.1-D answer help",
+      title: "C7.1-D C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5550,7 +6059,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002613",
-      title: "C7.1-D answer help",
+      title: "C7.1-D C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5570,12 +6079,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002614",
-      title: "C7.1-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.1-D C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -5591,7 +6099,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002615",
-      title: "C7.1-D answer help",
+      title: "C7.1-D C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5612,7 +6120,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002621",
-      title: "C7.1-T answer help",
+      title: "C7.1-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5633,7 +6141,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002622",
-      title: "C7.1-T answer help",
+      title: "C7.1-T C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5653,7 +6161,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002623",
-      title: "C7.1-T answer help",
+      title: "C7.1-T C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5673,12 +6181,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002624",
-      title: "C7.1-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.1-T C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -5694,7 +6201,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002625",
-      title: "C7.1-T answer help",
+      title: "C7.1-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5715,7 +6222,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002631",
-      title: "C7.1-T answer help",
+      title: "C7.1-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5737,8 +6244,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002632",
-      title: "C7.1-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "C7.1-T C7 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -5758,7 +6265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002633",
-      title: "C7.1-T answer help",
+      title: "C7.1-T C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5779,8 +6286,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002634",
-      title: "C7.1-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "C7.1-T C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -5800,11 +6307,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002635",
-      title: "C7.1-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "C7.1-T C7 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -5821,7 +6329,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002641",
-      title: "C7.1-C answer help",
+      title: "C7.1-C C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5842,7 +6350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002642",
-      title: "C7.1-C answer help",
+      title: "C7.1-C C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5862,7 +6370,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002643",
-      title: "C7.1-C answer help",
+      title: "C7.1-C C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5882,12 +6390,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002644",
-      title: "C7.1-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.1-C C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -5903,7 +6410,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002645",
-      title: "C7.1-C answer help",
+      title: "C7.1-C C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5924,7 +6431,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002651",
-      title: "C7.2-D answer help",
+      title: "C7.2-D C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5945,7 +6452,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002652",
-      title: "C7.2-D answer help",
+      title: "C7.2-D C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5965,7 +6472,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002653",
-      title: "C7.2-D answer help",
+      title: "C7.2-D C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5985,12 +6492,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002654",
-      title: "C7.2-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.2-D C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6006,7 +6512,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002655",
-      title: "C7.2-D answer help",
+      title: "C7.2-D C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6027,7 +6533,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002661",
-      title: "C7.2-T answer help",
+      title: "C7.2-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6048,7 +6554,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002662",
-      title: "C7.2-T answer help",
+      title: "C7.2-T C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6068,7 +6574,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002663",
-      title: "C7.2-T answer help",
+      title: "C7.2-T C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6088,7 +6594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002671",
-      title: "C7.2-T answer help",
+      title: "C7.2-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6109,7 +6615,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002672",
-      title: "C7.2-T answer help",
+      title: "C7.2-T C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6129,7 +6635,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002673",
-      title: "C7.2-T answer help",
+      title: "C7.2-T C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6149,12 +6655,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002674",
-      title: "C7.2-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.2-T C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6170,7 +6675,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002675",
-      title: "C7.2-T answer help",
+      title: "C7.2-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6191,7 +6696,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002681",
-      title: "C7.2-H answer help",
+      title: "C7.2-H C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6212,7 +6717,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002682",
-      title: "C7.2-H answer help",
+      title: "C7.2-H C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6232,7 +6737,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002683",
-      title: "C7.2-H answer help",
+      title: "C7.2-H C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6252,7 +6757,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002684",
-      title: "C7.2-H answer help",
+      title: "C7.2-H C7 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6272,11 +6777,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002685",
-      title: "C7.2-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C7.2-H C7 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -6292,7 +6798,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002691",
-      title: "C7.2-A answer help",
+      title: "C7.2-A C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6313,7 +6819,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002692",
-      title: "C7.2-A answer help",
+      title: "C7.2-A C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6333,7 +6839,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002693",
-      title: "C7.2-A answer help",
+      title: "C7.2-A C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6353,12 +6859,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002694",
-      title: "C7.2-A answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.2-A C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6374,7 +6879,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002695",
-      title: "C7.2-A answer help",
+      title: "C7.2-A C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6395,7 +6900,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002701",
-      title: "C7.2-C answer help",
+      title: "C7.2-C C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6416,7 +6921,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002702",
-      title: "C7.2-C answer help",
+      title: "C7.2-C C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6436,7 +6941,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002703",
-      title: "C7.2-C answer help",
+      title: "C7.2-C C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6456,12 +6961,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002704",
-      title: "C7.2-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.2-C C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6477,7 +6981,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002705",
-      title: "C7.2-C answer help",
+      title: "C7.2-C C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6498,7 +7002,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002711",
-      title: "C7.3-D answer help",
+      title: "C7.3-D C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6519,7 +7023,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002712",
-      title: "C7.3-D answer help",
+      title: "C7.3-D C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6539,7 +7043,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002713",
-      title: "C7.3-D answer help",
+      title: "C7.3-D C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6559,12 +7063,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002714",
-      title: "C7.3-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.3-D C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6580,7 +7083,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002715",
-      title: "C7.3-D answer help",
+      title: "C7.3-D C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6601,7 +7104,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002721",
-      title: "C7.3-T answer help",
+      title: "C7.3-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6622,7 +7125,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002722",
-      title: "C7.3-T answer help",
+      title: "C7.3-T C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6642,7 +7145,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002723",
-      title: "C7.3-T answer help",
+      title: "C7.3-T C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6662,12 +7165,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002724",
-      title: "C7.3-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.3-T C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6683,7 +7185,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002725",
-      title: "C7.3-T answer help",
+      title: "C7.3-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6704,7 +7206,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002731",
-      title: "C7.3-T answer help",
+      title: "C7.3-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6725,7 +7227,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002732",
-      title: "C7.3-T answer help",
+      title: "C7.3-T C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6745,7 +7247,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002733",
-      title: "C7.3-T answer help",
+      title: "C7.3-T C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6765,12 +7267,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002734",
-      title: "C7.3-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.3-T C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6786,7 +7287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002735",
-      title: "C7.3-T answer help",
+      title: "C7.3-T C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6807,7 +7308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002741",
-      title: "C7.3-H answer help",
+      title: "C7.3-H C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6828,7 +7329,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002742",
-      title: "C7.3-H answer help",
+      title: "C7.3-H C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6848,7 +7349,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002743",
-      title: "C7.3-H answer help",
+      title: "C7.3-H C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6868,7 +7369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002744",
-      title: "C7.3-H answer help",
+      title: "C7.3-H C7 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6888,11 +7389,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002745",
-      title: "C7.3-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C7.3-H C7 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -6908,7 +7410,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002751",
-      title: "C7.3-C answer help",
+      title: "C7.3-C C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6929,7 +7431,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002752",
-      title: "C7.3-C answer help",
+      title: "C7.3-C C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6949,7 +7451,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002753",
-      title: "C7.3-C answer help",
+      title: "C7.3-C C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6969,12 +7471,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002754",
-      title: "C7.3-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C7.3-C C7 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6990,7 +7491,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002755",
-      title: "C7.3-C answer help",
+      title: "C7.3-C C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7011,7 +7512,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002761",
-      title: "C7.4-A answer help",
+      title: "C7.4-A C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7032,7 +7533,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002762",
-      title: "C7.4-A answer help",
+      title: "C7.4-A C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7052,7 +7553,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002763",
-      title: "C7.4-A answer help",
+      title: "C7.4-A C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7072,7 +7573,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002771",
-      title: "C7.P-Q answer help",
+      title: "C7.P-Q C7 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7093,7 +7594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002772",
-      title: "C7.P-Q answer help",
+      title: "C7.P-Q C7 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7113,7 +7614,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002773",
-      title: "C7.P-Q answer help",
+      title: "C7.P-Q C7 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7236,10 +7737,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       "00000007-0000-4000-8000-000000002611",
       "00000007-0000-4000-8000-000000002612",
       "00000007-0000-4000-8000-000000002613",
-      "00000007-0000-4000-8000-000000002614",
       "00000007-0000-4000-8000-000000002615",
       "00000007-0000-4000-8000-000000002621",
-      "00000007-0000-4000-8000-000000002622"
+      "00000007-0000-4000-8000-000000002622",
+      "00000007-0000-4000-8000-000000002623"
     ],
     timeLimitSeconds: 600,
     passingScorePercent: 70,
@@ -7268,8 +7769,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7295,20 +7797,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002611",
         "00000007-0000-4000-8000-000000002612",
         "00000007-0000-4000-8000-000000002613",
-        "00000007-0000-4000-8000-000000002614",
         "00000007-0000-4000-8000-000000002615"
       ]
     },
@@ -7329,20 +7831,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002621",
         "00000007-0000-4000-8000-000000002622",
         "00000007-0000-4000-8000-000000002623",
-        "00000007-0000-4000-8000-000000002624",
         "00000007-0000-4000-8000-000000002625"
       ]
     },
@@ -7359,18 +7861,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002634",
         "00000007-0000-4000-8000-000000002635"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: [
+        "free-form-latex",
+        "numeric",
+        "mcq",
+        "step-derivation",
+        "free-form-latex"
+      ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002631",
         "00000007-0000-4000-8000-000000002632",
         "00000007-0000-4000-8000-000000002633",
-        "00000007-0000-4000-8000-000000002634",
         "00000007-0000-4000-8000-000000002635"
       ]
     },
@@ -7391,20 +7899,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002641",
         "00000007-0000-4000-8000-000000002642",
         "00000007-0000-4000-8000-000000002643",
-        "00000007-0000-4000-8000-000000002644",
         "00000007-0000-4000-8000-000000002645"
       ]
     },
@@ -7425,20 +7933,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "parameter-gaussian-trainer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002651",
         "00000007-0000-4000-8000-000000002652",
         "00000007-0000-4000-8000-000000002653",
-        "00000007-0000-4000-8000-000000002654",
         "00000007-0000-4000-8000-000000002655"
       ]
     },
@@ -7456,8 +7964,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7483,20 +7992,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002671",
         "00000007-0000-4000-8000-000000002672",
         "00000007-0000-4000-8000-000000002673",
-        "00000007-0000-4000-8000-000000002674",
         "00000007-0000-4000-8000-000000002675"
       ]
     },
@@ -7518,18 +8027,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002681",
         "00000007-0000-4000-8000-000000002682",
-        "00000007-0000-4000-8000-000000002683"
+        "00000007-0000-4000-8000-000000002683",
+        "00000007-0000-4000-8000-000000002685"
       ]
     },
     {
@@ -7549,20 +8060,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002691",
         "00000007-0000-4000-8000-000000002692",
         "00000007-0000-4000-8000-000000002693",
-        "00000007-0000-4000-8000-000000002694",
         "00000007-0000-4000-8000-000000002695"
       ]
     },
@@ -7583,20 +8094,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002701",
         "00000007-0000-4000-8000-000000002702",
         "00000007-0000-4000-8000-000000002703",
-        "00000007-0000-4000-8000-000000002704",
         "00000007-0000-4000-8000-000000002705"
       ]
     },
@@ -7617,20 +8128,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002711",
         "00000007-0000-4000-8000-000000002712",
         "00000007-0000-4000-8000-000000002713",
-        "00000007-0000-4000-8000-000000002714",
         "00000007-0000-4000-8000-000000002715"
       ]
     },
@@ -7651,20 +8162,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002721",
         "00000007-0000-4000-8000-000000002722",
         "00000007-0000-4000-8000-000000002723",
-        "00000007-0000-4000-8000-000000002724",
         "00000007-0000-4000-8000-000000002725"
       ]
     },
@@ -7685,20 +8196,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002731",
         "00000007-0000-4000-8000-000000002732",
         "00000007-0000-4000-8000-000000002733",
-        "00000007-0000-4000-8000-000000002734",
         "00000007-0000-4000-8000-000000002735"
       ]
     },
@@ -7720,18 +8231,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002741",
         "00000007-0000-4000-8000-000000002742",
-        "00000007-0000-4000-8000-000000002743"
+        "00000007-0000-4000-8000-000000002743",
+        "00000007-0000-4000-8000-000000002745"
       ]
     },
     {
@@ -7751,20 +8264,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002751",
         "00000007-0000-4000-8000-000000002752",
         "00000007-0000-4000-8000-000000002753",
-        "00000007-0000-4000-8000-000000002754",
         "00000007-0000-4000-8000-000000002755"
       ]
     },
@@ -7782,8 +8295,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7806,8 +8320,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C7 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
