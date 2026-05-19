@@ -93,7 +93,7 @@
         "00000007-0000-4000-8000-000000002224",
         "00000007-0000-4000-8000-000000002225"
       ],
-      "lessonMarkdown": "The mean value theorem links an average rate of change to an instantaneous rate of change. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there is at least one point $c\\in(a,b)$ such that\n\n$$f'(c)=\\frac{f(b)-f(a)}{b-a}.$$\n\nThe hypotheses are part of the theorem. The function must not have a break on the closed interval and must not have a corner, cusp, vertical tangent, or undefined derivative inside the open interval."
+      "lessonMarkdown": "What this means:\nThe mean value theorem links an average rate of change to an instantaneous rate of change. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there is at least one point $c\\in(a,b)$ such that\n\n$$f'(c)=\\frac{f(b)-f(a)}{b-a}.$$\n\nThe hypotheses are part of the theorem. The function must not have a break on the closed interval and must not have a corner, cusp, vertical tangent, or undefined derivative inside the open interval.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000224",
@@ -121,7 +121,7 @@
         "00000007-0000-4000-8000-000000002234",
         "00000007-0000-4000-8000-000000002235"
       ],
-      "lessonMarkdown": "To find an MVT point, compute the secant slope first, then solve $f'(c)$ equal to that slope. The answer must lie inside the open interval. If the solved value is outside the interval, it does not satisfy the theorem for that interval."
+      "lessonMarkdown": "What this means:\nTo find an MVT point, compute the secant slope first, then solve $f'(c)$ equal to that slope. The answer must lie inside the open interval. If the solved value is outside the interval, it does not satisfy the theorem for that interval.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000225",
@@ -147,7 +147,7 @@
         "00000007-0000-4000-8000-000000002242",
         "00000007-0000-4000-8000-000000002243"
       ],
-      "lessonMarkdown": "The proof subtracts the chord joining $(a,f(a))$ and $(b,f(b))$. Define\n\n$$g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right).$$\n\nThis new function is continuous on $[a,b]$, differentiable on $(a,b)$, and satisfies $g(a)=g(b)=0$. Rolle's theorem then gives $g'(c)=0$, which rearranges to the mean value theorem conclusion."
+      "lessonMarkdown": "What this means:\nThe proof subtracts the chord joining $(a,f(a))$ and $(b,f(b))$. Define\n\n$$g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right).$$\n\nThis new function is continuous on $[a,b]$, differentiable on $(a,b)$, and satisfies $g(a)=g(b)=0$. Rolle's theorem then gives $g'(c)=0$, which rearranges to the mean value theorem conclusion.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the starting assumption, the reason for each transformation, and the final conclusion as a connected chain. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000226",
@@ -173,7 +173,7 @@
         "00000007-0000-4000-8000-000000002252",
         "00000007-0000-4000-8000-000000002253"
       ],
-      "lessonMarkdown": "Rolle's theorem is the zero-slope version of the mean value theorem. If $g$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $g(a)=g(b)$, then there exists $c\\in(a,b)$ such that\n\n$$g'(c)=0.$$\n\nIn the course proof, Rolle's theorem is applied to the chord-subtracted function."
+      "lessonMarkdown": "What this means:\nRolle's theorem is the zero-slope version of the mean value theorem. If $g$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $g(a)=g(b)$, then there exists $c\\in(a,b)$ such that\n\n$$g'(c)=0.$$\n\nIn the course proof, Rolle's theorem is applied to the chord-subtracted function.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000227",
@@ -199,7 +199,7 @@
         "00000007-0000-4000-8000-000000002262",
         "00000007-0000-4000-8000-000000002263"
       ],
-      "lessonMarkdown": "For $x>a$, the mean value theorem gives\n\n$$f(x)-f(a)=f'(c)(x-a)$$\n\nfor some $c\\in(a,x)$. If $f'(t)<M$ on the interval, then\n\n$$f(x)<f(a)+M(x-a).$$\n\nIf $f'(t)>m$, the inequality reverses in the lower-bound direction. The exam skill is choosing a function whose derivative has a simple bound."
+      "lessonMarkdown": "What this means:\nFor $x>a$, the mean value theorem gives\n\n$$f(x)-f(a)=f'(c)(x-a)$$\n\nfor some $c\\in(a,x)$. If $f'(t)<M$ on the interval, then\n\n$$f(x)<f(a)+M(x-a).$$\n\nIf $f'(t)>m$, the inequality reverses in the lower-bound direction. The exam skill is choosing a function whose derivative has a simple bound.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000228",
@@ -227,7 +227,7 @@
         "00000007-0000-4000-8000-000000002274",
         "00000007-0000-4000-8000-000000002275"
       ],
-      "lessonMarkdown": "For inequalities, rewrite the target until it looks like a value of a function compared with a tangent-style line. For $x>0$, apply the MVT to $f(t)=\\ln t$ on $[1,1+x]$:\n\n$$\\frac{\\ln(1+x)-\\ln1}{x}=\\frac1c$$\n\nfor some $c\\in(1,1+x)$. Since $c>1$, $1/c<1$, so $\\ln(1+x)<x$."
+      "lessonMarkdown": "What this means:\nFor inequalities, rewrite the target until it looks like a value of a function compared with a tangent-style line. For $x>0$, apply the MVT to $f(t)=\\ln t$ on $[1,1+x]$:\n\n$$\\frac{\\ln(1+x)-\\ln1}{x}=\\frac1c$$\n\nfor some $c\\in(1,1+x)$. Since $c>1$, $1/c<1$, so $\\ln(1+x)<x$.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000229",
@@ -253,7 +253,7 @@
         "00000007-0000-4000-8000-000000002282",
         "00000007-0000-4000-8000-000000002283"
       ],
-      "lessonMarkdown": "The MVT gives a practical error estimate. If $|f'(t)|\\le M$ between $a$ and $x$, then\n\n$$|f(x)-f(a)|\\le M|x-a|.$$\n\nThis is why nearby easy values can be used safely: the derivative tells you how much error the input change can produce."
+      "lessonMarkdown": "What this means:\nThe MVT gives a practical error estimate. If $|f'(t)|\\le M$ between $a$ and $x$, then\n\n$$|f(x)-f(a)|\\le M|x-a|.$$\n\nThis is why nearby easy values can be used safely: the derivative tells you how much error the input change can produce.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000230",
@@ -281,7 +281,7 @@
         "00000007-0000-4000-8000-000000002294",
         "00000007-0000-4000-8000-000000002295"
       ],
-      "lessonMarkdown": "For $f(x)=\\sqrt{x}$, $f'(x)=\\frac1{2\\sqrt{x}}$. On $[16,17]$ the derivative is at most $\\frac18$. Therefore\n\n$$|\\sqrt{17}-4|\\le\\frac18|17-16|=\\frac18.$$\n\nThe notes use this same MVT logic for square roots, trigonometric approximations, and rational approximations."
+      "lessonMarkdown": "What this means:\nFor $f(x)=\\sqrt{x}$, $f'(x)=\\frac1{2\\sqrt{x}}$. On $[16,17]$ the derivative is at most $\\frac18$. Therefore\n\n$$|\\sqrt{17}-4|\\le\\frac18|17-16|=\\frac18.$$\n\nThe notes use this same MVT logic for square roots, trigonometric approximations, and rational approximations.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000231",
@@ -309,7 +309,7 @@
         "00000007-0000-4000-8000-000000002304",
         "00000007-0000-4000-8000-000000002305"
       ],
-      "lessonMarkdown": "The sign of the derivative controls monotonicity on an interval. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then\n\n$$f'(x)>0\\text{ on }(a,b)\\Rightarrow f\\text{ is increasing on }[a,b],$$\n\n$$f'(x)<0\\text{ on }(a,b)\\Rightarrow f\\text{ is decreasing on }[a,b],$$\n\nand $f'(x)=0$ on $(a,b)$ implies $f$ is constant on $[a,b]$."
+      "lessonMarkdown": "What this means:\nThe sign of the derivative controls monotonicity on an interval. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then\n\n$$f'(x)>0\\text{ on }(a,b)\\Rightarrow f\\text{ is increasing on }[a,b],$$\n\n$$f'(x)<0\\text{ on }(a,b)\\Rightarrow f\\text{ is decreasing on }[a,b],$$\n\nand $f'(x)=0$ on $(a,b)$ implies $f$ is constant on $[a,b]$.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000232",
@@ -337,7 +337,7 @@
         "00000007-0000-4000-8000-000000002314",
         "00000007-0000-4000-8000-000000002315"
       ],
-      "lessonMarkdown": "To classify stationary points by first derivatives, solve $f'(x)=0$ and inspect the sign of $f'$ on the intervals between roots. A sign change from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change gives neither."
+      "lessonMarkdown": "What this means:\nTo classify stationary points by first derivatives, solve $f'(x)=0$ and inspect the sign of $f'$ on the intervals between roots. A sign change from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change gives neither.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000233",
@@ -365,7 +365,7 @@
         "00000007-0000-4000-8000-000000002324",
         "00000007-0000-4000-8000-000000002325"
       ],
-      "lessonMarkdown": "The second derivative measures how the first derivative is changing. On intervals where\n\n$$f''(x)>0,$$\n\nslopes increase and the graph is concave up. Where\n\n$$f''(x)<0,$$\n\nslopes decrease and the graph is concave down. A horizontal point of inflexion can occur when the tangent is horizontal and the concavity changes."
+      "lessonMarkdown": "What this means:\nThe second derivative measures how the first derivative is changing. On intervals where\n\n$$f''(x)>0,$$\n\nslopes increase and the graph is concave up. Where\n\n$$f''(x)<0,$$\n\nslopes decrease and the graph is concave down. A horizontal point of inflexion can occur when the tangent is horizontal and the concavity changes.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000234",
@@ -393,7 +393,7 @@
         "00000007-0000-4000-8000-000000002334",
         "00000007-0000-4000-8000-000000002335"
       ],
-      "lessonMarkdown": "The second derivative test classifies many stationary points quickly. If $f'(c)=0$ and $f''(c)>0$, then $c$ is a local minimum. If $f'(c)=0$ and $f''(c)<0$, then $c$ is a local maximum. If $f''(c)=0$, the test is inconclusive and a first-derivative sign chart is safer."
+      "lessonMarkdown": "What this means:\nThe second derivative test classifies many stationary points quickly. If $f'(c)=0$ and $f''(c)>0$, then $c$ is a local minimum. If $f'(c)=0$ and $f''(c)<0$, then $c$ is a local maximum. If $f''(c)=0$, the test is inconclusive and a first-derivative sign chart is safer.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000235",
@@ -421,7 +421,7 @@
         "00000007-0000-4000-8000-000000002344",
         "00000007-0000-4000-8000-000000002345"
       ],
-      "lessonMarkdown": "A classification computation should show the derivative, the stationary points, and the classification test. For $f(x)=x^3-3x$,\n\n$$f'(x)=3x^2-3=3(x-1)(x+1),\\qquad f''(x)=6x.$$\n\nThus $x=-1$ gives $f''(-1)<0$ and $x=1$ gives $f''(1)>0$."
+      "lessonMarkdown": "What this means:\nA classification computation should show the derivative, the stationary points, and the classification test. For $f(x)=x^3-3x$,\n\n$$f'(x)=3x^2-3=3(x-1)(x+1),\\qquad f''(x)=6x.$$\n\nThus $x=-1$ gives $f''(-1)<0$ and $x=1$ gives $f''(1)>0$.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000236",
@@ -449,7 +449,7 @@
         "00000007-0000-4000-8000-000000002354",
         "00000007-0000-4000-8000-000000002355"
       ],
-      "lessonMarkdown": "For a continuous function on $[a,b]$, critical points include the endpoints, interior points where $f'(x)=0$, and interior points where $f$ is not differentiable. Global maximum and minimum values on a closed interval must occur at critical points in this closed-interval sense."
+      "lessonMarkdown": "What this means:\nFor a continuous function on $[a,b]$, critical points include the endpoints, interior points where $f'(x)=0$, and interior points where $f$ is not differentiable. Global maximum and minimum values on a closed interval must occur at critical points in this closed-interval sense.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000237",
@@ -477,7 +477,7 @@
         "00000007-0000-4000-8000-000000002364",
         "00000007-0000-4000-8000-000000002365"
       ],
-      "lessonMarkdown": "The max-min theorem guarantees that a continuous function on $[a,b]$ attains a global maximum and a global minimum. C5.7 adds the practical location rule: these extrema occur at critical points. The exam algorithm is: list endpoints, solve $f'(x)=0$, add nondifferentiable interior points, evaluate $f$ at every candidate, then compare values."
+      "lessonMarkdown": "What this means:\nThe max-min theorem guarantees that a continuous function on $[a,b]$ attains a global maximum and a global minimum. C5.7 adds the practical location rule: these extrema occur at critical points. The exam algorithm is: list endpoints, solve $f'(x)=0$, add nondifferentiable interior points, evaluate $f$ at every candidate, then compare values.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000238",
@@ -505,7 +505,7 @@
         "00000007-0000-4000-8000-000000002374",
         "00000007-0000-4000-8000-000000002375"
       ],
-      "lessonMarkdown": "Closed-interval optimization is a table problem after the calculus is done. For $f(x)=x^2-4x+1$ on $[0,5]$,\n\n$$f'(x)=2x-4,$$\n\nso the interior critical point is $x=2$. Compare $f(0)=1$, $f(2)=-3$, and $f(5)=6$."
+      "lessonMarkdown": "What this means:\nClosed-interval optimization is a table problem after the calculus is done. For $f(x)=x^2-4x+1$ on $[0,5]$,\n\n$$f'(x)=2x-4,$$\n\nso the interior critical point is $x=2$. Compare $f(0)=1$, $f(2)=-3$, and $f(5)=6$.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000239",
@@ -531,7 +531,7 @@
         "00000007-0000-4000-8000-000000002382",
         "00000007-0000-4000-8000-000000002383"
       ],
-      "lessonMarkdown": "Counting zeros combines the intermediate value theorem with monotonicity. If $f$ is strictly increasing or strictly decreasing on an interval, then it has at most one zero there. If the function also changes sign over that interval, the IVT gives at least one zero, so together the result is exactly one zero."
+      "lessonMarkdown": "What this means:\nCounting zeros combines the intermediate value theorem with monotonicity. If $f$ is strictly increasing or strictly decreasing on an interval, then it has at most one zero there. If the function also changes sign over that interval, the IVT gives at least one zero, so together the result is exactly one zero.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000240",
@@ -559,7 +559,7 @@
         "00000007-0000-4000-8000-000000002394",
         "00000007-0000-4000-8000-000000002395"
       ],
-      "lessonMarkdown": "For a polynomial zero-counting problem, differentiate and split the real line into monotone intervals. In the notes' model example,\n\n$$f'(x)=3(x-5)(x+1).$$\n\nThe function is increasing on $(-\\infty,-1]$ and $[5,\\infty)$, and decreasing on $[-1,5]$. Sign changes on each interval then locate exactly one root in each."
+      "lessonMarkdown": "What this means:\nFor a polynomial zero-counting problem, differentiate and split the real line into monotone intervals. In the notes' model example,\n\n$$f'(x)=3(x-5)(x+1).$$\n\nThe function is increasing on $(-\\infty,-1]$ and $[5,\\infty)$, and decreasing on $[-1,5]$. Sign changes on each interval then locate exactly one root in each.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000241",
@@ -587,7 +587,7 @@
         "00000007-0000-4000-8000-000000002404",
         "00000007-0000-4000-8000-000000002405"
       ],
-      "lessonMarkdown": "An antiderivative, or primitive, reverses differentiation. If $f$ is continuous on an open interval $I$, then $F$ is an antiderivative of $f$ on $I$ when\n\n$$F'(x)=f(x)\\quad\\text{for all }x\\in I.$$\n\nAntiderivatives come in families because adding a constant does not change the derivative."
+      "lessonMarkdown": "What this means:\nAn antiderivative, or primitive, reverses differentiation. If $f$ is continuous on an open interval $I$, then $F$ is an antiderivative of $f$ on $I$ when\n\n$$F'(x)=f(x)\\quad\\text{for all }x\\in I.$$\n\nAntiderivatives come in families because adding a constant does not change the derivative.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000242",
@@ -615,7 +615,7 @@
         "00000007-0000-4000-8000-000000002414",
         "00000007-0000-4000-8000-000000002415"
       ],
-      "lessonMarkdown": "If $F$ and $G$ are antiderivatives of the same continuous function on an interval, then $H=G-F$ has derivative $0$ everywhere on that interval. By the derivative-sign theorem, $H$ is constant. Therefore\n\n$$G(x)=F(x)+C.$$\n\nThe interval condition matters: constants can differ on disconnected domains."
+      "lessonMarkdown": "What this means:\nIf $F$ and $G$ are antiderivatives of the same continuous function on an interval, then $H=G-F$ has derivative $0$ everywhere on that interval. By the derivative-sign theorem, $H$ is constant. Therefore\n\n$$G(x)=F(x)+C.$$\n\nThe interval condition matters: constants can differ on disconnected domains.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000243",
@@ -643,7 +643,7 @@
         "00000007-0000-4000-8000-000000002424",
         "00000007-0000-4000-8000-000000002425"
       ],
-      "lessonMarkdown": "Before formal integration, antidifferentiation is checked by differentiating your answer. For\n\n$$f(x)=3x^2+2\\cos x,$$\n\none antiderivative is\n\n$$F(x)=x^3+2\\sin x+C,$$\n\nbecause $F'(x)=3x^2+2\\cos x$."
+      "lessonMarkdown": "What this means:\nBefore formal integration, antidifferentiation is checked by differentiating your answer. For\n\n$$f(x)=3x^2+2\\cos x,$$\n\none antiderivative is\n\n$$F(x)=x^3+2\\sin x+C,$$\n\nbecause $F'(x)=3x^2+2\\cos x$.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000244",
@@ -671,7 +671,7 @@
         "00000007-0000-4000-8000-000000002434",
         "00000007-0000-4000-8000-000000002435"
       ],
-      "lessonMarkdown": "L'Hopital's rule applies only after checking an indeterminate quotient form. If $f(x)$ and $g(x)$ both tend to $0$, or both tend to infinity, and the derivative quotient has a limit, then\n\n$$\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}.$$\n\nThe rule also has one-sided and infinite-limit versions. It is not a licence to differentiate any numerator and denominator."
+      "lessonMarkdown": "What this means:\nL'Hopital's rule applies only after checking an indeterminate quotient form. If $f(x)$ and $g(x)$ both tend to $0$, or both tend to infinity, and the derivative quotient has a limit, then\n\n$$\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}.$$\n\nThe rule also has one-sided and infinite-limit versions. It is not a licence to differentiate any numerator and denominator.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000245",
@@ -699,7 +699,7 @@
         "00000007-0000-4000-8000-000000002444",
         "00000007-0000-4000-8000-000000002445"
       ],
-      "lessonMarkdown": "For\n\n$$\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2},$$\n\nboth numerator and denominator tend to $0$. Differentiate numerator and denominator to get\n\n$$\\lim_{x\\to0}\\frac{e^x}{5+2x}=\\frac15.$$\n\nFor invalid uses, first ask whether the quotient is actually indeterminate. If not, use ordinary limit algebra."
+      "lessonMarkdown": "What this means:\nFor\n\n$$\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2},$$\n\nboth numerator and denominator tend to $0$. Differentiate numerator and denominator to get\n\n$$\\lim_{x\\to0}\\frac{e^x}{5+2x}=\\frac15.$$\n\nFor invalid uses, first ask whether the quotient is actually indeterminate. If not, use ordinary limit algebra.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000246",
@@ -727,7 +727,7 @@
         "00000007-0000-4000-8000-000000002454",
         "00000007-0000-4000-8000-000000002455"
       ],
-      "lessonMarkdown": "C5 problems are theorem-selection problems. Start by checking hypotheses, then decide whether the derivative information gives an MVT point, an inequality, an error bound, monotonicity, extrema, root counts, antiderivatives, or a L'Hopital limit. The most common exam error is using the right theorem before proving its conditions."
+      "lessonMarkdown": "What this means:\nC5 problems are theorem-selection problems. Start by checking hypotheses, then decide whether the derivative information gives an MVT point, an inequality, an error bound, monotonicity, extrema, root counts, antiderivatives, or a L'Hopital limit. The most common exam error is using the right theorem before proving its conditions.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps."
     }
   ],
   "lessonBlocks": [
@@ -741,7 +741,7 @@
       "inventoryCode": "C5.1-H",
       "kind": "theorem",
       "title": "C5.1 Mean Value Theorem",
-      "bodyMarkdown": "The mean value theorem links an average rate of change to an instantaneous rate of change. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there is at least one point $c\\in(a,b)$ such that\n\n$$f'(c)=\\frac{f(b)-f(a)}{b-a}.$$\n\nThe hypotheses are part of the theorem. The function must not have a break on the closed interval and must not have a corner, cusp, vertical tangent, or undefined derivative inside the open interval.",
+      "bodyMarkdown": "What this means:\nThe mean value theorem links an average rate of change to an instantaneous rate of change. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there is at least one point $c\\in(a,b)$ such that\n\n$$f'(c)=\\frac{f(b)-f(a)}{b-a}.$$\n\nThe hypotheses are part of the theorem. The function must not have a break on the closed interval and must not have a corner, cusp, vertical tangent, or undefined derivative inside the open interval.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f'(c)=\\frac{f(b)-f(a)}{b-a}",
       "sourceRefs": [
         {
@@ -771,7 +771,7 @@
       "inventoryCode": "C5.1-C",
       "kind": "computation",
       "title": "C5.1 Finding the MVT Point",
-      "bodyMarkdown": "To find an MVT point, compute the secant slope first, then solve $f'(c)$ equal to that slope. The answer must lie inside the open interval. If the solved value is outside the interval, it does not satisfy the theorem for that interval.",
+      "bodyMarkdown": "What this means:\nTo find an MVT point, compute the secant slope first, then solve $f'(c)$ equal to that slope. The answer must lie inside the open interval. If the solved value is outside the interval, it does not satisfy the theorem for that interval.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\frac{f(b)-f(a)}{b-a}=f'(c)",
       "sourceRefs": [
         {
@@ -801,7 +801,7 @@
       "inventoryCode": "C5.2-P",
       "kind": "proof",
       "title": "C5.2 Proof of the Mean Value Theorem",
-      "bodyMarkdown": "The proof subtracts the chord joining $(a,f(a))$ and $(b,f(b))$. Define\n\n$$g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right).$$\n\nThis new function is continuous on $[a,b]$, differentiable on $(a,b)$, and satisfies $g(a)=g(b)=0$. Rolle's theorem then gives $g'(c)=0$, which rearranges to the mean value theorem conclusion.",
+      "bodyMarkdown": "What this means:\nThe proof subtracts the chord joining $(a,f(a))$ and $(b,f(b))$. Define\n\n$$g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right).$$\n\nThis new function is continuous on $[a,b]$, differentiable on $(a,b)$, and satisfies $g(a)=g(b)=0$. Rolle's theorem then gives $g'(c)=0$, which rearranges to the mean value theorem conclusion.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the starting assumption, the reason for each transformation, and the final conclusion as a connected chain. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right)",
       "sourceRefs": [
         {
@@ -829,7 +829,7 @@
       "inventoryCode": "C5.2-H",
       "kind": "theorem",
       "title": "C5.2 Rolle's Theorem",
-      "bodyMarkdown": "Rolle's theorem is the zero-slope version of the mean value theorem. If $g$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $g(a)=g(b)$, then there exists $c\\in(a,b)$ such that\n\n$$g'(c)=0.$$\n\nIn the course proof, Rolle's theorem is applied to the chord-subtracted function.",
+      "bodyMarkdown": "What this means:\nRolle's theorem is the zero-slope version of the mean value theorem. If $g$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $g(a)=g(b)$, then there exists $c\\in(a,b)$ such that\n\n$$g'(c)=0.$$\n\nIn the course proof, Rolle's theorem is applied to the chord-subtracted function.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "g(a)=g(b)\\Rightarrow \\exists c\\in(a,b):g'(c)=0",
       "sourceRefs": [
         {
@@ -857,7 +857,7 @@
       "inventoryCode": "C5.3-A",
       "kind": "application",
       "title": "C5.3 Inequalities from Derivative Bounds",
-      "bodyMarkdown": "For $x>a$, the mean value theorem gives\n\n$$f(x)-f(a)=f'(c)(x-a)$$\n\nfor some $c\\in(a,x)$. If $f'(t)<M$ on the interval, then\n\n$$f(x)<f(a)+M(x-a).$$\n\nIf $f'(t)>m$, the inequality reverses in the lower-bound direction. The exam skill is choosing a function whose derivative has a simple bound.",
+      "bodyMarkdown": "What this means:\nFor $x>a$, the mean value theorem gives\n\n$$f(x)-f(a)=f'(c)(x-a)$$\n\nfor some $c\\in(a,x)$. If $f'(t)<M$ on the interval, then\n\n$$f(x)<f(a)+M(x-a).$$\n\nIf $f'(t)>m$, the inequality reverses in the lower-bound direction. The exam skill is choosing a function whose derivative has a simple bound.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f(x)-f(a)=f'(c)(x-a)",
       "sourceRefs": [
         {
@@ -885,7 +885,7 @@
       "inventoryCode": "C5.3-C",
       "kind": "computation",
       "title": "C5.3 Choosing the Function and Interval",
-      "bodyMarkdown": "For inequalities, rewrite the target until it looks like a value of a function compared with a tangent-style line. For $x>0$, apply the MVT to $f(t)=\\ln t$ on $[1,1+x]$:\n\n$$\\frac{\\ln(1+x)-\\ln1}{x}=\\frac1c$$\n\nfor some $c\\in(1,1+x)$. Since $c>1$, $1/c<1$, so $\\ln(1+x)<x$.",
+      "bodyMarkdown": "What this means:\nFor inequalities, rewrite the target until it looks like a value of a function compared with a tangent-style line. For $x>0$, apply the MVT to $f(t)=\\ln t$ on $[1,1+x]$:\n\n$$\\frac{\\ln(1+x)-\\ln1}{x}=\\frac1c$$\n\nfor some $c\\in(1,1+x)$. Since $c>1$, $1/c<1$, so $\\ln(1+x)<x$.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\ln(1+x)<x\\quad(x>0)",
       "sourceRefs": [
         {
@@ -915,7 +915,7 @@
       "inventoryCode": "C5.4-A",
       "kind": "application",
       "title": "C5.4 Error Bounds from the MVT",
-      "bodyMarkdown": "The MVT gives a practical error estimate. If $|f'(t)|\\le M$ between $a$ and $x$, then\n\n$$|f(x)-f(a)|\\le M|x-a|.$$\n\nThis is why nearby easy values can be used safely: the derivative tells you how much error the input change can produce.",
+      "bodyMarkdown": "What this means:\nThe MVT gives a practical error estimate. If $|f'(t)|\\le M$ between $a$ and $x$, then\n\n$$|f(x)-f(a)|\\le M|x-a|.$$\n\nThis is why nearby easy values can be used safely: the derivative tells you how much error the input change can produce.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "|f(x)-f(a)|\\le M|x-a|",
       "sourceRefs": [
         {
@@ -943,7 +943,7 @@
       "inventoryCode": "C5.4-C",
       "kind": "computation",
       "title": "C5.4 Bounding Approximation Errors",
-      "bodyMarkdown": "For $f(x)=\\sqrt{x}$, $f'(x)=\\frac1{2\\sqrt{x}}$. On $[16,17]$ the derivative is at most $\\frac18$. Therefore\n\n$$|\\sqrt{17}-4|\\le\\frac18|17-16|=\\frac18.$$\n\nThe notes use this same MVT logic for square roots, trigonometric approximations, and rational approximations.",
+      "bodyMarkdown": "What this means:\nFor $f(x)=\\sqrt{x}$, $f'(x)=\\frac1{2\\sqrt{x}}$. On $[16,17]$ the derivative is at most $\\frac18$. Therefore\n\n$$|\\sqrt{17}-4|\\le\\frac18|17-16|=\\frac18.$$\n\nThe notes use this same MVT logic for square roots, trigonometric approximations, and rational approximations.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\sqrt{17}\\approx\\sqrt{16}=4",
       "sourceRefs": [
         {
@@ -973,7 +973,7 @@
       "inventoryCode": "C5.5-H",
       "kind": "theorem",
       "title": "C5.5 The Sign of a Derivative",
-      "bodyMarkdown": "The sign of the derivative controls monotonicity on an interval. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then\n\n$$f'(x)>0\\text{ on }(a,b)\\Rightarrow f\\text{ is increasing on }[a,b],$$\n\n$$f'(x)<0\\text{ on }(a,b)\\Rightarrow f\\text{ is decreasing on }[a,b],$$\n\nand $f'(x)=0$ on $(a,b)$ implies $f$ is constant on $[a,b]$.",
+      "bodyMarkdown": "What this means:\nThe sign of the derivative controls monotonicity on an interval. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then\n\n$$f'(x)>0\\text{ on }(a,b)\\Rightarrow f\\text{ is increasing on }[a,b],$$\n\n$$f'(x)<0\\text{ on }(a,b)\\Rightarrow f\\text{ is decreasing on }[a,b],$$\n\nand $f'(x)=0$ on $(a,b)$ implies $f$ is constant on $[a,b]$.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f'(x)>0\\Rightarrow f\\text{ increasing},\\quad f'(x)<0\\Rightarrow f\\text{ decreasing}",
       "sourceRefs": [
         {
@@ -1003,7 +1003,7 @@
       "inventoryCode": "C5.5-C",
       "kind": "computation",
       "title": "C5.5 Monotonicity from a Sign Chart",
-      "bodyMarkdown": "To classify stationary points by first derivatives, solve $f'(x)=0$ and inspect the sign of $f'$ on the intervals between roots. A sign change from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change gives neither.",
+      "bodyMarkdown": "What this means:\nTo classify stationary points by first derivatives, solve $f'(x)=0$ and inspect the sign of $f'$ on the intervals between roots. A sign change from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change gives neither.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f'(x)=(x-4)(x-1)(x+5)^2",
       "sourceRefs": [
         {
@@ -1033,7 +1033,7 @@
       "inventoryCode": "C5.6-D",
       "kind": "definition",
       "title": "C5.6 Concavity and Inflection Behaviour",
-      "bodyMarkdown": "The second derivative measures how the first derivative is changing. On intervals where\n\n$$f''(x)>0,$$\n\nslopes increase and the graph is concave up. Where\n\n$$f''(x)<0,$$\n\nslopes decrease and the graph is concave down. A horizontal point of inflexion can occur when the tangent is horizontal and the concavity changes.",
+      "bodyMarkdown": "What this means:\nThe second derivative measures how the first derivative is changing. On intervals where\n\n$$f''(x)>0,$$\n\nslopes increase and the graph is concave up. Where\n\n$$f''(x)<0,$$\n\nslopes decrease and the graph is concave down. A horizontal point of inflexion can occur when the tangent is horizontal and the concavity changes.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f''(x)>0\\Rightarrow\\text{concave up},\\quad f''(x)<0\\Rightarrow\\text{concave down}",
       "sourceRefs": [
         {
@@ -1063,7 +1063,7 @@
       "inventoryCode": "C5.6-H",
       "kind": "theorem",
       "title": "C5.6 Second Derivative Test",
-      "bodyMarkdown": "The second derivative test classifies many stationary points quickly. If $f'(c)=0$ and $f''(c)>0$, then $c$ is a local minimum. If $f'(c)=0$ and $f''(c)<0$, then $c$ is a local maximum. If $f''(c)=0$, the test is inconclusive and a first-derivative sign chart is safer.",
+      "bodyMarkdown": "What this means:\nThe second derivative test classifies many stationary points quickly. If $f'(c)=0$ and $f''(c)>0$, then $c$ is a local minimum. If $f'(c)=0$ and $f''(c)<0$, then $c$ is a local maximum. If $f''(c)=0$, the test is inconclusive and a first-derivative sign chart is safer.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f'(c)=0,\\ f''(c)>0\\Rightarrow\\text{local min};\\quad f''(c)<0\\Rightarrow\\text{local max}",
       "sourceRefs": [
         {
@@ -1093,7 +1093,7 @@
       "inventoryCode": "C5.6-C",
       "kind": "computation",
       "title": "C5.6 Classifying Stationary Points",
-      "bodyMarkdown": "A classification computation should show the derivative, the stationary points, and the classification test. For $f(x)=x^3-3x$,\n\n$$f'(x)=3x^2-3=3(x-1)(x+1),\\qquad f''(x)=6x.$$\n\nThus $x=-1$ gives $f''(-1)<0$ and $x=1$ gives $f''(1)>0$.",
+      "bodyMarkdown": "What this means:\nA classification computation should show the derivative, the stationary points, and the classification test. For $f(x)=x^3-3x$,\n\n$$f'(x)=3x^2-3=3(x-1)(x+1),\\qquad f''(x)=6x.$$\n\nThus $x=-1$ gives $f''(-1)<0$ and $x=1$ gives $f''(1)>0$.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f(x)=x^3-3x",
       "sourceRefs": [
         {
@@ -1123,7 +1123,7 @@
       "inventoryCode": "C5.7-D",
       "kind": "definition",
       "title": "C5.7 Critical Points and Extrema",
-      "bodyMarkdown": "For a continuous function on $[a,b]$, critical points include the endpoints, interior points where $f'(x)=0$, and interior points where $f$ is not differentiable. Global maximum and minimum values on a closed interval must occur at critical points in this closed-interval sense.",
+      "bodyMarkdown": "What this means:\nFor a continuous function on $[a,b]$, critical points include the endpoints, interior points where $f'(x)=0$, and interior points where $f$ is not differentiable. Global maximum and minimum values on a closed interval must occur at critical points in this closed-interval sense.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\text{critical points}=\\text{endpoints}\\cup\\{f'=0\\}\\cup\\{f'\\text{ undefined}\\}",
       "sourceRefs": [
         {
@@ -1153,7 +1153,7 @@
       "inventoryCode": "C5.7-H",
       "kind": "theorem",
       "title": "C5.7 Closed-Interval Extrema Theorem",
-      "bodyMarkdown": "The max-min theorem guarantees that a continuous function on $[a,b]$ attains a global maximum and a global minimum. C5.7 adds the practical location rule: these extrema occur at critical points. The exam algorithm is: list endpoints, solve $f'(x)=0$, add nondifferentiable interior points, evaluate $f$ at every candidate, then compare values.",
+      "bodyMarkdown": "What this means:\nThe max-min theorem guarantees that a continuous function on $[a,b]$ attains a global maximum and a global minimum. C5.7 adds the practical location rule: these extrema occur at critical points. The exam algorithm is: list endpoints, solve $f'(x)=0$, add nondifferentiable interior points, evaluate $f$ at every candidate, then compare values.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f\\text{ continuous on }[a,b]\\Rightarrow\\max\\text{ and }\\min\\text{ occur at critical points}",
       "sourceRefs": [
         {
@@ -1183,7 +1183,7 @@
       "inventoryCode": "C5.7-C",
       "kind": "computation",
       "title": "C5.7 Optimization Computations",
-      "bodyMarkdown": "Closed-interval optimization is a table problem after the calculus is done. For $f(x)=x^2-4x+1$ on $[0,5]$,\n\n$$f'(x)=2x-4,$$\n\nso the interior critical point is $x=2$. Compare $f(0)=1$, $f(2)=-3$, and $f(5)=6$.",
+      "bodyMarkdown": "What this means:\nClosed-interval optimization is a table problem after the calculus is done. For $f(x)=x^2-4x+1$ on $[0,5]$,\n\n$$f'(x)=2x-4,$$\n\nso the interior critical point is $x=2$. Compare $f(0)=1$, $f(2)=-3$, and $f(5)=6$.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f(x)=x^2-4x+1\\quad 0\\le x\\le5",
       "sourceRefs": [
         {
@@ -1213,7 +1213,7 @@
       "inventoryCode": "C5.8-A",
       "kind": "application",
       "title": "C5.8 Counting Zeros",
-      "bodyMarkdown": "Counting zeros combines the intermediate value theorem with monotonicity. If $f$ is strictly increasing or strictly decreasing on an interval, then it has at most one zero there. If the function also changes sign over that interval, the IVT gives at least one zero, so together the result is exactly one zero.",
+      "bodyMarkdown": "What this means:\nCounting zeros combines the intermediate value theorem with monotonicity. If $f$ is strictly increasing or strictly decreasing on an interval, then it has at most one zero there. If the function also changes sign over that interval, the IVT gives at least one zero, so together the result is exactly one zero.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f'\\text{ fixed sign}\\Rightarrow\\text{at most one zero on the interval}",
       "sourceRefs": [
         {
@@ -1241,7 +1241,7 @@
       "inventoryCode": "C5.8-C",
       "kind": "computation",
       "title": "C5.8 Zero-Counting Examples",
-      "bodyMarkdown": "For a polynomial zero-counting problem, differentiate and split the real line into monotone intervals. In the notes' model example,\n\n$$f'(x)=3(x-5)(x+1).$$\n\nThe function is increasing on $(-\\infty,-1]$ and $[5,\\infty)$, and decreasing on $[-1,5]$. Sign changes on each interval then locate exactly one root in each.",
+      "bodyMarkdown": "What this means:\nFor a polynomial zero-counting problem, differentiate and split the real line into monotone intervals. In the notes' model example,\n\n$$f'(x)=3(x-5)(x+1).$$\n\nThe function is increasing on $(-\\infty,-1]$ and $[5,\\infty)$, and decreasing on $[-1,5]$. Sign changes on each interval then locate exactly one root in each.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f(x)=x^3-6x^2-15x+8",
       "sourceRefs": [
         {
@@ -1271,7 +1271,7 @@
       "inventoryCode": "C5.9-D",
       "kind": "definition",
       "title": "C5.9 Antiderivatives and Primitives",
-      "bodyMarkdown": "An antiderivative, or primitive, reverses differentiation. If $f$ is continuous on an open interval $I$, then $F$ is an antiderivative of $f$ on $I$ when\n\n$$F'(x)=f(x)\\quad\\text{for all }x\\in I.$$\n\nAntiderivatives come in families because adding a constant does not change the derivative.",
+      "bodyMarkdown": "What this means:\nAn antiderivative, or primitive, reverses differentiation. If $f$ is continuous on an open interval $I$, then $F$ is an antiderivative of $f$ on $I$ when\n\n$$F'(x)=f(x)\\quad\\text{for all }x\\in I.$$\n\nAntiderivatives come in families because adding a constant does not change the derivative.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "F'(x)=f(x)",
       "sourceRefs": [
         {
@@ -1301,7 +1301,7 @@
       "inventoryCode": "C5.9-H",
       "kind": "theorem",
       "title": "C5.9 Antiderivatives Differ by a Constant",
-      "bodyMarkdown": "If $F$ and $G$ are antiderivatives of the same continuous function on an interval, then $H=G-F$ has derivative $0$ everywhere on that interval. By the derivative-sign theorem, $H$ is constant. Therefore\n\n$$G(x)=F(x)+C.$$\n\nThe interval condition matters: constants can differ on disconnected domains.",
+      "bodyMarkdown": "What this means:\nIf $F$ and $G$ are antiderivatives of the same continuous function on an interval, then $H=G-F$ has derivative $0$ everywhere on that interval. By the derivative-sign theorem, $H$ is constant. Therefore\n\n$$G(x)=F(x)+C.$$\n\nThe interval condition matters: constants can differ on disconnected domains.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "G'(x)=F'(x)=f(x)\\Rightarrow G(x)=F(x)+C",
       "sourceRefs": [
         {
@@ -1331,7 +1331,7 @@
       "inventoryCode": "C5.9-C",
       "kind": "computation",
       "title": "C5.9 Basic Antidifferentiation",
-      "bodyMarkdown": "Before formal integration, antidifferentiation is checked by differentiating your answer. For\n\n$$f(x)=3x^2+2\\cos x,$$\n\none antiderivative is\n\n$$F(x)=x^3+2\\sin x+C,$$\n\nbecause $F'(x)=3x^2+2\\cos x$.",
+      "bodyMarkdown": "What this means:\nBefore formal integration, antidifferentiation is checked by differentiating your answer. For\n\n$$f(x)=3x^2+2\\cos x,$$\n\none antiderivative is\n\n$$F(x)=x^3+2\\sin x+C,$$\n\nbecause $F'(x)=3x^2+2\\cos x$.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "3x^2+2\\cos x\\mapsto x^3+2\\sin x+C",
       "sourceRefs": [
         {
@@ -1361,7 +1361,7 @@
       "inventoryCode": "C5.10-H",
       "kind": "theorem",
       "title": "C5.10 L'Hopital's Rule",
-      "bodyMarkdown": "L'Hopital's rule applies only after checking an indeterminate quotient form. If $f(x)$ and $g(x)$ both tend to $0$, or both tend to infinity, and the derivative quotient has a limit, then\n\n$$\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}.$$\n\nThe rule also has one-sided and infinite-limit versions. It is not a licence to differentiate any numerator and denominator.",
+      "bodyMarkdown": "What this means:\nL'Hopital's rule applies only after checking an indeterminate quotient form. If $f(x)$ and $g(x)$ both tend to $0$, or both tend to infinity, and the derivative quotient has a limit, then\n\n$$\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}.$$\n\nThe rule also has one-sided and infinite-limit versions. It is not a licence to differentiate any numerator and denominator.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\lim\\frac{f(x)}{g(x)}=\\lim\\frac{f'(x)}{g'(x)}",
       "sourceRefs": [
         {
@@ -1391,7 +1391,7 @@
       "inventoryCode": "C5.10-C",
       "kind": "computation",
       "title": "C5.10 Evaluating L'Hopital Limits",
-      "bodyMarkdown": "For\n\n$$\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2},$$\n\nboth numerator and denominator tend to $0$. Differentiate numerator and denominator to get\n\n$$\\lim_{x\\to0}\\frac{e^x}{5+2x}=\\frac15.$$\n\nFor invalid uses, first ask whether the quotient is actually indeterminate. If not, use ordinary limit algebra.",
+      "bodyMarkdown": "What this means:\nFor\n\n$$\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2},$$\n\nboth numerator and denominator tend to $0$. Differentiate numerator and denominator to get\n\n$$\\lim_{x\\to0}\\frac{e^x}{5+2x}=\\frac15.$$\n\nFor invalid uses, first ask whether the quotient is actually indeterminate. If not, use ordinary limit algebra.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}=\\frac15",
       "sourceRefs": [
         {
@@ -1421,7 +1421,7 @@
       "inventoryCode": "C5.P-Q",
       "kind": "computation",
       "title": "C5 Practice Strategy",
-      "bodyMarkdown": "C5 problems are theorem-selection problems. Start by checking hypotheses, then decide whether the derivative information gives an MVT point, an inequality, an error bound, monotonicity, extrema, root counts, antiderivatives, or a L'Hopital limit. The most common exam error is using the right theorem before proving its conditions.",
+      "bodyMarkdown": "What this means:\nC5 problems are theorem-selection problems. Start by checking hypotheses, then decide whether the derivative information gives an MVT point, an inequality, an error bound, monotonicity, extrema, root counts, antiderivatives, or a L'Hopital limit. The most common exam error is using the right theorem before proving its conditions.\n\nWhy this matters:\nThe mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.\n\nSmall example to anchor it:\nOn a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.\n\nCommon trap:\nUsing Rolle or MVT when differentiability fails.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(c)=\\frac{f(b)-f(a)}{b-a}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\text{hypotheses}\\to\\text{derivative information}\\to\\text{conclusion}",
       "sourceRefs": [
         {
@@ -1452,11 +1452,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000223",
       "inventoryCode": "C5.1-H",
       "title": "State the MVT conclusion with hypotheses",
-      "promptMarkdown": "State the conclusion of the mean value theorem for a function satisfying the required hypotheses on $[a,b]$.",
+      "promptMarkdown": "Goal: State the conclusion of the mean value theorem for a function satisfying the required hypotheses on $[a,b]$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: mean value theorem with continuity/differentiability hypotheses.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Check continuity on the closed interval $[a,b]$.",
         "Check differentiability on the open interval $(a,b)$.",
-        "Equate the tangent gradient at some interior point to the secant gradient."
+        "Equate the tangent gradient at some interior point to the secant gradient.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "There exists $c\\in(a,b)$ such that $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
       "sourceRefs": [
@@ -1477,11 +1482,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000224",
       "inventoryCode": "C5.1-C",
       "title": "Find the MVT point for a polynomial",
-      "promptMarkdown": "Find $c$ for $f(x)=x^2$ on $[1,3]$.",
+      "promptMarkdown": "Goal: Find $c$ for $f(x)=x^2$ on $[1,3]$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: verify hypotheses and find/interpret MVT points.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The hypotheses hold because $x^2$ is continuous and differentiable everywhere.",
         "The secant slope is $\\frac{f(3)-f(1)}{3-1}=\\frac{9-1}{2}=4$.",
-        "Solve $f'(c)=2c=4$."
+        "Solve $f'(c)=2c=4$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "The required point is $c=2$, and $2\\in(1,3)$.",
       "sourceRefs": [
@@ -1502,11 +1512,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000225",
       "inventoryCode": "C5.2-P",
       "title": "Use the auxiliary function",
-      "promptMarkdown": "Explain why subtracting the chord helps prove the MVT.",
+      "promptMarkdown": "Goal: Explain why subtracting the chord helps prove the MVT. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: Rolle-style auxiliary function proof.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The chord has slope $\\frac{f(b)-f(a)}{b-a}$.",
         "Subtracting the chord produces a function with equal endpoint values.",
-        "Rolle's theorem supplies a horizontal tangent for the adjusted function."
+        "Rolle's theorem supplies a horizontal tangent for the adjusted function.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "From $g'(c)=0$, we obtain $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
       "sourceRefs": [
@@ -1527,11 +1542,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000226",
       "inventoryCode": "C5.2-H",
       "title": "Apply Rolle's theorem directly",
-      "promptMarkdown": "Find the Rolle point for $g(x)=(x-2)^2$ on $[1,3]$.",
+      "promptMarkdown": "Goal: Find the Rolle point for $g(x)=(x-2)^2$ on $[1,3]$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: Rolle's theorem as the proof engine where used.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The endpoint values match: $g(1)=g(3)=1$.",
         "Compute $g'(x)=2(x-2)$.",
-        "Solve $g'(c)=0$ inside $(1,3)$."
+        "Solve $g'(c)=0$ inside $(1,3)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "The Rolle point is $c=2$.",
       "sourceRefs": [
@@ -1552,11 +1572,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000227",
       "inventoryCode": "C5.3-A",
       "title": "Turn a derivative bound into an inequality",
-      "promptMarkdown": "Use the MVT form to explain why derivative bounds control function values.",
+      "promptMarkdown": "Goal: Use the MVT form to explain why derivative bounds control function values. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: proving inequalities by bounding derivatives.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Apply MVT on $[a,x]$.",
         "Replace $f'(c)$ by the upper or lower derivative bound.",
-        "Rearrange to the requested inequality."
+        "Rearrange to the requested inequality.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "Derivative bounds become value bounds because $x-a$ has a known sign.",
       "sourceRefs": [
@@ -1577,11 +1602,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000228",
       "inventoryCode": "C5.3-C",
       "title": "Prove a logarithm inequality",
-      "promptMarkdown": "Prove $\\ln(1+x)<x$ for $x>0$ using the MVT.",
+      "promptMarkdown": "Goal: Prove $\\ln(1+x)<x$ for $x>0$ using the MVT. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: choose functions and intervals to prove inequalities.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $f(t)=\\ln t$ on $[1,1+x]$.",
         "MVT gives $\\frac{\\ln(1+x)}{x}=\\frac1c$ for some $c>1$.",
-        "Since $1/c<1$, multiply by $x>0$."
+        "Since $1/c<1$, multiply by $x>0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "Therefore $\\ln(1+x)<x$ for $x>0$.",
       "sourceRefs": [
@@ -1602,11 +1632,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000229",
       "inventoryCode": "C5.4-A",
       "title": "Set up an approximation bound",
-      "promptMarkdown": "State the error bound when $|f'(t)|\\le M$ on the interval between $a$ and $x$.",
+      "promptMarkdown": "Goal: State the error bound when $|f'(t)|\\le M$ on the interval between $a$ and $x$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: derivative-based approximation error bounds.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Apply the MVT between $a$ and $x$.",
         "Take absolute values.",
-        "Replace $|f'(c)|$ by its upper bound $M$."
+        "Replace $|f'(c)|$ by its upper bound $M$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "The error is bounded by $M|x-a|$.",
       "sourceRefs": [
@@ -1627,11 +1662,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000230",
       "inventoryCode": "C5.4-C",
       "title": "Bound the error in a square-root estimate",
-      "promptMarkdown": "Bound the error when $\\sqrt{17}$ is approximated by $4$.",
+      "promptMarkdown": "Goal: Bound the error when $\\sqrt{17}$ is approximated by $4$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: bound approximation errors.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $f(x)=\\sqrt{x}$ on $[16,17]$.",
         "On this interval, $|f'(x)|=\\frac1{2\\sqrt{x}}\\le\\frac18$.",
-        "Multiply the derivative bound by the input distance $1$."
+        "Multiply the derivative bound by the input distance $1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "The absolute error is at most $\\frac18$.",
       "sourceRefs": [
@@ -1652,11 +1692,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000231",
       "inventoryCode": "C5.5-H",
       "title": "Use derivative sign to prove increasing",
-      "promptMarkdown": "Explain why $f'(x)>0$ on an interval implies $f$ is increasing there.",
+      "promptMarkdown": "Goal: Explain why $f'(x)>0$ on an interval implies $f$ is increasing there. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Take $x_1<x_2$ in the interval.",
         "Apply the MVT on $[x_1,x_2]$.",
-        "The quotient $\\frac{f(x_2)-f(x_1)}{x_2-x_1}$ equals a positive derivative value."
+        "The quotient $\\frac{f(x_2)-f(x_1)}{x_2-x_1}$ equals a positive derivative value.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "Since $x_2-x_1>0$, we get $f(x_2)>f(x_1)$.",
       "sourceRefs": [
@@ -1677,11 +1722,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000232",
       "inventoryCode": "C5.5-C",
       "title": "Classify stationary points from $f'$",
-      "promptMarkdown": "Classify the stationary points when $f'(x)=(x-4)(x-1)(x+5)^2$.",
+      "promptMarkdown": "Goal: Classify the stationary points when $f'(x)=(x-4)(x-1)(x+5)^2$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: determine monotonicity from f'.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The stationary points are $x=-5,1,4$.",
         "The squared factor $(x+5)^2$ does not change sign at $-5$.",
-        "The sign changes from positive to negative at $1$, and from negative to positive at $4$."
+        "The sign changes from positive to negative at $1$, and from negative to positive at $4$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "$x=1$ is a local maximum, $x=4$ is a local minimum, and $x=-5$ is neither.",
       "sourceRefs": [
@@ -1702,11 +1752,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000233",
       "inventoryCode": "C5.6-D",
       "title": "Read concavity from the second derivative",
-      "promptMarkdown": "Determine concavity for $f''(x)=6x$.",
+      "promptMarkdown": "Goal: Determine concavity for $f''(x)=6x$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: concavity and inflection behaviour where introduced.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For $x<0$, $f''(x)<0$.",
         "For $x>0$, $f''(x)>0$.",
-        "The sign of $f''$ changes at $0$."
+        "The sign of $f''$ changes at $0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "The graph is concave down for $x<0$, concave up for $x>0$, and has inflection behaviour at $0$ if the original function is sufficiently smooth.",
       "sourceRefs": [
@@ -1727,11 +1782,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000234",
       "inventoryCode": "C5.6-H",
       "title": "Apply the second derivative test",
-      "promptMarkdown": "Classify the stationary points of $f(x)=x^3-6x^2+9x-5$.",
+      "promptMarkdown": "Goal: Classify the stationary points of $f(x)=x^3-6x^2+9x-5$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: second derivative and applications; second derivative test; derivative-sign lemma used in the proof.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$f'(x)=3(x-1)(x-3)$, so the stationary points are $1$ and $3$.",
         "$f''(x)=6x-12$.",
-        "$f''(1)<0$ and $f''(3)>0$."
+        "$f''(1)<0$ and $f''(3)>0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "$x=1$ is a local maximum and $x=3$ is a local minimum.",
       "sourceRefs": [
@@ -1752,11 +1812,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000235",
       "inventoryCode": "C5.6-C",
       "title": "Classify with $f''$",
-      "promptMarkdown": "Classify the stationary points of $f(x)=x^3-3x$.",
+      "promptMarkdown": "Goal: Classify the stationary points of $f(x)=x^3-3x$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: classify stationary points; use concavity.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Solve $3x^2-3=0$ to get $x=-1$ and $x=1$.",
         "Use $f''(x)=6x$.",
-        "Evaluate the sign of $f''$ at each stationary point."
+        "Evaluate the sign of $f''$ at each stationary point.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "$x=-1$ is a local maximum and $x=1$ is a local minimum.",
       "sourceRefs": [
@@ -1777,11 +1842,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000236",
       "inventoryCode": "C5.7-D",
       "title": "List critical points",
-      "promptMarkdown": "Find the critical points of $f(x)=3(x-1)^{2/3}$ on $[0,2]$.",
+      "promptMarkdown": "Goal: Find the critical points of $f(x)=3(x-1)^{2/3}$ on $[0,2]$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: global maximum/minimum; local extrema; critical point.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The endpoints $0$ and $2$ are critical points.",
         "$f$ is not differentiable at $x=1$.",
-        "The derivative is never zero away from $1$."
+        "The derivative is never zero away from $1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "The critical points on $[0,2]$ are $0,1,2$.",
       "sourceRefs": [
@@ -1802,11 +1872,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000237",
       "inventoryCode": "C5.7-H",
       "title": "Use the closed-interval algorithm",
-      "promptMarkdown": "Describe the candidate set for finding global extrema on a closed interval.",
+      "promptMarkdown": "Goal: Describe the candidate set for finding global extrema on a closed interval. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Include both endpoints.",
         "Include interior points where $f'(x)=0$.",
-        "Include interior points where $f$ is not differentiable."
+        "Include interior points where $f$ is not differentiable.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "Evaluate $f$ at all candidates and compare.",
       "sourceRefs": [
@@ -1827,11 +1902,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000238",
       "inventoryCode": "C5.7-C",
       "title": "Find global extrema on $[0,5]$",
-      "promptMarkdown": "Find the global minimum and maximum values of $x^2-4x+1$ on $[0,5]$.",
+      "promptMarkdown": "Goal: Find the global minimum and maximum values of $x^2-4x+1$ on $[0,5]$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: optimization on closed intervals and open domains.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "List candidates $x=0,2,5$.",
         "Evaluate: $f(0)=1$, $f(2)=-3$, $f(5)=6$.",
-        "Compare the values, not just the $x$-coordinates."
+        "Compare the values, not just the $x$-coordinates.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "The global minimum value is $-3$ and the maximum value is $6$.",
       "sourceRefs": [
@@ -1852,11 +1932,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000239",
       "inventoryCode": "C5.8-A",
       "title": "Use monotonicity plus IVT",
-      "promptMarkdown": "Explain the two ingredients needed to prove exactly one zero on an interval.",
+      "promptMarkdown": "Goal: Explain the two ingredients needed to prove exactly one zero on an interval. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: use derivative/MVT reasoning to bound the number of roots.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use derivative sign to prove monotonicity, giving at most one zero.",
         "Find two input values with opposite signs.",
-        "Apply the IVT to prove at least one zero."
+        "Apply the IVT to prove at least one zero.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "At most one plus at least one means exactly one zero.",
       "sourceRefs": [
@@ -1877,11 +1962,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000240",
       "inventoryCode": "C5.8-C",
       "title": "Count roots of a cubic",
-      "promptMarkdown": "Explain why $x^3-6x^2-15x+8=0$ has exactly three real roots.",
+      "promptMarkdown": "Goal: Explain why $x^3-6x^2-15x+8=0$ has exactly three real roots. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: prove functions have at most/exactly a number of zeros.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $f'(x)=3(x-5)(x+1)$ to get three monotone intervals.",
         "Check signs: $f(-5)<0<f(-1)$, $f(-1)>0>f(5)$, and $f(5)<0<f(10)$.",
-        "Each interval has one sign change and is monotone."
+        "Each interval has one sign change and is monotone.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "There is exactly one root in each interval, so the cubic has exactly three real roots.",
       "sourceRefs": [
@@ -1902,11 +1992,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000241",
       "inventoryCode": "C5.9-D",
       "title": "Recognise an antiderivative",
-      "promptMarkdown": "Give a family of antiderivatives for $f(x)=x^3$.",
+      "promptMarkdown": "Goal: Give a family of antiderivatives for $f(x)=x^3$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: antiderivative and family of primitives.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Increase the power by one.",
         "Divide by the new power.",
-        "Add the arbitrary constant."
+        "Add the arbitrary constant.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "A family is $F(x)=\\frac{x^4}{4}+C$.",
       "sourceRefs": [
@@ -1927,11 +2022,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000242",
       "inventoryCode": "C5.9-H",
       "title": "Prove the constant difference theorem",
-      "promptMarkdown": "Prove that two antiderivatives differ by a constant.",
+      "promptMarkdown": "Goal: Prove that two antiderivatives differ by a constant. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: any two antiderivatives of a continuous function on an interval differ by a constant.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $H(x)=G(x)-F(x)$.",
         "Differentiate to get $H'(x)=G'(x)-F'(x)=0$.",
-        "Use the theorem that zero derivative on an interval implies constant."
+        "Use the theorem that zero derivative on an interval implies constant.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "Thus $G(x)=F(x)+C$ on the interval.",
       "sourceRefs": [
@@ -1952,11 +2052,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000243",
       "inventoryCode": "C5.9-C",
       "title": "Find and check a primitive",
-      "promptMarkdown": "Find an antiderivative of $3x^2+2\\cos x$.",
+      "promptMarkdown": "Goal: Find an antiderivative of $3x^2+2\\cos x$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: find basic antiderivatives before formal integration.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "An antiderivative of $3x^2$ is $x^3$.",
         "An antiderivative of $2\\cos x$ is $2\\sin x$.",
-        "Add the constant $C$."
+        "Add the constant $C$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "The family is $x^3+2\\sin x+C$.",
       "sourceRefs": [
@@ -1977,11 +2082,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000244",
       "inventoryCode": "C5.10-H",
       "title": "Check the conditions before applying the rule",
-      "promptMarkdown": "State the valid setup for L'Hopital's rule.",
+      "promptMarkdown": "Goal: State the valid setup for L'Hopital's rule. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Check the quotient is $0/0$ or infinity/infinity.",
         "Differentiate numerator and denominator separately.",
-        "Use the derivative quotient only if its limit exists."
+        "Use the derivative quotient only if its limit exists.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "Under those hypotheses, the original quotient limit equals the derivative quotient limit.",
       "sourceRefs": [
@@ -2002,11 +2112,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000245",
       "inventoryCode": "C5.10-C",
       "title": "Apply L'Hopital once",
-      "promptMarkdown": "Evaluate $\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}$.",
+      "promptMarkdown": "Goal: Evaluate $\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: evaluate limits using L'Hopital and identify invalid uses.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Check the form is $0/0$.",
         "Differentiate numerator and denominator separately.",
-        "Evaluate the simpler derivative quotient."
+        "Evaluate the simpler derivative quotient.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "The limit is $\\frac15$.",
       "sourceRefs": [
@@ -2027,11 +2142,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000246",
       "inventoryCode": "C5.P-Q",
       "title": "Choose the correct C5 method",
-      "promptMarkdown": "Build a checklist for C5 exam questions.",
+      "promptMarkdown": "Goal: Build a checklist for C5 exam questions. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital.",
+        "Write the formal anchor before calculating: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Identify the theorem or application family.",
         "Check continuity, differentiability, interval, and indeterminate-form conditions as relevant.",
-        "Carry out the derivative computation and state the conclusion in words."
+        "Carry out the derivative computation and state the conclusion in words.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using Rolle or MVT when differentiability fails."
       ],
       "conclusionMarkdown": "A reliable C5 answer reads as: hypotheses checked, derivative work shown, theorem conclusion stated.",
       "sourceRefs": [
@@ -7509,7 +7629,7 @@
       "topicId": "00000002-0000-4000-8000-000000000012",
       "widgetKey": "mvt-optimization",
       "title": "C5: MVT and Optimisation Explorer",
-      "promptMarkdown": "Use the mvt and optimisation explorer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the mvt and optimisation explorer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -7529,7 +7649,7 @@
       "topicId": "00000002-0000-4000-8000-000000000012",
       "widgetKey": "related-rates",
       "title": "C5: Related Rates Scenario",
-      "promptMarkdown": "Use the related rates scenario to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the related rates scenario to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -7549,7 +7669,7 @@
       "topicId": "00000002-0000-4000-8000-000000000012",
       "widgetKey": "function-inequality-refresher",
       "title": "C5: Functions and Inequality Refresher",
-      "promptMarkdown": "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -7569,7 +7689,7 @@
       "topicId": "00000002-0000-4000-8000-000000000012",
       "widgetKey": "secant-tangent",
       "title": "C5: Secant to Tangent Explorer",
-      "promptMarkdown": "Use the secant to tangent explorer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the secant to tangent explorer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -7589,7 +7709,7 @@
       "topicId": "00000002-0000-4000-8000-000000000012",
       "widgetKey": "limit-explorer",
       "title": "C5: Limit Explorer",
-      "promptMarkdown": "Use the limit explorer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the limit explorer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [

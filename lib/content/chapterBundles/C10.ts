@@ -92,7 +92,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003255"
       ],
       lessonMarkdown:
-        "Hyperbolic sine and cosine are exponential combinations:\n\n$$\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2.$$\n\nThey are not periodic trig functions. Their names come from the identity $\\cosh^2x-\\sinh^2x=1$, which parametrises a hyperbola in the same way $\\cos^2t+\\sin^2t=1$ parametrises a circle."
+        "What this means:\nHyperbolic sine and cosine are exponential combinations:\n\n$$\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2.$$\n\nThey are not periodic trig functions. Their names come from the identity $\\cosh^2x-\\sinh^2x=1$, which parametrises a hyperbola in the same way $\\cos^2t+\\sin^2t=1$ parametrises a circle.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000327",
@@ -122,7 +122,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003265"
       ],
       lessonMarkdown:
-        "Differentiating the definitions gives\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,\\qquad \\frac{d}{dx}\\cosh x=\\sinh x.$$\n\nThe function $\\sinh$ is odd and increasing. The function $\\cosh$ is even, satisfies $\\cosh0=1$, has minimum value $1$, and decreases on $(-\\infty,0)$ then increases on $(0,\\infty)$. The key identity is $\\cosh^2x-\\sinh^2x=1$."
+        "What this means:\nDifferentiating the definitions gives\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,\\qquad \\frac{d}{dx}\\cosh x=\\sinh x.$$\n\nThe function $\\sinh$ is odd and increasing. The function $\\cosh$ is even, satisfies $\\cosh0=1$, has minimum value $1$, and decreases on $(-\\infty,0)$ then increases on $(0,\\infty)$. The key identity is $\\cosh^2x-\\sinh^2x=1$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000328",
@@ -151,7 +151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003275"
       ],
       lessonMarkdown:
-        "The graph of $\\sinh x$ is odd, increasing, and behaves like $e^x/2$ for large positive $x$. The graph of $\\cosh x$ is even, has vertex $(0,1)$, and also behaves like $e^x/2$ for large positive $x$. The parametric curve $x=\\cosh t$, $y=\\sinh t$ lies on $x^2-y^2=1$, the right branch of a hyperbola."
+        "What this means:\nThe graph of $\\sinh x$ is odd, increasing, and behaves like $e^x/2$ for large positive $x$. The graph of $\\cosh x$ is even, has vertex $(0,1)$, and also behaves like $e^x/2$ for large positive $x$. The parametric curve $x=\\cosh t$, $y=\\sinh t$ lies on $x^2-y^2=1$, the right branch of a hyperbola.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000329",
@@ -180,7 +180,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003285"
       ],
       lessonMarkdown:
-        "The remaining hyperbolic functions are defined by analogy with trig ratios:\n\n$$\\tanh x=\\frac{\\sinh x}{\\cosh x},\\qquad \\coth x=\\frac{\\cosh x}{\\sinh x},$$\n\n$$\\operatorname{sech}x=\\frac1{\\cosh x},\\qquad \\operatorname{csch}x=\\frac1{\\sinh x}.$$\n\nThe domain restrictions come from the denominators: $\\coth x$ and $\\operatorname{csch}x$ are not defined at $x=0$."
+        "What this means:\nThe remaining hyperbolic functions are defined by analogy with trig ratios:\n\n$$\\tanh x=\\frac{\\sinh x}{\\cosh x},\\qquad \\coth x=\\frac{\\cosh x}{\\sinh x},$$\n\n$$\\operatorname{sech}x=\\frac1{\\cosh x},\\qquad \\operatorname{csch}x=\\frac1{\\sinh x}.$$\n\nThe domain restrictions come from the denominators: $\\coth x$ and $\\operatorname{csch}x$ are not defined at $x=0$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000330",
@@ -209,7 +209,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003295"
       ],
       lessonMarkdown:
-        "Because $\\tanh x=\\sinh x/\\cosh x$, the quotient rule and $\\cosh^2x-\\sinh^2x=1$ give\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nThe graph of $\\tanh x$ is odd, increasing, has slope $1$ at the origin, and approaches horizontal asymptotes $y=1$ and $y=-1$."
+        "What this means:\nBecause $\\tanh x=\\sinh x/\\cosh x$, the quotient rule and $\\cosh^2x-\\sinh^2x=1$ give\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nThe graph of $\\tanh x$ is odd, increasing, has slope $1$ at the origin, and approaches horizontal asymptotes $y=1$ and $y=-1$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000331",
@@ -239,7 +239,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003305"
       ],
       lessonMarkdown:
-        "The main hyperbolic identities mirror trigonometry with sign changes:\n\n$$\\cosh^2x-\\sinh^2x=1,$$\n\n$$1-\\tanh^2x=\\operatorname{sech}^2x,$$\n\n$$\\coth^2x-1=\\operatorname{csch}^2x.$$\n\nThe addition formulas are $\\sinh(x\\pm y)=\\sinh x\\cosh y\\pm\\cosh x\\sinh y$ and $\\cosh(x\\pm y)=\\cosh x\\cosh y\\pm\\sinh x\\sinh y$."
+        "What this means:\nThe main hyperbolic identities mirror trigonometry with sign changes:\n\n$$\\cosh^2x-\\sinh^2x=1,$$\n\n$$1-\\tanh^2x=\\operatorname{sech}^2x,$$\n\n$$\\coth^2x-1=\\operatorname{csch}^2x.$$\n\nThe addition formulas are $\\sinh(x\\pm y)=\\sinh x\\cosh y\\pm\\cosh x\\sinh y$ and $\\cosh(x\\pm y)=\\cosh x\\cosh y\\pm\\sinh x\\sinh y$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000332",
@@ -268,7 +268,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003315"
       ],
       lessonMarkdown:
-        "Hyperbolic identities can be proved directly from the exponential definitions or by adapting trig identities with the sign changes noted in the course. The common double-angle identities are\n\n$$\\sinh(2x)=2\\sinh x\\cosh x,$$\n\n$$\\cosh(2x)=\\cosh^2x+\\sinh^2x,$$\n\n$$\\tanh(2x)=\\frac{2\\tanh x}{1+\\tanh^2x}.$$"
+        "What this means:\nHyperbolic identities can be proved directly from the exponential definitions or by adapting trig identities with the sign changes noted in the course. The common double-angle identities are\n\n$$\\sinh(2x)=2\\sinh x\\cosh x,$$\n\n$$\\cosh(2x)=\\cosh^2x+\\sinh^2x,$$\n\n$$\\tanh(2x)=\\frac{2\\tanh x}{1+\\tanh^2x}.$$\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000333",
@@ -298,7 +298,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003325"
       ],
       lessonMarkdown:
-        "The most important derivatives are\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,$$\n\n$$\\frac{d}{dx}\\cosh x=\\sinh x,$$\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nOther useful derivatives include $\\coth' x=-\\operatorname{csch}^2x$, $\\operatorname{sech}'x=-\\operatorname{sech}x\\tanh x$, and $\\operatorname{csch}'x=-\\operatorname{csch}x\\coth x$. Integrals follow by reversing these derivative rules."
+        "What this means:\nThe most important derivatives are\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,$$\n\n$$\\frac{d}{dx}\\cosh x=\\sinh x,$$\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nOther useful derivatives include $\\coth' x=-\\operatorname{csch}^2x$, $\\operatorname{sech}'x=-\\operatorname{sech}x\\tanh x$, and $\\operatorname{csch}'x=-\\operatorname{csch}x\\coth x$. Integrals follow by reversing these derivative rules.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000334",
@@ -327,7 +327,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003335"
       ],
       lessonMarkdown:
-        "Hyperbolic integration usually reverses a derivative and then accounts for the chain rule. For example,\n\n$$\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C.$$\n\nFor products such as $\\int x\\cosh x\\,dx$, use integration by parts. For mixed exponential-hyperbolic expressions, expand $\\sinh x$ or $\\cosh x$ into exponentials."
+        "What this means:\nHyperbolic integration usually reverses a derivative and then accounts for the chain rule. For example,\n\n$$\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C.$$\n\nFor products such as $\\int x\\cosh x\\,dx$, use integration by parts. For mixed exponential-hyperbolic expressions, expand $\\sinh x$ or $\\cosh x$ into exponentials.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000335",
@@ -356,7 +356,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003345"
       ],
       lessonMarkdown:
-        "$\\sinh$ is increasing on all of $\\mathbb R$, so $\\sinh^{-1}$ is defined on all real numbers. $\\tanh$ maps $\\mathbb R$ to $(-1,1)$, so $\\tanh^{-1}$ has domain $(-1,1)$. Since $\\cosh$ is not one-to-one on all of $\\mathbb R$, the inverse $\\cosh^{-1}$ uses the restricted function $\\cosh:[0,\\infty)\\to[1,\\infty)$."
+        "What this means:\n$\\sinh$ is increasing on all of $\\mathbb R$, so $\\sinh^{-1}$ is defined on all real numbers. $\\tanh$ maps $\\mathbb R$ to $(-1,1)$, so $\\tanh^{-1}$ has domain $(-1,1)$. Since $\\cosh$ is not one-to-one on all of $\\mathbb R$, the inverse $\\cosh^{-1}$ uses the restricted function $\\cosh:[0,\\infty)\\to[1,\\infty)$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000336",
@@ -386,7 +386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003355"
       ],
       lessonMarkdown:
-        "The inverse hyperbolic functions have logarithmic forms:\n\n$$\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1}),$$\n\n$$\\cosh^{-1}x=\\ln(x+\\sqrt{x^2-1}),$$\n\n$$\\tanh^{-1}x=\\frac12\\ln\\left(\\frac{1+x}{1-x}\\right).$$\n\nTheir derivatives are $1/\\sqrt{1+x^2}$, $1/\\sqrt{x^2-1}$, and $1/(1-x^2)$ respectively, on the appropriate domains."
+        "What this means:\nThe inverse hyperbolic functions have logarithmic forms:\n\n$$\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1}),$$\n\n$$\\cosh^{-1}x=\\ln(x+\\sqrt{x^2-1}),$$\n\n$$\\tanh^{-1}x=\\frac12\\ln\\left(\\frac{1+x}{1-x}\\right).$$\n\nTheir derivatives are $1/\\sqrt{1+x^2}$, $1/\\sqrt{x^2-1}$, and $1/(1-x^2)$ respectively, on the appropriate domains.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000337",
@@ -416,7 +416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003365"
       ],
       lessonMarkdown:
-        "Inverse-hyperbolic simplification uses identities plus domain signs. For $\\sinh(\\cosh^{-1}(4/3))$, set $t=\\cosh^{-1}(4/3)$. Then $t\\ge0$ and $\\cosh t=4/3$. From $\\cosh^2t-\\sinh^2t=1$, we get $\\sinh^2t=7/9$, and the positive sign gives $\\sqrt7/3$."
+        "What this means:\nInverse-hyperbolic simplification uses identities plus domain signs. For $\\sinh(\\cosh^{-1}(4/3))$, set $t=\\cosh^{-1}(4/3)$. Then $t\\ge0$ and $\\cosh t=4/3$. From $\\cosh^2t-\\sinh^2t=1$, we get $\\sinh^2t=7/9$, and the positive sign gives $\\sqrt7/3$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000338",
@@ -446,7 +446,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003375"
       ],
       lessonMarkdown:
-        "The inverse hyperbolic derivative table gives standard integrals:\n\n$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C,$$\n\n$$\\int\\frac{dx}{\\sqrt{x^2-a^2}}=\\cosh^{-1}\\left(\\frac xa\\right)+C,$$\n\nand, for $|x|<a$,\n\n$$\\int\\frac{dx}{a^2-x^2}=\\frac1a\\tanh^{-1}\\left(\\frac xa\\right)+C.$$"
+        "What this means:\nThe inverse hyperbolic derivative table gives standard integrals:\n\n$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C,$$\n\n$$\\int\\frac{dx}{\\sqrt{x^2-a^2}}=\\cosh^{-1}\\left(\\frac xa\\right)+C,$$\n\nand, for $|x|<a$,\n\n$$\\int\\frac{dx}{a^2-x^2}=\\frac1a\\tanh^{-1}\\left(\\frac xa\\right)+C.$$\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000339",
@@ -476,7 +476,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003385"
       ],
       lessonMarkdown:
-        "The formulas students should know first are the definitions of $\\sinh$ and $\\cosh$, their derivatives, $\\tanh x=\\sinh x/\\cosh x$, the identity $\\cosh^2x-\\sinh^2x=1$, the derivative $d(\\sinh^{-1}x)/dx=1/\\sqrt{1+x^2}$, and $d(\\tanh x)/dx=\\operatorname{sech}^2x$. Less central identities can be recovered from definitions or the standard-integrals table."
+        "What this means:\nThe formulas students should know first are the definitions of $\\sinh$ and $\\cosh$, their derivatives, $\\tanh x=\\sinh x/\\cosh x$, the identity $\\cosh^2x-\\sinh^2x=1$, the derivative $d(\\sinh^{-1}x)/dx=1/\\sqrt{1+x^2}$, and $d(\\tanh x)/dx=\\operatorname{sech}^2x$. Less central identities can be recovered from definitions or the standard-integrals table.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000340",
@@ -503,7 +503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003393"
       ],
       lessonMarkdown:
-        "The catenary appendix explains why a suspended cable is modelled by a hyperbolic cosine. With horizontal tension $H$ and weight per unit length $w$, a suitable coordinate choice gives\n\n$$y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right).$$\n\nThis is application material: the main study goal is to recognise why $\\cosh$ appears and how the differential equation comes from force balance and arc length."
+        "What this means:\nThe catenary appendix explains why a suspended cable is modelled by a hyperbolic cosine. With horizontal tension $H$ and weight per unit length $w$, a suitable coordinate choice gives\n\n$$y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right).$$\n\nThis is application material: the main study goal is to recognise why $\\cosh$ appears and how the differential equation comes from force balance and arc length.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000341",
@@ -530,7 +530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003402"
       ],
       lessonMarkdown:
-        "The catenary proof uses two supporting facts. The arc-length function satisfies\n\n$$\\ell'(x)=\\sqrt{1+(f'(x))^2}.$$\n\nForce balance gives $f'(x)=w\\ell(x)/H$, and differentiating this gives\n\n$$f''(x)=\\frac wH\\sqrt{1+(f'(x))^2}.$$\n\nSolving this differential equation produces the hyperbolic-cosine curve."
+        "What this means:\nThe catenary proof uses two supporting facts. The arc-length function satisfies\n\n$$\\ell'(x)=\\sqrt{1+(f'(x))^2}.$$\n\nForce balance gives $f'(x)=w\\ell(x)/H$, and differentiating this gives\n\n$$f''(x)=\\frac wH\\sqrt{1+(f'(x))^2}.$$\n\nSolving this differential equation produces the hyperbolic-cosine curve.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000342",
@@ -558,7 +558,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003413"
       ],
       lessonMarkdown:
-        "The Maple notes use names such as $\\texttt{sinh}$, $\\texttt{cosh}$, $\\texttt{tanh}$, $\\texttt{csch}$, $\\texttt{sech}$, and $\\texttt{coth}$, with inverse names $\\texttt{arcsinh}$, $\\texttt{arccosh}$, $\\texttt{arctanh}$, $\\texttt{arccsch}$, $\\texttt{arcsech}$, and $\\texttt{arccoth}$. The local sandbox teaches these names as course syntax; it does not require external Maple."
+        "What this means:\nThe Maple notes use names such as $\\texttt{sinh}$, $\\texttt{cosh}$, $\\texttt{tanh}$, $\\texttt{csch}$, $\\texttt{sech}$, and $\\texttt{coth}$, with inverse names $\\texttt{arcsinh}$, $\\texttt{arccosh}$, $\\texttt{arctanh}$, $\\texttt{arccsch}$, $\\texttt{arcsech}$, and $\\texttt{arccoth}$. The local sandbox teaches these names as course syntax; it does not require external Maple.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000343",
@@ -586,7 +586,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003423"
       ],
       lessonMarkdown:
-        "The Chapter 10 problem set combines definitions, identities, graphs, derivatives, integrals, inverse hyperbolic functions, catenary context, and Maple syntax. The fastest exam path is to reduce questions to definitions in terms of $e^x$, the identity $\\cosh^2x-\\sinh^2x=1$, or the inverse-hyperbolic derivative table."
+        "What this means:\nThe Chapter 10 problem set combines definitions, identities, graphs, derivatives, integrals, inverse hyperbolic functions, catenary context, and Maple syntax. The fastest exam path is to reduce questions to definitions in terms of $e^x$, the identity $\\cosh^2x-\\sinh^2x=1$, or the inverse-hyperbolic derivative table.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -601,7 +601,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C10.1 Hyperbolic Sine And Cosine Definitions",
       bodyMarkdown:
-        "Hyperbolic sine and cosine are exponential combinations:\n\n$$\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2.$$\n\nThey are not periodic trig functions. Their names come from the identity $\\cosh^2x-\\sinh^2x=1$, which parametrises a hyperbola in the same way $\\cos^2t+\\sin^2t=1$ parametrises a circle.",
+        "What this means:\nHyperbolic sine and cosine are exponential combinations:\n\n$$\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2.$$\n\nThey are not periodic trig functions. Their names come from the identity $\\cosh^2x-\\sinh^2x=1$, which parametrises a hyperbola in the same way $\\cos^2t+\\sin^2t=1$ parametrises a circle.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2",
       sourceRefs: [
         {
@@ -632,7 +632,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C10.1 Basic Properties Of $\\sinh$ And $\\cosh$",
       bodyMarkdown:
-        "Differentiating the definitions gives\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,\\qquad \\frac{d}{dx}\\cosh x=\\sinh x.$$\n\nThe function $\\sinh$ is odd and increasing. The function $\\cosh$ is even, satisfies $\\cosh0=1$, has minimum value $1$, and decreases on $(-\\infty,0)$ then increases on $(0,\\infty)$. The key identity is $\\cosh^2x-\\sinh^2x=1$.",
+        "What this means:\nDifferentiating the definitions gives\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,\\qquad \\frac{d}{dx}\\cosh x=\\sinh x.$$\n\nThe function $\\sinh$ is odd and increasing. The function $\\cosh$ is even, satisfies $\\cosh0=1$, has minimum value $1$, and decreases on $(-\\infty,0)$ then increases on $(0,\\infty)$. The key identity is $\\cosh^2x-\\sinh^2x=1$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\frac{d}{dx}\\sinh x=\\cosh x,\\qquad \\frac{d}{dx}\\cosh x=\\sinh x",
       sourceRefs: [
@@ -664,7 +664,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.1 Evaluating And Graphing $\\sinh$ And $\\cosh$",
       bodyMarkdown:
-        "The graph of $\\sinh x$ is odd, increasing, and behaves like $e^x/2$ for large positive $x$. The graph of $\\cosh x$ is even, has vertex $(0,1)$, and also behaves like $e^x/2$ for large positive $x$. The parametric curve $x=\\cosh t$, $y=\\sinh t$ lies on $x^2-y^2=1$, the right branch of a hyperbola.",
+        "What this means:\nThe graph of $\\sinh x$ is odd, increasing, and behaves like $e^x/2$ for large positive $x$. The graph of $\\cosh x$ is even, has vertex $(0,1)$, and also behaves like $e^x/2$ for large positive $x$. The parametric curve $x=\\cosh t$, $y=\\sinh t$ lies on $x^2-y^2=1$, the right branch of a hyperbola.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "x(t)=\\cosh t,\\qquad y(t)=\\sinh t\\quad\\Rightarrow\\quad x^2-y^2=1",
       sourceRefs: [
@@ -696,7 +696,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C10.2 Other Hyperbolic Function Definitions",
       bodyMarkdown:
-        "The remaining hyperbolic functions are defined by analogy with trig ratios:\n\n$$\\tanh x=\\frac{\\sinh x}{\\cosh x},\\qquad \\coth x=\\frac{\\cosh x}{\\sinh x},$$\n\n$$\\operatorname{sech}x=\\frac1{\\cosh x},\\qquad \\operatorname{csch}x=\\frac1{\\sinh x}.$$\n\nThe domain restrictions come from the denominators: $\\coth x$ and $\\operatorname{csch}x$ are not defined at $x=0$.",
+        "What this means:\nThe remaining hyperbolic functions are defined by analogy with trig ratios:\n\n$$\\tanh x=\\frac{\\sinh x}{\\cosh x},\\qquad \\coth x=\\frac{\\cosh x}{\\sinh x},$$\n\n$$\\operatorname{sech}x=\\frac1{\\cosh x},\\qquad \\operatorname{csch}x=\\frac1{\\sinh x}.$$\n\nThe domain restrictions come from the denominators: $\\coth x$ and $\\operatorname{csch}x$ are not defined at $x=0$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\tanh x=\\frac{\\sinh x}{\\cosh x},\\quad \\operatorname{sech}x=\\frac1{\\cosh x}",
       sourceRefs: [
@@ -728,7 +728,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.2 Manipulating Hyperbolic Ratios",
       bodyMarkdown:
-        "Because $\\tanh x=\\sinh x/\\cosh x$, the quotient rule and $\\cosh^2x-\\sinh^2x=1$ give\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nThe graph of $\\tanh x$ is odd, increasing, has slope $1$ at the origin, and approaches horizontal asymptotes $y=1$ and $y=-1$.",
+        "What this means:\nBecause $\\tanh x=\\sinh x/\\cosh x$, the quotient rule and $\\cosh^2x-\\sinh^2x=1$ give\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nThe graph of $\\tanh x$ is odd, increasing, has slope $1$ at the origin, and approaches horizontal asymptotes $y=1$ and $y=-1$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
@@ -759,7 +759,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C10.3 Hyperbolic Identities",
       bodyMarkdown:
-        "The main hyperbolic identities mirror trigonometry with sign changes:\n\n$$\\cosh^2x-\\sinh^2x=1,$$\n\n$$1-\\tanh^2x=\\operatorname{sech}^2x,$$\n\n$$\\coth^2x-1=\\operatorname{csch}^2x.$$\n\nThe addition formulas are $\\sinh(x\\pm y)=\\sinh x\\cosh y\\pm\\cosh x\\sinh y$ and $\\cosh(x\\pm y)=\\cosh x\\cosh y\\pm\\sinh x\\sinh y$.",
+        "What this means:\nThe main hyperbolic identities mirror trigonometry with sign changes:\n\n$$\\cosh^2x-\\sinh^2x=1,$$\n\n$$1-\\tanh^2x=\\operatorname{sech}^2x,$$\n\n$$\\coth^2x-1=\\operatorname{csch}^2x.$$\n\nThe addition formulas are $\\sinh(x\\pm y)=\\sinh x\\cosh y\\pm\\cosh x\\sinh y$ and $\\cosh(x\\pm y)=\\cosh x\\cosh y\\pm\\sinh x\\sinh y$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\cosh^2x-\\sinh^2x=1,\\qquad 1-\\tanh^2x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
@@ -790,7 +790,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.3 Proving And Using Hyperbolic Identities",
       bodyMarkdown:
-        "Hyperbolic identities can be proved directly from the exponential definitions or by adapting trig identities with the sign changes noted in the course. The common double-angle identities are\n\n$$\\sinh(2x)=2\\sinh x\\cosh x,$$\n\n$$\\cosh(2x)=\\cosh^2x+\\sinh^2x,$$\n\n$$\\tanh(2x)=\\frac{2\\tanh x}{1+\\tanh^2x}.$$",
+        "What this means:\nHyperbolic identities can be proved directly from the exponential definitions or by adapting trig identities with the sign changes noted in the course. The common double-angle identities are\n\n$$\\sinh(2x)=2\\sinh x\\cosh x,$$\n\n$$\\cosh(2x)=\\cosh^2x+\\sinh^2x,$$\n\n$$\\tanh(2x)=\\frac{2\\tanh x}{1+\\tanh^2x}.$$\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\cosh(2x)=\\cosh^2x+\\sinh^2x",
       sourceRefs: [
         {
@@ -821,7 +821,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C10.4 Hyperbolic Derivatives And Integrals",
       bodyMarkdown:
-        "The most important derivatives are\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,$$\n\n$$\\frac{d}{dx}\\cosh x=\\sinh x,$$\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nOther useful derivatives include $\\coth' x=-\\operatorname{csch}^2x$, $\\operatorname{sech}'x=-\\operatorname{sech}x\\tanh x$, and $\\operatorname{csch}'x=-\\operatorname{csch}x\\coth x$. Integrals follow by reversing these derivative rules.",
+        "What this means:\nThe most important derivatives are\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,$$\n\n$$\\frac{d}{dx}\\cosh x=\\sinh x,$$\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nOther useful derivatives include $\\coth' x=-\\operatorname{csch}^2x$, $\\operatorname{sech}'x=-\\operatorname{sech}x\\tanh x$, and $\\operatorname{csch}'x=-\\operatorname{csch}x\\coth x$. Integrals follow by reversing these derivative rules.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\frac{d}{dx}\\sinh x=\\cosh x,\\quad \\frac{d}{dx}\\cosh x=\\sinh x,\\quad \\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
       sourceRefs: [
@@ -853,7 +853,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.4 Hyperbolic Differentiation And Integration Examples",
       bodyMarkdown:
-        "Hyperbolic integration usually reverses a derivative and then accounts for the chain rule. For example,\n\n$$\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C.$$\n\nFor products such as $\\int x\\cosh x\\,dx$, use integration by parts. For mixed exponential-hyperbolic expressions, expand $\\sinh x$ or $\\cosh x$ into exponentials.",
+        "What this means:\nHyperbolic integration usually reverses a derivative and then accounts for the chain rule. For example,\n\n$$\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C.$$\n\nFor products such as $\\int x\\cosh x\\,dx$, use integration by parts. For mixed exponential-hyperbolic expressions, expand $\\sinh x$ or $\\cosh x$ into exponentials.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C",
       sourceRefs: [
         {
@@ -884,7 +884,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C10.5 Inverse Hyperbolic Functions",
       bodyMarkdown:
-        "$\\sinh$ is increasing on all of $\\mathbb R$, so $\\sinh^{-1}$ is defined on all real numbers. $\\tanh$ maps $\\mathbb R$ to $(-1,1)$, so $\\tanh^{-1}$ has domain $(-1,1)$. Since $\\cosh$ is not one-to-one on all of $\\mathbb R$, the inverse $\\cosh^{-1}$ uses the restricted function $\\cosh:[0,\\infty)\\to[1,\\infty)$.",
+        "What this means:\n$\\sinh$ is increasing on all of $\\mathbb R$, so $\\sinh^{-1}$ is defined on all real numbers. $\\tanh$ maps $\\mathbb R$ to $(-1,1)$, so $\\tanh^{-1}$ has domain $(-1,1)$. Since $\\cosh$ is not one-to-one on all of $\\mathbb R$, the inverse $\\cosh^{-1}$ uses the restricted function $\\cosh:[0,\\infty)\\to[1,\\infty)$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\sinh^{-1}:\\mathbb R\\to\\mathbb R,\\quad \\tanh^{-1}:(-1,1)\\to\\mathbb R",
       sourceRefs: [
@@ -916,7 +916,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C10.5 Logarithmic Forms And Inverse Hyperbolic Derivatives",
       bodyMarkdown:
-        "The inverse hyperbolic functions have logarithmic forms:\n\n$$\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1}),$$\n\n$$\\cosh^{-1}x=\\ln(x+\\sqrt{x^2-1}),$$\n\n$$\\tanh^{-1}x=\\frac12\\ln\\left(\\frac{1+x}{1-x}\\right).$$\n\nTheir derivatives are $1/\\sqrt{1+x^2}$, $1/\\sqrt{x^2-1}$, and $1/(1-x^2)$ respectively, on the appropriate domains.",
+        "What this means:\nThe inverse hyperbolic functions have logarithmic forms:\n\n$$\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1}),$$\n\n$$\\cosh^{-1}x=\\ln(x+\\sqrt{x^2-1}),$$\n\n$$\\tanh^{-1}x=\\frac12\\ln\\left(\\frac{1+x}{1-x}\\right).$$\n\nTheir derivatives are $1/\\sqrt{1+x^2}$, $1/\\sqrt{x^2-1}$, and $1/(1-x^2)$ respectively, on the appropriate domains.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1}),\\qquad \\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
       sourceRefs: [
@@ -948,7 +948,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.5 Inverse Hyperbolic Worked Examples",
       bodyMarkdown:
-        "Inverse-hyperbolic simplification uses identities plus domain signs. For $\\sinh(\\cosh^{-1}(4/3))$, set $t=\\cosh^{-1}(4/3)$. Then $t\\ge0$ and $\\cosh t=4/3$. From $\\cosh^2t-\\sinh^2t=1$, we get $\\sinh^2t=7/9$, and the positive sign gives $\\sqrt7/3$.",
+        "What this means:\nInverse-hyperbolic simplification uses identities plus domain signs. For $\\sinh(\\cosh^{-1}(4/3))$, set $t=\\cosh^{-1}(4/3)$. Then $t\\ge0$ and $\\cosh t=4/3$. From $\\cosh^2t-\\sinh^2t=1$, we get $\\sinh^2t=7/9$, and the positive sign gives $\\sqrt7/3$.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\sinh(\\cosh^{-1}(4/3))=\\frac{\\sqrt7}{3}",
       sourceRefs: [
         {
@@ -979,7 +979,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.6 Integrals Leading To Inverse Hyperbolic Functions",
       bodyMarkdown:
-        "The inverse hyperbolic derivative table gives standard integrals:\n\n$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C,$$\n\n$$\\int\\frac{dx}{\\sqrt{x^2-a^2}}=\\cosh^{-1}\\left(\\frac xa\\right)+C,$$\n\nand, for $|x|<a$,\n\n$$\\int\\frac{dx}{a^2-x^2}=\\frac1a\\tanh^{-1}\\left(\\frac xa\\right)+C.$$",
+        "What this means:\nThe inverse hyperbolic derivative table gives standard integrals:\n\n$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C,$$\n\n$$\\int\\frac{dx}{\\sqrt{x^2-a^2}}=\\cosh^{-1}\\left(\\frac xa\\right)+C,$$\n\nand, for $|x|<a$,\n\n$$\\int\\frac{dx}{a^2-x^2}=\\frac1a\\tanh^{-1}\\left(\\frac xa\\right)+C.$$\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C",
       sourceRefs: [
@@ -1011,7 +1011,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C10.7 Hyperbolic Formula Summary",
       bodyMarkdown:
-        "The formulas students should know first are the definitions of $\\sinh$ and $\\cosh$, their derivatives, $\\tanh x=\\sinh x/\\cosh x$, the identity $\\cosh^2x-\\sinh^2x=1$, the derivative $d(\\sinh^{-1}x)/dx=1/\\sqrt{1+x^2}$, and $d(\\tanh x)/dx=\\operatorname{sech}^2x$. Less central identities can be recovered from definitions or the standard-integrals table.",
+        "What this means:\nThe formulas students should know first are the definitions of $\\sinh$ and $\\cosh$, their derivatives, $\\tanh x=\\sinh x/\\cosh x$, the identity $\\cosh^2x-\\sinh^2x=1$, the derivative $d(\\sinh^{-1}x)/dx=1/\\sqrt{1+x^2}$, and $d(\\tanh x)/dx=\\operatorname{sech}^2x$. Less central identities can be recovered from definitions or the standard-integrals table.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\sinh x=\\frac{e^x-e^{-x}}2,\\quad \\cosh x=\\frac{e^x+e^{-x}}2,\\quad \\cosh^2x-\\sinh^2x=1",
       sourceRefs: [
@@ -1043,7 +1043,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C10.8 Catenary Application",
       bodyMarkdown:
-        "The catenary appendix explains why a suspended cable is modelled by a hyperbolic cosine. With horizontal tension $H$ and weight per unit length $w$, a suitable coordinate choice gives\n\n$$y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right).$$\n\nThis is application material: the main study goal is to recognise why $\\cosh$ appears and how the differential equation comes from force balance and arc length.",
+        "What this means:\nThe catenary appendix explains why a suspended cable is modelled by a hyperbolic cosine. With horizontal tension $H$ and weight per unit length $w$, a suitable coordinate choice gives\n\n$$y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right).$$\n\nThis is application material: the main study goal is to recognise why $\\cosh$ appears and how the differential equation comes from force balance and arc length.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex: "y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right)",
       sourceRefs: [
         {
@@ -1072,7 +1072,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C10.8 Catenary Supporting Lemmas",
       bodyMarkdown:
-        "The catenary proof uses two supporting facts. The arc-length function satisfies\n\n$$\\ell'(x)=\\sqrt{1+(f'(x))^2}.$$\n\nForce balance gives $f'(x)=w\\ell(x)/H$, and differentiating this gives\n\n$$f''(x)=\\frac wH\\sqrt{1+(f'(x))^2}.$$\n\nSolving this differential equation produces the hyperbolic-cosine curve.",
+        "What this means:\nThe catenary proof uses two supporting facts. The arc-length function satisfies\n\n$$\\ell'(x)=\\sqrt{1+(f'(x))^2}.$$\n\nForce balance gives $f'(x)=w\\ell(x)/H$, and differentiating this gives\n\n$$f''(x)=\\frac wH\\sqrt{1+(f'(x))^2}.$$\n\nSolving this differential equation produces the hyperbolic-cosine curve.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\ell'(x)=\\sqrt{1+(f'(x))^2},\\qquad f''(x)=\\frac wH\\sqrt{1+(f'(x))^2}",
       sourceRefs: [
@@ -1101,7 +1101,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C10.9 Maple Hyperbolic Syntax",
       bodyMarkdown:
-        "The Maple notes use names such as $\\texttt{sinh}$, $\\texttt{cosh}$, $\\texttt{tanh}$, $\\texttt{csch}$, $\\texttt{sech}$, and $\\texttt{coth}$, with inverse names $\\texttt{arcsinh}$, $\\texttt{arccosh}$, $\\texttt{arctanh}$, $\\texttt{arccsch}$, $\\texttt{arcsech}$, and $\\texttt{arccoth}$. The local sandbox teaches these names as course syntax; it does not require external Maple.",
+        "What this means:\nThe Maple notes use names such as $\\texttt{sinh}$, $\\texttt{cosh}$, $\\texttt{tanh}$, $\\texttt{csch}$, $\\texttt{sech}$, and $\\texttt{coth}$, with inverse names $\\texttt{arcsinh}$, $\\texttt{arccosh}$, $\\texttt{arctanh}$, $\\texttt{arccsch}$, $\\texttt{arcsech}$, and $\\texttt{arccoth}$. The local sandbox teaches these names as course syntax; it does not require external Maple.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\texttt{sinh},\\ \\texttt{cosh},\\ \\texttt{tanh},\\ \\texttt{arcsinh},\\ \\texttt{arccosh},\\ \\texttt{arctanh}",
       sourceRefs: [
@@ -1131,7 +1131,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10 Problems Hyperbolic Review",
       bodyMarkdown:
-        "The Chapter 10 problem set combines definitions, identities, graphs, derivatives, integrals, inverse hyperbolic functions, catenary context, and Maple syntax. The fastest exam path is to reduce questions to definitions in terms of $e^x$, the identity $\\cosh^2x-\\sinh^2x=1$, or the inverse-hyperbolic derivative table.",
+        "What this means:\nThe Chapter 10 problem set combines definitions, identities, graphs, derivatives, integrals, inverse hyperbolic functions, catenary context, and Maple syntax. The fastest exam path is to reduce questions to definitions in terms of $e^x$, the identity $\\cosh^2x-\\sinh^2x=1$, or the inverse-hyperbolic derivative table.\n\nWhy this matters:\nHyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use exponential definitions to derive identities, derivatives, integrals, and inverses.\n\nSmall example to anchor it:\nUse $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.\n\nCommon trap:\nCopying circular trig signs into hyperbolic identities.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\cosh^2x-\\sinh^2x=1$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{definitions}\\to\\text{identities}\\to\\text{derivatives}\\to\\text{inverse forms}\\to\\text{integrals}",
       sourceRefs: [
@@ -1161,11 +1161,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000326",
       inventoryCode: "C10.1-D",
       title: "Evaluate at zero",
-      promptMarkdown: "Evaluate $\\sinh0$ and $\\cosh0$ from the definitions.",
+      promptMarkdown:
+        "Goal: Evaluate $\\sinh0$ and $\\cosh0$ from the definitions. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $e^0=1$ and $e^{-0}=1$.",
         "$\\sinh0=(1-1)/2$.",
-        "$\\cosh0=(1+1)/2$."
+        "$\\cosh0=(1+1)/2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$\\sinh0=0$ and $\\cosh0=1$.",
       sourceRefs: [
@@ -1186,11 +1192,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000327",
       inventoryCode: "C10.1-H",
       title: "Prove the main identity",
-      promptMarkdown: "Use definitions to prove $\\cosh^2x-\\sinh^2x=1$.",
+      promptMarkdown:
+        "Goal: Use definitions to prove $\\cosh^2x-\\sinh^2x=1$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: basic cosh/sinh properties and graph behaviour.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Write $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$.",
         "Use difference of squares.",
-        "Simplify $e^xe^{-x}=1$."
+        "Simplify $e^xe^{-x}=1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$\\cosh^2x-\\sinh^2x=1$.",
       sourceRefs: [
@@ -1212,11 +1224,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C10.1-C",
       title: "Eliminate the parameter",
       promptMarkdown:
-        "For $x(t)=\\cosh t$, $y(t)=\\sinh t$, find the Cartesian equation.",
+        "Goal: For $x(t)=\\cosh t$, $y(t)=\\sinh t$, find the Cartesian equation. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: evaluate and graph sinh/cosh.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the identity $\\cosh^2t-\\sinh^2t=1$.",
         "Substitute $x=\\cosh t$ and $y=\\sinh t$.",
-        "Note that $x>0$."
+        "Note that $x>0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "The curve is $x^2-y^2=1$ with $x>0$.",
       sourceRefs: [
@@ -1237,8 +1254,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000329",
       inventoryCode: "C10.2-D",
       title: "Evaluate $\\tanh0$",
-      promptMarkdown: "Use the definition to evaluate $\\tanh0$.",
-      stepsMarkdown: ["$\\sinh0=0$.", "$\\cosh0=1$.", "Divide $\\sinh0$ by $\\cosh0$."],
+      promptMarkdown:
+        "Goal: Use the definition to evaluate $\\tanh0$. Read the question for the target object first, then use the steps to see how the method is built.",
+      stepsMarkdown: [
+        "Read the problem and identify the chapter idea: tanh, coth, sech, csch.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
+        "$\\sinh0=0$.",
+        "$\\cosh0=1$.",
+        "Divide $\\sinh0$ by $\\cosh0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
+      ],
       conclusionMarkdown: "$\\tanh0=0$.",
       sourceRefs: [
         {
@@ -1258,11 +1285,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000330",
       inventoryCode: "C10.2-C",
       title: "Differentiate $\\tanh x$",
-      promptMarkdown: "Differentiate $\\tanh x=\\sinh x/\\cosh x$.",
+      promptMarkdown:
+        "Goal: Differentiate $\\tanh x=\\sinh x/\\cosh x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: manipulate and evaluate hyperbolic functions.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Apply the quotient rule.",
         "Use $\\sinh' x=\\cosh x$ and $\\cosh' x=\\sinh x$.",
-        "Simplify with $\\cosh^2x-\\sinh^2x=1$."
+        "Simplify with $\\cosh^2x-\\sinh^2x=1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x$.",
       sourceRefs: [
@@ -1283,11 +1316,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000331",
       inventoryCode: "C10.3-H",
       title: "Derive a ratio identity",
-      promptMarkdown: "Derive $1-\\tanh^2x=\\operatorname{sech}^2x$.",
+      promptMarkdown:
+        "Goal: Derive $1-\\tanh^2x=\\operatorname{sech}^2x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: hyperbolic identities and analogies/differences from trig identities.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Start from $\\cosh^2x-\\sinh^2x=1$.",
         "Divide by $\\cosh^2x$.",
-        "Use the definitions of $\\tanh$ and $\\operatorname{sech}$."
+        "Use the definitions of $\\tanh$ and $\\operatorname{sech}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$1-\\tanh^2x=\\operatorname{sech}^2x$.",
       sourceRefs: [
@@ -1308,11 +1347,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000332",
       inventoryCode: "C10.3-C",
       title: "Use a double-angle identity",
-      promptMarkdown: "Simplify $\\cosh(2\\sinh^{-1}3)$.",
+      promptMarkdown:
+        "Goal: Simplify $\\cosh(2\\sinh^{-1}3)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: prove and use hyperbolic identities.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $\\cosh(2t)=1+2\\sinh^2t$.",
         "Let $t=\\sinh^{-1}3$.",
-        "Then $\\sinh t=3$."
+        "Then $\\sinh t=3$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$\\cosh(2\\sinh^{-1}3)=1+2\\cdot3^2=19$.",
       sourceRefs: [
@@ -1333,11 +1378,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000333",
       inventoryCode: "C10.4-H",
       title: "Differentiate a composite hyperbolic expression",
-      promptMarkdown: "Differentiate $f(x)=\\ln(\\operatorname{sech}(2x))$.",
+      promptMarkdown:
+        "Goal: Differentiate $f(x)=\\ln(\\operatorname{sech}(2x))$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: hyperbolic derivatives and integrals table for hyperbolic functions.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate $\\operatorname{sech}(2x)$ using the chain rule.",
         "Divide by $\\operatorname{sech}(2x)$ because $f=\\ln u$.",
-        "Cancel the common factor."
+        "Cancel the common factor.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$f'(x)=-2\\tanh(2x)$.",
       sourceRefs: [
@@ -1358,11 +1409,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000334",
       inventoryCode: "C10.4-C",
       title: "Integrate a scaled hyperbolic sine",
-      promptMarkdown: "Find $\\int\\sinh(5x)\\,dx$.",
+      promptMarkdown:
+        "Goal: Find $\\int\\sinh(5x)\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: differentiate and integrate hyperbolic expressions.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The antiderivative of $\\sinh u$ is $\\cosh u$.",
         "Here $u=5x$ and $du/dx=5$.",
-        "Divide by $5$."
+        "Divide by $5$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C$.",
       sourceRefs: [
@@ -1383,11 +1440,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000335",
       inventoryCode: "C10.5-D",
       title: "Use the restricted inverse of $\\cosh$",
-      promptMarkdown: "Simplify $\\cosh^{-1}(\\cosh(-7))$.",
+      promptMarkdown:
+        "Goal: Simplify $\\cosh^{-1}(\\cosh(-7))$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: inverse hyperbolic functions and logarithmic forms.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use evenness: $\\cosh(-7)=\\cosh7$.",
         "$\\cosh^{-1}$ returns the non-negative input on the restricted domain.",
-        "Therefore the result is $7$, not $-7$."
+        "Therefore the result is $7$, not $-7$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$\\cosh^{-1}(\\cosh(-7))=7$.",
       sourceRefs: [
@@ -1408,11 +1471,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000336",
       inventoryCode: "C10.5-H",
       title: "Derive $\\sinh^{-1}$ as a logarithm",
-      promptMarkdown: "Outline the derivation of $\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})$.",
+      promptMarkdown:
+        "Goal: Outline the derivation of $\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Set $y=\\sinh^{-1}x$, so $\\sinh y=x$.",
         "Write $(e^y-e^{-y})/2=x$ and multiply by $2e^y$.",
-        "Solve the quadratic for $e^y$ and take logs."
+        "Solve the quadratic for $e^y$ and take logs.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})$.",
       sourceRefs: [
@@ -1433,11 +1502,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000337",
       inventoryCode: "C10.5-C",
       title: "Simplify a mixed inverse expression",
-      promptMarkdown: "Simplify $\\sinh(\\cosh^{-1}(4/3))$.",
+      promptMarkdown:
+        "Goal: Simplify $\\sinh(\\cosh^{-1}(4/3))$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: evaluate, rewrite, and differentiate inverse hyperbolic functions.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $t=\\cosh^{-1}(4/3)$.",
         "Use $\\sinh^2t=\\cosh^2t-1$.",
-        "Choose the positive root because $t\\ge0$."
+        "Choose the positive root because $t\\ge0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$\\sinh(\\cosh^{-1}(4/3))=\\sqrt7/3$.",
       sourceRefs: [
@@ -1459,11 +1534,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C10.6-C",
       title: "Complete the square into an inverse hyperbolic form",
       promptMarkdown:
-        "Rewrite $\\int\\frac{dx}{\\sqrt{x^2-2x+10}}$ in inverse-hyperbolic form.",
+        "Goal: Rewrite $\\int\\frac{dx}{\\sqrt{x^2-2x+10}}$ in inverse-hyperbolic form. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: recognize integrals that produce inverse hyperbolic functions.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Complete the square: $x^2-2x+10=(x-1)^2+3^2$.",
         "Set $u=x-1$.",
-        "Use the $\\sinh^{-1}(u/a)$ integral."
+        "Use the $\\sinh^{-1}(u/a)$ integral.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown:
         "$\\int\\frac{dx}{\\sqrt{x^2-2x+10}}=\\sinh^{-1}\\left(\\frac{x-1}{3}\\right)+C$.",
@@ -1485,11 +1565,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000339",
       inventoryCode: "C10.7-T",
       title: "Build a minimal formula card",
-      promptMarkdown: "List the first three C10 formulas to memorise.",
+      promptMarkdown:
+        "Goal: List the first three C10 formulas to memorise. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: consolidated identity, derivative, integral, and inverse formula reference.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Start with definitions of $\\sinh$ and $\\cosh$.",
         "Add $\\sinh' x=\\cosh x$ and $\\cosh' x=\\sinh x$.",
-        "Add $\\cosh^2x-\\sinh^2x=1$."
+        "Add $\\cosh^2x-\\sinh^2x=1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown:
         "Those formulas generate most C10 derivative, identity, and inverse calculations.",
@@ -1511,11 +1597,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000340",
       inventoryCode: "C10.8-A",
       title: "Read the catenary equation",
-      promptMarkdown: "State the catenary model from Theorem 10.8.1.",
+      promptMarkdown:
+        "Goal: State the catenary model from Theorem 10.8.1. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: catenary as a hyperbolic-cosine model.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Identify the constants $H$ and $w$.",
         "The argument of $\\cosh$ is $wx/H$.",
-        "The vertical scale is $H/w$."
+        "The vertical scale is $H/w$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$y=\\frac Hw\\cosh(wx/H)$.",
       sourceRefs: [
@@ -1536,11 +1628,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000341",
       inventoryCode: "C10.8-H",
       title: "Connect arc length to force balance",
-      promptMarkdown: "Explain how the differential equation for the catenary begins.",
+      promptMarkdown:
+        "Goal: Explain how the differential equation for the catenary begins. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: catenary equation theorem and supporting arc-length/differential-equation lemmas.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use vertical force balance to get $T\\sin\\theta=w\\ell(x)$.",
         "Use horizontal force balance to get $T\\cos\\theta=H$.",
-        "Divide to obtain $f'(x)=\\tan\\theta=w\\ell(x)/H$."
+        "Divide to obtain $f'(x)=\\tan\\theta=w\\ell(x)/H$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown:
         "Differentiating and using $\\ell'(x)=\\sqrt{1+(f'(x))^2}$ gives the catenary equation.",
@@ -1562,11 +1660,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000342",
       inventoryCode: "C10.9-A",
       title: "Name an inverse hyperbolic function in Maple style",
-      promptMarkdown: "Give Maple-style syntax for $\\sinh^{-1}x$.",
+      promptMarkdown:
+        "Goal: Give Maple-style syntax for $\\sinh^{-1}x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Maple syntax for hyperbolic functions and inverse hyperbolic functions.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Maple uses the `arc` prefix for inverse hyperbolic functions.",
         "The base function is `sinh`.",
-        "Apply it to the argument `x`."
+        "Apply it to the argument `x`.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown: "$\\texttt{arcsinh}(x)$ is the Maple-style syntax.",
       sourceRefs: [
@@ -1588,11 +1692,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C10.P-Q",
       title: "Choose a C10 strategy",
       promptMarkdown:
-        "Give a decision order for a mixed hyperbolic-functions question.",
+        "Goal: Give a decision order for a mixed hyperbolic-functions question. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple.",
+        "Write the formal anchor before calculating: $\\cosh^2x-\\sinh^2x=1$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Start from definitions if the expression involves $\\sinh$ or $\\cosh$ directly.",
         "Use identities for simplification and inverse compositions.",
-        "Use derivative/integral tables for calculus questions."
+        "Use derivative/integral tables for calculus questions.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Copying circular trig signs into hyperbolic identities."
       ],
       conclusionMarkdown:
         "Definitions plus the main identity are enough to reconstruct much of the chapter.",
@@ -5812,7 +5921,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "hyperbolic",
       title: "C10: Hyperbolic Visualiser",
       promptMarkdown:
-        "Use the hyperbolic visualiser to connect the visual model to the formal chapter method.",
+        "Use the hyperbolic visualiser to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5834,7 +5943,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "function-inequality-refresher",
       title: "C10: Functions and Inequality Refresher",
       promptMarkdown:
-        "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+        "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5856,7 +5965,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "secant-tangent",
       title: "C10: Secant to Tangent Explorer",
       promptMarkdown:
-        "Use the secant to tangent explorer to connect the visual model to the formal chapter method.",
+        "Use the secant to tangent explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5878,7 +5987,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "maple-sandbox",
       title: "C10: Maple-Style Command Sandbox",
       promptMarkdown:
-        "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+        "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

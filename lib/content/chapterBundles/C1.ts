@@ -94,7 +94,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001515"
       ],
       lessonMarkdown:
-        "Calculus works on real numbers, so Chapter 1 starts with set notation. The usual number systems are nested as\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}.$$\n\nIntervals describe parts of the real line. Parentheses exclude endpoints, brackets include endpoints, and rays use $\\infty$ only as a direction symbol, never as an endpoint that belongs to the set."
+        "What this means:\nCalculus works on real numbers, so Chapter 1 starts with set notation. The usual number systems are nested as\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}.$$\n\nIntervals describe parts of the real line. Parentheses exclude endpoints, brackets include endpoints, and rays use $\\infty$ only as a direction symbol, never as an endpoint that belongs to the set.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000153",
@@ -123,7 +123,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001525"
       ],
       lessonMarkdown:
-        "A subset relation $A\\subseteq B$ means every element of $A$ is also an element of $B$. For interval and set-builder questions, translate both directions: from inequalities to intervals and from intervals back to inequalities."
+        "What this means:\nA subset relation $A\\subseteq B$ means every element of $A$ is also an element of $B$. For interval and set-builder questions, translate both directions: from inequalities to intervals and from intervals back to inequalities.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000154",
@@ -153,7 +153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001535"
       ],
       lessonMarkdown:
-        "To solve polynomial or rational inequalities, move all terms to one side, factor, mark critical points, and test signs on the intervals. For rational inequalities, zeros of the denominator are break points but are never included in the solution set."
+        "What this means:\nTo solve polynomial or rational inequalities, move all terms to one side, factor, mark critical points, and test signs on the intervals. For rational inequalities, zeros of the denominator are break points but are never included in the solution set.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000155",
@@ -182,7 +182,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001545"
       ],
       lessonMarkdown:
-        "A rational inequality combines zeros and exclusions. The numerator controls where the expression is zero; the denominator controls where the expression is undefined. Use a sign chart and include a critical point only if the expression is defined there and the inequality allows equality."
+        "What this means:\nA rational inequality combines zeros and exclusions. The numerator controls where the expression is zero; the denominator controls where the expression is undefined. Use a sign chart and include a critical point only if the expression is defined there and the inequality allows equality.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000156",
@@ -211,7 +211,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001555"
       ],
       lessonMarkdown:
-        "The absolute value $|x|$ is the distance from $x$ to $0$ on the real line. Algebraically,\n\n$$|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0.\\end{cases}$$\n\nFor $|x-a|$, read it as the distance from $x$ to $a$."
+        "What this means:\nThe absolute value $|x|$ is the distance from $x$ to $0$ on the real line. Algebraically,\n\n$$|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0.\\end{cases}$$\n\nFor $|x-a|$, read it as the distance from $x$ to $a$.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000157",
@@ -241,7 +241,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001565"
       ],
       lessonMarkdown:
-        "Useful absolute-value facts include\n\n$$|xy|=|x||y|,\\qquad |x/y|=|x|/|y|\\ (y\\neq0),\\qquad |x|<a\\iff -a<x<a\\quad(a>0).$$\n\nFor $|x|>a$, the solution splits into two rays."
+        "What this means:\nUseful absolute-value facts include\n\n$$|xy|=|x||y|,\\qquad |x/y|=|x|/|y|\\ (y\\neq0),\\qquad |x|<a\\iff -a<x<a\\quad(a>0).$$\n\nFor $|x|>a$, the solution splits into two rays.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000158",
@@ -270,7 +270,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001575"
       ],
       lessonMarkdown:
-        "For absolute-value equations, first check that the right side is non-negative. Then split $|f(x)|=a$ into $f(x)=a$ or $f(x)=-a$. For inequalities, decide whether the answer is an interval around the centre or two outer intervals."
+        "What this means:\nFor absolute-value equations, first check that the right side is non-negative. Then split $|f(x)|=a$ into $f(x)=a$ or $f(x)=-a$. For inequalities, decide whether the answer is an interval around the centre or two outer intervals.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000159",
@@ -300,7 +300,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001585"
       ],
       lessonMarkdown:
-        "A function $f:A\\to B$ assigns every input in the domain $A$ exactly one output in the codomain $B$. The range is the set of outputs actually attained. A formula alone is not the whole function: the domain matters. Composition $f\\circ g$ is defined by $(f\\circ g)(x)=f(g(x))$ where the output of $g$ is allowed as an input to $f$."
+        "What this means:\nA function $f:A\\to B$ assigns every input in the domain $A$ exactly one output in the codomain $B$. The range is the set of outputs actually attained. A formula alone is not the whole function: the domain matters. Composition $f\\circ g$ is defined by $(f\\circ g)(x)=f(g(x))$ where the output of $g$ is allowed as an input to $f$.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000160",
@@ -329,7 +329,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001595"
       ],
       lessonMarkdown:
-        "Domain questions ask where a formula makes real-valued sense. Denominators cannot be zero, even roots need non-negative radicands, logarithms need positive arguments, and compositions inherit restrictions from both functions."
+        "What this means:\nDomain questions ask where a formula makes real-valued sense. Denominators cannot be zero, even roots need non-negative radicands, logarithms need positive arguments, and compositions inherit restrictions from both functions.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000161",
@@ -358,7 +358,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001605"
       ],
       lessonMarkdown:
-        "A polynomial function is built from non-negative integer powers of $x$. A rational function is a quotient of polynomials,\n\n$$f(x)=\\frac{p(x)}{q(x)},$$\n\nwith domain restricted by $q(x)\\neq0$. Polynomial domains are usually all real numbers; rational-function domains must exclude denominator zeros."
+        "What this means:\nA polynomial function is built from non-negative integer powers of $x$. A rational function is a quotient of polynomials,\n\n$$f(x)=\\frac{p(x)}{q(x)},$$\n\nwith domain restricted by $q(x)\\neq0$. Polynomial domains are usually all real numbers; rational-function domains must exclude denominator zeros.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000162",
@@ -388,7 +388,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001615"
       ],
       lessonMarkdown:
-        "For a rational function, zeros usually come from the numerator and restrictions come from the denominator. In this chapter the main goal is not full curve sketching; it is to identify the algebraic features that later affect limits, continuity, and graph behaviour."
+        "What this means:\nFor a rational function, zeros usually come from the numerator and restrictions come from the denominator. In this chapter the main goal is not full curve sketching; it is to identify the algebraic features that later affect limits, continuity, and graph behaviour.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000163",
@@ -418,7 +418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001625"
       ],
       lessonMarkdown:
-        "Calculus uses radians. Sine and cosine are defined on all real numbers and have period $2\\pi$. Tangent has period $\\pi$ and is undefined where $\\cos x=0$. Core identities such as\n\n$$\\sin^2x+\\cos^2x=1$$\n\nare used constantly for simplification."
+        "What this means:\nCalculus uses radians. Sine and cosine are defined on all real numbers and have period $2\\pi$. Tangent has period $\\pi$ and is undefined where $\\cos x=0$. Core identities such as\n\n$$\\sin^2x+\\cos^2x=1$$\n\nare used constantly for simplification.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000164",
@@ -448,7 +448,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001635"
       ],
       lessonMarkdown:
-        "The reciprocal and quotient identities connect the six trigonometric functions:\n\n$$\\tan x=\\frac{\\sin x}{\\cos x},\\qquad \\sec x=\\frac{1}{\\cos x},\\qquad \\csc x=\\frac{1}{\\sin x},\\qquad \\cot x=\\frac{1}{\\tan x}.$$\n\nAlways track domains when dividing by a trig function."
+        "What this means:\nThe reciprocal and quotient identities connect the six trigonometric functions:\n\n$$\\tan x=\\frac{\\sin x}{\\cos x},\\qquad \\sec x=\\frac{1}{\\cos x},\\qquad \\csc x=\\frac{1}{\\sin x},\\qquad \\cot x=\\frac{1}{\\tan x}.$$\n\nAlways track domains when dividing by a trig function.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000165",
@@ -477,7 +477,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001645"
       ],
       lessonMarkdown:
-        "Trig equation solving starts with exact values and period. On a bounded interval, list the angles in the interval only. On the real line, add the correct period family."
+        "What this means:\nTrig equation solving starts with exact values and period. On a bounded interval, list the angles in the interval only. On the real line, add the correct period family.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000166",
@@ -507,7 +507,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001655"
       ],
       lessonMarkdown:
-        "Elementary functions are built from polynomials, rational functions, roots, trigonometric functions, exponential and logarithmic functions, inverse trigonometric functions, and finite combinations and compositions of these. This chapter treats them as the standard function library used throughout first-year calculus."
+        "What this means:\nElementary functions are built from polynomials, rational functions, roots, trigonometric functions, exponential and logarithmic functions, inverse trigonometric functions, and finite combinations and compositions of these. This chapter treats them as the standard function library used throughout first-year calculus.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000167",
@@ -536,7 +536,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001665"
       ],
       lessonMarkdown:
-        "An implicit relation is often written as $F(x,y)=0$. It may define $y$ as a function of $x$ on some parts of the curve, but not always globally. The vertical-line idea still matters: one $x$ value cannot correspond to two different $y$ values for a single-valued function."
+        "What this means:\nAn implicit relation is often written as $F(x,y)=0$. It may define $y$ as a function of $x$ on some parts of the curve, but not always globally. The vertical-line idea still matters: one $x$ value cannot correspond to two different $y$ values for a single-valued function.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000168",
@@ -565,7 +565,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001675"
       ],
       lessonMarkdown:
-        "To understand an implicit curve, solve locally where possible and note branches. The circle $x^2+y^2=1$ splits into upper and lower branches\n\n$$y=\\sqrt{1-x^2}\\quad\\text{and}\\quad y=-\\sqrt{1-x^2}.$$\n\nEach branch can be a function on a suitable interval."
+        "What this means:\nTo understand an implicit curve, solve locally where possible and note branches. The circle $x^2+y^2=1$ splits into upper and lower branches\n\n$$y=\\sqrt{1-x^2}\\quad\\text{and}\\quad y=-\\sqrt{1-x^2}.$$\n\nEach branch can be a function on a suitable interval.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000169",
@@ -594,7 +594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001685"
       ],
       lessonMarkdown:
-        "A function is continuous at $a$ when the value exists, the limit exists, and they agree:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nContinuity on a domain means continuity at each point of the domain, with the appropriate one-sided interpretation at endpoints."
+        "What this means:\nA function is continuous at $a$ when the value exists, the limit exists, and they agree:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nContinuity on a domain means continuity at each point of the domain, with the appropriate one-sided interpretation at endpoints.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000170",
@@ -624,7 +624,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001695"
       ],
       lessonMarkdown:
-        "Elementary functions are continuous where their formulas are defined. Piecewise functions require checking the join points: left-hand value, right-hand value, and the actual function value must agree."
+        "What this means:\nElementary functions are continuous where their formulas are defined. Piecewise functions require checking the join points: left-hand value, right-hand value, and the actual function value must agree.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000171",
@@ -652,7 +652,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001703"
       ],
       lessonMarkdown:
-        "Maple support in Chapter 1 focuses on functions, inequalities, plotting, and symbolic checks. The important student habit is to understand what the command is checking: a domain restriction, a sign chart, a graph, or a simplification. Maple output should confirm the mathematics, not replace it."
+        "What this means:\nMaple support in Chapter 1 focuses on functions, inequalities, plotting, and symbolic checks. The important student habit is to understand what the command is checking: a domain restriction, a sign chart, a graph, or a simplification. Maple output should confirm the mathematics, not replace it.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000172",
@@ -680,7 +680,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001713"
       ],
       lessonMarkdown:
-        "Chapter 1 practice prepares the rest of calculus. The checklist is\n\n$$\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}.$$\n\nBefore applying later limit or derivative rules, make sure the function is defined on the relevant inputs and that any algebraic transformation preserves the domain."
+        "What this means:\nChapter 1 practice prepares the rest of calculus. The checklist is\n\n$$\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}.$$\n\nBefore applying later limit or derivative rules, make sure the function is defined on the relevant inputs and that any algebraic transformation preserves the domain.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -695,7 +695,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.1 Sets of Numbers, Intervals, and Subsets",
       bodyMarkdown:
-        "Calculus works on real numbers, so Chapter 1 starts with set notation. The usual number systems are nested as\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}.$$\n\nIntervals describe parts of the real line. Parentheses exclude endpoints, brackets include endpoints, and rays use $\\infty$ only as a direction symbol, never as an endpoint that belongs to the set.",
+        "What this means:\nCalculus works on real numbers, so Chapter 1 starts with set notation. The usual number systems are nested as\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}.$$\n\nIntervals describe parts of the real line. Parentheses exclude endpoints, brackets include endpoints, and rays use $\\infty$ only as a direction symbol, never as an endpoint that belongs to the set.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}",
       sourceRefs: [
         {
@@ -726,7 +726,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.1 Working with Set and Interval Notation",
       bodyMarkdown:
-        "A subset relation $A\\subseteq B$ means every element of $A$ is also an element of $B$. For interval and set-builder questions, translate both directions: from inequalities to intervals and from intervals back to inequalities.",
+        "What this means:\nA subset relation $A\\subseteq B$ means every element of $A$ is also an element of $B$. For interval and set-builder questions, translate both directions: from inequalities to intervals and from intervals back to inequalities.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "A\\subseteq B",
       sourceRefs: [
         {
@@ -757,7 +757,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.2 Inequalities and Sign Charts",
       bodyMarkdown:
-        "To solve polynomial or rational inequalities, move all terms to one side, factor, mark critical points, and test signs on the intervals. For rational inequalities, zeros of the denominator are break points but are never included in the solution set.",
+        "What this means:\nTo solve polynomial or rational inequalities, move all terms to one side, factor, mark critical points, and test signs on the intervals. For rational inequalities, zeros of the denominator are break points but are never included in the solution set.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "f(x)>0",
       sourceRefs: [
         {
@@ -788,7 +788,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.2 Solving Rational Inequalities",
       bodyMarkdown:
-        "A rational inequality combines zeros and exclusions. The numerator controls where the expression is zero; the denominator controls where the expression is undefined. Use a sign chart and include a critical point only if the expression is defined there and the inequality allows equality.",
+        "What this means:\nA rational inequality combines zeros and exclusions. The numerator controls where the expression is zero; the denominator controls where the expression is undefined. Use a sign chart and include a critical point only if the expression is defined there and the inequality allows equality.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{x-1}{x+2}\\geq0",
       sourceRefs: [
         {
@@ -819,7 +819,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.3 Absolute Value as Distance and Piecewise Rule",
       bodyMarkdown:
-        "The absolute value $|x|$ is the distance from $x$ to $0$ on the real line. Algebraically,\n\n$$|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0.\\end{cases}$$\n\nFor $|x-a|$, read it as the distance from $x$ to $a$.",
+        "What this means:\nThe absolute value $|x|$ is the distance from $x$ to $0$ on the real line. Algebraically,\n\n$$|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0.\\end{cases}$$\n\nFor $|x-a|$, read it as the distance from $x$ to $a$.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0\\end{cases}",
       sourceRefs: [
         {
@@ -850,7 +850,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C1.3 Absolute-Value Properties",
       bodyMarkdown:
-        "Useful absolute-value facts include\n\n$$|xy|=|x||y|,\\qquad |x/y|=|x|/|y|\\ (y\\neq0),\\qquad |x|<a\\iff -a<x<a\\quad(a>0).$$\n\nFor $|x|>a$, the solution splits into two rays.",
+        "What this means:\nUseful absolute-value facts include\n\n$$|xy|=|x||y|,\\qquad |x/y|=|x|/|y|\\ (y\\neq0),\\qquad |x|<a\\iff -a<x<a\\quad(a>0).$$\n\nFor $|x|>a$, the solution splits into two rays.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "|xy|=|x||y|",
       sourceRefs: [
         {
@@ -881,7 +881,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.3 Absolute-Value Equations and Inequalities",
       bodyMarkdown:
-        "For absolute-value equations, first check that the right side is non-negative. Then split $|f(x)|=a$ into $f(x)=a$ or $f(x)=-a$. For inequalities, decide whether the answer is an interval around the centre or two outer intervals.",
+        "What this means:\nFor absolute-value equations, first check that the right side is non-negative. Then split $|f(x)|=a$ into $f(x)=a$ or $f(x)=-a$. For inequalities, decide whether the answer is an interval around the centre or two outer intervals.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "|f(x)|=a",
       sourceRefs: [
         {
@@ -912,7 +912,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.4 Functions, Domain, Codomain, Range, and Composition",
       bodyMarkdown:
-        "A function $f:A\\to B$ assigns every input in the domain $A$ exactly one output in the codomain $B$. The range is the set of outputs actually attained. A formula alone is not the whole function: the domain matters. Composition $f\\circ g$ is defined by $(f\\circ g)(x)=f(g(x))$ where the output of $g$ is allowed as an input to $f$.",
+        "What this means:\nA function $f:A\\to B$ assigns every input in the domain $A$ exactly one output in the codomain $B$. The range is the set of outputs actually attained. A formula alone is not the whole function: the domain matters. Composition $f\\circ g$ is defined by $(f\\circ g)(x)=f(g(x))$ where the output of $g$ is allowed as an input to $f$.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "f:A\\to B",
       sourceRefs: [
         {
@@ -943,7 +943,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.4 Domains, Ranges, Composition, and Sketching",
       bodyMarkdown:
-        "Domain questions ask where a formula makes real-valued sense. Denominators cannot be zero, even roots need non-negative radicands, logarithms need positive arguments, and compositions inherit restrictions from both functions.",
+        "What this means:\nDomain questions ask where a formula makes real-valued sense. Denominators cannot be zero, even roots need non-negative radicands, logarithms need positive arguments, and compositions inherit restrictions from both functions.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\operatorname{Dom}(f)",
       sourceRefs: [
         {
@@ -974,7 +974,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.5 Polynomial and Rational Functions",
       bodyMarkdown:
-        "A polynomial function is built from non-negative integer powers of $x$. A rational function is a quotient of polynomials,\n\n$$f(x)=\\frac{p(x)}{q(x)},$$\n\nwith domain restricted by $q(x)\\neq0$. Polynomial domains are usually all real numbers; rational-function domains must exclude denominator zeros.",
+        "What this means:\nA polynomial function is built from non-negative integer powers of $x$. A rational function is a quotient of polynomials,\n\n$$f(x)=\\frac{p(x)}{q(x)},$$\n\nwith domain restricted by $q(x)\\neq0$. Polynomial domains are usually all real numbers; rational-function domains must exclude denominator zeros.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "f(x)=\\frac{p(x)}{q(x)}",
       sourceRefs: [
         {
@@ -1005,7 +1005,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.5 Basic Graph Features of Rational Functions",
       bodyMarkdown:
-        "For a rational function, zeros usually come from the numerator and restrictions come from the denominator. In this chapter the main goal is not full curve sketching; it is to identify the algebraic features that later affect limits, continuity, and graph behaviour.",
+        "What this means:\nFor a rational function, zeros usually come from the numerator and restrictions come from the denominator. In this chapter the main goal is not full curve sketching; it is to identify the algebraic features that later affect limits, continuity, and graph behaviour.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "q(x)\\neq0",
       sourceRefs: [
         {
@@ -1036,7 +1036,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.6 Trigonometric Functions and Radian Measure",
       bodyMarkdown:
-        "Calculus uses radians. Sine and cosine are defined on all real numbers and have period $2\\pi$. Tangent has period $\\pi$ and is undefined where $\\cos x=0$. Core identities such as\n\n$$\\sin^2x+\\cos^2x=1$$\n\nare used constantly for simplification.",
+        "What this means:\nCalculus uses radians. Sine and cosine are defined on all real numbers and have period $2\\pi$. Tangent has period $\\pi$ and is undefined where $\\cos x=0$. Core identities such as\n\n$$\\sin^2x+\\cos^2x=1$$\n\nare used constantly for simplification.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\sin^2x+\\cos^2x=1",
       sourceRefs: [
         {
@@ -1067,7 +1067,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C1.6 Trigonometric Identities",
       bodyMarkdown:
-        "The reciprocal and quotient identities connect the six trigonometric functions:\n\n$$\\tan x=\\frac{\\sin x}{\\cos x},\\qquad \\sec x=\\frac{1}{\\cos x},\\qquad \\csc x=\\frac{1}{\\sin x},\\qquad \\cot x=\\frac{1}{\\tan x}.$$\n\nAlways track domains when dividing by a trig function.",
+        "What this means:\nThe reciprocal and quotient identities connect the six trigonometric functions:\n\n$$\\tan x=\\frac{\\sin x}{\\cos x},\\qquad \\sec x=\\frac{1}{\\cos x},\\qquad \\csc x=\\frac{1}{\\sin x},\\qquad \\cot x=\\frac{1}{\\tan x}.$$\n\nAlways track domains when dividing by a trig function.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\tan x=\\frac{\\sin x}{\\cos x}",
       sourceRefs: [
         {
@@ -1098,7 +1098,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.6 Trigonometric Computation Practice",
       bodyMarkdown:
-        "Trig equation solving starts with exact values and period. On a bounded interval, list the angles in the interval only. On the real line, add the correct period family.",
+        "What this means:\nTrig equation solving starts with exact values and period. On a bounded interval, list the angles in the interval only. On the real line, add the correct period family.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\sin x=\\frac{1}{2}",
       sourceRefs: [
         {
@@ -1129,7 +1129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.7 Elementary Functions",
       bodyMarkdown:
-        "Elementary functions are built from polynomials, rational functions, roots, trigonometric functions, exponential and logarithmic functions, inverse trigonometric functions, and finite combinations and compositions of these. This chapter treats them as the standard function library used throughout first-year calculus.",
+        "What this means:\nElementary functions are built from polynomials, rational functions, roots, trigonometric functions, exponential and logarithmic functions, inverse trigonometric functions, and finite combinations and compositions of these. This chapter treats them as the standard function library used throughout first-year calculus.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\text{elementary functions}",
       sourceRefs: [
         {
@@ -1160,7 +1160,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.8 Implicit Relations and Implicitly Defined Functions",
       bodyMarkdown:
-        "An implicit relation is often written as $F(x,y)=0$. It may define $y$ as a function of $x$ on some parts of the curve, but not always globally. The vertical-line idea still matters: one $x$ value cannot correspond to two different $y$ values for a single-valued function.",
+        "What this means:\nAn implicit relation is often written as $F(x,y)=0$. It may define $y$ as a function of $x$ on some parts of the curve, but not always globally. The vertical-line idea still matters: one $x$ value cannot correspond to two different $y$ values for a single-valued function.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "F(x,y)=0",
       sourceRefs: [
         {
@@ -1191,7 +1191,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.8 Interpreting Implicit Curves",
       bodyMarkdown:
-        "To understand an implicit curve, solve locally where possible and note branches. The circle $x^2+y^2=1$ splits into upper and lower branches\n\n$$y=\\sqrt{1-x^2}\\quad\\text{and}\\quad y=-\\sqrt{1-x^2}.$$\n\nEach branch can be a function on a suitable interval.",
+        "What this means:\nTo understand an implicit curve, solve locally where possible and note branches. The circle $x^2+y^2=1$ splits into upper and lower branches\n\n$$y=\\sqrt{1-x^2}\\quad\\text{and}\\quad y=-\\sqrt{1-x^2}.$$\n\nEach branch can be a function on a suitable interval.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "y=\\pm\\sqrt{1-x^2}",
       sourceRefs: [
         {
@@ -1222,7 +1222,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.9 Continuity at a Point and on a Domain",
       bodyMarkdown:
-        "A function is continuous at $a$ when the value exists, the limit exists, and they agree:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nContinuity on a domain means continuity at each point of the domain, with the appropriate one-sided interpretation at endpoints.",
+        "What this means:\nA function is continuous at $a$ when the value exists, the limit exists, and they agree:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nContinuity on a domain means continuity at each point of the domain, with the appropriate one-sided interpretation at endpoints.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to a}f(x)=f(a)",
       sourceRefs: [
         {
@@ -1253,7 +1253,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.9 Classifying Continuity of Elementary and Piecewise Functions",
       bodyMarkdown:
-        "Elementary functions are continuous where their formulas are defined. Piecewise functions require checking the join points: left-hand value, right-hand value, and the actual function value must agree.",
+        "What this means:\nElementary functions are continuous where their formulas are defined. Piecewise functions require checking the join points: left-hand value, right-hand value, and the actual function value must agree.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "f(a)=\\lim_{x\\to a}f(x)",
       sourceRefs: [
         {
@@ -1284,7 +1284,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C1.10 Maple Syntax for Chapter 1",
       bodyMarkdown:
-        "Maple support in Chapter 1 focuses on functions, inequalities, plotting, and symbolic checks. The important student habit is to understand what the command is checking: a domain restriction, a sign chart, a graph, or a simplification. Maple output should confirm the mathematics, not replace it.",
+        "What this means:\nMaple support in Chapter 1 focuses on functions, inequalities, plotting, and symbolic checks. The important student habit is to understand what the command is checking: a domain restriction, a sign chart, a graph, or a simplification. Maple output should confirm the mathematics, not replace it.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\texttt{solve},\\quad\\texttt{plot}",
       sourceRefs: [
         {
@@ -1313,7 +1313,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.P Chapter 1 Practice Strategy",
       bodyMarkdown:
-        "Chapter 1 practice prepares the rest of calculus. The checklist is\n\n$$\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}.$$\n\nBefore applying later limit or derivative rules, make sure the function is defined on the relevant inputs and that any algebraic transformation preserves the domain.",
+        "What this means:\nChapter 1 practice prepares the rest of calculus. The checklist is\n\n$$\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}.$$\n\nBefore applying later limit or derivative rules, make sure the function is defined on the relevant inputs and that any algebraic transformation preserves the domain.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}",
       sourceRefs: [
@@ -1344,11 +1344,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C1.1-D",
       title: "Translate an interval",
       promptMarkdown:
-        "Write the set $\\{x\\in\\mathbb{R}: -2<x\\leq3\\}$ in interval notation.",
+        "Goal: Write the set $\\{x\\in\\mathbb{R}: -2<x\\leq3\\}$ in interval notation. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: natural, integer, rational, real intervals and set notation; subset relation.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The lower endpoint $-2$ is excluded, so use a parenthesis.",
         "The upper endpoint $3$ is included, so use a bracket.",
-        "The interval is $(-2,3]$."
+        "The interval is $(-2,3]$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown:
         "The exam move is to match each inequality sign to the correct endpoint symbol.",
@@ -1370,11 +1375,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000153",
       inventoryCode: "C1.1-C",
       title: "Use union notation",
-      promptMarkdown: "Write $x<-1$ or $x\\geq2$ in interval notation.",
+      promptMarkdown:
+        "Goal: Write $x<-1$ or $x\\geq2$ in interval notation. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: classify numbers; use interval and set-builder notation.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$x<-1$ becomes $(-\\infty,-1)$.",
         "$x\\geq2$ becomes $[2,\\infty)$.",
-        "The word 'or' becomes a union."
+        "The word 'or' becomes a union.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The solution set is $(-\\infty,-1)\\cup[2,\\infty)$.",
       sourceRefs: [
@@ -1395,11 +1406,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000154",
       inventoryCode: "C1.2-T",
       title: "Solve a quadratic inequality",
-      promptMarkdown: "Solve $(x-1)(x+2)>0$.",
+      promptMarkdown:
+        "Goal: Solve $(x-1)(x+2)>0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: algebraic inequalities, sign charts, rational inequalities, and interval solutions.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The critical points are $x=-2$ and $x=1$.",
         "The product is positive when both factors have the same sign.",
-        "This occurs on $(-\\infty,-2)$ and $(1,\\infty)$."
+        "This occurs on $(-\\infty,-2)$ and $(1,\\infty)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The solution is $(-\\infty,-2)\\cup(1,\\infty)$.",
       sourceRefs: [
@@ -1420,11 +1437,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000155",
       inventoryCode: "C1.2-C",
       title: "Solve a rational inequality",
-      promptMarkdown: "Solve $\\frac{x-1}{x+2}\\geq0$.",
+      promptMarkdown:
+        "Goal: Solve $\\frac{x-1}{x+2}\\geq0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: solve polynomial and rational inequalities; express solution sets.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Critical points are $x=-2$ and $x=1$.",
         "$x=-2$ is excluded because the denominator is zero.",
-        "Testing intervals gives positive signs on $(-\\infty,-2)$ and $[1,\\infty)$."
+        "Testing intervals gives positive signs on $(-\\infty,-2)$ and $[1,\\infty)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The solution is $(-\\infty,-2)\\cup[1,\\infty)$.",
       sourceRefs: [
@@ -1445,11 +1468,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000156",
       inventoryCode: "C1.3-D",
       title: "Interpret an absolute-value inequality",
-      promptMarkdown: "Solve $|x-3|<2$.",
+      promptMarkdown:
+        "Goal: Solve $|x-3|<2$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: absolute value as distance and piecewise rule.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$|x-3|<2$ means $x$ is within distance $2$ of $3$.",
         "Write $-2<x-3<2$.",
-        "Add $3$ throughout."
+        "Add $3$ throughout.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The solution is $(1,5)$.",
       sourceRefs: [
@@ -1470,11 +1499,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000157",
       inventoryCode: "C1.3-H",
       title: "Use the two-ray rule",
-      promptMarkdown: "Solve $|2x-1|\\geq3$.",
+      promptMarkdown:
+        "Goal: Solve $|2x-1|\\geq3$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: absolute-value algebra and inequality properties used to solve absolute-value problems.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Split into $2x-1\\geq3$ or $2x-1\\leq-3$.",
         "The first inequality gives $x\\geq2$.",
-        "The second gives $x\\leq-1$."
+        "The second gives $x\\leq-1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The solution is $(-\\infty,-1]\\cup[2,\\infty)$.",
       sourceRefs: [
@@ -1495,11 +1530,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000158",
       inventoryCode: "C1.3-C",
       title: "Solve an absolute-value equation",
-      promptMarkdown: "Solve $|x+2|=5$.",
+      promptMarkdown:
+        "Goal: Solve $|x+2|=5$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: solve absolute-value inequalities and equations.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Split into $x+2=5$ or $x+2=-5$.",
         "The first gives $x=3$.",
-        "The second gives $x=-7$."
+        "The second gives $x=-7$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The solutions are $x=-7$ and $x=3$.",
       sourceRefs: [
@@ -1520,11 +1561,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000159",
       inventoryCode: "C1.4-D",
       title: "Compute a composition",
-      promptMarkdown: "Let $f(x)=x^2$ and $g(x)=x+1$. Find $(f\\circ g)(x)$.",
+      promptMarkdown:
+        "Goal: Let $f(x)=x^2$ and $g(x)=x+1$. Find $(f\\circ g)(x)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: function, domain, codomain, range, real-valued function, composition.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Composition means substitute $g(x)$ into $f$.",
         "$(f\\circ g)(x)=f(x+1)$.",
-        "Since $f(u)=u^2$, the result is $(x+1)^2$."
+        "Since $f(u)=u^2$, the result is $(x+1)^2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "$(f\\circ g)(x)=(x+1)^2$.",
       sourceRefs: [
@@ -1545,11 +1592,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000160",
       inventoryCode: "C1.4-C",
       title: "Find a domain",
-      promptMarkdown: "Find the domain of $f(x)=\\sqrt{x-1}/(x-3)$.",
+      promptMarkdown:
+        "Goal: Find the domain of $f(x)=\\sqrt{x-1}/(x-3)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: determine domains/ranges; compose functions; evaluate and sketch functions.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The square root needs $x-1\\geq0$, so $x\\geq1$.",
         "The denominator needs $x-3\\neq0$.",
-        "Combine these restrictions."
+        "Combine these restrictions.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The domain is $[1,3)\\cup(3,\\infty)$.",
       sourceRefs: [
@@ -1570,11 +1623,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000161",
       inventoryCode: "C1.5-D",
       title: "Find a rational-function domain",
-      promptMarkdown: "Find the domain of $f(x)=\\frac{x+1}{x^2-4}$.",
+      promptMarkdown:
+        "Goal: Find the domain of $f(x)=\\frac{x+1}{x^2-4}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: polynomial function; rational function.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Factor the denominator: $x^2-4=(x-2)(x+2)$.",
         "Exclude $x=2$ and $x=-2$.",
-        "All other real numbers are allowed."
+        "All other real numbers are allowed.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The domain is $\\mathbb{R}\\setminus\\{-2,2\\}$.",
       sourceRefs: [
@@ -1596,11 +1655,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C1.5-C",
       title: "Find zeros and excluded points",
       promptMarkdown:
-        "For $f(x)=\\frac{x-1}{x+2}$, find the zero and the excluded point.",
+        "Goal: For $f(x)=\\frac{x-1}{x+2}$, find the zero and the excluded point. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: identify domains, zeros, asymptotic restrictions, and basic graph features.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The zero comes from $x-1=0$, so $x=1$.",
         "The excluded point comes from $x+2=0$, so $x=-2$.",
-        "The function is not defined at $x=-2$."
+        "The function is not defined at $x=-2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The zero is $1$ and the excluded point is $-2$.",
       sourceRefs: [
@@ -1621,11 +1685,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000163",
       inventoryCode: "C1.6-T",
       title: "Use exact trig values",
-      promptMarkdown: "Compute $\\sin(\\pi/6)$ and $\\cos(\\pi/3)$.",
+      promptMarkdown:
+        "Goal: Compute $\\sin(\\pi/6)$ and $\\cos(\\pi/3)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the standard exact-value table.",
         "$\\sin(\\pi/6)=1/2$.",
-        "$\\cos(\\pi/3)=1/2$."
+        "$\\cos(\\pi/3)=1/2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "Both values are $1/2$.",
       sourceRefs: [
@@ -1646,11 +1716,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000164",
       inventoryCode: "C1.6-H",
       title: "Simplify a trig expression",
-      promptMarkdown: "Simplify $\\frac{1-\\cos^2x}{\\sin x}$ where $\\sin x\\neq0$.",
+      promptMarkdown:
+        "Goal: Simplify $\\frac{1-\\cos^2x}{\\sin x}$ where $\\sin x\\neq0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: standard trig identities and transformations, with angles measured in radians for calculus.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $1-\\cos^2x=\\sin^2x$.",
         "Then $\\frac{1-\\cos^2x}{\\sin x}=\\frac{\\sin^2x}{\\sin x}$.",
-        "Since $\\sin x\\neq0$, cancel one factor."
+        "Since $\\sin x\\neq0$, cancel one factor.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The simplified expression is $\\sin x$.",
       sourceRefs: [
@@ -1671,11 +1747,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000165",
       inventoryCode: "C1.6-C",
       title: "Solve a basic trig equation",
-      promptMarkdown: "Solve $\\sin x=\\frac12$ for $0\\leq x\\leq2\\pi$.",
+      promptMarkdown:
+        "Goal: Solve $\\sin x=\\frac12$ for $0\\leq x\\leq2\\pi$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: compute exact trig values; transform trig expressions; solve basic trig equations.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The reference angle is $\\pi/6$.",
         "Sine is positive in quadrants I and II.",
-        "The angles are $\\pi/6$ and $5\\pi/6$."
+        "The angles are $\\pi/6$ and $5\\pi/6$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The solutions are $x=\\pi/6,5\\pi/6$.",
       sourceRefs: [
@@ -1696,11 +1778,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000166",
       inventoryCode: "C1.7-T",
       title: "Recognise an elementary function",
-      promptMarkdown: "Decide whether $f(x)=\\sqrt{x^2+1}+\\sin x$ is elementary.",
+      promptMarkdown:
+        "Goal: Decide whether $f(x)=\\sqrt{x^2+1}+\\sin x$ is elementary. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$x^2+1$ is polynomial.",
         "The square root and sine functions are elementary.",
-        "A finite sum of elementary functions is elementary."
+        "A finite sum of elementary functions is elementary.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The function is elementary.",
       sourceRefs: [
@@ -1722,11 +1810,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C1.8-D",
       title: "Check whether a relation is a function",
       promptMarkdown:
-        "Does $x^2+y^2=1$ define $y$ as a single function of $x$ on $[-1,1]$?",
+        "Goal: Does $x^2+y^2=1$ define $y$ as a single function of $x$ on $[-1,1]$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: implicit relation and implicitly defined function.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For many $x$ values, there are two possible $y$ values.",
         "For example, at $x=0$, $y=1$ or $y=-1$.",
-        "This fails the single-output requirement."
+        "This fails the single-output requirement.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The full circle does not define one function $y=f(x)$.",
       sourceRefs: [
@@ -1747,11 +1840,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000168",
       inventoryCode: "C1.8-C",
       title: "Find branches of a circle",
-      promptMarkdown: "Solve $x^2+y^2=1$ for $y$.",
+      promptMarkdown:
+        "Goal: Solve $x^2+y^2=1$ for $y$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: interpret curves defined by equations; identify when a relation locally acts as a function.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Move $x^2$ to the right: $y^2=1-x^2$.",
         "Take square roots with both signs.",
-        "Require $1-x^2\\geq0$, so $-1\\leq x\\leq1$."
+        "Require $1-x^2\\geq0$, so $-1\\leq x\\leq1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The branches are $y=\\pm\\sqrt{1-x^2}$ for $x\\in[-1,1]$.",
       sourceRefs: [
@@ -1772,11 +1871,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000169",
       inventoryCode: "C1.9-D",
       title: "Identify a removable discontinuity",
-      promptMarkdown: "Is $f(x)=\\frac{x^2-1}{x-1}$ continuous at $x=1$?",
+      promptMarkdown:
+        "Goal: Is $f(x)=\\frac{x^2-1}{x-1}$ continuous at $x=1$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: intuitive and formal continuity at a point and on a domain.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The formula is undefined at $x=1$ because the denominator is zero.",
         "Even though it simplifies to $x+1$ for $x\\neq1$, $f(1)$ does not exist.",
-        "Continuity requires the function value to exist."
+        "Continuity requires the function value to exist.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The function is not continuous at $x=1$.",
       sourceRefs: [
@@ -1798,11 +1903,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C1.9-C",
       title: "Choose a parameter for continuity",
       promptMarkdown:
-        "Find $k$ so that $f(x)=x^2$ for $x<1$ and $f(x)=kx$ for $x\\geq1$ is continuous at $x=1$.",
+        "Goal: Find $k$ so that $f(x)=x^2$ for $x<1$ and $f(x)=kx$ for $x\\geq1$ is continuous at $x=1$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: determine continuity of elementary and piecewise functions.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The left-hand limit at $1$ is $1^2=1$.",
         "The value from the right-hand formula is $k\\cdot1=k$.",
-        "Set $k=1$."
+        "Set $k=1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "Continuity at the join requires $k=1$.",
       sourceRefs: [
@@ -1823,11 +1933,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000171",
       inventoryCode: "C1.10-A",
       title: "Choose a Maple command",
-      promptMarkdown: "Which Maple-style command would you use to graph $y=x^2-1$?",
+      promptMarkdown:
+        "Goal: Which Maple-style command would you use to graph $y=x^2-1$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Maple syntax for functions, inequalities, plotting, and symbolic manipulation.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The task is graphing, not solving.",
         "Use the plotting command.",
-        "A typical command is `plot(x^2-1,x=-3..3)`."
+        "A typical command is `plot(x^2-1,x=-3..3)`.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "Use a plot command with an explicit $x$ range.",
       sourceRefs: [
@@ -1849,11 +1965,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C1.P-Q",
       title: "Run the C1 checklist",
       promptMarkdown:
-        "What should you check before simplifying $\\frac{x^2-1}{x-1}$ to $x+1$?",
+        "Goal: What should you check before simplifying $\\frac{x^2-1}{x-1}$ to $x+1$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple.",
+        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Factor the numerator: $(x-1)(x+1)$.",
         "The original expression excludes $x=1$.",
-        "The simplified formula has the same values only for $x\\neq1$."
+        "The simplified formula has the same values only for $x\\neq1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Solving an inequality without checking interval signs."
       ],
       conclusionMarkdown: "The domain restriction must be kept after simplification.",
       sourceRefs: [
@@ -6864,7 +6985,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "function-inequality-refresher",
       title: "C1: Functions and Inequality Refresher",
       promptMarkdown:
-        "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+        "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -6886,7 +7007,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "maple-sandbox",
       title: "C1: Maple-Style Command Sandbox",
       promptMarkdown:
-        "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+        "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

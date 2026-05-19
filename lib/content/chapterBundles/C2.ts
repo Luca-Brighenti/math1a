@@ -95,7 +95,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001725"
       ],
       lessonMarkdown:
-        "A limit at infinity describes the value approached by $f(x)$ when $x$ becomes arbitrarily large. It does not ask what happens at a particular input. It asks whether the graph eventually settles near one horizontal level.\n\n$$\\lim_{x\\to\\infty}f(x)=L$$\n\nmeans that the values of $f(x)$ can be forced as close as desired to $L$ by taking $x$ sufficiently large. Graphically, $y=L$ is a right-hand horizontal asymptote when the limit exists."
+        "What this means:\nA limit at infinity describes the value approached by $f(x)$ when $x$ becomes arbitrarily large. It does not ask what happens at a particular input. It asks whether the graph eventually settles near one horizontal level.\n\n$$\\lim_{x\\to\\infty}f(x)=L$$\n\nmeans that the values of $f(x)$ can be forced as close as desired to $L$ by taking $x$ sufficiently large. Graphically, $y=L$ is a right-hand horizontal asymptote when the limit exists.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000174",
@@ -124,7 +124,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001735"
       ],
       lessonMarkdown:
-        "Limit laws at infinity let you combine already-known finite limits. If\n\n$$\\lim_{x\\to\\infty}f(x)=L\\qquad\\text{and}\\qquad\\lim_{x\\to\\infty}g(x)=M,$$\n\nthen sums, differences, scalar multiples, and products behave as expected. Quotients also work when the denominator limit is non-zero:\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=\\frac{L}{M}\\quad(M\\ne0).$$\n\nThe trap is applying these rules before removing an indeterminate form."
+        "What this means:\nLimit laws at infinity let you combine already-known finite limits. If\n\n$$\\lim_{x\\to\\infty}f(x)=L\\qquad\\text{and}\\qquad\\lim_{x\\to\\infty}g(x)=M,$$\n\nthen sums, differences, scalar multiples, and products behave as expected. Quotients also work when the denominator limit is non-zero:\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=\\frac{L}{M}\\quad(M\\ne0).$$\n\nThe trap is applying these rules before removing an indeterminate form.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000175",
@@ -153,7 +153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001745"
       ],
       lessonMarkdown:
-        "The pinching theorem is used when a function is hard to evaluate directly but can be trapped between two simpler functions. If eventually\n\n$$g(x)\\le f(x)\\le h(x)$$\n\nand\n\n$$\\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L,$$\n\nthen $\\lim_{x\\to\\infty}f(x)=L$. The word eventually matters: the inequalities only need to hold for all sufficiently large $x$."
+        "What this means:\nThe pinching theorem is used when a function is hard to evaluate directly but can be trapped between two simpler functions. If eventually\n\n$$g(x)\\le f(x)\\le h(x)$$\n\nand\n\n$$\\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L,$$\n\nthen $\\lim_{x\\to\\infty}f(x)=L$. The word eventually matters: the inequalities only need to hold for all sufficiently large $x$.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000176",
@@ -183,7 +183,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001755"
       ],
       lessonMarkdown:
-        "For rational functions at infinity, compare the highest powers of $x$. Divide numerator and denominator by the highest power in the denominator. If the numerator has lower degree, the limit is $0$. If the degrees are equal, the limit is the ratio of leading coefficients. If the numerator has higher degree, the function usually diverges instead of approaching a finite number."
+        "What this means:\nFor rational functions at infinity, compare the highest powers of $x$. Divide numerator and denominator by the highest power in the denominator. If the numerator has lower degree, the limit is $0$. If the degrees are equal, the limit is the ratio of leading coefficients. If the numerator has higher degree, the function usually diverges instead of approaching a finite number.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000177",
@@ -213,7 +213,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001765"
       ],
       lessonMarkdown:
-        "Differences such as $\\infty-\\infty$ are indeterminate. The usual C2 move is to transform the expression before taking the limit. For square-root differences, multiply by the conjugate:\n\n$$\\sqrt{x^2+x}-x=\\frac{(x^2+x)-x^2}{\\sqrt{x^2+x}+x}=\\frac{x}{\\sqrt{x^2+x}+x}.$$\n\nAfter the transformation, divide by the dominant power of $x$."
+        "What this means:\nDifferences such as $\\infty-\\infty$ are indeterminate. The usual C2 move is to transform the expression before taking the limit. For square-root differences, multiply by the conjugate:\n\n$$\\sqrt{x^2+x}-x=\\frac{(x^2+x)-x^2}{\\sqrt{x^2+x}+x}=\\frac{x}{\\sqrt{x^2+x}+x}.$$\n\nAfter the transformation, divide by the dominant power of $x$.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000178",
@@ -243,7 +243,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001775"
       ],
       lessonMarkdown:
-        "An indeterminate form is a warning that the limit laws do not yet decide the answer. Common forms in C2 include\n\n$$\\frac{\\infty}{\\infty},\\qquad \\infty-\\infty,qquad \\frac00.$$\n\nThey do not all mean the same answer. They mean the expression must be simplified, compared, rationalised, factored, or squeezed before evaluation."
+        "What this means:\nAn indeterminate form is a warning that the limit laws do not yet decide the answer. Common forms in C2 include\n\n$$\\frac{\\infty}{\\infty},\\qquad \\infty-\\infty,qquad \\frac00.$$\n\nThey do not all mean the same answer. They mean the expression must be simplified, compared, rationalised, factored, or squeezed before evaluation.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000179",
@@ -272,7 +272,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001785"
       ],
       lessonMarkdown:
-        "The C2 theorem toolkit at infinity has two roles. Limit laws combine functions whose limits are already known. The pinching theorem proves a limit by trapping a function between two functions with the same limit. Indeterminate-form work sits before these theorems: transform the expression until the theorem hypotheses are actually available."
+        "What this means:\nThe C2 theorem toolkit at infinity has two roles. Limit laws combine functions whose limits are already known. The pinching theorem proves a limit by trapping a function between two functions with the same limit. Indeterminate-form work sits before these theorems: transform the expression until the theorem hypotheses are actually available.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000180",
@@ -301,7 +301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001795"
       ],
       lessonMarkdown:
-        "Most C2 infinity-limit computations fall into one of three exam patterns: compare dominant powers, rationalise a difference, or apply the pinching theorem. A clean solution names the pattern first, then performs the algebra that makes the limit law valid."
+        "What this means:\nMost C2 infinity-limit computations fall into one of three exam patterns: compare dominant powers, rationalise a difference, or apply the pinching theorem. A clean solution names the pattern first, then performs the algebra that makes the limit law valid.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000181",
@@ -331,7 +331,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001805"
       ],
       lessonMarkdown:
-        "The formal definition says that $f(x)$ tends to $L$ as $x\\to\\infty$ when every requested vertical tolerance can be met by going far enough to the right:\n\n$$\\forall\\epsilon>0\\ \\exists M\\ \\text{such that}\\ x>M\\Rightarrow |f(x)-L|<\\epsilon.$$\n\nThe number $M$ may depend on $\\epsilon$. Smaller $\\epsilon$ usually requires larger $M$."
+        "What this means:\nThe formal definition says that $f(x)$ tends to $L$ as $x\\to\\infty$ when every requested vertical tolerance can be met by going far enough to the right:\n\n$$\\forall\\epsilon>0\\ \\exists M\\ \\text{such that}\\ x>M\\Rightarrow |f(x)-L|<\\epsilon.$$\n\nThe number $M$ may depend on $\\epsilon$. Smaller $\\epsilon$ usually requires larger $M$.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000182",
@@ -360,7 +360,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001815"
       ],
       lessonMarkdown:
-        "The inequality\n\n$$|f(x)-L|<\\epsilon$$\n\nmeans the graph lies inside the horizontal strip\n\n$$L-\\epsilon<f(x)<L+\\epsilon.$$\n\nThe definition asks for a vertical strip target first, then a horizontal threshold $M$ that makes the right-hand tail of the graph stay inside that target."
+        "What this means:\nThe inequality\n\n$$|f(x)-L|<\\epsilon$$\n\nmeans the graph lies inside the horizontal strip\n\n$$L-\\epsilon<f(x)<L+\\epsilon.$$\n\nThe definition asks for a vertical strip target first, then a horizontal threshold $M$ that makes the right-hand tail of the graph stay inside that target.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000183",
@@ -387,7 +387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001823"
       ],
       lessonMarkdown:
-        "An epsilon-M proof works backwards first and then presents the argument forwards. Begin with $|f(x)-L|<\\epsilon$, manipulate it until it is guaranteed by a condition of the form $x>M$, then choose such an $M$. The final proof starts: let $\\epsilon>0$ be given."
+        "What this means:\nAn epsilon-M proof works backwards first and then presents the argument forwards. Begin with $|f(x)-L|<\\epsilon$, manipulate it until it is guaranteed by a condition of the form $x>M$, then choose such an $M$. The final proof starts: let $\\epsilon>0$ be given.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the starting assumption, the reason for each transformation, and the final conclusion as a connected chain. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000184",
@@ -417,7 +417,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001835"
       ],
       lessonMarkdown:
-        "For rational or reciprocal functions, choose $M$ large enough to make every denominator estimate legal. It is common to use a maximum such as\n\n$$M=\\max\\{1,1/\\epsilon\\}$$\n\nso the proof can say both $x>1$ and $x>1/\\epsilon$ when needed."
+        "What this means:\nFor rational or reciprocal functions, choose $M$ large enough to make every denominator estimate legal. It is common to use a maximum such as\n\n$$M=\\max\\{1,1/\\epsilon\\}$$\n\nso the proof can say both $x>1$ and $x>1/\\epsilon$ when needed.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000185",
@@ -443,7 +443,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001842"
       ],
       lessonMarkdown:
-        "The MATH1141 proof version of the limit laws is mostly about splitting the requested error. For a sum, make each part smaller than $\\epsilon/2$:\n\n$$|f(x)+g(x)-(L+M)|\\le |f(x)-L|+|g(x)-M|.$$\n\nThen choose a threshold large enough for both estimates to hold."
+        "What this means:\nThe MATH1141 proof version of the limit laws is mostly about splitting the requested error. For a sum, make each part smaller than $\\epsilon/2$:\n\n$$|f(x)+g(x)-(L+M)|\\le |f(x)-L|+|g(x)-M|.$$\n\nThen choose a threshold large enough for both estimates to hold.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the starting assumption, the reason for each transformation, and the final conclusion as a connected chain. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000186",
@@ -471,7 +471,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001853"
       ],
       lessonMarkdown:
-        "The theorem family includes sum, difference, scalar multiple, product, quotient, and order-preserving laws. The quotient law requires the denominator limit to be non-zero. The order law says that if $f(x)\\le g(x)$ eventually and both limits exist, then the limiting values keep the same order."
+        "What this means:\nThe theorem family includes sum, difference, scalar multiple, product, quotient, and order-preserving laws. The quotient law requires the denominator limit to be non-zero. The order law says that if $f(x)\\le g(x)$ eventually and both limits exist, then the limiting values keep the same order.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000187",
@@ -500,7 +500,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001865"
       ],
       lessonMarkdown:
-        "A right-hand limit approaches $a$ through values $x>a$, and a left-hand limit approaches through values $x<a$. A two-sided limit exists exactly when both one-sided limits exist and are equal:\n\n$$\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x).$$\n\nContinuity adds the actual function value: the limit must equal $f(a)$."
+        "What this means:\nA right-hand limit approaches $a$ through values $x>a$, and a left-hand limit approaches through values $x<a$. A two-sided limit exists exactly when both one-sided limits exist and are equal:\n\n$$\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x).$$\n\nContinuity adds the actual function value: the limit must equal $f(a)$.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000188",
@@ -529,7 +529,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001875"
       ],
       lessonMarkdown:
-        "One-sided notation records the direction of approach. The symbol $x\\to a^-$ means values less than $a$ approach $a$; $x\\to a^+$ means values greater than $a$ approach $a$. A two-sided limit can only be claimed after both sides have been checked."
+        "What this means:\nOne-sided notation records the direction of approach. The symbol $x\\to a^-$ means values less than $a$ approach $a$; $x\\to a^+$ means values greater than $a$ approach $a$. A two-sided limit can only be claimed after both sides have been checked.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000189",
@@ -558,7 +558,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001885"
       ],
       lessonMarkdown:
-        "For a continuous function, limits can be evaluated by substitution:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nPolynomials are continuous everywhere, and rational functions are continuous where their denominators are non-zero. This rule is powerful only after the function is known to be continuous at the point."
+        "What this means:\nFor a continuous function, limits can be evaluated by substitution:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nPolynomials are continuous everywhere, and rational functions are continuous where their denominators are non-zero. This rule is powerful only after the function is known to be continuous at the point.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000190",
@@ -587,7 +587,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001895"
       ],
       lessonMarkdown:
-        "Pointwise limit laws mirror the rules at infinity. Once $f(x)\\to L$ and $g(x)\\to M$ as $x\\to a$, you can combine them using sums, differences, scalar multiples, products, and quotients when $M\\ne0$. The main exam trap is using the quotient rule when the denominator limit is zero."
+        "What this means:\nPointwise limit laws mirror the rules at infinity. Once $f(x)\\to L$ and $g(x)\\to M$ as $x\\to a$, you can combine them using sums, differences, scalar multiples, products, and quotients when $M\\ne0$. The main exam trap is using the quotient rule when the denominator limit is zero.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000191",
@@ -616,7 +616,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001905"
       ],
       lessonMarkdown:
-        "The pointwise theorem family includes algebraic limit laws, continuous-function substitution, continuous composition, and the pinching theorem. Composition needs the outside function to be continuous at the limiting value. Pinching works near $a$ when the inequalities hold for $x$ sufficiently close to $a$."
+        "What this means:\nThe pointwise theorem family includes algebraic limit laws, continuous-function substitution, continuous composition, and the pinching theorem. Composition needs the outside function to be continuous at the limiting value. Pinching works near $a$ when the inequalities hold for $x$ sufficiently close to $a$.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000192",
@@ -645,7 +645,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001915"
       ],
       lessonMarkdown:
-        "Point-limit examples often involve substitution, one-sided comparison, cancellation of a removable factor, or pinching. When a formula is undefined at the target point, simplify only for nearby $x$, keep the excluded point in mind, and then take the limit."
+        "What this means:\nPoint-limit examples often involve substitution, one-sided comparison, cancellation of a removable factor, or pinching. When a formula is undefined at the target point, simplify only for nearby $x$, keep the excluded point in mind, and then take the limit.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000193",
@@ -672,7 +672,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001923"
       ],
       lessonMarkdown:
-        "Maple-style limit work supports the hand method. Use commands such as\n\n$$\\texttt{limit}(1/x,x=\\texttt{infinity})$$\n\nand one-sided commands such as\n\n$$\\texttt{limit}(f(x),x=a,\\texttt{left}).$$\n\nA graph can suggest the answer, but the exam solution still needs the correct limit law, one-sided check, simplification, or theorem."
+        "What this means:\nMaple-style limit work supports the hand method. Use commands such as\n\n$$\\texttt{limit}(1/x,x=\\texttt{infinity})$$\n\nand one-sided commands such as\n\n$$\\texttt{limit}(f(x),x=a,\\texttt{left}).$$\n\nA graph can suggest the answer, but the exam solution still needs the correct limit law, one-sided check, simplification, or theorem.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000194",
@@ -700,7 +700,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001933"
       ],
       lessonMarkdown:
-        "A reliable C2 practice workflow is\n\n$$\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}.$$\n\nFirst identify the form: infinity limit, point limit, one-sided limit, indeterminate form, or proof. Then choose the method: dominant terms, rationalisation, cancellation, pinching, limit law, continuity, or epsilon-M proof. Finally check theorem hypotheses before writing the final value."
+        "What this means:\nA reliable C2 practice workflow is\n\n$$\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}.$$\n\nFirst identify the form: infinity limit, point limit, one-sided limit, indeterminate form, or proof. Then choose the method: dominant terms, rationalisation, cancellation, pinching, limit law, continuity, or epsilon-M proof. Finally check theorem hypotheses before writing the final value.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -715,7 +715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C2.1 Limits at Infinity and Large-x Behaviour",
       bodyMarkdown:
-        "A limit at infinity describes the value approached by $f(x)$ when $x$ becomes arbitrarily large. It does not ask what happens at a particular input. It asks whether the graph eventually settles near one horizontal level.\n\n$$\\lim_{x\\to\\infty}f(x)=L$$\n\nmeans that the values of $f(x)$ can be forced as close as desired to $L$ by taking $x$ sufficiently large. Graphically, $y=L$ is a right-hand horizontal asymptote when the limit exists.",
+        "What this means:\nA limit at infinity describes the value approached by $f(x)$ when $x$ becomes arbitrarily large. It does not ask what happens at a particular input. It asks whether the graph eventually settles near one horizontal level.\n\n$$\\lim_{x\\to\\infty}f(x)=L$$\n\nmeans that the values of $f(x)$ can be forced as close as desired to $L$ by taking $x$ sufficiently large. Graphically, $y=L$ is a right-hand horizontal asymptote when the limit exists.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to\\infty}f(x)=L",
       sourceRefs: [
         {
@@ -746,7 +746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.1 Basic Rules for Limits at Infinity",
       bodyMarkdown:
-        "Limit laws at infinity let you combine already-known finite limits. If\n\n$$\\lim_{x\\to\\infty}f(x)=L\\qquad\\text{and}\\qquad\\lim_{x\\to\\infty}g(x)=M,$$\n\nthen sums, differences, scalar multiples, and products behave as expected. Quotients also work when the denominator limit is non-zero:\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=\\frac{L}{M}\\quad(M\\ne0).$$\n\nThe trap is applying these rules before removing an indeterminate form.",
+        "What this means:\nLimit laws at infinity let you combine already-known finite limits. If\n\n$$\\lim_{x\\to\\infty}f(x)=L\\qquad\\text{and}\\qquad\\lim_{x\\to\\infty}g(x)=M,$$\n\nthen sums, differences, scalar multiples, and products behave as expected. Quotients also work when the denominator limit is non-zero:\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=\\frac{L}{M}\\quad(M\\ne0).$$\n\nThe trap is applying these rules before removing an indeterminate form.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\lim_{x\\to\\infty}(f(x)+g(x))=\\lim_{x\\to\\infty}f(x)+\\lim_{x\\to\\infty}g(x)",
       sourceRefs: [
@@ -778,7 +778,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.1 Pinching Theorem at Infinity",
       bodyMarkdown:
-        "The pinching theorem is used when a function is hard to evaluate directly but can be trapped between two simpler functions. If eventually\n\n$$g(x)\\le f(x)\\le h(x)$$\n\nand\n\n$$\\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L,$$\n\nthen $\\lim_{x\\to\\infty}f(x)=L$. The word eventually matters: the inequalities only need to hold for all sufficiently large $x$.",
+        "What this means:\nThe pinching theorem is used when a function is hard to evaluate directly but can be trapped between two simpler functions. If eventually\n\n$$g(x)\\le f(x)\\le h(x)$$\n\nand\n\n$$\\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L,$$\n\nthen $\\lim_{x\\to\\infty}f(x)=L$. The word eventually matters: the inequalities only need to hold for all sufficiently large $x$.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "g(x)\\le f(x)\\le h(x),\\quad \\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L",
       sourceRefs: [
@@ -810,7 +810,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.1 Rational Growth Comparisons",
       bodyMarkdown:
-        "For rational functions at infinity, compare the highest powers of $x$. Divide numerator and denominator by the highest power in the denominator. If the numerator has lower degree, the limit is $0$. If the degrees are equal, the limit is the ratio of leading coefficients. If the numerator has higher degree, the function usually diverges instead of approaching a finite number.",
+        "What this means:\nFor rational functions at infinity, compare the highest powers of $x$. Divide numerator and denominator by the highest power in the denominator. If the numerator has lower degree, the limit is $0$. If the degrees are equal, the limit is the ratio of leading coefficients. If the numerator has higher degree, the function usually diverges instead of approaching a finite number.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to\\infty}\\frac{a_nx^n+\\cdots}{b_mx^m+\\cdots}",
       sourceRefs: [
         {
@@ -841,7 +841,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.1 Difference Forms and Rationalisation",
       bodyMarkdown:
-        "Differences such as $\\infty-\\infty$ are indeterminate. The usual C2 move is to transform the expression before taking the limit. For square-root differences, multiply by the conjugate:\n\n$$\\sqrt{x^2+x}-x=\\frac{(x^2+x)-x^2}{\\sqrt{x^2+x}+x}=\\frac{x}{\\sqrt{x^2+x}+x}.$$\n\nAfter the transformation, divide by the dominant power of $x$.",
+        "What this means:\nDifferences such as $\\infty-\\infty$ are indeterminate. The usual C2 move is to transform the expression before taking the limit. For square-root differences, multiply by the conjugate:\n\n$$\\sqrt{x^2+x}-x=\\frac{(x^2+x)-x^2}{\\sqrt{x^2+x}+x}=\\frac{x}{\\sqrt{x^2+x}+x}.$$\n\nAfter the transformation, divide by the dominant power of $x$.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\sqrt{x^2+x}-x",
       sourceRefs: [
         {
@@ -872,7 +872,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C2.1 Indeterminate Forms",
       bodyMarkdown:
-        "An indeterminate form is a warning that the limit laws do not yet decide the answer. Common forms in C2 include\n\n$$\\frac{\\infty}{\\infty},\\qquad \\infty-\\infty,qquad \\frac00.$$\n\nThey do not all mean the same answer. They mean the expression must be simplified, compared, rationalised, factored, or squeezed before evaluation.",
+        "What this means:\nAn indeterminate form is a warning that the limit laws do not yet decide the answer. Common forms in C2 include\n\n$$\\frac{\\infty}{\\infty},\\qquad \\infty-\\infty,qquad \\frac00.$$\n\nThey do not all mean the same answer. They mean the expression must be simplified, compared, rationalised, factored, or squeezed before evaluation.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{\\infty}{\\infty},\\quad \\infty-\\infty,\\quad \\frac{0}{0}",
       sourceRefs: [
         {
@@ -903,7 +903,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.1 Theorem Family for Infinity Limits",
       bodyMarkdown:
-        "The C2 theorem toolkit at infinity has two roles. Limit laws combine functions whose limits are already known. The pinching theorem proves a limit by trapping a function between two functions with the same limit. Indeterminate-form work sits before these theorems: transform the expression until the theorem hypotheses are actually available.",
+        "What this means:\nThe C2 theorem toolkit at infinity has two roles. Limit laws combine functions whose limits are already known. The pinching theorem proves a limit by trapping a function between two functions with the same limit. Indeterminate-form work sits before these theorems: transform the expression until the theorem hypotheses are actually available.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to\\infty}f(x)=L,\\quad \\lim_{x\\to\\infty}g(x)=M",
       sourceRefs: [
         {
@@ -934,7 +934,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.1 Worked Limit Patterns at Infinity",
       bodyMarkdown:
-        "Most C2 infinity-limit computations fall into one of three exam patterns: compare dominant powers, rationalise a difference, or apply the pinching theorem. A clean solution names the pattern first, then performs the algebra that makes the limit law valid.",
+        "What this means:\nMost C2 infinity-limit computations fall into one of three exam patterns: compare dominant powers, rationalise a difference, or apply the pinching theorem. A clean solution names the pattern first, then performs the algebra that makes the limit law valid.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{dominant terms}\\quad\\text{rationalisation}\\quad\\text{pinching}",
       sourceRefs: [
@@ -966,7 +966,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C2.2 Epsilon-M Definition of a Limit at Infinity",
       bodyMarkdown:
-        "The formal definition says that $f(x)$ tends to $L$ as $x\\to\\infty$ when every requested vertical tolerance can be met by going far enough to the right:\n\n$$\\forall\\epsilon>0\\ \\exists M\\ \\text{such that}\\ x>M\\Rightarrow |f(x)-L|<\\epsilon.$$\n\nThe number $M$ may depend on $\\epsilon$. Smaller $\\epsilon$ usually requires larger $M$.",
+        "What this means:\nThe formal definition says that $f(x)$ tends to $L$ as $x\\to\\infty$ when every requested vertical tolerance can be met by going far enough to the right:\n\n$$\\forall\\epsilon>0\\ \\exists M\\ \\text{such that}\\ x>M\\Rightarrow |f(x)-L|<\\epsilon.$$\n\nThe number $M$ may depend on $\\epsilon$. Smaller $\\epsilon$ usually requires larger $M$.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\forall\\epsilon>0\\ \\exists M\\ \\forall x>M:\\ |f(x)-L|<\\epsilon",
       sourceRefs: [
@@ -998,7 +998,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.2 Geometric Meaning of Epsilon Bands",
       bodyMarkdown:
-        "The inequality\n\n$$|f(x)-L|<\\epsilon$$\n\nmeans the graph lies inside the horizontal strip\n\n$$L-\\epsilon<f(x)<L+\\epsilon.$$\n\nThe definition asks for a vertical strip target first, then a horizontal threshold $M$ that makes the right-hand tail of the graph stay inside that target.",
+        "What this means:\nThe inequality\n\n$$|f(x)-L|<\\epsilon$$\n\nmeans the graph lies inside the horizontal strip\n\n$$L-\\epsilon<f(x)<L+\\epsilon.$$\n\nThe definition asks for a vertical strip target first, then a horizontal threshold $M$ that makes the right-hand tail of the graph stay inside that target.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "L-\\epsilon<f(x)<L+\\epsilon",
       sourceRefs: [
         {
@@ -1029,7 +1029,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "proof",
       title: "C2.3 Proving Limits from the Definition",
       bodyMarkdown:
-        "An epsilon-M proof works backwards first and then presents the argument forwards. Begin with $|f(x)-L|<\\epsilon$, manipulate it until it is guaranteed by a condition of the form $x>M$, then choose such an $M$. The final proof starts: let $\\epsilon>0$ be given.",
+        "What this means:\nAn epsilon-M proof works backwards first and then presents the argument forwards. Begin with $|f(x)-L|<\\epsilon$, manipulate it until it is guaranteed by a condition of the form $x>M$, then choose such an $M$. The final proof starts: let $\\epsilon>0$ be given.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the starting assumption, the reason for each transformation, and the final conclusion as a connected chain. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "|f(x)-L|<\\epsilon",
       sourceRefs: [
         {
@@ -1058,7 +1058,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.3 Constructing Epsilon-M Proofs",
       bodyMarkdown:
-        "For rational or reciprocal functions, choose $M$ large enough to make every denominator estimate legal. It is common to use a maximum such as\n\n$$M=\\max\\{1,1/\\epsilon\\}$$\n\nso the proof can say both $x>1$ and $x>1/\\epsilon$ when needed.",
+        "What this means:\nFor rational or reciprocal functions, choose $M$ large enough to make every denominator estimate legal. It is common to use a maximum such as\n\n$$M=\\max\\{1,1/\\epsilon\\}$$\n\nso the proof can say both $x>1$ and $x>1/\\epsilon$ when needed.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "M=\\max\\{1,1/\\epsilon\\}",
       sourceRefs: [
         {
@@ -1089,7 +1089,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "proof",
       title: "C2.4 Proofs of Basic Limit Laws",
       bodyMarkdown:
-        "The MATH1141 proof version of the limit laws is mostly about splitting the requested error. For a sum, make each part smaller than $\\epsilon/2$:\n\n$$|f(x)+g(x)-(L+M)|\\le |f(x)-L|+|g(x)-M|.$$\n\nThen choose a threshold large enough for both estimates to hold.",
+        "What this means:\nThe MATH1141 proof version of the limit laws is mostly about splitting the requested error. For a sum, make each part smaller than $\\epsilon/2$:\n\n$$|f(x)+g(x)-(L+M)|\\le |f(x)-L|+|g(x)-M|.$$\n\nThen choose a threshold large enough for both estimates to hold.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the starting assumption, the reason for each transformation, and the final conclusion as a connected chain. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{\\epsilon}{2}+\\frac{\\epsilon}{2}=\\epsilon",
       sourceRefs: [
         {
@@ -1117,7 +1117,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.4 Algebraic Limit Laws and Order Law",
       bodyMarkdown:
-        "The theorem family includes sum, difference, scalar multiple, product, quotient, and order-preserving laws. The quotient law requires the denominator limit to be non-zero. The order law says that if $f(x)\\le g(x)$ eventually and both limits exist, then the limiting values keep the same order.",
+        "What this means:\nThe theorem family includes sum, difference, scalar multiple, product, quotient, and order-preserving laws. The quotient law requires the denominator limit to be non-zero. The order law says that if $f(x)\\le g(x)$ eventually and both limits exist, then the limiting values keep the same order.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\lim(f\\pm g)=L\\pm M,\\quad \\lim(fg)=LM,\\quad \\lim\\frac fg=\\frac LM",
       sourceRefs: [
@@ -1147,7 +1147,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C2.5 One-Sided, Two-Sided, and Continuity Limits",
       bodyMarkdown:
-        "A right-hand limit approaches $a$ through values $x>a$, and a left-hand limit approaches through values $x<a$. A two-sided limit exists exactly when both one-sided limits exist and are equal:\n\n$$\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x).$$\n\nContinuity adds the actual function value: the limit must equal $f(a)$.",
+        "What this means:\nA right-hand limit approaches $a$ through values $x>a$, and a left-hand limit approaches through values $x<a$. A two-sided limit exists exactly when both one-sided limits exist and are equal:\n\n$$\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x).$$\n\nContinuity adds the actual function value: the limit must equal $f(a)$.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
@@ -1179,7 +1179,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C2.5 Left-Hand, Right-Hand, and Two-Sided Limits",
       bodyMarkdown:
-        "One-sided notation records the direction of approach. The symbol $x\\to a^-$ means values less than $a$ approach $a$; $x\\to a^+$ means values greater than $a$ approach $a$. A two-sided limit can only be claimed after both sides have been checked.",
+        "What this means:\nOne-sided notation records the direction of approach. The symbol $x\\to a^-$ means values less than $a$ approach $a$; $x\\to a^+$ means values greater than $a$ approach $a$. A two-sided limit can only be claimed after both sides have been checked.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to a^-}f(x),\\quad \\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
@@ -1210,7 +1210,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.5 Limits and Continuous Functions",
       bodyMarkdown:
-        "For a continuous function, limits can be evaluated by substitution:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nPolynomials are continuous everywhere, and rational functions are continuous where their denominators are non-zero. This rule is powerful only after the function is known to be continuous at the point.",
+        "What this means:\nFor a continuous function, limits can be evaluated by substitution:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nPolynomials are continuous everywhere, and rational functions are continuous where their denominators are non-zero. This rule is powerful only after the function is known to be continuous at the point.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to a}f(x)=f(a)",
       sourceRefs: [
         {
@@ -1241,7 +1241,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.5 Rules for Limits at a Point",
       bodyMarkdown:
-        "Pointwise limit laws mirror the rules at infinity. Once $f(x)\\to L$ and $g(x)\\to M$ as $x\\to a$, you can combine them using sums, differences, scalar multiples, products, and quotients when $M\\ne0$. The main exam trap is using the quotient rule when the denominator limit is zero.",
+        "What this means:\nPointwise limit laws mirror the rules at infinity. Once $f(x)\\to L$ and $g(x)\\to M$ as $x\\to a$, you can combine them using sums, differences, scalar multiples, products, and quotients when $M\\ne0$. The main exam trap is using the quotient rule when the denominator limit is zero.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\lim_{x\\to a}(f(x)g(x))=\\left(\\lim_{x\\to a}f(x)\\right)\\left(\\lim_{x\\to a}g(x)\\right)",
       sourceRefs: [
@@ -1273,7 +1273,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.5 Composition, Substitution, and Pinching at a Point",
       bodyMarkdown:
-        "The pointwise theorem family includes algebraic limit laws, continuous-function substitution, continuous composition, and the pinching theorem. Composition needs the outside function to be continuous at the limiting value. Pinching works near $a$ when the inequalities hold for $x$ sufficiently close to $a$.",
+        "What this means:\nThe pointwise theorem family includes algebraic limit laws, continuous-function substitution, continuous composition, and the pinching theorem. Composition needs the outside function to be continuous at the limiting value. Pinching works near $a$ when the inequalities hold for $x$ sufficiently close to $a$.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "g(x)\\le f(x)\\le h(x),\\quad \\lim_{x\\to a}g(x)=\\lim_{x\\to a}h(x)=L",
       sourceRefs: [
@@ -1305,7 +1305,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.5 Worked Point-Limit Examples",
       bodyMarkdown:
-        "Point-limit examples often involve substitution, one-sided comparison, cancellation of a removable factor, or pinching. When a formula is undefined at the target point, simplify only for nearby $x$, keep the excluded point in mind, and then take the limit.",
+        "What this means:\nPoint-limit examples often involve substitution, one-sided comparison, cancellation of a removable factor, or pinching. When a formula is undefined at the target point, simplify only for nearby $x$, keep the excluded point in mind, and then take the limit.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{x^2-1}{x-1}=x+1\\quad(x\\ne1)",
       sourceRefs: [
         {
@@ -1336,7 +1336,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C2.6 Maple Syntax for Limit Exploration",
       bodyMarkdown:
-        "Maple-style limit work supports the hand method. Use commands such as\n\n$$\\texttt{limit}(1/x,x=\\texttt{infinity})$$\n\nand one-sided commands such as\n\n$$\\texttt{limit}(f(x),x=a,\\texttt{left}).$$\n\nA graph can suggest the answer, but the exam solution still needs the correct limit law, one-sided check, simplification, or theorem.",
+        "What this means:\nMaple-style limit work supports the hand method. Use commands such as\n\n$$\\texttt{limit}(1/x,x=\\texttt{infinity})$$\n\nand one-sided commands such as\n\n$$\\texttt{limit}(f(x),x=a,\\texttt{left}).$$\n\nA graph can suggest the answer, but the exam solution still needs the correct limit law, one-sided check, simplification, or theorem.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\texttt{limit}(f(x),x=a)",
       sourceRefs: [
         {
@@ -1365,7 +1365,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.P Chapter 2 Exam Practice Checklist",
       bodyMarkdown:
-        "A reliable C2 practice workflow is\n\n$$\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}.$$\n\nFirst identify the form: infinity limit, point limit, one-sided limit, indeterminate form, or proof. Then choose the method: dominant terms, rationalisation, cancellation, pinching, limit law, continuity, or epsilon-M proof. Finally check theorem hypotheses before writing the final value.",
+        "What this means:\nA reliable C2 practice workflow is\n\n$$\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}.$$\n\nFirst identify the form: infinity limit, point limit, one-sided limit, indeterminate form, or proof. Then choose the method: dominant terms, rationalisation, cancellation, pinching, limit law, continuity, or epsilon-M proof. Finally check theorem hypotheses before writing the final value.\n\nWhy this matters:\nLimits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.\n\nSmall example to anchor it:\nFor $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.\n\nCommon trap:\nSubstituting into a discontinuous expression without simplification.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\lim_{x\\to a}f(x)=L$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}",
       sourceRefs: [
@@ -1395,11 +1395,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000173",
       inventoryCode: "C2.1-D",
       title: "Read a horizontal asymptote from a formula",
-      promptMarkdown: "Find $\\lim_{x\\to\\infty}\\frac{3x+1}{x+5}$.",
+      promptMarkdown:
+        "Goal: Find $\\lim_{x\\to\\infty}\\frac{3x+1}{x+5}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: limit as x tends to infinity; large-x behaviour.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For large $x$, the highest powers dominate the numerator and denominator.",
         "Divide top and bottom by $x$ to get $\\frac{3+1/x}{1+5/x}$.",
-        "As $x\\to\\infty$, the terms $1/x$ and $5/x$ approach $0$."
+        "As $x\\to\\infty$, the terms $1/x$ and $5/x$ approach $0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown:
         "The limit is $3$, so $y=3$ is the right-hand horizontal asymptote.",
@@ -1422,11 +1428,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.1-T",
       title: "Use finite limit laws",
       promptMarkdown:
-        "Suppose $\\lim_{x\\to\\infty}f(x)=2$ and $\\lim_{x\\to\\infty}g(x)=-1$. Find $\\lim_{x\\to\\infty}(3f(x)-g(x))$.",
+        "Goal: Suppose $\\lim_{x\\to\\infty}f(x)=2$ and $\\lim_{x\\to\\infty}g(x)=-1$. Find $\\lim_{x\\to\\infty}(3f(x)-g(x))$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: basic rules for limits at infinity.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the scalar multiple rule on $3f(x)$.",
         "Use the difference rule for $3f(x)-g(x)$.",
-        "Substitute the known limits: $3(2)-(-1)$."
+        "Substitute the known limits: $3(2)-(-1)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "The limit is $7$.",
       sourceRefs: [
@@ -1447,11 +1458,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000175",
       inventoryCode: "C2.1-T",
       title: "Pinch an oscillating expression",
-      promptMarkdown: "Find $\\lim_{x\\to\\infty}\\frac{\\sin x}{x}$.",
+      promptMarkdown:
+        "Goal: Find $\\lim_{x\\to\\infty}\\frac{\\sin x}{x}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: the pinching theorem at infinity.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $-1\\le\\sin x\\le1$.",
         "For $x>0$, divide by $x$ to get $-1/x\\le\\sin x/x\\le1/x$.",
-        "Both bounding functions tend to $0$ as $x\\to\\infty$."
+        "Both bounding functions tend to $0$ as $x\\to\\infty$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown:
         "By the pinching theorem, $\\lim_{x\\to\\infty}\\frac{\\sin x}{x}=0$.",
@@ -1473,11 +1490,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000176",
       inventoryCode: "C2.1-T",
       title: "Compare leading degrees",
-      promptMarkdown: "Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2-x+1}{5x^2+3}$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2-x+1}{5x^2+3}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: limits of the form f(x)/g(x), especially rational-function growth comparisons.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The top and bottom both have degree $2$.",
         "Divide by $x^2$ to get $\\frac{2-1/x+1/x^2}{5+3/x^2}$.",
-        "The lower-power terms vanish as $x\\to\\infty$."
+        "The lower-power terms vanish as $x\\to\\infty$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "The limit is $\\frac25$.",
       sourceRefs: [
@@ -1498,11 +1521,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000177",
       inventoryCode: "C2.1-T",
       title: "Rationalise a root difference",
-      promptMarkdown: "Find $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+      promptMarkdown:
+        "Goal: Find $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Multiply by the conjugate $\\sqrt{x^2+x}+x$.",
         "Simplify the numerator to $x$.",
-        "Divide numerator and denominator by $x$."
+        "Divide numerator and denominator by $x$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown:
         "The expression becomes $\\frac{1}{\\sqrt{1+1/x}+1}$, so the limit is $\\frac12$.",
@@ -1525,11 +1554,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.1-T",
       title: "Recognise before evaluating",
       promptMarkdown:
-        "Explain why $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+1}-x\\right)$ should not be evaluated by saying $\\infty-\\infty=0$.",
+        "Goal: Explain why $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+1}-x\\right)$ should not be evaluated by saying $\\infty-\\infty=0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: indeterminate forms and how to transform them before evaluation.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Both terms grow without bound.",
         "The displayed form is $\\infty-\\infty$, which is indeterminate.",
-        "Rationalise before taking the limit."
+        "Rationalise before taking the limit.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown:
         "The expression equals $\\frac{1}{\\sqrt{x^2+1}+x}$ and tends to $0$.",
@@ -1552,11 +1586,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.1-H",
       title: "Choose the theorem before computing",
       promptMarkdown:
-        "For $-1/x\\le f(x)\\le1/x$, identify the theorem and find $\\lim_{x\\to\\infty}f(x)$.",
+        "Goal: For $-1/x\\le f(x)\\le1/x$, identify the theorem and find $\\lim_{x\\to\\infty}f(x)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: basic limit rules; pinching theorem; indeterminate-form handling.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The function is trapped between two bounding functions.",
         "Both $-1/x$ and $1/x$ tend to $0$.",
-        "The relevant theorem is the pinching theorem."
+        "The relevant theorem is the pinching theorem.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "The limit is $0$ by the pinching theorem.",
       sourceRefs: [
@@ -1577,11 +1616,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000180",
       inventoryCode: "C2.1-C",
       title: "Pick the right infinity-limit method",
-      promptMarkdown: "Evaluate $\\lim_{x\\to\\infty}\\frac{x\\cos x}{x^2+1}$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\lim_{x\\to\\infty}\\frac{x\\cos x}{x^2+1}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Since $-1\\le\\cos x\\le1$, multiply by $x/(x^2+1)$ for large positive $x$.",
         "This gives $-\\frac{x}{x^2+1}\\le\\frac{x\\cos x}{x^2+1}\\le\\frac{x}{x^2+1}$.",
-        "Both bounds tend to $0$."
+        "Both bounds tend to $0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "The limit is $0$ by pinching.",
       sourceRefs: [
@@ -1603,11 +1648,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.2-D",
       title: "Decode the quantifiers",
       promptMarkdown:
-        "In the definition of $\\lim_{x\\to\\infty}f(x)=L$, what must be true after $x>M$?",
+        "Goal: In the definition of $\\lim_{x\\to\\infty}f(x)=L$, what must be true after $x>M$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Start with an arbitrary tolerance $\\epsilon>0$.",
         "Choose a threshold $M$.",
-        "For every $x>M$, the output must stay in the band around $L$."
+        "For every $x>M$, the output must stay in the band around $L$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "The required inequality is $|f(x)-L|<\\epsilon$.",
       sourceRefs: [
@@ -1629,11 +1679,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.2-C",
       title: "Find a threshold for a strip",
       promptMarkdown:
-        "For $f(x)=1/x$ and $L=0$, find a suitable $M$ when $\\epsilon=0.01$.",
+        "Goal: For $f(x)=1/x$ and $L=0$, find a suitable $M$ when $\\epsilon=0.01$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: interpret epsilon/M bands geometrically.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The condition is $|1/x-0|<0.01$.",
         "For $x>0$, this is $1/x<0.01$.",
-        "Solving gives $x>100$."
+        "Solving gives $x>100$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "A valid threshold is $M=100$.",
       sourceRefs: [
@@ -1654,11 +1709,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000183",
       inventoryCode: "C2.3-P",
       title: "Prove a reciprocal limit",
-      promptMarkdown: "Prove $\\lim_{x\\to\\infty}\\frac1x=0$.",
+      promptMarkdown:
+        "Goal: Prove $\\lim_{x\\to\\infty}\\frac1x=0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "We need $|1/x-0|<\\epsilon$.",
         "For $x>0$, this is $1/x<\\epsilon$.",
-        "It is enough to require $x>1/\\epsilon$."
+        "It is enough to require $x>1/\\epsilon$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "Choose $M=1/\\epsilon$. If $x>M$, then $|1/x-0|<\\epsilon$.",
       sourceRefs: [
@@ -1679,11 +1740,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000184",
       inventoryCode: "C2.3-C",
       title: "Handle a denominator estimate",
-      promptMarkdown: "Prove $\\lim_{x\\to\\infty}\\frac{2}{x+1}=0$.",
+      promptMarkdown:
+        "Goal: Prove $\\lim_{x\\to\\infty}\\frac{2}{x+1}=0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: construct epsilon/M proofs for rational and reciprocal functions.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For $x>0$, $x+1>x$, so $0<\\frac{2}{x+1}<\\frac2x$.",
         "It is enough to force $2/x<\\epsilon$.",
-        "Choose $M=2/\\epsilon$."
+        "Choose $M=2/\\epsilon$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "If $x>M$, then $\\left|\\frac{2}{x+1}-0\\right|<\\epsilon$.",
       sourceRefs: [
@@ -1705,11 +1772,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.4-P",
       title: "Prove the sum law structure",
       promptMarkdown:
-        "If $f(x)\\to L$ and $g(x)\\to M$ as $x\\to\\infty$, outline why $f(x)+g(x)\\to L+M$.",
+        "Goal: If $f(x)\\to L$ and $g(x)\\to M$ as $x\\to\\infty$, outline why $f(x)+g(x)\\to L+M$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: MATH1141-only proofs of limit laws.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the triangle inequality to split the error.",
         "Make $|f(x)-L|<\\epsilon/2$ and $|g(x)-M|<\\epsilon/2$.",
-        "Take the larger of the two required thresholds."
+        "Take the larger of the two required thresholds.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown:
         "The total error is less than $\\epsilon/2+\\epsilon/2=\\epsilon$.",
@@ -1732,11 +1804,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.4-H",
       title: "Check a quotient-law hypothesis",
       promptMarkdown:
-        "If $f(x)\\to3$ and $g(x)\\to0$, can the quotient law alone find $\\lim f(x)/g(x)$?",
+        "Goal: If $f(x)\\to3$ and $g(x)\\to0$, can the quotient law alone find $\\lim f(x)/g(x)$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The quotient law requires the denominator limit to be non-zero.",
         "Here the denominator limit is $0$.",
-        "The theorem does not apply."
+        "The theorem does not apply.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown:
         "More information is needed; the quotient law alone is invalid.",
@@ -1759,11 +1836,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.5-D",
       title: "Compare one-sided limits",
       promptMarkdown:
-        "For $f(x)=\\begin{cases}1,&x<0\\\\2,&x\\ge0\\end{cases}$, decide whether $\\lim_{x\\to0}f(x)$ exists.",
+        "Goal: For $f(x)=\\begin{cases}1,&x<0\\\\2,&x\\ge0\\end{cases}$, decide whether $\\lim_{x\\to0}f(x)$ exists. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: left-hand limit; right-hand limit; two-sided limit; continuity via limits.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The left-hand limit is $1$.",
         "The right-hand limit is $2$.",
-        "The one-sided limits are not equal."
+        "The one-sided limits are not equal.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "The two-sided limit does not exist.",
       sourceRefs: [
@@ -1784,11 +1866,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000188",
       inventoryCode: "C2.5-T",
       title: "Use direction of approach",
-      promptMarkdown: "Find the one-sided limits of $f(x)=|x|/x$ at $0$.",
+      promptMarkdown:
+        "Goal: Find the one-sided limits of $f(x)=|x|/x$ at $0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: left-hand, right-hand and two-sided limits.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For $x>0$, $|x|/x=1$.",
         "For $x<0$, $|x|/x=-1$.",
-        "The two one-sided limits differ."
+        "The two one-sided limits differ.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown:
         "$\\lim_{x\\to0^+}|x|/x=1$, $\\lim_{x\\to0^-}|x|/x=-1$, so the two-sided limit does not exist.",
@@ -1810,11 +1898,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000189",
       inventoryCode: "C2.5-T",
       title: "Use continuity by substitution",
-      promptMarkdown: "Find $\\lim_{x\\to2}(x^2+3x)$.",
+      promptMarkdown:
+        "Goal: Find $\\lim_{x\\to2}(x^2+3x)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: limits and continuous functions.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The function is a polynomial, so it is continuous everywhere.",
         "Substitute $x=2$.",
-        "Compute $2^2+3(2)$."
+        "Compute $2^2+3(2)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "The limit is $10$.",
       sourceRefs: [
@@ -1836,11 +1930,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.5-T",
       title: "Apply pointwise laws",
       promptMarkdown:
-        "If $\\lim_{x\\to a}f(x)=4$ and $\\lim_{x\\to a}g(x)=2$, find $\\lim_{x\\to a}\\frac{f(x)-g(x)}{g(x)}$.",
+        "Goal: If $\\lim_{x\\to a}f(x)=4$ and $\\lim_{x\\to a}g(x)=2$, find $\\lim_{x\\to a}\\frac{f(x)-g(x)}{g(x)}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: rules for limits at a point.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the difference law in the numerator.",
         "Check the denominator limit is $2\\ne0$.",
-        "Apply the quotient law."
+        "Apply the quotient law.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "The limit is $\\frac{4-2}{2}=1$.",
       sourceRefs: [
@@ -1861,11 +1960,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000191",
       inventoryCode: "C2.5-H",
       title: "Pinch near a point",
-      promptMarkdown: "Use pinching to find $\\lim_{x\\to0}x\\sin(1/x)$.",
+      promptMarkdown:
+        "Goal: Use pinching to find $\\lim_{x\\to0}x\\sin(1/x)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $-1\\le\\sin(1/x)\\le1$.",
         "Multiply by $|x|$ in the equivalent bound $-|x|\\le x\\sin(1/x)\\le |x|$.",
-        "Both $-|x|$ and $|x|$ tend to $0$ as $x\\to0$."
+        "Both $-|x|$ and $|x|$ tend to $0$ as $x\\to0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "The limit is $0$ by the pinching theorem.",
       sourceRefs: [
@@ -1886,11 +1991,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000192",
       inventoryCode: "C2.5-C",
       title: "Remove a factor before the limit",
-      promptMarkdown: "Find $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$.",
+      promptMarkdown:
+        "Goal: Find $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Factor $x^2-1=(x-1)(x+1)$.",
         "For $x\\ne1$, cancel the common factor.",
-        "The nearby expression is $x+1$."
+        "The nearby expression is $x+1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown:
         "The limit is $2$, even though the original expression is undefined at $x=1$.",
@@ -1913,11 +2024,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.6-A",
       title: "Pair software output with reasoning",
       promptMarkdown:
-        "What should you check after software reports a two-sided limit for a piecewise expression?",
+        "Goal: What should you check after software reports a two-sided limit for a piecewise expression? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Maple limit syntax and graph-supported limit exploration.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Check the left-hand and right-hand rules near the joining point.",
         "Confirm the function is defined where continuity is being claimed.",
-        "Use the software output as a check, not as the proof."
+        "Use the software output as a check, not as the proof.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown:
         "For C2, software is useful only when paired with one-sided and domain reasoning.",
@@ -1940,11 +2056,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C2.P-Q",
       title: "Classify a mixed limit problem",
       promptMarkdown:
-        "Describe the method for $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+x}-x\\right)$.",
+        "Goal: Describe the method for $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+x}-x\\right)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple.",
+        "Write the formal anchor before calculating: $\\lim_{x\\to a}f(x)=L$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The expression has the form $\\infty-\\infty$.",
         "Choose rationalisation using the conjugate.",
-        "After rationalising, divide by the dominant power of $x$."
+        "After rationalising, divide by the dominant power of $x$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Substituting into a discontinuous expression without simplification."
       ],
       conclusionMarkdown: "The limit is $\\frac12$, and the method is rationalisation.",
       sourceRefs: [
@@ -6856,7 +6977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "limit-explorer",
       title: "C2: Limit Explorer",
       promptMarkdown:
-        "Use the limit explorer to connect the visual model to the formal chapter method.",
+        "Use the limit explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -6878,7 +6999,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "function-inequality-refresher",
       title: "C2: Functions and Inequality Refresher",
       promptMarkdown:
-        "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+        "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -6900,7 +7021,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "maple-sandbox",
       title: "C2: Maple-Style Command Sandbox",
       promptMarkdown:
-        "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+        "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

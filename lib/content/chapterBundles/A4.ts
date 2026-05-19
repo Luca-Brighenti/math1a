@@ -95,7 +95,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001005"
       ],
       lessonMarkdown:
-        "A linear equation has each unknown only to the first power and never multiplied by another unknown. The standard model is\n\n$$a_1x_1+\\cdots+a_nx_n=b.$$\n\nThe solution set is the collection of all vectors that satisfy the equation. One equation in two unknowns usually gives a line, while one equation in three unknowns gives a plane. Systems combine these equations, so the exam question is usually asking for an intersection."
+        "What this means:\nA linear equation has each unknown only to the first power and never multiplied by another unknown. The standard model is\n\n$$a_1x_1+\\cdots+a_nx_n=b.$$\n\nThe solution set is the collection of all vectors that satisfy the equation. One equation in two unknowns usually gives a line, while one equation in three unknowns gives a plane. Systems combine these equations, so the exam question is usually asking for an intersection.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000102",
@@ -124,7 +124,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001015"
       ],
       lessonMarkdown:
-        "A solution of a linear equation or system is a complete assignment of all unknowns that makes every equation true. For $n$ unknowns, write solutions as vectors in $\\mathbb{R}^n$. A system is consistent if at least one solution exists and inconsistent if no solution exists."
+        "What this means:\nA solution of a linear equation or system is a complete assignment of all unknowns that makes every equation true. For $n$ unknowns, write solutions as vectors in $\\mathbb{R}^n$. A system is consistent if at least one solution exists and inconsistent if no solution exists.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000103",
@@ -153,7 +153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001025"
       ],
       lessonMarkdown:
-        "For small systems, always classify the solution set after solving. Two equations in two variables can represent parallel lines, intersecting lines, or the same line. In three variables, pairs of planes can have no intersection, a line of intersection, or the same plane."
+        "What this means:\nFor small systems, always classify the solution set after solving. Two equations in two variables can represent parallel lines, intersecting lines, or the same line. In three variables, pairs of planes can have no intersection, a line of intersection, or the same plane.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000104",
@@ -182,7 +182,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001035"
       ],
       lessonMarkdown:
-        "A system of $m$ linear equations in $n$ variables can be stored as a coefficient matrix $A$, an unknown vector $x$, and a right-hand-side vector $b$:\n\n$$Ax=b.$$\n\nThe augmented matrix $(A\\mid b)$ records the coefficients and the right-hand side together. The vertical bar is a visual partition, not an extra matrix entry."
+        "What this means:\nA system of $m$ linear equations in $n$ variables can be stored as a coefficient matrix $A$, an unknown vector $x$, and a right-hand-side vector $b$:\n\n$$Ax=b.$$\n\nThe augmented matrix $(A\\mid b)$ records the coefficients and the right-hand side together. The vertical bar is a visual partition, not an extra matrix entry.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000105",
@@ -211,7 +211,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001045"
       ],
       lessonMarkdown:
-        "Matrix notation is compact, but it hides variable names. When translating, keep a fixed variable order and include zero coefficients. Omitting a zero column changes the system."
+        "What this means:\nMatrix notation is compact, but it hides variable names. When translating, keep a fixed variable order and include zero coefficients. Omitting a zero column changes the system.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000106",
@@ -240,7 +240,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001055"
       ],
       lessonMarkdown:
-        "The legal elementary row operations are\n\n$$R_i\\leftrightarrow R_j,\\qquad R_i\\mapsto \\lambda R_i\\ (\\lambda\\neq0),\\qquad R_i\\mapsto R_i+\\lambda R_j.$$\n\nThey must be applied to entire rows, including the augmented column. Record each operation so the solution can be checked."
+        "What this means:\nThe legal elementary row operations are\n\n$$R_i\\leftrightarrow R_j,\\qquad R_i\\mapsto \\lambda R_i\\ (\\lambda\\neq0),\\qquad R_i\\mapsto R_i+\\lambda R_j.$$\n\nThey must be applied to entire rows, including the augmented column. Record each operation so the solution can be checked.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000107",
@@ -270,7 +270,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001065"
       ],
       lessonMarkdown:
-        "Elementary row operations preserve the solution set because each new equation is logically equivalent to the old collection of equations. Interchanging only changes order. Multiplying by a non-zero scalar does not change the equation. Adding a multiple of one equation to another can be reversed by adding the opposite multiple."
+        "What this means:\nElementary row operations preserve the solution set because each new equation is logically equivalent to the old collection of equations. Interchanging only changes order. Multiplying by a non-zero scalar does not change the equation. Adding a multiple of one equation to another can be reversed by adding the opposite multiple.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000108",
@@ -299,7 +299,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001075"
       ],
       lessonMarkdown:
-        "Most A4 arithmetic errors happen during row operations. Work row by row and never update two dependent rows simultaneously unless you are certain each new row uses the old matrix. For exams, show the operation over the arrow and the resulting matrix underneath."
+        "What this means:\nMost A4 arithmetic errors happen during row operations. Work row by row and never update two dependent rows simultaneously unless you are certain each new row uses the old matrix. For exams, show the operation over the arrow and the resulting matrix underneath.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000109",
@@ -328,7 +328,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001085"
       ],
       lessonMarkdown:
-        "A leading entry is the first non-zero entry in a non-zero row. Row-echelon form places zero rows at the bottom and moves leading entries strictly to the right as you move down. Reduced row-echelon form goes further: each leading entry is $1$ and is the only non-zero entry in its column. Non-leading variables are free variables."
+        "What this means:\nA leading entry is the first non-zero entry in a non-zero row. Row-echelon form places zero rows at the bottom and moves leading entries strictly to the right as you move down. Reduced row-echelon form goes further: each leading entry is $1$ and is the only non-zero entry in its column. Non-leading variables are free variables.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000110",
@@ -358,7 +358,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001095"
       ],
       lessonMarkdown:
-        "Gaussian elimination uses row swaps and row replacement operations to convert an augmented matrix into row-echelon form:\n\n$$(A\\mid b)\\sim(U\\mid y).$$\n\nThe pivot strategy is to choose a non-zero entry in the leftmost usable column, move it into pivot position if needed, then clear entries below it. Repeat on the submatrix down and to the right."
+        "What this means:\nGaussian elimination uses row swaps and row replacement operations to convert an augmented matrix into row-echelon form:\n\n$$(A\\mid b)\\sim(U\\mid y).$$\n\nThe pivot strategy is to choose a non-zero entry in the leftmost usable column, move it into pivot position if needed, then clear entries below it. Repeat on the submatrix down and to the right.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000111",
@@ -387,7 +387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001105"
       ],
       lessonMarkdown:
-        "To transform echelon form into reduced row-echelon form, work upward from the lowest non-zero row. Scale each pivot row so the pivot is $1$, then clear the entries above that pivot. RREF is especially useful because it displays leading variables directly in terms of free variables."
+        "What this means:\nTo transform echelon form into reduced row-echelon form, work upward from the lowest non-zero row. Scale each pivot row so the pivot is $1$, then clear the entries above that pivot. RREF is especially useful because it displays leading variables directly in terms of free variables.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000112",
@@ -416,7 +416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001115"
       ],
       lessonMarkdown:
-        "After echelon form, solve from the bottom row upward. If a leading variable appears, solve for it. If a variable has no pivot column, assign it a parameter. If a row reads $0=\\alpha$ with $\\alpha\\neq0$, stop: the system is inconsistent."
+        "What this means:\nAfter echelon form, solve from the bottom row upward. If a leading variable appears, solve for it. If a variable has no pivot column, assign it a parameter. If a row reads $0=\\alpha$ with $\\alpha\\neq0$, stop: the system is inconsistent.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000113",
@@ -445,7 +445,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001125"
       ],
       lessonMarkdown:
-        "Read consistency from the echelon form of the augmented matrix. If the augmented column is a leading column, the system has no solution. Otherwise, a pivot in every variable column gives a unique solution; at least one non-leading variable gives infinitely many solutions."
+        "What this means:\nRead consistency from the echelon form of the augmented matrix. If the augmented column is a leading column, the system has no solution. Otherwise, a pivot in every variable column gives a unique solution; at least one non-leading variable gives infinitely many solutions.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000114",
@@ -474,7 +474,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001135"
       ],
       lessonMarkdown:
-        "A consistent system with free variables has infinitely many solutions. The number of parameters equals the number of non-leading variable columns. A consistent system with every variable column leading has exactly one solution."
+        "What this means:\nA consistent system with free variables has infinitely many solutions. The number of parameters equals the number of non-leading variable columns. A consistent system with every variable column leading has exactly one solution.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000115",
@@ -503,7 +503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001145"
       ],
       lessonMarkdown:
-        "When $b$ contains symbols, row-reduce the augmented matrix $(A\\mid b)$ exactly as usual. A zero row in the coefficient part produces a consistency condition on $b$. If the condition is satisfied, solve the remaining equations with the same pivot/free-variable logic."
+        "What this means:\nWhen $b$ contains symbols, row-reduce the augmented matrix $(A\\mid b)$ exactly as usual. A zero row in the coefficient part produces a consistency condition on $b$. If the condition is satisfied, solve the remaining equations with the same pivot/free-variable logic.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000116",
@@ -532,7 +532,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001155"
       ],
       lessonMarkdown:
-        "After finding consistency conditions, continue solving in terms of the remaining symbols. If the system is consistent but has a free variable, use a parameter for the free variable and write the full solution set."
+        "What this means:\nAfter finding consistency conditions, continue solving in terms of the remaining symbols. If the system is consistent but has a free variable, use a parameter for the free variable and write the full solution set.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000117",
@@ -561,7 +561,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001165"
       ],
       lessonMarkdown:
-        "Homogeneous systems always contain the zero solution. If $v$ and $w$ solve $Ax=0$, then $v+w$ and $\\lambda v$ also solve $Ax=0$. For a consistent non-homogeneous system, every solution has the form\n\n$$x=x_p+x_h,$$\n\nwhere $x_p$ is one particular solution of $Ax=b$ and $x_h$ solves $Ax=0$."
+        "What this means:\nHomogeneous systems always contain the zero solution. If $v$ and $w$ solve $Ax=0$, then $v+w$ and $\\lambda v$ also solve $Ax=0$. For a consistent non-homogeneous system, every solution has the form\n\n$$x=x_p+x_h,$$\n\nwhere $x_p$ is one particular solution of $Ax=b$ and $x_h$ solves $Ax=0$.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000118",
@@ -591,7 +591,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001175"
       ],
       lessonMarkdown:
-        "When a system is consistent with free variables, separate one particular solution from the homogeneous directions:\n\n$$x=x_p+\\lambda_1v_1+\\cdots+\\lambda_kv_k.$$\n\nThis format makes the geometry visible: a point plus direction vectors."
+        "What this means:\nWhen a system is consistent with free variables, separate one particular solution from the homogeneous directions:\n\n$$x=x_p+\\lambda_1v_1+\\cdots+\\lambda_kv_k.$$\n\nThis format makes the geometry visible: a point plus direction vectors.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000119",
@@ -619,7 +619,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001183"
       ],
       lessonMarkdown:
-        "Applications in A4 all follow the same modelling pipeline: choose unknowns, translate constraints into linear equations, build $Ax=b$, solve or classify the system, then interpret the answer in the original context. Geometry, production mixtures, and input-output economics differ in story, not in algebra."
+        "What this means:\nApplications in A4 all follow the same modelling pipeline: choose unknowns, translate constraints into linear equations, build $Ax=b$, solve or classify the system, then interpret the answer in the original context. Geometry, production mixtures, and input-output economics differ in story, not in algebra.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000120",
@@ -649,7 +649,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001195"
       ],
       lessonMarkdown:
-        "Solving the equations is not the last step in an application. Interpret the values: hours cannot be negative, production can be impossible, and a free parameter may represent a family of feasible schedules. A mathematically consistent system can still give an unrealistic applied answer."
+        "What this means:\nSolving the equations is not the last step in an application. Interpret the values: hours cannot be negative, production can be impossible, and a free parameter may represent a family of feasible schedules. A mathematically consistent system can still give an unrealistic applied answer.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000121",
@@ -677,7 +677,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001203"
       ],
       lessonMarkdown:
-        "The Maple workflow mirrors the hand workflow. Load the linear algebra package, build matrices columnwise, augment with $<A\\mid b>$, use `GaussianElimination` for echelon form, and use `ReducedRowEchelonForm` or `BackwardSubstitute` to read solutions. Maple is useful for checking, but you still need to interpret pivots and consistency."
+        "What this means:\nThe Maple workflow mirrors the hand workflow. Load the linear algebra package, build matrices columnwise, augment with $<A\\mid b>$, use `GaussianElimination` for echelon form, and use `ReducedRowEchelonForm` or `BackwardSubstitute` to read solutions. Maple is useful for checking, but you still need to interpret pivots and consistency.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000122",
@@ -705,7 +705,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001213"
       ],
       lessonMarkdown:
-        "Chapter 4 problems mix translation, row operations, echelon classification, parameter systems, applications, and Maple checks. The reliable exam sequence is\n\n$$(A\\mid b)\\longrightarrow \\operatorname{REF}\\longrightarrow \\text{classify}\\longrightarrow \\text{solve or interpret}.$$\n\nAlways state whether the system is inconsistent, has a unique solution, or has infinitely many solutions."
+        "What this means:\nChapter 4 problems mix translation, row operations, echelon classification, parameter systems, applications, and Maple checks. The reliable exam sequence is\n\n$$(A\\mid b)\\longrightarrow \\operatorname{REF}\\longrightarrow \\text{classify}\\longrightarrow \\text{solve or interpret}.$$\n\nAlways state whether the system is inconsistent, has a unique solution, or has infinitely many solutions.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -720,7 +720,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.1 Linear Equations and Solution Sets",
       bodyMarkdown:
-        "A linear equation has each unknown only to the first power and never multiplied by another unknown. The standard model is\n\n$$a_1x_1+\\cdots+a_nx_n=b.$$\n\nThe solution set is the collection of all vectors that satisfy the equation. One equation in two unknowns usually gives a line, while one equation in three unknowns gives a plane. Systems combine these equations, so the exam question is usually asking for an intersection.",
+        "What this means:\nA linear equation has each unknown only to the first power and never multiplied by another unknown. The standard model is\n\n$$a_1x_1+\\cdots+a_nx_n=b.$$\n\nThe solution set is the collection of all vectors that satisfy the equation. One equation in two unknowns usually gives a line, while one equation in three unknowns gives a plane. Systems combine these equations, so the exam question is usually asking for an intersection.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "a_1x_1+\\cdots+a_nx_n=b",
       sourceRefs: [
         {
@@ -751,7 +751,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.1 Linear Equation, Solution, and System",
       bodyMarkdown:
-        "A solution of a linear equation or system is a complete assignment of all unknowns that makes every equation true. For $n$ unknowns, write solutions as vectors in $\\mathbb{R}^n$. A system is consistent if at least one solution exists and inconsistent if no solution exists.",
+        "What this means:\nA solution of a linear equation or system is a complete assignment of all unknowns that makes every equation true. For $n$ unknowns, write solutions as vectors in $\\mathbb{R}^n$. A system is consistent if at least one solution exists and inconsistent if no solution exists.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x\\in\\mathbb{R}^n",
       sourceRefs: [
         {
@@ -782,7 +782,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.1 Classifying Small Systems",
       bodyMarkdown:
-        "For small systems, always classify the solution set after solving. Two equations in two variables can represent parallel lines, intersecting lines, or the same line. In three variables, pairs of planes can have no intersection, a line of intersection, or the same plane.",
+        "What this means:\nFor small systems, always classify the solution set after solving. Two equations in two variables can represent parallel lines, intersecting lines, or the same line. In three variables, pairs of planes can have no intersection, a line of intersection, or the same plane.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{no solution}\\quad\\text{unique solution}\\quad\\text{infinitely many solutions}",
       sourceRefs: [
@@ -814,7 +814,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.2 Systems, Coefficient Matrices, and Augmented Matrices",
       bodyMarkdown:
-        "A system of $m$ linear equations in $n$ variables can be stored as a coefficient matrix $A$, an unknown vector $x$, and a right-hand-side vector $b$:\n\n$$Ax=b.$$\n\nThe augmented matrix $(A\\mid b)$ records the coefficients and the right-hand side together. The vertical bar is a visual partition, not an extra matrix entry.",
+        "What this means:\nA system of $m$ linear equations in $n$ variables can be stored as a coefficient matrix $A$, an unknown vector $x$, and a right-hand-side vector $b$:\n\n$$Ax=b.$$\n\nThe augmented matrix $(A\\mid b)$ records the coefficients and the right-hand side together. The vertical bar is a visual partition, not an extra matrix entry.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(A\\mid b)",
       sourceRefs: [
         {
@@ -845,7 +845,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.2 Translating Between Systems and Matrices",
       bodyMarkdown:
-        "Matrix notation is compact, but it hides variable names. When translating, keep a fixed variable order and include zero coefficients. Omitting a zero column changes the system.",
+        "What this means:\nMatrix notation is compact, but it hides variable names. When translating, keep a fixed variable order and include zero coefficients. Omitting a zero column changes the system.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\begin{pmatrix}1&0&2&4\\\\3&-1&0&5\\end{pmatrix}",
       sourceRefs: [
         {
@@ -876,7 +876,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.3 Elementary Row Operations",
       bodyMarkdown:
-        "The legal elementary row operations are\n\n$$R_i\\leftrightarrow R_j,\\qquad R_i\\mapsto \\lambda R_i\\ (\\lambda\\neq0),\\qquad R_i\\mapsto R_i+\\lambda R_j.$$\n\nThey must be applied to entire rows, including the augmented column. Record each operation so the solution can be checked.",
+        "What this means:\nThe legal elementary row operations are\n\n$$R_i\\leftrightarrow R_j,\\qquad R_i\\mapsto \\lambda R_i\\ (\\lambda\\neq0),\\qquad R_i\\mapsto R_i+\\lambda R_j.$$\n\nThey must be applied to entire rows, including the augmented column. Record each operation so the solution can be checked.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "R_i\\leftrightarrow R_j,\\quad R_i\\mapsto \\lambda R_i,\\quad R_i\\mapsto R_i+\\lambda R_j",
       sourceRefs: [
@@ -908,7 +908,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A4.3 Why Row Operations Preserve Solutions",
       bodyMarkdown:
-        "Elementary row operations preserve the solution set because each new equation is logically equivalent to the old collection of equations. Interchanging only changes order. Multiplying by a non-zero scalar does not change the equation. Adding a multiple of one equation to another can be reversed by adding the opposite multiple.",
+        "What this means:\nElementary row operations preserve the solution set because each new equation is logically equivalent to the old collection of equations. Interchanging only changes order. Multiplying by a non-zero scalar does not change the equation. Adding a multiple of one equation to another can be reversed by adding the opposite multiple.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\text{old system}\\iff\\text{new system}",
       sourceRefs: [
         {
@@ -939,7 +939,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.3 Row Operation Practice",
       bodyMarkdown:
-        "Most A4 arithmetic errors happen during row operations. Work row by row and never update two dependent rows simultaneously unless you are certain each new row uses the old matrix. For exams, show the operation over the arrow and the resulting matrix underneath.",
+        "What this means:\nMost A4 arithmetic errors happen during row operations. Work row by row and never update two dependent rows simultaneously unless you are certain each new row uses the old matrix. For exams, show the operation over the arrow and the resulting matrix underneath.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "R_2\\mapsto R_2+R_1",
       sourceRefs: [
         {
@@ -970,7 +970,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.4 Pivots, Echelon Form, RREF, and Free Variables",
       bodyMarkdown:
-        "A leading entry is the first non-zero entry in a non-zero row. Row-echelon form places zero rows at the bottom and moves leading entries strictly to the right as you move down. Reduced row-echelon form goes further: each leading entry is $1$ and is the only non-zero entry in its column. Non-leading variables are free variables.",
+        "What this means:\nA leading entry is the first non-zero entry in a non-zero row. Row-echelon form places zero rows at the bottom and moves leading entries strictly to the right as you move down. Reduced row-echelon form goes further: each leading entry is $1$ and is the only non-zero entry in its column. Non-leading variables are free variables.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\operatorname{REF}\\to\\operatorname{RREF}",
       sourceRefs: [
         {
@@ -1001,7 +1001,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.4 Gaussian Elimination",
       bodyMarkdown:
-        "Gaussian elimination uses row swaps and row replacement operations to convert an augmented matrix into row-echelon form:\n\n$$(A\\mid b)\\sim(U\\mid y).$$\n\nThe pivot strategy is to choose a non-zero entry in the leftmost usable column, move it into pivot position if needed, then clear entries below it. Repeat on the submatrix down and to the right.",
+        "What this means:\nGaussian elimination uses row swaps and row replacement operations to convert an augmented matrix into row-echelon form:\n\n$$(A\\mid b)\\sim(U\\mid y).$$\n\nThe pivot strategy is to choose a non-zero entry in the leftmost usable column, move it into pivot position if needed, then clear entries below it. Repeat on the submatrix down and to the right.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(A\\mid b)\\sim(U\\mid y)",
       sourceRefs: [
         {
@@ -1032,7 +1032,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.4 Reducing to RREF",
       bodyMarkdown:
-        "To transform echelon form into reduced row-echelon form, work upward from the lowest non-zero row. Scale each pivot row so the pivot is $1$, then clear the entries above that pivot. RREF is especially useful because it displays leading variables directly in terms of free variables.",
+        "What this means:\nTo transform echelon form into reduced row-echelon form, work upward from the lowest non-zero row. Scale each pivot row so the pivot is $1$, then clear the entries above that pivot. RREF is especially useful because it displays leading variables directly in terms of free variables.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "RREF(A\\mid b)",
       sourceRefs: [
         {
@@ -1063,7 +1063,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.4 Solving by Elimination, RREF, and Back-Substitution",
       bodyMarkdown:
-        "After echelon form, solve from the bottom row upward. If a leading variable appears, solve for it. If a variable has no pivot column, assign it a parameter. If a row reads $0=\\alpha$ with $\\alpha\\neq0$, stop: the system is inconsistent.",
+        "What this means:\nAfter echelon form, solve from the bottom row upward. If a leading variable appears, solve for it. If a variable has no pivot column, assign it a parameter. If a row reads $0=\\alpha$ with $\\alpha\\neq0$, stop: the system is inconsistent.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x_1,x_2,\\ldots,x_n",
       sourceRefs: [
         {
@@ -1094,7 +1094,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A4.5 Solubility from Echelon Form",
       bodyMarkdown:
-        "Read consistency from the echelon form of the augmented matrix. If the augmented column is a leading column, the system has no solution. Otherwise, a pivot in every variable column gives a unique solution; at least one non-leading variable gives infinitely many solutions.",
+        "What this means:\nRead consistency from the echelon form of the augmented matrix. If the augmented column is a leading column, the system has no solution. Otherwise, a pivot in every variable column gives a unique solution; at least one non-leading variable gives infinitely many solutions.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\text{right-hand column leading}\\iff\\text{no solution}",
       sourceRefs: [
         {
@@ -1125,7 +1125,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.5 Diagnosing Unique, Infinite, and No-Solution Cases",
       bodyMarkdown:
-        "A consistent system with free variables has infinitely many solutions. The number of parameters equals the number of non-leading variable columns. A consistent system with every variable column leading has exactly one solution.",
+        "What this means:\nA consistent system with free variables has infinitely many solutions. The number of parameters equals the number of non-leading variable columns. A consistent system with every variable column leading has exactly one solution.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\#\\text{parameters}=\\#\\text{non-leading variable columns}",
       sourceRefs: [
         {
@@ -1156,7 +1156,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.6 Systems with Indeterminate Right-Hand Sides",
       bodyMarkdown:
-        "When $b$ contains symbols, row-reduce the augmented matrix $(A\\mid b)$ exactly as usual. A zero row in the coefficient part produces a consistency condition on $b$. If the condition is satisfied, solve the remaining equations with the same pivot/free-variable logic.",
+        "What this means:\nWhen $b$ contains symbols, row-reduce the augmented matrix $(A\\mid b)$ exactly as usual. A zero row in the coefficient part produces a consistency condition on $b$. If the condition is satisfied, solve the remaining equations with the same pivot/free-variable logic.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "Ax=b",
       sourceRefs: [
         {
@@ -1187,7 +1187,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.6 Solving Parameter Right-Hand-Side Systems",
       bodyMarkdown:
-        "After finding consistency conditions, continue solving in terms of the remaining symbols. If the system is consistent but has a free variable, use a parameter for the free variable and write the full solution set.",
+        "What this means:\nAfter finding consistency conditions, continue solving in terms of the remaining symbols. If the system is consistent but has a free variable, use a parameter for the free variable and write the full solution set.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "b_2-2b_1=0",
       sourceRefs: [
         {
@@ -1218,7 +1218,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A4.7 General Solution Structure of $Ax=b$",
       bodyMarkdown:
-        "Homogeneous systems always contain the zero solution. If $v$ and $w$ solve $Ax=0$, then $v+w$ and $\\lambda v$ also solve $Ax=0$. For a consistent non-homogeneous system, every solution has the form\n\n$$x=x_p+x_h,$$\n\nwhere $x_p$ is one particular solution of $Ax=b$ and $x_h$ solves $Ax=0$.",
+        "What this means:\nHomogeneous systems always contain the zero solution. If $v$ and $w$ solve $Ax=0$, then $v+w$ and $\\lambda v$ also solve $Ax=0$. For a consistent non-homogeneous system, every solution has the form\n\n$$x=x_p+x_h,$$\n\nwhere $x_p$ is one particular solution of $Ax=b$ and $x_h$ solves $Ax=0$.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x=x_p+x_h",
       sourceRefs: [
         {
@@ -1249,7 +1249,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.7 Writing General Solution Sets",
       bodyMarkdown:
-        "When a system is consistent with free variables, separate one particular solution from the homogeneous directions:\n\n$$x=x_p+\\lambda_1v_1+\\cdots+\\lambda_kv_k.$$\n\nThis format makes the geometry visible: a point plus direction vectors.",
+        "What this means:\nWhen a system is consistent with free variables, separate one particular solution from the homogeneous directions:\n\n$$x=x_p+\\lambda_1v_1+\\cdots+\\lambda_kv_k.$$\n\nThis format makes the geometry visible: a point plus direction vectors.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x=x_p+\\lambda_1v_1+\\cdots+\\lambda_kv_k",
       sourceRefs: [
         {
@@ -1280,7 +1280,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A4.8 Linear-System Applications",
       bodyMarkdown:
-        "Applications in A4 all follow the same modelling pipeline: choose unknowns, translate constraints into linear equations, build $Ax=b$, solve or classify the system, then interpret the answer in the original context. Geometry, production mixtures, and input-output economics differ in story, not in algebra.",
+        "What this means:\nApplications in A4 all follow the same modelling pipeline: choose unknowns, translate constraints into linear equations, build $Ax=b$, solve or classify the system, then interpret the answer in the original context. Geometry, production mixtures, and input-output economics differ in story, not in algebra.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "Ax=b",
       sourceRefs: [
         {
@@ -1309,7 +1309,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.8 Interpreting Application Solutions",
       bodyMarkdown:
-        "Solving the equations is not the last step in an application. Interpret the values: hours cannot be negative, production can be impossible, and a free parameter may represent a family of feasible schedules. A mathematically consistent system can still give an unrealistic applied answer.",
+        "What this means:\nSolving the equations is not the last step in an application. Interpret the values: hours cannot be negative, production can be impossible, and a free parameter may represent a family of feasible schedules. A mathematically consistent system can still give an unrealistic applied answer.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x\\geq0",
       sourceRefs: [
         {
@@ -1340,7 +1340,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A4.9 Maple-Style Matrix Reduction Workflow",
       bodyMarkdown:
-        "The Maple workflow mirrors the hand workflow. Load the linear algebra package, build matrices columnwise, augment with $<A\\mid b>$, use `GaussianElimination` for echelon form, and use `ReducedRowEchelonForm` or `BackwardSubstitute` to read solutions. Maple is useful for checking, but you still need to interpret pivots and consistency.",
+        "What this means:\nThe Maple workflow mirrors the hand workflow. Load the linear algebra package, build matrices columnwise, augment with $<A\\mid b>$, use `GaussianElimination` for echelon form, and use `ReducedRowEchelonForm` or `BackwardSubstitute` to read solutions. Maple is useful for checking, but you still need to interpret pivots and consistency.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\texttt{GaussianElimination},\\quad\\texttt{ReducedRowEchelonForm}",
       sourceRefs: [
         {
@@ -1369,7 +1369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.P Chapter 4 Problem Strategy",
       bodyMarkdown:
-        "Chapter 4 problems mix translation, row operations, echelon classification, parameter systems, applications, and Maple checks. The reliable exam sequence is\n\n$$(A\\mid b)\\longrightarrow \\operatorname{REF}\\longrightarrow \\text{classify}\\longrightarrow \\text{solve or interpret}.$$\n\nAlways state whether the system is inconsistent, has a unique solution, or has infinitely many solutions.",
+        "What this means:\nChapter 4 problems mix translation, row operations, echelon classification, parameter systems, applications, and Maple checks. The reliable exam sequence is\n\n$$(A\\mid b)\\longrightarrow \\operatorname{REF}\\longrightarrow \\text{classify}\\longrightarrow \\text{solve or interpret}.$$\n\nAlways state whether the system is inconsistent, has a unique solution, or has infinitely many solutions.\n\nWhy this matters:\nLinear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Write the augmented matrix, row-reduce systematically, then read consistency and parameters.\n\nSmall example to anchor it:\nA row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.\n\nCommon trap:\nDeclaring no solution before checking the final row condition.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $Ax=b$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(A\\mid b)\\to\\operatorname{REF}\\to\\operatorname{solution}",
       sourceRefs: [
         {
@@ -1398,11 +1398,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000101",
       inventoryCode: "A4.1-T",
       title: "Parametrise a one-equation solution set",
-      promptMarkdown: "Express the solutions of $x-2y=1$ parametrically.",
+      promptMarkdown:
+        "Goal: Express the solutions of $x-2y=1$ parametrically. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: linear equations, unknowns, coefficients, and solution sets.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Choose a free parameter, say $y=\\lambda$.",
         "Solve for the leading variable: $x=2\\lambda+1$.",
-        "Write the solution vector as $\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\end{pmatrix}$."
+        "Write the solution vector as $\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\end{pmatrix}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "A free variable becomes a parameter; the final answer should describe every solution, not just one example.",
@@ -1425,11 +1431,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.1-D",
       title: "Test whether a vector is a solution",
       promptMarkdown:
-        "Decide whether $\\begin{pmatrix}1\\\\2\\end{pmatrix}$ solves $3x-y=1$.",
+        "Goal: Decide whether $\\begin{pmatrix}1\\\\2\\end{pmatrix}$ solves $3x-y=1$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: linear equation; solution; system of equations.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Substitute $x=1$ and $y=2$ into the left side.",
         "$3(1)-2=1$.",
-        "The result equals the right side."
+        "The result equals the right side.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The vector is a solution. A system test repeats this substitution in every equation.",
@@ -1451,11 +1462,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000103",
       inventoryCode: "A4.1-C",
       title: "Classify a dependent system",
-      promptMarkdown: "Classify the system $x-2y=1$, $2x-4y=2$.",
+      promptMarkdown:
+        "Goal: Classify the system $x-2y=1$, $2x-4y=2$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: classify and solve small systems; interpret solution sets.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The second equation is exactly twice the first.",
         "The two equations represent the same line.",
-        "Let $y=\\lambda$, so $x=2\\lambda+1$."
+        "Let $y=\\lambda$, so $x=2\\lambda+1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The system has infinitely many solutions: $\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\end{pmatrix}$.",
@@ -1477,11 +1494,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000104",
       inventoryCode: "A4.2-D",
       title: "Build an augmented matrix",
-      promptMarkdown: "Write the augmented matrix for $x+2y-z=3$, $2x-y+4z=5$.",
+      promptMarkdown:
+        "Goal: Write the augmented matrix for $x+2y-z=3$, $2x-y+4z=5$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Read coefficients in the order $x,y,z$.",
         "The first row is $1,2,-1\\mid3$.",
-        "The second row is $2,-1,4\\mid5$."
+        "The second row is $2,-1,4\\mid5$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The augmented matrix is $\\begin{pmatrix}1&2&-1&3\\\\2&-1&4&5\\end{pmatrix}$.",
@@ -1504,11 +1527,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.2-C",
       title: "Read equations from a matrix",
       promptMarkdown:
-        "Read the system represented by $\\begin{pmatrix}1&0&2&4\\\\3&-1&0&5\\end{pmatrix}$ using variables $x_1,x_2,x_3$.",
+        "Goal: Read the system represented by $\\begin{pmatrix}1&0&2&4\\\\3&-1&0&5\\end{pmatrix}$ using variables $x_1,x_2,x_3$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: translate between systems and augmented matrices.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The first row gives $x_1+0x_2+2x_3=4$.",
         "The second row gives $3x_1-x_2+0x_3=5$.",
-        "Keep zero coefficients in mind even if they are not written in the equation."
+        "Keep zero coefficients in mind even if they are not written in the equation.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown: "The system is $x_1+2x_3=4$, $3x_1-x_2=5$.",
       sourceRefs: [
@@ -1530,11 +1558,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.3-D",
       title: "Apply one row operation",
       promptMarkdown:
-        "Apply $R_2\\mapsto R_2-2R_1$ to $\\begin{pmatrix}1&2&3\\\\2&5&8\\end{pmatrix}$.",
+        "Goal: Apply $R_2\\mapsto R_2-2R_1$ to $\\begin{pmatrix}1&2&3\\\\2&5&8\\end{pmatrix}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Keep row 1 unchanged: $(1,2,3)$.",
         "Compute row 2: $(2,5,8)-2(1,2,3)=(0,1,2)$.",
-        "Write the new matrix."
+        "Write the new matrix.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The result is $\\begin{pmatrix}1&2&3\\\\0&1&2\\end{pmatrix}$.",
@@ -1557,11 +1590,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.3-H",
       title: "Justify an equivalent system",
       promptMarkdown:
-        "Explain why replacing equation $E_2$ by $E_2-3E_1$ preserves the solution set.",
+        "Goal: Explain why replacing equation $E_2$ by $E_2-3E_1$ preserves the solution set. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: elementary row operations preserve the solution set of a linear system.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Any solution satisfying $E_1$ and $E_2$ also satisfies $E_2-3E_1$.",
         "Conversely, from $E_1$ and $E_2-3E_1$, recover $E_2$ by adding $3E_1$.",
-        "Therefore both systems have exactly the same solutions."
+        "Therefore both systems have exactly the same solutions.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The operation is reversible, so it is safe for solving a system.",
@@ -1584,11 +1622,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.3-C",
       title: "Avoid simultaneous-row mistakes",
       promptMarkdown:
-        "Starting from $\\begin{pmatrix}1&2&5\\\\-1&-4&6\\end{pmatrix}$, apply $R_2\\mapsto R_2+R_1$.",
+        "Goal: Starting from $\\begin{pmatrix}1&2&5\\\\-1&-4&6\\end{pmatrix}$, apply $R_2\\mapsto R_2+R_1$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: apply row operations while preserving solution sets.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Row 1 stays $(1,2,5)$.",
         "Row 2 becomes $(-1,-4,6)+(1,2,5)=(0,-2,11)$.",
-        "Only row 2 has changed."
+        "Only row 2 has changed.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The new matrix is $\\begin{pmatrix}1&2&5\\\\0&-2&11\\end{pmatrix}$.",
@@ -1611,11 +1654,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.4-D",
       title: "Identify pivot and free columns",
       promptMarkdown:
-        "For $\\begin{pmatrix}1&2&0&3\\\\0&0&1&4\\\\0&0&0&0\\end{pmatrix}$, identify pivot columns in the coefficient part.",
+        "Goal: For $\\begin{pmatrix}1&2&0&3\\\\0&0&1&4\\\\0&0&0&0\\end{pmatrix}$, identify pivot columns in the coefficient part. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The first leading entry is in column 1.",
         "The second leading entry is in column 3.",
-        "Column 2 has no leading entry."
+        "Column 2 has no leading entry.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown: "Columns 1 and 3 are pivot columns; variable $x_2$ is free.",
       sourceRefs: [
@@ -1637,12 +1685,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.4-T",
       title: "One elimination pass",
       promptMarkdown:
-        "Reduce $\\begin{pmatrix}1&2&3\\\\2&3&3\\\\1&3&2\\end{pmatrix}$ to echelon form.",
+        "Goal: Reduce $\\begin{pmatrix}1&2&3\\\\2&3&3\\\\1&3&2\\end{pmatrix}$ to echelon form. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Gaussian elimination from an augmented matrix to row-echelon form.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use row 1 as the first pivot row.",
         "Apply $R_2\\mapsto R_2-2R_1$ and $R_3\\mapsto R_3-R_1$.",
         "This gives $\\begin{pmatrix}1&2&3\\\\0&-1&-3\\\\0&1&-1\\end{pmatrix}$.",
-        "Apply $R_3\\mapsto R_3+R_2$ to get $\\begin{pmatrix}1&2&3\\\\0&-1&-3\\\\0&0&-4\\end{pmatrix}$."
+        "Apply $R_3\\mapsto R_3+R_2$ to get $\\begin{pmatrix}1&2&3\\\\0&-1&-3\\\\0&0&-4\\end{pmatrix}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown: "The echelon form is ready for back-substitution.",
       sourceRefs: [
@@ -1663,11 +1716,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000111",
       inventoryCode: "A4.4-T",
       title: "Finish an RREF reduction",
-      promptMarkdown: "Reduce $\\begin{pmatrix}1&2&3\\\\0&1&2\\end{pmatrix}$ to RREF.",
+      promptMarkdown:
+        "Goal: Reduce $\\begin{pmatrix}1&2&3\\\\0&1&2\\end{pmatrix}$ to RREF. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: transformation to reduced row-echelon form.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The second-row pivot is already $1$.",
         "Clear above it with $R_1\\mapsto R_1-2R_2$.",
-        "Row 1 becomes $(1,0,-1)$."
+        "Row 1 becomes $(1,0,-1)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The RREF is $\\begin{pmatrix}1&0&-1\\\\0&1&2\\end{pmatrix}$.",
@@ -1690,11 +1749,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.4-C",
       title: "Back-substitute from echelon form",
       promptMarkdown:
-        "Solve the echelon system represented by $\\begin{pmatrix}1&2&1&3\\\\0&-1&-1&-3\\\\0&0&1&-4\\end{pmatrix}$.",
+        "Goal: Solve the echelon system represented by $\\begin{pmatrix}1&2&1&3\\\\0&-1&-1&-3\\\\0&0&1&-4\\end{pmatrix}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Bottom row gives $x_3=-4$.",
         "Second row gives $-x_2-x_3=-3$, so $x_2=7$.",
-        "First row gives $x_1+2x_2+x_3=3$, so $x_1=-7$."
+        "First row gives $x_1+2x_2+x_3=3$, so $x_1=-7$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown: "The unique solution is $(-7,7,-4)$.",
       sourceRefs: [
@@ -1716,11 +1780,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.5-H",
       title: "Classify by pivot columns",
       promptMarkdown:
-        "Classify the system with echelon augmented matrix $\\begin{pmatrix}1&2&3\\\\0&0&1\\end{pmatrix}$.",
+        "Goal: Classify the system with echelon augmented matrix $\\begin{pmatrix}1&2&3\\\\0&0&1\\end{pmatrix}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The coefficient part has two variable columns.",
         "The second row is $0x_1+0x_2=1$.",
-        "The augmented column is leading."
+        "The augmented column is leading.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown: "The system is inconsistent and has no solution.",
       sourceRefs: [
@@ -1742,11 +1811,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.5-C",
       title: "Count parameters",
       promptMarkdown:
-        "How many parameters are needed for $\\begin{pmatrix}1&0&2&4\\\\0&1&-3&5\\end{pmatrix}$?",
+        "Goal: How many parameters are needed for $\\begin{pmatrix}1&0&2&4\\\\0&1&-3&5\\end{pmatrix}$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: diagnose consistency from echelon form.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "There are three variable columns.",
         "Columns 1 and 2 are leading columns.",
-        "Column 3 is non-leading."
+        "Column 3 is non-leading.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown: "The solution set has one free parameter.",
       sourceRefs: [
@@ -1768,11 +1842,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.6-T",
       title: "Find a consistency condition",
       promptMarkdown:
-        "For $2x+3y=b_1$, $4x+6y=b_2$, find the condition on $b_1,b_2$ for consistency.",
+        "Goal: For $2x+3y=b_1$, $4x+6y=b_2$, find the condition on $b_1,b_2$ for consistency. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: parameter-dependent right-hand sides and consistency conditions.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $R_2\\mapsto R_2-2R_1$.",
         "The second row becomes $0x+0y=b_2-2b_1$.",
-        "For consistency, the right side must be $0$."
+        "For consistency, the right side must be $0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown: "The condition is $b_2=2b_1$.",
       sourceRefs: [
@@ -1794,11 +1873,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.6-C",
       title: "Solve after the condition holds",
       promptMarkdown:
-        "Assume $b_2=2b_1$ for $2x+3y=b_1$, $4x+6y=b_2$. Write the solution set.",
+        "Goal: Assume $b_2=2b_1$ for $2x+3y=b_1$, $4x+6y=b_2$. Write the solution set. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: find conditions on b for solvability.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $y=\\lambda$.",
         "The first equation gives $2x+3\\lambda=b_1$.",
-        "So $x=\\frac{b_1}{2}-\\frac{3}{2}\\lambda$."
+        "So $x=\\frac{b_1}{2}-\\frac{3}{2}\\lambda$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The solutions are $\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}b_1/2\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}-3/2\\\\1\\end{pmatrix}$.",
@@ -1821,11 +1905,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.7-H",
       title: "Prove the difference property",
       promptMarkdown:
-        "If $v$ and $w$ both solve $Ax=b$, show that $v-w$ solves $Ax=0$.",
+        "Goal: If $v$ and $w$ both solve $Ax=b$, show that $v-w$ solves $Ax=0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Since $Av=b$ and $Aw=b$.",
         "Subtract: $A(v-w)=Av-Aw$.",
-        "This equals $b-b=0$."
+        "This equals $b-b=0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown: "So $v-w$ is a homogeneous solution.",
       sourceRefs: [
@@ -1846,11 +1935,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000118",
       inventoryCode: "A4.7-C",
       title: "Separate particular and homogeneous parts",
-      promptMarkdown: "Write $x_1=2-3t$, $x_2=t$ in vector form.",
+      promptMarkdown:
+        "Goal: Write $x_1=2-3t$, $x_2=t$ in vector form. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: express general solution sets and relate Ax = b to Ax = 0.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Set $t=0$ to get one particular solution $\\begin{pmatrix}2\\\\0\\end{pmatrix}$.",
         "Collect the coefficient of $t$ as $\\begin{pmatrix}-3\\\\1\\end{pmatrix}$.",
-        "Use $t$ as the free parameter."
+        "Use $t$ as the free parameter.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The solution set is $x=\\begin{pmatrix}2\\\\0\\end{pmatrix}+t\\begin{pmatrix}-3\\\\1\\end{pmatrix}$.",
@@ -1873,11 +1968,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.8-A",
       title: "Model a mixture problem",
       promptMarkdown:
-        "A plant makes product A using $2$ units of raw material and product B using $5$ units. It must use $19$ units and make $7$ products. Set up the linear system.",
+        "Goal: A plant makes product A using $2$ units of raw material and product B using $5$ units. It must use $19$ units and make $7$ products. Set up the linear system. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: geometry, chemical engineering mixture/balance problems, and economics/input-output problems.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $x$ be units of A and $y$ be units of B.",
         "Total products: $x+y=7$.",
-        "Raw material: $2x+5y=19$."
+        "Raw material: $2x+5y=19$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown: "The application model is $x+y=7$, $2x+5y=19$.",
       sourceRefs: [
@@ -1898,11 +1998,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000120",
       inventoryCode: "A4.8-C",
       title: "Solve and interpret a production model",
-      promptMarkdown: "Solve $x+y=7$, $2x+5y=19$ and interpret.",
+      promptMarkdown:
+        "Goal: Solve $x+y=7$, $2x+5y=19$ and interpret. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: model real scenarios as linear systems and interpret solution parameters.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "From $x=7-y$.",
         "Substitute: $2(7-y)+5y=19$.",
-        "Then $14+3y=19$, so $y=5/3$ and $x=16/3$."
+        "Then $14+3y=19$, so $y=5/3$ and $x=16/3$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The solution is positive, so it is feasible if fractional production amounts are allowed.",
@@ -1925,11 +2031,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.9-A",
       title: "Choose the right Maple command",
       promptMarkdown:
-        "Which Maple command gives the reduced row-echelon form after an echelon reduction?",
+        "Goal: Which Maple command gives the reduced row-echelon form after an echelon reduction? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Maple commands for augmented matrices, row reduction, and solving systems.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use `GaussianElimination(A)` to produce echelon form.",
         "The previous output is referenced by `%`.",
-        "Apply `ReducedRowEchelonForm(%)`."
+        "Apply `ReducedRowEchelonForm(%)`.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "`ReducedRowEchelonForm(%)` is the Maple-style command for the RREF check.",
@@ -1952,12 +2063,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A4.P-Q",
       title: "Run the A4 checklist",
       promptMarkdown:
-        "List the decision points after reducing an augmented matrix to echelon form.",
+        "Goal: List the decision points after reducing an augmented matrix to echelon form. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple.",
+        "Write the formal anchor before calculating: $Ax=b$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Check whether the augmented column is leading.",
         "If not, check whether every variable column is leading.",
         "Assign parameters to non-leading variables if needed.",
-        "Back-substitute or read from RREF."
+        "Back-substitute or read from RREF.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Declaring no solution before checking the final row condition."
       ],
       conclusionMarkdown:
         "The checklist prevents the common error of solving before checking consistency.",
@@ -7321,7 +7437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "parameter-gaussian-trainer",
       title: "A4: Parameter System and Gaussian Elimination Trainer",
       promptMarkdown:
-        "Use the parameter system and gaussian elimination trainer to connect the visual model to the formal chapter method.",
+        "Use the parameter system and gaussian elimination trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -7343,7 +7459,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "line-plane-explorer",
       title: "A4: Line and Plane Explorer",
       promptMarkdown:
-        "Use the line and plane explorer to connect the visual model to the formal chapter method.",
+        "Use the line and plane explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -7365,7 +7481,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "matrix-inverse-determinant",
       title: "A4: Inverse and Determinant Trainer",
       promptMarkdown:
-        "Use the inverse and determinant trainer to connect the visual model to the formal chapter method.",
+        "Use the inverse and determinant trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -7387,7 +7503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "proof-step-fill",
       title: "A4: Proof Step-Fill Trainer",
       promptMarkdown:
-        "Use the proof step-fill trainer to connect the visual model to the formal chapter method.",
+        "Use the proof step-fill trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -7409,7 +7525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "maple-sandbox",
       title: "A4: Maple-Style Command Sandbox",
       promptMarkdown:
-        "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+        "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

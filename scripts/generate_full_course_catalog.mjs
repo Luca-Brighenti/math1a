@@ -4938,7 +4938,7 @@ function buildRecords(entries, chapters) {
       priority: entry.priority,
       sourceRefs: [sourceRef(entry.sectionCode, entry.code)],
       questionIds: [],
-      lessonMarkdown: authoredOverlay?.lessonBodyMarkdown ?? lessonBody(entry)
+      lessonMarkdown: beginnerLessonBody(entry, authoredOverlay?.lessonBodyMarkdown)
     };
   });
 
@@ -4969,7 +4969,7 @@ function buildRecords(entries, chapters) {
       inventoryCode: entry.code,
       kind: lessonKind(entry.contentType),
       title: authoredOverlay?.lessonTitle ?? `${entry.code} ${entry.label}`,
-      bodyMarkdown: authoredOverlay?.lessonBodyMarkdown ?? lessonBody(entry),
+      bodyMarkdown: beginnerLessonBody(entry, authoredOverlay?.lessonBodyMarkdown),
       bodyLatex: authoredOverlay?.lessonBodyLatex ?? latexAnchor(entry),
       sourceRefs: [sourceRef(entry.sectionCode, entry.code)],
       coverageStatus: "covered",
@@ -4990,13 +4990,10 @@ function buildRecords(entries, chapters) {
       subTopicId: subTopicIdByLeafKey.get(entry.leafKey),
       inventoryCode: entry.code,
       title: authoredExample?.title ?? `Worked example for ${entry.code}`,
-      promptMarkdown:
-        authoredExample?.promptMarkdown ??
-        `Use the notes' ${entry.label.toLowerCase() || "study"} material to handle: ${entry.description}`,
-      stepsMarkdown: authoredExample?.stepsMarkdown ?? workedSteps(entry),
+      promptMarkdown: beginnerExamplePrompt(entry, authoredExample?.promptMarkdown),
+      stepsMarkdown: beginnerWorkedSteps(entry, authoredExample?.stepsMarkdown),
       conclusionMarkdown:
-        authoredExample?.conclusionMarkdown ??
-        `The reliable exam move is to name the relevant ${entry.contentType}, state the condition, then carry out the computation or argument without skipping the justification.`,
+        authoredExample?.conclusionMarkdown ?? beginnerExampleConclusion(entry),
       sourceRefs: [sourceRef(entry.sectionCode, entry.code)]
     };
   });
@@ -8085,7 +8082,7 @@ function buildWidgetChallenges(chapters, topicIdByCode) {
         topicId: topicIdByCode.get(chapter.code),
         widgetKey,
         title: `${chapter.code}: ${widgetTitle(widgetKey)}`,
-        promptMarkdown: `Use the ${widgetTitle(widgetKey).toLowerCase()} to connect the visual model to the formal chapter method.`,
+        promptMarkdown: `Use the ${widgetTitle(widgetKey).toLowerCase()} to connect the visual model to the formal course technique.`,
         successConditionMarkdown:
           "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
         xp: 15,
@@ -8601,35 +8598,143 @@ function authoredOverlayFor(entry) {
   );
 }
 
+function beginnerLessonBody(entry, authoredBody) {
+  const profile = chapterProfile(entry.chapterCode);
+  const baseBody = (authoredBody ?? lessonBody(entry)).trim();
+  return [
+    `What this means:\n${baseBody}`,
+    `Why this matters:\n${chapterPurpose(entry.chapterCode)}`,
+    `How to use it:\n${typeUseGuide(entry.contentType)} ${profile.method}`,
+    `Small example to anchor it:\n${chapterMicroExample(entry.chapterCode)}`,
+    `Common trap:\n${profile.trap}`,
+    `Before you practise:\nSay the idea back in plain English, write the formal anchor ${renderableAnchor(profile.formalAnchor)}, then try the worked example without looking at the solution steps.`
+  ].join("\n\n");
+}
+
 function lessonBody(entry) {
   const profile = chapterProfile(entry.chapterCode);
-  const lead = {
-    definition: "Know the precise meaning and the conditions under which it applies.",
+  const lead =
+    {
+      definition:
+        "A definition tells you exactly what an object is and which conditions must be true before the word can be used.",
+      theorem:
+        "A theorem is a tool with hypotheses and a conclusion. You can only use it after checking the hypotheses.",
+      proof:
+        "A proof explains why a statement follows from earlier facts. The important part is the chain of reasons, not just the final line.",
+      computation:
+        "A computation is a repeatable method. Set up the notation first, then carry out the algebra one small step at a time.",
+      application:
+        "An application starts by translating words, diagrams, or graphs into mathematical objects before using a rule."
+    }[entry.contentType] ??
+    "This lesson introduces a course idea and how it is used in problems.";
+
+  return `${lead} The focus here is ${entry.description} The formal anchor is ${renderableAnchor(profile.formalAnchor)}.`;
+}
+
+function typeUseGuide(contentType) {
+  return {
+    definition:
+      "First identify each object in the definition, then check every condition before using the word.",
     theorem:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs.",
-    proof: "Track the logical structure: assumption, transformation, and conclusion.",
+      "Separate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified.",
+    proof:
+      "Write the starting assumption, the reason for each transformation, and the final conclusion as a connected chain.",
     computation:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result.",
+      "Write the target quantity, substitute cleanly, and simplify only after the setup is correct.",
     application:
-      "Translate the situation into mathematical objects before applying the rule."
-  }[entry.contentType];
-  return `${lead} ${entry.description} Core method: ${profile.method} Formal anchor: ${renderableAnchor(profile.formalAnchor)}. Common trap: ${profile.trap} Exam move: ${profile.examMove} This lesson is tied to ${entry.section} and is included as an exam-ready study unit for ${entry.chapter}.`;
+      "Translate the situation into variables, equations, vectors, or a graph before trying to calculate."
+  }[contentType];
+}
+
+function chapterPurpose(chapterCode) {
+  const purposes = {
+    A0: "This reference chapter explains how the course material is organised, how answer conventions work, and how to use Maple-style support locally without depending on it for reasoning.",
+    A1: "Vectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.",
+    A2: "Vector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.",
+    A3: "Complex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.",
+    A4: "Linear systems are the course's first systematic way to solve many equations at once and to recognise when a problem has one solution, no solution, or infinitely many solutions.",
+    A5: "Matrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.",
+    C0: "This reference chapter sets notation and study workflow for calculus so limits, derivatives, and integrals use consistent symbols from the beginning.",
+    C1: "Functions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.",
+    C2: "Limits describe behaviour near a point or far away. They are the foundation for continuity, derivatives, asymptotes, and improper integrals.",
+    C3: "Continuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.",
+    C4: "Differentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.",
+    C5: "The mean value theorem and derivative applications turn differentiation into a problem-solving engine for inequalities, optimisation, curve behaviour, and approximations.",
+    C6: "Inverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.",
+    C7: "Curve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.",
+    C8: "Integration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.",
+    C9: "Logarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.",
+    C10: "Hyperbolic functions behave like exponential versions of trigonometry. Their identities and inverses are useful when circular trig analogies are not appropriate.",
+    R1: "Revision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form."
+  };
+
+  return purposes[chapterCode] ?? purposes.R1;
+}
+
+function chapterMicroExample(chapterCode) {
+  const examples = {
+    A0: "If a selected answer gives $2\\sqrt{3}$, use it to check your final form after you have written your own method.",
+    A1: "If $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.",
+    A2: "For a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.",
+    A3: "For $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.",
+    A4: "A row-reduced augmented matrix with a row $(0,0\\mid 3)$ means the system is inconsistent.",
+    A5: "A $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.",
+    C0: "If a problem writes $f'(a)$, read it as the derivative evaluated at the input $a$, not as a new unrelated function.",
+    C1: "For $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.",
+    C2: "For $\\lim_{x\\to2}(x^2+1)$, continuity lets you substitute $x=2$ and get $5$.",
+    C3: "If $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.",
+    C4: "For $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.",
+    C5: "On a closed interval, an optimisation problem checks endpoints and all interior critical points before choosing the largest or smallest value.",
+    C6: "The graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.",
+    C7: "A useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.",
+    C8: "The definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.",
+    C9: "Before using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.",
+    C10: "Use $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$ to verify identities from first principles.",
+    R1: "If a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating."
+  };
+
+  return examples[chapterCode] ?? examples.R1;
 }
 
 function workedSteps(entry) {
   const profile = chapterProfile(entry.chapterCode);
   return [
-    `Identify the item as a ${entry.contentType} task from ${entry.section}.`,
+    `Identify the target as a ${entry.contentType} task and write the quantity or statement you need to find.`,
     `Write the formal anchor first: ${renderableAnchor(profile.formalAnchor)}.`,
     profile.method,
-    `Carry out the algebra or reasoning one line at a time, checking every condition from the notes.`,
+    `Carry out the algebra or reasoning one line at a time, checking every condition from the lesson.`,
     `Exam check: ${profile.examMove}`
   ];
 }
 
+function beginnerExamplePrompt(entry, authoredPrompt) {
+  const prompt =
+    authoredPrompt ??
+    `Handle this ${entry.label.toLowerCase() || "study"} task: ${entry.description}`;
+  return `Goal: ${prompt} Read the question for the target object first, then use the steps to see how the method is built.`;
+}
+
+function beginnerWorkedSteps(entry, authoredSteps) {
+  const profile = chapterProfile(entry.chapterCode);
+  const coreSteps = authoredSteps ?? workedSteps(entry);
+  return [
+    `Read the problem and identify the chapter idea: ${entry.description}`,
+    `Write the formal anchor before calculating: ${renderableAnchor(profile.formalAnchor)}.`,
+    "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
+    ...coreSteps,
+    "Explain the result in one sentence so the calculation is tied back to the original question.",
+    `Check the final line against the common trap: ${profile.trap}`
+  ];
+}
+
+function beginnerExampleConclusion(entry) {
+  const profile = chapterProfile(entry.chapterCode);
+  return `The exam move is to ${profile.examMove.charAt(0).toLowerCase()}${profile.examMove.slice(1)} You should now be able to explain why the method applies, not just copy the final answer.`;
+}
+
 function solution(entry, kind = "free-form-latex") {
   const profile = chapterProfile(entry.chapterCode);
-  return `Use ${entry.code} as a ${entry.contentType} study unit: ${entry.description} Start from ${renderableAnchor(profile.formalAnchor)}, apply the chapter method (${profile.method}), and avoid the common trap: ${profile.trap}. This ${kind} response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.`;
+  return `Use ${entry.code} as a ${entry.contentType} study unit: ${entry.description} Start from ${renderableAnchor(profile.formalAnchor)}, apply the course technique (${profile.method}), and avoid the common trap: ${profile.trap}. This ${kind} response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.`;
 }
 
 function renderableAnchor(anchor) {
@@ -8643,7 +8748,7 @@ function correctOption(entry, questionIndex) {
   const options = [
     `Use it as a ${entry.contentType} unit: ${entry.description}`,
     `Check the hypotheses, notation, and target quantity from ${entry.section} before calculating.`,
-    `Apply the chapter method: ${profile.method}`,
+    `Apply the course technique: ${profile.method}`,
     `Avoid the common trap: ${profile.trap}`,
     `Use the exam move: ${profile.examMove}`
   ];
@@ -8792,7 +8897,7 @@ function chapterProfile(chapterCode) {
     R1: {
       formalAnchor: "mixed prerequisite technique",
       method:
-        "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
+        "Identify the topic, choose the matching course technique, and complete the calculation under exam timing.",
       trap: "Jumping to a memorised method before classifying the problem.",
       examMove:
         "Classify, solve, check conditions, and compare with selected-answer form."

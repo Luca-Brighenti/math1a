@@ -107,7 +107,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000675"
       ],
       lessonMarkdown:
-        "The number systems grow when old systems cannot solve natural equations. The nesting is\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}.$$\n\nComplex numbers extend real numbers so equations such as $x^2+1=0$ have solutions. In this chapter, the extension is not optional background: it lets algebra, geometry, trigonometry, and polynomials use one consistent number system."
+        "What this means:\nThe number systems grow when old systems cannot solve natural equations. The nesting is\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}.$$\n\nComplex numbers extend real numbers so equations such as $x^2+1=0$ have solutions. In this chapter, the extension is not optional background: it lets algebra, geometry, trigonometry, and polynomials use one consistent number system.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000069",
@@ -136,7 +136,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000685"
       ],
       lessonMarkdown:
-        "A number system is useful when it is closed under the operations being used. Real numbers are not closed under solving every polynomial equation, because $x^2=-1$ has no real solution. Complex numbers repair this by introducing $i$ with\n\n$$i^2=-1.$$\n\nEvery real number is also complex, since $a=a+0i$."
+        "What this means:\nA number system is useful when it is closed under the operations being used. Real numbers are not closed under solving every polynomial equation, because $x^2=-1$ has no real solution. Complex numbers repair this by introducing $i$ with\n\n$$i^2=-1.$$\n\nEvery real number is also complex, since $a=a+0i$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000070",
@@ -165,7 +165,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000695"
       ],
       lessonMarkdown:
-        "A complex number is written in standard form\n\n$$z=a+bi,$$\n\nwhere $a,b\\in\\mathbb{R}$ and $i^2=-1$. The real part is $a$ and the imaginary part is $b$. The imaginary part is the real coefficient of $i$, not the term $bi$ itself."
+        "What this means:\nA complex number is written in standard form\n\n$$z=a+bi,$$\n\nwhere $a,b\\in\\mathbb{R}$ and $i^2=-1$. The real part is $a$ and the imaginary part is $b$. The imaginary part is the real coefficient of $i$, not the term $bi$ itself.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000071",
@@ -194,7 +194,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000705"
       ],
       lessonMarkdown:
-        "The imaginary unit is defined by $i^2=-1$. Powers of $i$ repeat every four powers:\n\n$$i^0=1,\\quad i^1=i,\\quad i^2=-1,\\quad i^3=-i,\\quad i^4=1.$$\n\nThis cycle is the quickest way to simplify powers of $i$."
+        "What this means:\nThe imaginary unit is defined by $i^2=-1$. Powers of $i$ repeat every four powers:\n\n$$i^0=1,\\quad i^1=i,\\quad i^2=-1,\\quad i^3=-i,\\quad i^4=1.$$\n\nThis cycle is the quickest way to simplify powers of $i$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000072",
@@ -223,7 +223,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000715"
       ],
       lessonMarkdown:
-        "Introductory complex-number computations ask you to identify real and imaginary parts, rewrite powers of $i$, and express answers in $a+bi$ form. Always finish with real part first and imaginary coefficient second."
+        "What this means:\nIntroductory complex-number computations ask you to identify real and imaginary parts, rewrite powers of $i$, and express answers in $a+bi$ form. Always finish with real part first and imaginary coefficient second.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000073",
@@ -252,7 +252,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000725"
       ],
       lessonMarkdown:
-        "Add and subtract complex numbers by combining real parts and imaginary parts. Multiply by expanding and using $i^2=-1$:\n\n$$(a+bi)(c+di)=(ac-bd)+(ad+bc)i.$$\n\nDivision is handled by multiplying top and bottom by the conjugate of the denominator."
+        "What this means:\nAdd and subtract complex numbers by combining real parts and imaginary parts. Multiply by expanding and using $i^2=-1$:\n\n$$(a+bi)(c+di)=(ac-bd)+(ad+bc)i.$$\n\nDivision is handled by multiplying top and bottom by the conjugate of the denominator.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000074",
@@ -279,7 +279,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000732"
       ],
       lessonMarkdown:
-        "Complex addition and multiplication follow the familiar field laws: commutativity, associativity, distributivity, additive inverses, and multiplicative inverses for non-zero numbers. These laws justify ordinary algebraic manipulation, provided $i^2=-1$ is used whenever powers of $i$ appear."
+        "What this means:\nComplex addition and multiplication follow the familiar field laws: commutativity, associativity, distributivity, additive inverses, and multiplicative inverses for non-zero numbers. These laws justify ordinary algebraic manipulation, provided $i^2=-1$ is used whenever powers of $i$ appear.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000075",
@@ -308,7 +308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000745"
       ],
       lessonMarkdown:
-        "To divide by a complex number, multiply by the conjugate of the denominator:\n\n$$\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}.$$\n\nThis makes the denominator real because $(a+bi)(a-bi)=a^2+b^2$."
+        "What this means:\nTo divide by a complex number, multiply by the conjugate of the denominator:\n\n$$\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}.$$\n\nThis makes the denominator real because $(a+bi)(a-bi)=a^2+b^2$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000076",
@@ -337,7 +337,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000755"
       ],
       lessonMarkdown:
-        "For $z=a+bi$, $\\operatorname{Re}(z)=a$, $\\operatorname{Im}(z)=b$, and the conjugate is\n\n$$\\overline{z}=a-bi.$$\n\nConjugation reflects a complex number across the real axis and satisfies $z\\overline{z}=|z|^2$."
+        "What this means:\nFor $z=a+bi$, $\\operatorname{Re}(z)=a$, $\\operatorname{Im}(z)=b$, and the conjugate is\n\n$$\\overline{z}=a-bi.$$\n\nConjugation reflects a complex number across the real axis and satisfies $z\\overline{z}=|z|^2$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000077",
@@ -367,7 +367,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000765"
       ],
       lessonMarkdown:
-        "Two complex numbers are equal exactly when their real parts and imaginary parts match:\n\n$$a+bi=c+di\\iff a=c\\text{ and }b=d.$$\n\nThis turns complex equations into simultaneous real equations."
+        "What this means:\nTwo complex numbers are equal exactly when their real parts and imaginary parts match:\n\n$$a+bi=c+di\\iff a=c\\text{ and }b=d.$$\n\nThis turns complex equations into simultaneous real equations.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000078",
@@ -396,7 +396,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000775"
       ],
       lessonMarkdown:
-        "Conjugate examples often use the identities\n\n$$\\overline{z+w}=\\overline{z}+\\overline{w},\\quad \\overline{zw}=\\overline{z}\\,\\overline{w},\\quad z\\overline{z}=|z|^2.$$\n\nThese identities simplify division, real-imaginary equations, and polynomial root arguments."
+        "What this means:\nConjugate examples often use the identities\n\n$$\\overline{z+w}=\\overline{z}+\\overline{w},\\quad \\overline{zw}=\\overline{z}\\,\\overline{w},\\quad z\\overline{z}=|z|^2.$$\n\nThese identities simplify division, real-imaginary equations, and polynomial root arguments.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000079",
@@ -425,7 +425,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000785"
       ],
       lessonMarkdown:
-        "The Argand diagram represents $z=a+bi$ as the point $(a,b)$ in the plane. The horizontal axis is the real axis and the vertical axis is the imaginary axis. This lets complex arithmetic be interpreted geometrically as movement, reflection, scaling, and rotation."
+        "What this means:\nThe Argand diagram represents $z=a+bi$ as the point $(a,b)$ in the plane. The horizontal axis is the real axis and the vertical axis is the imaginary axis. This lets complex arithmetic be interpreted geometrically as movement, reflection, scaling, and rotation.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000080",
@@ -454,7 +454,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000795"
       ],
       lessonMarkdown:
-        "The real axis consists of complex numbers with imaginary part 0. The imaginary axis consists of complex numbers with real part 0. On the Argand diagram, conjugation reflects a point across the real axis."
+        "What this means:\nThe real axis consists of complex numbers with imaginary part 0. The imaginary axis consists of complex numbers with real part 0. On the Argand diagram, conjugation reflects a point across the real axis.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000081",
@@ -484,7 +484,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000805"
       ],
       lessonMarkdown:
-        "On the Argand diagram, addition acts like vector addition of points from the origin. If $z=a+bi$ and $w=c+di$, then\n\n$$z+w=(a+c)+(b+d)i.$$\n\nConjugation is reflection in the real axis, and multiplication by $i$ rotates by $90^\\circ$ anticlockwise."
+        "What this means:\nOn the Argand diagram, addition acts like vector addition of points from the origin. If $z=a+bi$ and $w=c+di$, then\n\n$$z+w=(a+c)+(b+d)i.$$\n\nConjugation is reflection in the real axis, and multiplication by $i$ rotates by $90^\\circ$ anticlockwise.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000082",
@@ -513,7 +513,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000815"
       ],
       lessonMarkdown:
-        "For $z=a+bi$, the modulus is $|z|=\\sqrt{a^2+b^2}$ and an argument $\\theta$ is an angle from the positive real axis to the point. Polar form is\n\n$$z=r(\\cos\\theta+i\\sin\\theta),\\quad r=|z|.$$\n\nThe principal argument is the chosen representative in the principal interval used by the course notes."
+        "What this means:\nFor $z=a+bi$, the modulus is $|z|=\\sqrt{a^2+b^2}$ and an argument $\\theta$ is an angle from the positive real axis to the point. Polar form is\n\n$$z=r(\\cos\\theta+i\\sin\\theta),\\quad r=|z|.$$\n\nThe principal argument is the chosen representative in the principal interval used by the course notes.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000083",
@@ -542,7 +542,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000825"
       ],
       lessonMarkdown:
-        "Polar conversion requires both a length and a quadrant. The equation $\\tan\\theta=\\frac{b}{a}$ gives a reference angle, but the signs of $a$ and $b$ determine the correct quadrant."
+        "What this means:\nPolar conversion requires both a length and a quadrant. The equation $\\tan\\theta=\\frac{b}{a}$ gives a reference angle, but the signs of $a$ and $b$ determine the correct quadrant.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000084",
@@ -571,7 +571,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000835"
       ],
       lessonMarkdown:
-        "Polar form turns multiplication into multiplying moduli and adding arguments. De Moivre's theorem says\n\n$$\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta).$$\n\nFor $n$th roots, take the $n$th root of the modulus and divide all possible arguments by $n$."
+        "What this means:\nPolar form turns multiplication into multiplying moduli and adding arguments. De Moivre's theorem says\n\n$$\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta).$$\n\nFor $n$th roots, take the $n$th root of the modulus and divide all possible arguments by $n$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000085",
@@ -600,7 +600,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000845"
       ],
       lessonMarkdown:
-        "The $n$th roots of $r(\\cos\\theta+i\\sin\\theta)$ are\n\n$$z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right),\\quad k=0,\\ldots,n-1.$$\n\nThis formula gives roots equally spaced around a circle."
+        "What this means:\nThe $n$th roots of $r(\\cos\\theta+i\\sin\\theta)$ are\n\n$$z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right),\\quad k=0,\\ldots,n-1.$$\n\nThis formula gives roots equally spaced around a circle.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000086",
@@ -628,7 +628,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000853"
       ],
       lessonMarkdown:
-        "Complex polar form and Euler notation connect algebra to trigonometry:\n\n$$e^{i\\theta}=\\cos\\theta+i\\sin\\theta.$$\n\nExpanding powers such as $(\\cos\\theta+i\\sin\\theta)^n$ and comparing real and imaginary parts produces multiple-angle identities."
+        "What this means:\nComplex polar form and Euler notation connect algebra to trigonometry:\n\n$$e^{i\\theta}=\\cos\\theta+i\\sin\\theta.$$\n\nExpanding powers such as $(\\cos\\theta+i\\sin\\theta)^n$ and comparing real and imaginary parts produces multiple-angle identities.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000087",
@@ -657,7 +657,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000865"
       ],
       lessonMarkdown:
-        "Trigonometric applications usually ask you to expand a complex power and compare real or imaginary parts. The real part gives cosine identities; the imaginary part gives sine identities."
+        "What this means:\nTrigonometric applications usually ask you to expand a complex power and compare real or imaginary parts. The real part gives cosine identities; the imaginary part gives sine identities.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000088",
@@ -686,7 +686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000875"
       ],
       lessonMarkdown:
-        "Complex loci translate algebraic conditions into regions on the Argand diagram. The condition\n\n$$|z-a|=r$$\n\nis the circle with centre $a$ and radius $r$. Argument conditions describe rays or sectors, and multiplication by a complex number scales and rotates."
+        "What this means:\nComplex loci translate algebraic conditions into regions on the Argand diagram. The condition\n\n$$|z-a|=r$$\n\nis the circle with centre $a$ and radius $r$. Argument conditions describe rays or sectors, and multiplication by a complex number scales and rotates.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000089",
@@ -715,7 +715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000885"
       ],
       lessonMarkdown:
-        "A condition on $\\arg(z-a)$ describes the direction of the ray from the point $a$ to $z$. Inequalities in modulus describe inside or outside circles; inequalities in argument describe sectors. Multiplication by $re^{i\\theta}$ scales by $r$ and rotates by $\\theta$."
+        "What this means:\nA condition on $\\arg(z-a)$ describes the direction of the ray from the point $a$ to $z$. Inequalities in modulus describe inside or outside circles; inequalities in argument describe sectors. Multiplication by $re^{i\\theta}$ scales by $r$ and rotates by $\\theta$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000090",
@@ -745,7 +745,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000895"
       ],
       lessonMarkdown:
-        "A complex number $\\alpha$ is a root of polynomial $p$ when $p(\\alpha)=0$. The factor theorem links roots and factors:\n\n$$p(\\alpha)=0\\iff (z-\\alpha)\\text{ is a factor of }p(z).$$\n\nOver $\\mathbb{C}$, a degree $n$ polynomial has exactly $n$ roots counting multiplicity."
+        "What this means:\nA complex number $\\alpha$ is a root of polynomial $p$ when $p(\\alpha)=0$. The factor theorem links roots and factors:\n\n$$p(\\alpha)=0\\iff (z-\\alpha)\\text{ is a factor of }p(z).$$\n\nOver $\\mathbb{C}$, a degree $n$ polynomial has exactly $n$ roots counting multiplicity.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000091",
@@ -774,7 +774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000905"
       ],
       lessonMarkdown:
-        "When $\\alpha$ is a root, polynomial division gives $p(z)=(z-\\alpha)q(z)$. This reduces factorisation one root at a time. The remainder theorem says the remainder on division by $z-\\alpha$ is $p(\\alpha)$."
+        "What this means:\nWhen $\\alpha$ is a root, polynomial division gives $p(z)=(z-\\alpha)q(z)$. This reduces factorisation one root at a time. The remainder theorem says the remainder on division by $z-\\alpha$ is $p(\\alpha)$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000092",
@@ -801,7 +801,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000913"
       ],
       lessonMarkdown:
-        "For polynomials with real coefficients, non-real roots occur in conjugate pairs:\n\n$$p(a+bi)=0\\Rightarrow p(a-bi)=0.$$\n\nThis is why real polynomials factor over $\\mathbb{R}$ into real linear factors and irreducible real quadratic factors."
+        "What this means:\nFor polynomials with real coefficients, non-real roots occur in conjugate pairs:\n\n$$p(a+bi)=0\\Rightarrow p(a-bi)=0.$$\n\nThis is why real polynomials factor over $\\mathbb{R}$ into real linear factors and irreducible real quadratic factors.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000093",
@@ -830,7 +830,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000925"
       ],
       lessonMarkdown:
-        "The chapter's polynomial results include the remainder theorem, factor theorem, fundamental theorem of algebra, complex factorisation, conjugate-root theorem, and real factorisation into linear and quadratic factors. Over $\\mathbb{C}$,\n\n$$p(z)=a\\prod_{k=1}^n(z-\\alpha_k)$$\n\nwhen roots are counted with multiplicity."
+        "What this means:\nThe chapter's polynomial results include the remainder theorem, factor theorem, fundamental theorem of algebra, complex factorisation, conjugate-root theorem, and real factorisation into linear and quadratic factors. Over $\\mathbb{C}$,\n\n$$p(z)=a\\prod_{k=1}^n(z-\\alpha_k)$$\n\nwhen roots are counted with multiplicity.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000094",
@@ -859,7 +859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000935"
       ],
       lessonMarkdown:
-        "For a real polynomial with non-real root $\\alpha$, the conjugate root $\\overline{\\alpha}$ gives the real quadratic factor\n\n$$z^2-2\\operatorname{Re}(\\alpha)z+|\\alpha|^2.$$\n\nThis is a fast way to build real factors from complex roots."
+        "What this means:\nFor a real polynomial with non-real root $\\alpha$, the conjugate root $\\overline{\\alpha}$ gives the real quadratic factor\n\n$$z^2-2\\operatorname{Re}(\\alpha)z+|\\alpha|^2.$$\n\nThis is a fast way to build real factors from complex roots.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000095",
@@ -885,7 +885,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000942"
       ],
       lessonMarkdown:
-        "Proof by induction has three parts: prove a base case, assume the statement for $n=k$, and prove it for $n=k+1$. The logical structure is\n\n$$P(1)\\text{ and }P(k)\\Rightarrow P(k+1).$$\n\nIn complex-number contexts, induction is often used for powers, De Moivre-type statements, or binomial expansions."
+        "What this means:\nProof by induction has three parts: prove a base case, assume the statement for $n=k$, and prove it for $n=k+1$. The logical structure is\n\n$$P(1)\\text{ and }P(k)\\Rightarrow P(k+1).$$\n\nIn complex-number contexts, induction is often used for powers, De Moivre-type statements, or binomial expansions.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the starting assumption, the reason for each transformation, and the final conclusion as a connected chain. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000096",
@@ -911,7 +911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000952"
       ],
       lessonMarkdown:
-        "Induction examples reward a clear structure more than a clever shortcut. Write the statement $P(n)$, verify the base case, assume $P(k)$, and transform the $k+1$ case until the induction hypothesis can be inserted."
+        "What this means:\nInduction examples reward a clear structure more than a clever shortcut. Write the statement $P(n)$, verify the base case, assume $P(k)$, and transform the $k+1$ case until the induction hypothesis can be inserted.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000097",
@@ -938,7 +938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000962"
       ],
       lessonMarkdown:
-        "For a non-negative integer $n$, the binomial theorem is\n\n$$(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r.$$\n\nIt is used in this chapter to expand complex powers and compare real and imaginary parts."
+        "What this means:\nFor a non-negative integer $n$, the binomial theorem is\n\n$$(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r.$$\n\nIt is used in this chapter to expand complex powers and compare real and imaginary parts.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000098",
@@ -964,7 +964,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000972"
       ],
       lessonMarkdown:
-        "Binomial examples ask for expansions, coefficients, or complex-number simplifications. The coefficient of $a^{n-r}b^r$ in $(a+b)^n$ is $\\binom{n}{r}$. Keep track of powers of $i$ after expanding."
+        "What this means:\nBinomial examples ask for expansions, coefficients, or complex-number simplifications. The coefficient of $a^{n-r}b^r$ in $(a+b)^n$ is $\\binom{n}{r}$. Keep track of powers of $i$ after expanding.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000099",
@@ -992,7 +992,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000983"
       ],
       lessonMarkdown:
-        "Maple-style complex-number work supports arithmetic, polar conversion, roots, and plotting. In this app the sandbox is local and math.js-backed, so the study skill is still to state the mathematical form first, then use software as an arithmetic check."
+        "What this means:\nMaple-style complex-number work supports arithmetic, polar conversion, roots, and plotting. In this app the sandbox is local and math.js-backed, so the study skill is still to state the mathematical form first, then use software as an arithmetic check.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000100",
@@ -1020,7 +1020,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000993"
       ],
       lessonMarkdown:
-        "Chapter 3 practice mixes arithmetic, conjugates, Argand diagrams, polar form, powers and roots, trigonometric identities, loci, complex polynomials, induction, binomial theorem, and Maple checks. The main exam decision is the form: use standard form for arithmetic and conjugates, polar/exponential form for powers and roots, Argand form for geometry, and factor form for polynomials."
+        "What this means:\nChapter 3 practice mixes arithmetic, conjugates, Argand diagrams, polar form, powers and roots, trigonometric identities, loci, complex polynomials, induction, binomial theorem, and Maple checks. The main exam decision is the form: use standard form for arithmetic and conjugates, polar/exponential form for powers and roots, Argand form for geometry, and factor form for polynomials.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -1035,7 +1035,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.1 Number Systems and Why Complex Numbers Are Needed",
       bodyMarkdown:
-        "The number systems grow when old systems cannot solve natural equations. The nesting is\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}.$$\n\nComplex numbers extend real numbers so equations such as $x^2+1=0$ have solutions. In this chapter, the extension is not optional background: it lets algebra, geometry, trigonometry, and polynomials use one consistent number system.",
+        "What this means:\nThe number systems grow when old systems cannot solve natural equations. The nesting is\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}.$$\n\nComplex numbers extend real numbers so equations such as $x^2+1=0$ have solutions. In this chapter, the extension is not optional background: it lets algebra, geometry, trigonometry, and polynomials use one consistent number system.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}",
       sourceRefs: [
@@ -1067,7 +1067,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.1 Nested Number Systems and Closure",
       bodyMarkdown:
-        "A number system is useful when it is closed under the operations being used. Real numbers are not closed under solving every polynomial equation, because $x^2=-1$ has no real solution. Complex numbers repair this by introducing $i$ with\n\n$$i^2=-1.$$\n\nEvery real number is also complex, since $a=a+0i$.",
+        "What this means:\nA number system is useful when it is closed under the operations being used. Real numbers are not closed under solving every polynomial equation, because $x^2=-1$ has no real solution. Complex numbers repair this by introducing $i$ with\n\n$$i^2=-1.$$\n\nEvery real number is also complex, since $a=a+0i$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "i^2=-1",
       sourceRefs: [
         {
@@ -1098,7 +1098,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.2 The Imaginary Unit and Standard Form",
       bodyMarkdown:
-        "A complex number is written in standard form\n\n$$z=a+bi,$$\n\nwhere $a,b\\in\\mathbb{R}$ and $i^2=-1$. The real part is $a$ and the imaginary part is $b$. The imaginary part is the real coefficient of $i$, not the term $bi$ itself.",
+        "What this means:\nA complex number is written in standard form\n\n$$z=a+bi,$$\n\nwhere $a,b\\in\\mathbb{R}$ and $i^2=-1$. The real part is $a$ and the imaginary part is $b$. The imaginary part is the real coefficient of $i$, not the term $bi$ itself.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "z=a+bi",
       sourceRefs: [
         {
@@ -1129,7 +1129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.2 Definitions of $i$ and $a+bi$",
       bodyMarkdown:
-        "The imaginary unit is defined by $i^2=-1$. Powers of $i$ repeat every four powers:\n\n$$i^0=1,\\quad i^1=i,\\quad i^2=-1,\\quad i^3=-i,\\quad i^4=1.$$\n\nThis cycle is the quickest way to simplify powers of $i$.",
+        "What this means:\nThe imaginary unit is defined by $i^2=-1$. Powers of $i$ repeat every four powers:\n\n$$i^0=1,\\quad i^1=i,\\quad i^2=-1,\\quad i^3=-i,\\quad i^4=1.$$\n\nThis cycle is the quickest way to simplify powers of $i$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "i^2=-1",
       sourceRefs: [
         {
@@ -1160,7 +1160,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.2 Standard Form Computations",
       bodyMarkdown:
-        "Introductory complex-number computations ask you to identify real and imaginary parts, rewrite powers of $i$, and express answers in $a+bi$ form. Always finish with real part first and imaginary coefficient second.",
+        "What this means:\nIntroductory complex-number computations ask you to identify real and imaginary parts, rewrite powers of $i$, and express answers in $a+bi$ form. Always finish with real part first and imaginary coefficient second.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "i^4=1",
       sourceRefs: [
         {
@@ -1191,7 +1191,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.3 Complex Arithmetic Rules",
       bodyMarkdown:
-        "Add and subtract complex numbers by combining real parts and imaginary parts. Multiply by expanding and using $i^2=-1$:\n\n$$(a+bi)(c+di)=(ac-bd)+(ad+bc)i.$$\n\nDivision is handled by multiplying top and bottom by the conjugate of the denominator.",
+        "What this means:\nAdd and subtract complex numbers by combining real parts and imaginary parts. Multiply by expanding and using $i^2=-1$:\n\n$$(a+bi)(c+di)=(ac-bd)+(ad+bc)i.$$\n\nDivision is handled by multiplying top and bottom by the conjugate of the denominator.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
       sourceRefs: [
         {
@@ -1222,7 +1222,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.3 Arithmetic Laws for Complex Numbers",
       bodyMarkdown:
-        "Complex addition and multiplication follow the familiar field laws: commutativity, associativity, distributivity, additive inverses, and multiplicative inverses for non-zero numbers. These laws justify ordinary algebraic manipulation, provided $i^2=-1$ is used whenever powers of $i$ appear.",
+        "What this means:\nComplex addition and multiplication follow the familiar field laws: commutativity, associativity, distributivity, additive inverses, and multiplicative inverses for non-zero numbers. These laws justify ordinary algebraic manipulation, provided $i^2=-1$ is used whenever powers of $i$ appear.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "z+w=w+z",
       sourceRefs: [
         {
@@ -1250,7 +1250,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.3 Arithmetic and Division Examples",
       bodyMarkdown:
-        "To divide by a complex number, multiply by the conjugate of the denominator:\n\n$$\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}.$$\n\nThis makes the denominator real because $(a+bi)(a-bi)=a^2+b^2$.",
+        "What this means:\nTo divide by a complex number, multiply by the conjugate of the denominator:\n\n$$\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}.$$\n\nThis makes the denominator real because $(a+bi)(a-bi)=a^2+b^2$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}",
       sourceRefs: [
         {
@@ -1281,7 +1281,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.4 Real Part, Imaginary Part, and Conjugate",
       bodyMarkdown:
-        "For $z=a+bi$, $\\operatorname{Re}(z)=a$, $\\operatorname{Im}(z)=b$, and the conjugate is\n\n$$\\overline{z}=a-bi.$$\n\nConjugation reflects a complex number across the real axis and satisfies $z\\overline{z}=|z|^2$.",
+        "What this means:\nFor $z=a+bi$, $\\operatorname{Re}(z)=a$, $\\operatorname{Im}(z)=b$, and the conjugate is\n\n$$\\overline{z}=a-bi.$$\n\nConjugation reflects a complex number across the real axis and satisfies $z\\overline{z}=|z|^2$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\overline{a+bi}=a-bi",
       sourceRefs: [
         {
@@ -1312,7 +1312,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.4 Equality by Real and Imaginary Parts",
       bodyMarkdown:
-        "Two complex numbers are equal exactly when their real parts and imaginary parts match:\n\n$$a+bi=c+di\\iff a=c\\text{ and }b=d.$$\n\nThis turns complex equations into simultaneous real equations.",
+        "What this means:\nTwo complex numbers are equal exactly when their real parts and imaginary parts match:\n\n$$a+bi=c+di\\iff a=c\\text{ and }b=d.$$\n\nThis turns complex equations into simultaneous real equations.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "a+bi=c+di\\iff a=c\\text{ and }b=d",
       sourceRefs: [
         {
@@ -1343,7 +1343,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.4 Conjugate Manipulation Examples",
       bodyMarkdown:
-        "Conjugate examples often use the identities\n\n$$\\overline{z+w}=\\overline{z}+\\overline{w},\\quad \\overline{zw}=\\overline{z}\\,\\overline{w},\\quad z\\overline{z}=|z|^2.$$\n\nThese identities simplify division, real-imaginary equations, and polynomial root arguments.",
+        "What this means:\nConjugate examples often use the identities\n\n$$\\overline{z+w}=\\overline{z}+\\overline{w},\\quad \\overline{zw}=\\overline{z}\\,\\overline{w},\\quad z\\overline{z}=|z|^2.$$\n\nThese identities simplify division, real-imaginary equations, and polynomial root arguments.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\overline{zw}=\\overline{z}\\,\\overline{w}",
       sourceRefs: [
         {
@@ -1374,7 +1374,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.5 Argand Diagram",
       bodyMarkdown:
-        "The Argand diagram represents $z=a+bi$ as the point $(a,b)$ in the plane. The horizontal axis is the real axis and the vertical axis is the imaginary axis. This lets complex arithmetic be interpreted geometrically as movement, reflection, scaling, and rotation.",
+        "What this means:\nThe Argand diagram represents $z=a+bi$ as the point $(a,b)$ in the plane. The horizontal axis is the real axis and the vertical axis is the imaginary axis. This lets complex arithmetic be interpreted geometrically as movement, reflection, scaling, and rotation.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "z=a+bi\\leftrightarrow(a,b)",
       sourceRefs: [
         {
@@ -1405,7 +1405,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.5 Real and Imaginary Axes",
       bodyMarkdown:
-        "The real axis consists of complex numbers with imaginary part 0. The imaginary axis consists of complex numbers with real part 0. On the Argand diagram, conjugation reflects a point across the real axis.",
+        "What this means:\nThe real axis consists of complex numbers with imaginary part 0. The imaginary axis consists of complex numbers with real part 0. On the Argand diagram, conjugation reflects a point across the real axis.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\operatorname{Im}(z)=0",
       sourceRefs: [
         {
@@ -1436,7 +1436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.5 Argand Diagram Computations",
       bodyMarkdown:
-        "On the Argand diagram, addition acts like vector addition of points from the origin. If $z=a+bi$ and $w=c+di$, then\n\n$$z+w=(a+c)+(b+d)i.$$\n\nConjugation is reflection in the real axis, and multiplication by $i$ rotates by $90^\\circ$ anticlockwise.",
+        "What this means:\nOn the Argand diagram, addition acts like vector addition of points from the origin. If $z=a+bi$ and $w=c+di$, then\n\n$$z+w=(a+c)+(b+d)i.$$\n\nConjugation is reflection in the real axis, and multiplication by $i$ rotates by $90^\\circ$ anticlockwise.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "z+w\\leftrightarrow(a+c,b+d)",
       sourceRefs: [
         {
@@ -1467,7 +1467,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.6 Modulus, Argument, and Polar Form",
       bodyMarkdown:
-        "For $z=a+bi$, the modulus is $|z|=\\sqrt{a^2+b^2}$ and an argument $\\theta$ is an angle from the positive real axis to the point. Polar form is\n\n$$z=r(\\cos\\theta+i\\sin\\theta),\\quad r=|z|.$$\n\nThe principal argument is the chosen representative in the principal interval used by the course notes.",
+        "What this means:\nFor $z=a+bi$, the modulus is $|z|=\\sqrt{a^2+b^2}$ and an argument $\\theta$ is an angle from the positive real axis to the point. Polar form is\n\n$$z=r(\\cos\\theta+i\\sin\\theta),\\quad r=|z|.$$\n\nThe principal argument is the chosen representative in the principal interval used by the course notes.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -1498,7 +1498,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.6 Polar Conversion Examples",
       bodyMarkdown:
-        "Polar conversion requires both a length and a quadrant. The equation $\\tan\\theta=\\frac{b}{a}$ gives a reference angle, but the signs of $a$ and $b$ determine the correct quadrant.",
+        "What this means:\nPolar conversion requires both a length and a quadrant. The equation $\\tan\\theta=\\frac{b}{a}$ gives a reference angle, but the signs of $a$ and $b$ determine the correct quadrant.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\tan\\theta=\\frac{b}{a}",
       sourceRefs: [
         {
@@ -1529,7 +1529,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.7 Polar Arithmetic, De Moivre, and Roots",
       bodyMarkdown:
-        "Polar form turns multiplication into multiplying moduli and adding arguments. De Moivre's theorem says\n\n$$\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta).$$\n\nFor $n$th roots, take the $n$th root of the modulus and divide all possible arguments by $n$.",
+        "What this means:\nPolar form turns multiplication into multiplying moduli and adding arguments. De Moivre's theorem says\n\n$$\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta).$$\n\nFor $n$th roots, take the $n$th root of the modulus and divide all possible arguments by $n$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta)",
       sourceRefs: [
@@ -1561,7 +1561,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.7 Powers and Roots Examples",
       bodyMarkdown:
-        "The $n$th roots of $r(\\cos\\theta+i\\sin\\theta)$ are\n\n$$z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right),\\quad k=0,\\ldots,n-1.$$\n\nThis formula gives roots equally spaced around a circle.",
+        "What this means:\nThe $n$th roots of $r(\\cos\\theta+i\\sin\\theta)$ are\n\n$$z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right),\\quad k=0,\\ldots,n-1.$$\n\nThis formula gives roots equally spaced around a circle.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right)",
       sourceRefs: [
@@ -1593,7 +1593,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A3.8 Trigonometric Identities from Complex Numbers",
       bodyMarkdown:
-        "Complex polar form and Euler notation connect algebra to trigonometry:\n\n$$e^{i\\theta}=\\cos\\theta+i\\sin\\theta.$$\n\nExpanding powers such as $(\\cos\\theta+i\\sin\\theta)^n$ and comparing real and imaginary parts produces multiple-angle identities.",
+        "What this means:\nComplex polar form and Euler notation connect algebra to trigonometry:\n\n$$e^{i\\theta}=\\cos\\theta+i\\sin\\theta.$$\n\nExpanding powers such as $(\\cos\\theta+i\\sin\\theta)^n$ and comparing real and imaginary parts produces multiple-angle identities.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "e^{i\\theta}=\\cos\\theta+i\\sin\\theta",
       sourceRefs: [
         {
@@ -1622,7 +1622,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.8 Trigonometric Computation Examples",
       bodyMarkdown:
-        "Trigonometric applications usually ask you to expand a complex power and compare real or imaginary parts. The real part gives cosine identities; the imaginary part gives sine identities.",
+        "What this means:\nTrigonometric applications usually ask you to expand a complex power and compare real or imaginary parts. The real part gives cosine identities; the imaginary part gives sine identities.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta",
       sourceRefs: [
         {
@@ -1653,7 +1653,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A3.9 Complex Loci and Geometric Operations",
       bodyMarkdown:
-        "Complex loci translate algebraic conditions into regions on the Argand diagram. The condition\n\n$$|z-a|=r$$\n\nis the circle with centre $a$ and radius $r$. Argument conditions describe rays or sectors, and multiplication by a complex number scales and rotates.",
+        "What this means:\nComplex loci translate algebraic conditions into regions on the Argand diagram. The condition\n\n$$|z-a|=r$$\n\nis the circle with centre $a$ and radius $r$. Argument conditions describe rays or sectors, and multiplication by a complex number scales and rotates.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "|z-a|=r",
       sourceRefs: [
         {
@@ -1684,7 +1684,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.9 Loci and Rotation Examples",
       bodyMarkdown:
-        "A condition on $\\arg(z-a)$ describes the direction of the ray from the point $a$ to $z$. Inequalities in modulus describe inside or outside circles; inequalities in argument describe sectors. Multiplication by $re^{i\\theta}$ scales by $r$ and rotates by $\\theta$.",
+        "What this means:\nA condition on $\\arg(z-a)$ describes the direction of the ray from the point $a$ to $z$. Inequalities in modulus describe inside or outside circles; inequalities in argument describe sectors. Multiplication by $re^{i\\theta}$ scales by $r$ and rotates by $\\theta$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\arg(z-a)=\\theta",
       sourceRefs: [
         {
@@ -1715,7 +1715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.10 Complex Polynomial Roots and Factors",
       bodyMarkdown:
-        "A complex number $\\alpha$ is a root of polynomial $p$ when $p(\\alpha)=0$. The factor theorem links roots and factors:\n\n$$p(\\alpha)=0\\iff (z-\\alpha)\\text{ is a factor of }p(z).$$\n\nOver $\\mathbb{C}$, a degree $n$ polynomial has exactly $n$ roots counting multiplicity.",
+        "What this means:\nA complex number $\\alpha$ is a root of polynomial $p$ when $p(\\alpha)=0$. The factor theorem links roots and factors:\n\n$$p(\\alpha)=0\\iff (z-\\alpha)\\text{ is a factor of }p(z).$$\n\nOver $\\mathbb{C}$, a degree $n$ polynomial has exactly $n$ roots counting multiplicity.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "p(\\alpha)=0\\iff (z-\\alpha)\\text{ is a factor of }p(z)",
       sourceRefs: [
         {
@@ -1746,7 +1746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.10 Roots and Factors",
       bodyMarkdown:
-        "When $\\alpha$ is a root, polynomial division gives $p(z)=(z-\\alpha)q(z)$. This reduces factorisation one root at a time. The remainder theorem says the remainder on division by $z-\\alpha$ is $p(\\alpha)$.",
+        "What this means:\nWhen $\\alpha$ is a root, polynomial division gives $p(z)=(z-\\alpha)q(z)$. This reduces factorisation one root at a time. The remainder theorem says the remainder on division by $z-\\alpha$ is $p(\\alpha)$.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "p(z)=(z-\\alpha)q(z)",
       sourceRefs: [
         {
@@ -1777,7 +1777,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.10 Real-Coefficient Factorisation",
       bodyMarkdown:
-        "For polynomials with real coefficients, non-real roots occur in conjugate pairs:\n\n$$p(a+bi)=0\\Rightarrow p(a-bi)=0.$$\n\nThis is why real polynomials factor over $\\mathbb{R}$ into real linear factors and irreducible real quadratic factors.",
+        "What this means:\nFor polynomials with real coefficients, non-real roots occur in conjugate pairs:\n\n$$p(a+bi)=0\\Rightarrow p(a-bi)=0.$$\n\nThis is why real polynomials factor over $\\mathbb{R}$ into real linear factors and irreducible real quadratic factors.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       sourceRefs: [
         {
@@ -1806,7 +1806,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.10 Polynomial Theorem Family",
       bodyMarkdown:
-        "The chapter's polynomial results include the remainder theorem, factor theorem, fundamental theorem of algebra, complex factorisation, conjugate-root theorem, and real factorisation into linear and quadratic factors. Over $\\mathbb{C}$,\n\n$$p(z)=a\\prod_{k=1}^n(z-\\alpha_k)$$\n\nwhen roots are counted with multiplicity.",
+        "What this means:\nThe chapter's polynomial results include the remainder theorem, factor theorem, fundamental theorem of algebra, complex factorisation, conjugate-root theorem, and real factorisation into linear and quadratic factors. Over $\\mathbb{C}$,\n\n$$p(z)=a\\prod_{k=1}^n(z-\\alpha_k)$$\n\nwhen roots are counted with multiplicity.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "p(z)=a\\prod_{k=1}^n(z-\\alpha_k)",
       sourceRefs: [
         {
@@ -1837,7 +1837,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.10 Polynomial Computation Examples",
       bodyMarkdown:
-        "For a real polynomial with non-real root $\\alpha$, the conjugate root $\\overline{\\alpha}$ gives the real quadratic factor\n\n$$z^2-2\\operatorname{Re}(\\alpha)z+|\\alpha|^2.$$\n\nThis is a fast way to build real factors from complex roots.",
+        "What this means:\nFor a real polynomial with non-real root $\\alpha$, the conjugate root $\\overline{\\alpha}$ gives the real quadratic factor\n\n$$z^2-2\\operatorname{Re}(\\alpha)z+|\\alpha|^2.$$\n\nThis is a fast way to build real factors from complex roots.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "z^2-2\\operatorname{Re}(\\alpha)z+|\\alpha|^2",
       sourceRefs: [
         {
@@ -1868,7 +1868,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "proof",
       title: "A3.11 Proof by Induction",
       bodyMarkdown:
-        "Proof by induction has three parts: prove a base case, assume the statement for $n=k$, and prove it for $n=k+1$. The logical structure is\n\n$$P(1)\\text{ and }P(k)\\Rightarrow P(k+1).$$\n\nIn complex-number contexts, induction is often used for powers, De Moivre-type statements, or binomial expansions.",
+        "What this means:\nProof by induction has three parts: prove a base case, assume the statement for $n=k$, and prove it for $n=k+1$. The logical structure is\n\n$$P(1)\\text{ and }P(k)\\Rightarrow P(k+1).$$\n\nIn complex-number contexts, induction is often used for powers, De Moivre-type statements, or binomial expansions.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the starting assumption, the reason for each transformation, and the final conclusion as a connected chain. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "P(1)\\text{ and }P(k)\\Rightarrow P(k+1)",
       sourceRefs: [
         {
@@ -1896,7 +1896,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.11 Induction Examples",
       bodyMarkdown:
-        "Induction examples reward a clear structure more than a clever shortcut. Write the statement $P(n)$, verify the base case, assume $P(k)$, and transform the $k+1$ case until the induction hypothesis can be inserted.",
+        "What this means:\nInduction examples reward a clear structure more than a clever shortcut. Write the statement $P(n)$, verify the base case, assume $P(k)$, and transform the $k+1$ case until the induction hypothesis can be inserted.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\sum_{r=1}^n r=\\frac{n(n+1)}{2}",
       sourceRefs: [
         {
@@ -1924,7 +1924,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.12 Binomial Theorem",
       bodyMarkdown:
-        "For a non-negative integer $n$, the binomial theorem is\n\n$$(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r.$$\n\nIt is used in this chapter to expand complex powers and compare real and imaginary parts.",
+        "What this means:\nFor a non-negative integer $n$, the binomial theorem is\n\n$$(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r.$$\n\nIt is used in this chapter to expand complex powers and compare real and imaginary parts.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r",
       sourceRefs: [
         {
@@ -1952,7 +1952,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.12 Binomial Computation Examples",
       bodyMarkdown:
-        "Binomial examples ask for expansions, coefficients, or complex-number simplifications. The coefficient of $a^{n-r}b^r$ in $(a+b)^n$ is $\\binom{n}{r}$. Keep track of powers of $i$ after expanding.",
+        "What this means:\nBinomial examples ask for expansions, coefficients, or complex-number simplifications. The coefficient of $a^{n-r}b^r$ in $(a+b)^n$ is $\\binom{n}{r}$. Keep track of powers of $i$ after expanding.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\binom{n}{r}",
       sourceRefs: [
         {
@@ -1980,7 +1980,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A3.13 Maple-Style Complex Number Workflow",
       bodyMarkdown:
-        "Maple-style complex-number work supports arithmetic, polar conversion, roots, and plotting. In this app the sandbox is local and math.js-backed, so the study skill is still to state the mathematical form first, then use software as an arithmetic check.",
+        "What this means:\nMaple-style complex-number work supports arithmetic, polar conversion, roots, and plotting. In this app the sandbox is local and math.js-backed, so the study skill is still to state the mathematical form first, then use software as an arithmetic check.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -2009,7 +2009,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3 Practice Strategy",
       bodyMarkdown:
-        "Chapter 3 practice mixes arithmetic, conjugates, Argand diagrams, polar form, powers and roots, trigonometric identities, loci, complex polynomials, induction, binomial theorem, and Maple checks. The main exam decision is the form: use standard form for arithmetic and conjugates, polar/exponential form for powers and roots, Argand form for geometry, and factor form for polynomials.",
+        "What this means:\nChapter 3 practice mixes arithmetic, conjugates, Argand diagrams, polar form, powers and roots, trigonometric identities, loci, complex polynomials, induction, binomial theorem, and Maple checks. The main exam decision is the form: use standard form for arithmetic and conjugates, polar/exponential form for powers and roots, Argand form for geometry, and factor form for polynomials.\n\nWhy this matters:\nComplex numbers let algebra and geometry work together. Polar and exponential forms make multiplication, powers, roots, and trigonometric identities much easier.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.\n\nSmall example to anchor it:\nFor $z=1+i$, write $|z|=\\sqrt2$ and $\\arg z=\\pi/4$ before using powers or roots.\n\nCommon trap:\nForgetting that arguments are multi-valued modulo 2\\pi.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -2039,12 +2039,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A3.1-T",
       title: "Classify numbers by system",
       promptMarkdown:
-        "Classify $-3$, $\\frac{2}{5}$, $\\sqrt{2}$, and $2+3i$ by the smallest usual number system containing each.",
+        "Goal: Classify $-3$, $\\frac{2}{5}$, $\\sqrt{2}$, and $2+3i$ by the smallest usual number system containing each. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: review of number systems N, Z, Q, R, C and the motivation for extending number systems.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$-3$ is an integer, so it is in $\\mathbb{Z}$.",
         "$\\frac{2}{5}$ is rational, so it is in $\\mathbb{Q}$.",
         "$\\sqrt2$ is real but not rational, so it is in $\\mathbb{R}$.",
-        "$2+3i$ is complex and non-real, so it is in $\\mathbb{C}$."
+        "$2+3i$ is complex and non-real, so it is in $\\mathbb{C}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "The exam move is to identify the smallest useful system, then use the larger nesting only when needed.",
@@ -2066,12 +2071,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000069",
       inventoryCode: "A3.1-D",
       title: "Explain the closure motivation",
-      promptMarkdown: "Why does $x^2+1=0$ motivate the complex numbers?",
+      promptMarkdown:
+        "Goal: Why does $x^2+1=0$ motivate the complex numbers? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: nested number systems; closure motivation for complex numbers.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Rewrite the equation as $x^2=-1$.",
         "No real number has square $-1$.",
         "Introduce $i$ with $i^2=-1$.",
-        "Then $x=i$ and $x=-i$ solve the equation in $\\mathbb{C}$."
+        "Then $x=i$ and $x=-i$ solve the equation in $\\mathbb{C}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Complex numbers are introduced so algebraic equations that fail over $\\mathbb{R}$ can be solved.",
@@ -2094,11 +2105,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A3.2-T",
       title: "Read real and imaginary parts",
       promptMarkdown:
-        "For $z=-4+7i$, identify $\\operatorname{Re}(z)$ and $\\operatorname{Im}(z)$.",
+        "Goal: For $z=-4+7i$, identify $\\operatorname{Re}(z)$ and $\\operatorname{Im}(z)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: imaginary unit and standard complex form.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compare $z=-4+7i$ with $a+bi$.",
         "The real part is $a=-4$.",
-        "The imaginary part is $b=7$."
+        "The imaginary part is $b=7$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "$\\operatorname{Im}(z)=7$, not $7i$.",
       sourceRefs: [
@@ -2119,11 +2135,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000071",
       inventoryCode: "A3.2-D",
       title: "Simplify a power of $i$",
-      promptMarkdown: "Simplify $i^{37}$.",
+      promptMarkdown:
+        "Goal: Simplify $i^{37}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: i with i^2 = -1; complex number a + bi.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Powers of $i$ repeat modulo 4.",
         "Since $37=4\\cdot9+1$, $i^{37}=i^1$.",
-        "Therefore $i^{37}=i$."
+        "Therefore $i^{37}=i$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "Reduce the exponent modulo 4 before simplifying.",
       sourceRefs: [
@@ -2144,11 +2166,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000072",
       inventoryCode: "A3.2-C",
       title: "Rewrite in standard form",
-      promptMarkdown: "Simplify $3i^2-2i^3+5$.",
+      promptMarkdown:
+        "Goal: Simplify $3i^2-2i^3+5$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: identify real and imaginary parts; rewrite powers of i.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $i^2=-1$ and $i^3=-i$.",
         "$3i^2-2i^3+5=3(-1)-2(-i)+5$.",
-        "This becomes $2+2i$."
+        "This becomes $2+2i$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "The final standard form is $2+2i$.",
       sourceRefs: [
@@ -2169,11 +2197,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000073",
       inventoryCode: "A3.3-T",
       title: "Multiply complex numbers",
-      promptMarkdown: "Compute $(2+3i)(1-4i)$.",
+      promptMarkdown:
+        "Goal: Compute $(2+3i)(1-4i)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Expand: $2-8i+3i-12i^2$.",
         "Use $i^2=-1$, so $-12i^2=12$.",
-        "Combine real and imaginary parts to get $14-5i$."
+        "Combine real and imaginary parts to get $14-5i$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "The standard-form answer is $14-5i$.",
       sourceRefs: [
@@ -2194,12 +2228,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000074",
       inventoryCode: "A3.3-H",
       title: "Use distributivity",
-      promptMarkdown: "Explain why $z(w+u)=zw+zu$ can be used for complex numbers.",
+      promptMarkdown:
+        "Goal: Explain why $z(w+u)=zw+zu$ can be used for complex numbers. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: [X] addition and multiplication laws for complex numbers.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Write $z$, $w$, and $u$ in standard form.",
         "Complex multiplication is defined by real arithmetic plus $i^2=-1$.",
         "Real-number distributivity applies to the expanded components.",
-        "Therefore the complex distributive law holds."
+        "Therefore the complex distributive law holds.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "The extension to complex numbers preserves the algebraic laws used in polynomial work.",
@@ -2221,12 +2261,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000075",
       inventoryCode: "A3.3-C",
       title: "Divide complex numbers",
-      promptMarkdown: "Write $\\frac{3+2i}{1-i}$ in standard form.",
+      promptMarkdown:
+        "Goal: Write $\\frac{3+2i}{1-i}$ in standard form. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: simplify complex arithmetic; divide by complex numbers using conjugates.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Multiply numerator and denominator by $1+i$.",
         "$\\frac{3+2i}{1-i}=\\frac{(3+2i)(1+i)}{(1-i)(1+i)}$.",
         "The numerator is $1+5i$ and the denominator is $2$.",
-        "So the answer is $\\frac12+\\frac52 i$."
+        "So the answer is $\\frac12+\\frac52 i$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "Use the conjugate to force a real denominator.",
       sourceRefs: [
@@ -2247,11 +2293,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000076",
       inventoryCode: "A3.4-D",
       title: "Compute a conjugate product",
-      promptMarkdown: "For $z=3-4i$, find $\\overline{z}$ and $z\\overline{z}$.",
+      promptMarkdown:
+        "Goal: For $z=3-4i$, find $\\overline{z}$ and $z\\overline{z}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$\\overline{z}=3+4i$.",
         "$z\\overline{z}=(3-4i)(3+4i)$.",
-        "This equals $3^2+4^2=25$."
+        "This equals $3^2+4^2=25$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "Conjugate products are real and non-negative.",
       sourceRefs: [
@@ -2272,11 +2324,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000077",
       inventoryCode: "A3.4-H",
       title: "Solve using real and imaginary parts",
-      promptMarkdown: "If $x+2i=3+yi$, find $x$ and $y$.",
+      promptMarkdown:
+        "Goal: If $x+2i=3+yi$, find $x$ and $y$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: equality of complex numbers by equality of real and imaginary parts.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Match real parts: $x=3$.",
         "Match imaginary parts: $2=y$.",
-        "Therefore $x=3$ and $y=2$."
+        "Therefore $x=3$ and $y=2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Matching components is the complex-number version of vector equality.",
@@ -2298,12 +2356,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000078",
       inventoryCode: "A3.4-C",
       title: "Use conjugates in an equation",
-      promptMarkdown: "Solve $z+overline{z}=6$ for the real part of $z$.",
+      promptMarkdown:
+        "Goal: Solve $z+overline{z}=6$ for the real part of $z$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: manipulate conjugates; solve equations using real/imaginary parts.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $z=a+bi$.",
         "Then $z+overline{z}=(a+bi)+(a-bi)=2a$.",
         "Set $2a=6$.",
-        "Thus $a=3$."
+        "Thus $a=3$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "The equation determines $\\operatorname{Re}(z)=3$ but leaves the imaginary part free.",
@@ -2325,11 +2389,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000079",
       inventoryCode: "A3.5-T",
       title: "Plot a complex number",
-      promptMarkdown: "Describe where $-2+3i$ lies on the Argand diagram.",
+      promptMarkdown:
+        "Goal: Describe where $-2+3i$ lies on the Argand diagram. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: the Argand diagram and complex numbers as plane points/vectors.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The real part is $-2$, so move 2 units left.",
         "The imaginary part is $3$, so move 3 units up.",
-        "The point is $(-2,3)$."
+        "The point is $(-2,3)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Argand coordinates are $(\\operatorname{Re}z,\\operatorname{Im}z)$.",
@@ -2351,11 +2421,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000080",
       inventoryCode: "A3.5-D",
       title: "Recognise an axis",
-      promptMarkdown: "Which axis contains $-5i$?",
+      promptMarkdown:
+        "Goal: Which axis contains $-5i$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Argand diagram; real axis; imaginary axis.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$-5i=0-5i$.",
         "Its real part is 0.",
-        "Therefore it lies on the imaginary axis."
+        "Therefore it lies on the imaginary axis.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "Pure imaginary numbers lie on the imaginary axis.",
       sourceRefs: [
@@ -2376,11 +2452,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000081",
       inventoryCode: "A3.5-C",
       title: "Interpret multiplication by $i$",
-      promptMarkdown: "Find $i(2+i)$ and describe the Argand movement.",
+      promptMarkdown:
+        "Goal: Find $i(2+i)$ and describe the Argand movement. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: plot complex numbers and geometric operations in the complex plane.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $i(2+i)=2i+i^2$.",
         "Use $i^2=-1$ to get $-1+2i$.",
-        "The point $(2,1)$ rotates to $(-1,2)$."
+        "The point $(2,1)$ rotates to $(-1,2)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Multiplication by $i$ is a $90^\\circ$ anticlockwise rotation.",
@@ -2402,11 +2484,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000082",
       inventoryCode: "A3.6-D",
       title: "Convert to polar form",
-      promptMarkdown: "Write $1+i$ in polar form.",
+      promptMarkdown:
+        "Goal: Write $1+i$ in polar form. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The modulus is $r=\\sqrt{1^2+1^2}=\\sqrt2$.",
         "The argument is $\\theta=\\frac{\\pi}{4}$.",
-        "Thus $1+i=\\sqrt2\\left(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4}\\right)$."
+        "Thus $1+i=\\sqrt2\\left(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4}\\right)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "Check the quadrant before choosing the argument.",
       sourceRefs: [
@@ -2427,12 +2515,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000083",
       inventoryCode: "A3.6-C",
       title: "Handle a quadrant choice",
-      promptMarkdown: "Find a polar form for $-1+i$.",
+      promptMarkdown:
+        "Goal: Find a polar form for $-1+i$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The modulus is $\\sqrt2$.",
         "The point $(-1,1)$ is in quadrant II.",
         "The argument is $\\frac{3\\pi}{4}$.",
-        "So $-1+i=\\sqrt2\\left(\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4}\\right)$."
+        "So $-1+i=\\sqrt2\\left(\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4}\\right)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "The reference angle is $\\frac{\\pi}{4}$, but the quadrant changes the argument.",
@@ -2454,10 +2548,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000084",
       inventoryCode: "A3.7-H",
       title: "Use De Moivre's theorem",
-      promptMarkdown: "Compute $(\\cos\\theta+i\\sin\\theta)^3$.",
+      promptMarkdown:
+        "Goal: Compute $(\\cos\\theta+i\\sin\\theta)^3$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use De Moivre with $r=1$ and $n=3$.",
-        "$(\\cos\\theta+i\\sin\\theta)^3=\\cos3\\theta+i\\sin3\\theta$."
+        "$(\\cos\\theta+i\\sin\\theta)^3=\\cos3\\theta+i\\sin3\\theta$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Powers multiply arguments; roots split arguments into several possibilities.",
@@ -2479,11 +2579,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000085",
       inventoryCode: "A3.7-C",
       title: "Find cube roots of 1",
-      promptMarkdown: "Find the cube roots of $1$.",
+      promptMarkdown:
+        "Goal: Find the cube roots of $1$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Write $1=\\cos0+i\\sin0$.",
         "The roots have arguments $\\frac{0+2\\pi k}{3}$ for $k=0,1,2$.",
-        "The roots are $1$, $\\cos\\frac{2\\pi}{3}+i\\sin\\frac{2\\pi}{3}$, and $\\cos\\frac{4\\pi}{3}+i\\sin\\frac{4\\pi}{3}$."
+        "The roots are $1$, $\\cos\\frac{2\\pi}{3}+i\\sin\\frac{2\\pi}{3}$, and $\\cos\\frac{4\\pi}{3}+i\\sin\\frac{4\\pi}{3}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "Roots of unity are evenly spaced on the unit circle.",
       sourceRefs: [
@@ -2505,11 +2611,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A3.8-A",
       title: "Recover a double-angle identity",
       promptMarkdown:
-        "Use $(\\cos\\theta+i\\sin\\theta)^2$ to identify $\\cos2\\theta$.",
+        "Goal: Use $(\\cos\\theta+i\\sin\\theta)^2$ to identify $\\cos2\\theta$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: derive and use trigonometric identities from complex exponentials/polar form.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "By De Moivre, $(\\cos\\theta+i\\sin\\theta)^2=\\cos2\\theta+i\\sin2\\theta$.",
         "Expanding gives $\\cos^2\\theta-\\sin^2\\theta+2i\\sin\\theta\\cos\\theta$.",
-        "Compare real parts."
+        "Compare real parts.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "$\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta$.",
       sourceRefs: [
@@ -2531,12 +2642,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A3.8-C",
       title: "Find a triple-angle sine identity",
       promptMarkdown:
-        "Use De Moivre to state $\\sin3\\theta$ in terms of $\\sin\\theta$.",
+        "Goal: Use De Moivre to state $\\sin3\\theta$ in terms of $\\sin\\theta$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: express powers of sine/cosine; derive multiple-angle identities.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Expand $(\\cos\\theta+i\\sin\\theta)^3$.",
         "Compare the imaginary part with $\\sin3\\theta$.",
         "The identity is $\\sin3\\theta=3\\sin\\theta\\cos^2\\theta-\\sin^3\\theta$.",
-        "Using $\\cos^2\\theta=1-\\sin^2\\theta$ gives $\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta$."
+        "Using $\\cos^2\\theta=1-\\sin^2\\theta$ gives $\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Complex-number expansions can generate standard trigonometric identities systematically.",
@@ -2558,11 +2674,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000088",
       inventoryCode: "A3.9-A",
       title: "Interpret a circular locus",
-      promptMarkdown: "Describe the locus $|z-(1+i)|=2$.",
+      promptMarkdown:
+        "Goal: Describe the locus $|z-(1+i)|=2$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: complex loci as circles, lines, rays, sectors, and regions.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The expression $z-(1+i)$ measures distance from $1+i$.",
         "The modulus is fixed at 2.",
-        "The locus is a circle centred at $(1,1)$ with radius 2."
+        "The locus is a circle centred at $(1,1)$ with radius 2.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "Modulus-from-a-point equations are distance equations.",
       sourceRefs: [
@@ -2583,11 +2705,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000089",
       inventoryCode: "A3.9-C",
       title: "Interpret a ray",
-      promptMarkdown: "Describe $\\arg(z-1)=\\frac{\\pi}{4}$.",
+      promptMarkdown:
+        "Goal: Describe $\\arg(z-1)=\\frac{\\pi}{4}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Subtracting 1 shifts the reference point to $1+0i$.",
         "Argument $\\frac{\\pi}{4}$ means direction $45^\\circ$ above the positive real axis.",
-        "The locus is a ray starting at $1$ with angle $\\frac{\\pi}{4}$, excluding the starting point if argument is undefined there."
+        "The locus is a ray starting at $1$ with angle $\\frac{\\pi}{4}$, excluding the starting point if argument is undefined there.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Always identify the reference point before sketching an argument locus.",
@@ -2609,11 +2737,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000090",
       inventoryCode: "A3.10-T",
       title: "Use the factor theorem",
-      promptMarkdown: "Show that $z=i$ is a root of $z^2+1$ and state a factor.",
+      promptMarkdown:
+        "Goal: Show that $z=i$ is a root of $z^2+1$ and state a factor. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: roots, factors, polynomial division/factorisation, and real-coefficient constraints.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Evaluate $p(i)=i^2+1=-1+1=0$.",
         "Therefore $i$ is a root.",
-        "By the factor theorem, $z-i$ is a factor."
+        "By the factor theorem, $z-i$ is a factor.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "A root gives a linear factor over $\\mathbb{C}$.",
       sourceRefs: [
@@ -2635,11 +2769,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A3.10-T",
       title: "Use a known root",
       promptMarkdown:
-        "If $2$ is a root of $p(z)=z^3-3z^2+4$, what factor must divide $p(z)$?",
+        "Goal: If $2$ is a root of $p(z)=z^3-3z^2+4$, what factor must divide $p(z)$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: roots and factors of polynomials.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "A root $\\alpha$ gives factor $z-\\alpha$.",
         "Here $\\alpha=2$.",
-        "Therefore $z-2$ divides $p(z)$."
+        "Therefore $z-2$ divides $p(z)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "Known roots are usually used to begin factorisation.",
       sourceRefs: [
@@ -2660,12 +2799,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000092",
       inventoryCode: "A3.10-T",
       title: "Build a real quadratic from conjugate roots",
-      promptMarkdown: "Find the real quadratic factor with roots $2+3i$ and $2-3i$.",
+      promptMarkdown:
+        "Goal: Find the real quadratic factor with roots $2+3i$ and $2-3i$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: factorisation of polynomials with real coefficients.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Multiply $(z-(2+3i))(z-(2-3i))$.",
         "This is $((z-2)-3i)((z-2)+3i)$.",
         "Use difference of squares: $(z-2)^2+9$.",
-        "Expand to $z^2-4z+13$."
+        "Expand to $z^2-4z+13$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "Conjugate pairs combine to real quadratic factors.",
       sourceRefs: [
@@ -2686,11 +2831,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000093",
       inventoryCode: "A3.10-H",
       title: "Factor over $\\mathbb{C}$",
-      promptMarkdown: "Factor $z^2+1$ over $\\mathbb{C}$.",
+      promptMarkdown:
+        "Goal: Factor $z^2+1$ over $\\mathbb{C}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The roots are $i$ and $-i$.",
         "Use the factor theorem.",
-        "$z^2+1=(z-i)(z+i)$."
+        "$z^2+1=(z-i)(z+i)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Over $\\mathbb{C}$, quadratic irreducibility over $\\mathbb{R}$ no longer blocks factorisation.",
@@ -2713,12 +2864,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A3.10-C",
       title: "Use a conjugate-root pair",
       promptMarkdown:
-        "A real polynomial has root $1-2i$. Give the corresponding real quadratic factor.",
+        "Goal: A real polynomial has root $1-2i$. Give the corresponding real quadratic factor. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The conjugate root is $1+2i$.",
         "The factor is $(z-(1-2i))(z-(1+2i))$.",
         "This is $(z-1)^2+4$.",
-        "Expanded, the factor is $z^2-2z+5$."
+        "Expanded, the factor is $z^2-2z+5$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "A non-real root of a real polynomial always brings its conjugate.",
@@ -2741,12 +2897,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A3.11-P",
       title: "Set up an induction proof",
       promptMarkdown:
-        "State the induction structure for proving a formula for all positive integers $n$.",
+        "Goal: State the induction structure for proving a formula for all positive integers $n$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Prove the base case, usually $n=1$.",
         "Assume the formula is true for $n=k$.",
         "Use that assumption to prove the formula for $n=k+1$.",
-        "Conclude the formula holds for all positive integers."
+        "Conclude the formula holds for all positive integers.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "The induction hypothesis must be used in the induction step.",
@@ -2769,12 +2930,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A3.11-C",
       title: "Prove a sum formula by induction",
       promptMarkdown:
-        "Outline the induction step for $1+2+\\cdots+n=\\frac{n(n+1)}{2}$.",
+        "Goal: Outline the induction step for $1+2+\\cdots+n=\\frac{n(n+1)}{2}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: prove formulae by induction.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Assume $1+2+\\cdots+k=\\frac{k(k+1)}{2}$.",
         "Then $1+2+\\cdots+k+(k+1)=\\frac{k(k+1)}{2}+(k+1)$.",
         "Factor to get $(k+1)\\left(\\frac{k}{2}+1\\right)$.",
-        "This equals $\\frac{(k+1)(k+2)}{2}$."
+        "This equals $\\frac{(k+1)(k+2)}{2}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown: "That is the required formula with $n=k+1$.",
       sourceRefs: [
@@ -2795,11 +2961,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000097",
       inventoryCode: "A3.12-H",
       title: "Expand a binomial",
-      promptMarkdown: "Expand $(1+i)^3$ using the binomial theorem.",
+      promptMarkdown:
+        "Goal: Expand $(1+i)^3$ using the binomial theorem. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$(1+i)^3=1+3i+3i^2+i^3$.",
         "Use $i^2=-1$ and $i^3=-i$.",
-        "The result is $1+3i-3-i=-2+2i$."
+        "The result is $1+3i-3-i=-2+2i$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "The binomial theorem works with complex terms, then powers of $i$ simplify the result.",
@@ -2821,11 +2993,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000098",
       inventoryCode: "A3.12-C",
       title: "Find a coefficient",
-      promptMarkdown: "Find the coefficient of $x^2y^3$ in $(x+y)^5$.",
+      promptMarkdown:
+        "Goal: Find the coefficient of $x^2y^3$ in $(x+y)^5$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: expand binomials; identify coefficients; use binomial theorem in complex-number calculations.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Here $n=5$ and the power of $y$ is $r=3$.",
         "The coefficient is $\\binom{5}{3}$.",
-        "$\\binom{5}{3}=10$."
+        "$\\binom{5}{3}=10$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Match the power of the second term to the binomial index $r$.",
@@ -2847,11 +3025,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000099",
       inventoryCode: "A3.13-A",
       title: "Check a complex product with software",
-      promptMarkdown: "Use a Maple-style workflow to check $(2+3i)(1-4i)$.",
+      promptMarkdown:
+        "Goal: Use a Maple-style workflow to check $(2+3i)(1-4i)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Maple syntax for complex arithmetic, polar form, roots, and plotting.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Set up the product mathematically.",
         "Expand and simplify by hand to get $14-5i$.",
-        "Use software to confirm the arithmetic, then interpret the result in standard form."
+        "Use software to confirm the arithmetic, then interpret the result in standard form.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Software checks computation; it does not replace the choice of standard, polar, or geometric form.",
@@ -2874,12 +3058,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A3.P-Q",
       title: "Choose the right A3 form",
       promptMarkdown:
-        "A problem asks for all fourth roots of a complex number. Which form should you use?",
+        "Goal: A problem asks for all fourth roots of a complex number. Which form should you use? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple.",
+        "Write the formal anchor before calculating: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Convert the number to polar form.",
         "Take the fourth root of the modulus.",
         "Divide the arguments $\\theta+2\\pi k$ by 4 for $k=0,1,2,3$.",
-        "Write the four roots in polar or standard form as requested."
+        "Write the four roots in polar or standard form as requested.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting that arguments are multi-valued modulo 2\\pi."
       ],
       conclusionMarkdown:
         "Root problems are polar-form problems unless the number is already a simple root of unity.",
@@ -9897,7 +10086,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "complex-roots-loci",
       title: "A3: Complex Roots and Loci Lab",
       promptMarkdown:
-        "Use the complex roots and loci lab to connect the visual model to the formal chapter method.",
+        "Use the complex roots and loci lab to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -9919,7 +10108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "line-plane-explorer",
       title: "A3: Line and Plane Explorer",
       promptMarkdown:
-        "Use the line and plane explorer to connect the visual model to the formal chapter method.",
+        "Use the line and plane explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -9941,7 +10130,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "curve-sketching",
       title: "A3: Curve Sketching Lab",
       promptMarkdown:
-        "Use the curve sketching lab to connect the visual model to the formal chapter method.",
+        "Use the curve sketching lab to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -9963,7 +10152,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "function-inequality-refresher",
       title: "A3: Functions and Inequality Refresher",
       promptMarkdown:
-        "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+        "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -9985,7 +10174,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "maple-sandbox",
       title: "A3: Maple-Style Command Sandbox",
       promptMarkdown:
-        "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+        "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

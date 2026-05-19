@@ -88,7 +88,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003435"
       ],
       lessonMarkdown:
-        "The revision sheet starts with graphing regions and solving polynomial, rational, and absolute-value inequalities. Use sign charts for factored polynomial/rational expressions, remember to exclude zeros of denominators, and split absolute-value inequalities into distance statements or cases. For sketching regions, draw every boundary first and then test one point."
+        "What this means:\nThe revision sheet starts with graphing regions and solving polynomial, rational, and absolute-value inequalities. Use sign charts for factored polynomial/rational expressions, remember to exclude zeros of denominators, and split absolute-value inequalities into distance statements or cases. For sketching regions, draw every boundary first and then test one point.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000345",
@@ -118,7 +118,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003445"
       ],
       lessonMarkdown:
-        "The trigonometry revision covers exact values, compound-angle formulae, double-angle formulae, amplitude and period, and rewriting $a\\sin x+b\\cos x$ as a single sine function. Keep exact triangles visible: if $\\sin A=3/5$ and $A$ is acute, then $\\cos A=4/5$."
+        "What this means:\nThe trigonometry revision covers exact values, compound-angle formulae, double-angle formulae, amplitude and period, and rewriting $a\\sin x+b\\cos x$ as a single sine function. Keep exact triangles visible: if $\\sin A=3/5$ and $A$ is acute, then $\\cos A=4/5$.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000346",
@@ -148,7 +148,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003455"
       ],
       lessonMarkdown:
-        "The functions revision asks for domains, ranges, sketches, even/odd extensions, compositions, products, quotients, and explicit formulae. Work from restrictions first: square roots need non-negative radicands, denominators cannot vanish, and trig functions bring their own excluded points."
+        "What this means:\nThe functions revision asks for domains, ranges, sketches, even/odd extensions, compositions, products, quotients, and explicit formulae. Work from restrictions first: square roots need non-negative radicands, denominators cannot vanish, and trig functions bring their own excluded points.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000347",
@@ -178,7 +178,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003465"
       ],
       lessonMarkdown:
-        "For rational limits, try direct substitution first. If it gives $0/0$, factor and cancel only common factors, while remembering the original function may still have a hole. For limits at infinity, compare leading powers and leading coefficients."
+        "What this means:\nFor rational limits, try direct substitution first. If it gives $0/0$, factor and cancel only common factors, while remembering the original function may still have a hole. For limits at infinity, compare leading powers and leading coefficients.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000348",
@@ -208,7 +208,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003475"
       ],
       lessonMarkdown:
-        "The differentiation revision mixes power, chain, product, quotient, trig, exponential, and logarithmic derivatives. Classify the expression before differentiating. Products such as $x\\cos2x$ need the product rule; composites such as $\\cos(x^3)$ need the chain rule."
+        "What this means:\nThe differentiation revision mixes power, chain, product, quotient, trig, exponential, and logarithmic derivatives. Classify the expression before differentiating. Products such as $x\\cos2x$ need the product rule; composites such as $\\cos(x^3)$ need the chain rule.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000349",
@@ -237,7 +237,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003485"
       ],
       lessonMarkdown:
-        "Tangent and normal questions require a point and a slope. Differentiate to find the tangent slope, then use point-slope form. The normal slope is the negative reciprocal of the tangent slope, unless the tangent is horizontal or vertical."
+        "What this means:\nTangent and normal questions require a point and a slope. Differentiate to find the tangent slope, then use point-slope form. The normal slope is the negative reciprocal of the tangent slope, unless the tangent is horizontal or vertical.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000350",
@@ -266,7 +266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003495"
       ],
       lessonMarkdown:
-        "Stationary-point revision focuses on locating $f'(x)=0$ and classifying by sign changes or second-derivative information. A derivative that changes from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change often indicates a stationary point of inflection."
+        "What this means:\nStationary-point revision focuses on locating $f'(x)=0$ and classifying by sign changes or second-derivative information. A derivative that changes from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change often indicates a stationary point of inflection.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000351",
@@ -295,7 +295,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003505"
       ],
       lessonMarkdown:
-        "The integration revision covers basic antiderivatives, definite integrals, and recovering a function from its derivative plus one point. Always differentiate an indefinite-integral answer to check it. For a recovery problem, integrate first, then use the point to determine $C$."
+        "What this means:\nThe integration revision covers basic antiderivatives, definite integrals, and recovering a function from its derivative plus one point. Always differentiate an indefinite-integral answer to check it. For a recovery problem, integrate first, then use the point to determine $C$.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000352",
@@ -324,7 +324,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003515"
       ],
       lessonMarkdown:
-        "The substitution revision asks you to choose a suggested $u$, rewrite the differential, and either substitute back for indefinite integrals or change limits for definite integrals. The common trap is leaving a spare factor of $x$ or mixing $x$-limits with a $u$-integral."
+        "What this means:\nThe substitution revision asks you to choose a suggested $u$, rewrite the differential, and either substitute back for indefinite integrals or change limits for definite integrals. The common trap is leaving a spare factor of $x$ or mixing $x$-limits with a $u$-integral.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000353",
@@ -353,7 +353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003525"
       ],
       lessonMarkdown:
-        "Area questions ask for geometric area, so split at zeros or use $|f|$ when necessary. Volume about the $x$-axis uses the disc formula\n\n$$V=\\pi\\int_a^b f(x)^2\\,dx.$$\n\nCheck whether the curve crosses the axis before using a signed integral as an area."
+        "What this means:\nArea questions ask for geometric area, so split at zeros or use $|f|$ when necessary. Volume about the $x$-axis uses the disc formula\n\n$$V=\\pi\\int_a^b f(x)^2\\,dx.$$\n\nCheck whether the curve crosses the axis before using a signed integral as an area.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000354",
@@ -382,7 +382,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003535"
       ],
       lessonMarkdown:
-        "The logarithms revision asks for simplification and solving. Use product, quotient, and power laws, then convert exponential equations to a single base where possible. For $\\ln x=3\\ln2+2\\ln3$, combine the right side as $\\ln(2^3 3^2)$."
+        "What this means:\nThe logarithms revision asks for simplification and solving. Use product, quotient, and power laws, then convert exponential equations to a single base where possible. For $\\ln x=3\\ln2+2\\ln3$, combine the right side as $\\ln(2^3 3^2)$.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000355",
@@ -409,7 +409,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003543"
       ],
       lessonMarkdown:
-        "The remainder theorem says that when $p(x)$ is divided by $x-a$, the remainder is $p(a)$. A linear factor $x-a$ is a factor exactly when $p(a)=0$. This lets you test remainders without polynomial division."
+        "What this means:\nThe remainder theorem says that when $p(x)$ is divided by $x-a$, the remainder is $p(a)$. A linear factor $x-a$ is a factor exactly when $p(a)=0$. This lets you test remainders without polynomial division.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000356",
@@ -436,7 +436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003553"
       ],
       lessonMarkdown:
-        "The binomial theorem expands powers of two-term expressions. Track the coefficient, the power chosen from each term, and the target power of $x$. Pascal's triangle is a quick way to expand small powers such as $(x+y)^5$."
+        "What this means:\nThe binomial theorem expands powers of two-term expressions. Track the coefficient, the power chosen from each term, and the target power of $x$. Pascal's triangle is a quick way to expand small powers such as $(x+y)^5$.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000357",
@@ -464,7 +464,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003563"
       ],
       lessonMarkdown:
-        "The answer section supplies validation targets for the revision gauntlet and warmup remediation. It covers all 32 revision questions across inequalities, trig, functions, rational limits, differentiation, tangents/normals, stationary points, integration, substitution, area/volume, logarithms, the remainder theorem, and the binomial theorem. Treat the answers as checks after doing the method, not as a replacement for the worked solution."
+        "What this means:\nThe answer section supplies validation targets for the revision gauntlet and warmup remediation. It covers all 32 revision questions across inequalities, trig, functions, rational limits, differentiation, tangents/normals, stationary points, integration, substitution, area/volume, logarithms, the remainder theorem, and the binomial theorem. Treat the answers as checks after doing the method, not as a replacement for the worked solution.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -479,7 +479,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R1 Inequalities And Absolute Values",
       bodyMarkdown:
-        "The revision sheet starts with graphing regions and solving polynomial, rational, and absolute-value inequalities. Use sign charts for factored polynomial/rational expressions, remember to exclude zeros of denominators, and split absolute-value inequalities into distance statements or cases. For sketching regions, draw every boundary first and then test one point.",
+        "What this means:\nThe revision sheet starts with graphing regions and solving polynomial, rational, and absolute-value inequalities. Use sign charts for factored polynomial/rational expressions, remember to exclude zeros of denominators, and split absolute-value inequalities into distance statements or cases. For sketching regions, draw every boundary first and then test one point.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "x(x-1)>0\\Rightarrow x<0\\text{ or }x>1,\\qquad |x+1|<3\\Rightarrow -4<x<2",
       sourceRefs: [
@@ -511,7 +511,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R2 Trigonometry Revision",
       bodyMarkdown:
-        "The trigonometry revision covers exact values, compound-angle formulae, double-angle formulae, amplitude and period, and rewriting $a\\sin x+b\\cos x$ as a single sine function. Keep exact triangles visible: if $\\sin A=3/5$ and $A$ is acute, then $\\cos A=4/5$.",
+        "What this means:\nThe trigonometry revision covers exact values, compound-angle formulae, double-angle formulae, amplitude and period, and rewriting $a\\sin x+b\\cos x$ as a single sine function. Keep exact triangles visible: if $\\sin A=3/5$ and $A$ is acute, then $\\cos A=4/5$.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\cos\\frac{\\pi}{12}=\\frac{\\sqrt6+\\sqrt2}{4},\\qquad R\\sin(x+\\alpha)",
       sourceRefs: [
@@ -543,7 +543,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R3 Functions Revision",
       bodyMarkdown:
-        "The functions revision asks for domains, ranges, sketches, even/odd extensions, compositions, products, quotients, and explicit formulae. Work from restrictions first: square roots need non-negative radicands, denominators cannot vanish, and trig functions bring their own excluded points.",
+        "What this means:\nThe functions revision asks for domains, ranges, sketches, even/odd extensions, compositions, products, quotients, and explicit formulae. Work from restrictions first: square roots need non-negative radicands, denominators cannot vanish, and trig functions bring their own excluded points.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "g(f(x))=(x+5)^2-3=x^2+10x+22",
       sourceRefs: [
         {
@@ -574,7 +574,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R4 Rational Function Limits",
       bodyMarkdown:
-        "For rational limits, try direct substitution first. If it gives $0/0$, factor and cancel only common factors, while remembering the original function may still have a hole. For limits at infinity, compare leading powers and leading coefficients.",
+        "What this means:\nFor rational limits, try direct substitution first. If it gives $0/0$, factor and cancel only common factors, while remembering the original function may still have a hole. For limits at infinity, compare leading powers and leading coefficients.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}=-1",
       sourceRefs: [
         {
@@ -605,7 +605,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R5 Simple Differentiation Revision",
       bodyMarkdown:
-        "The differentiation revision mixes power, chain, product, quotient, trig, exponential, and logarithmic derivatives. Classify the expression before differentiating. Products such as $x\\cos2x$ need the product rule; composites such as $\\cos(x^3)$ need the chain rule.",
+        "What this means:\nThe differentiation revision mixes power, chain, product, quotient, trig, exponential, and logarithmic derivatives. Classify the expression before differentiating. Products such as $x\\cos2x$ need the product rule; composites such as $\\cos(x^3)$ need the chain rule.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{d}{dx}(x\\ln x)=1+ln x",
       sourceRefs: [
         {
@@ -636,7 +636,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R6 Tangents And Normals",
       bodyMarkdown:
-        "Tangent and normal questions require a point and a slope. Differentiate to find the tangent slope, then use point-slope form. The normal slope is the negative reciprocal of the tangent slope, unless the tangent is horizontal or vertical.",
+        "What this means:\nTangent and normal questions require a point and a slope. Differentiate to find the tangent slope, then use point-slope form. The normal slope is the negative reciprocal of the tangent slope, unless the tangent is horizontal or vertical.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "m_T=f'(a),\\qquad m_N=-\\frac1{m_T}",
       sourceRefs: [
         {
@@ -667,7 +667,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R7 Stationary Points",
       bodyMarkdown:
-        "Stationary-point revision focuses on locating $f'(x)=0$ and classifying by sign changes or second-derivative information. A derivative that changes from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change often indicates a stationary point of inflection.",
+        "What this means:\nStationary-point revision focuses on locating $f'(x)=0$ and classifying by sign changes or second-derivative information. A derivative that changes from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change often indicates a stationary point of inflection.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "f'(x)=0\\quad\\text{and sign changes classify maxima/minima}",
       sourceRefs: [
         {
@@ -698,7 +698,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R8 Integration Revision",
       bodyMarkdown:
-        "The integration revision covers basic antiderivatives, definite integrals, and recovering a function from its derivative plus one point. Always differentiate an indefinite-integral answer to check it. For a recovery problem, integrate first, then use the point to determine $C$.",
+        "What this means:\nThe integration revision covers basic antiderivatives, definite integrals, and recovering a function from its derivative plus one point. Always differentiate an indefinite-integral answer to check it. For a recovery problem, integrate first, then use the point to determine $C$.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int\\ln x\\,dx=x\\ln x-x+C",
       sourceRefs: [
         {
@@ -729,7 +729,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R9 Integration By Substitution",
       bodyMarkdown:
-        "The substitution revision asks you to choose a suggested $u$, rewrite the differential, and either substitute back for indefinite integrals or change limits for definite integrals. The common trap is leaving a spare factor of $x$ or mixing $x$-limits with a $u$-integral.",
+        "What this means:\nThe substitution revision asks you to choose a suggested $u$, rewrite the differential, and either substitute back for indefinite integrals or change limits for definite integrals. The common trap is leaving a spare factor of $x$ or mixing $x$-limits with a $u$-integral.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "u=x^3+1\\Rightarrow du=3x^2\\,dx",
       sourceRefs: [
         {
@@ -760,7 +760,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R10 Area And Volume Revision",
       bodyMarkdown:
-        "Area questions ask for geometric area, so split at zeros or use $|f|$ when necessary. Volume about the $x$-axis uses the disc formula\n\n$$V=\\pi\\int_a^b f(x)^2\\,dx.$$\n\nCheck whether the curve crosses the axis before using a signed integral as an area.",
+        "What this means:\nArea questions ask for geometric area, so split at zeros or use $|f|$ when necessary. Volume about the $x$-axis uses the disc formula\n\n$$V=\\pi\\int_a^b f(x)^2\\,dx.$$\n\nCheck whether the curve crosses the axis before using a signed integral as an area.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "A=\\int_a^b |f(x)|\\,dx,\\qquad V=\\pi\\int_a^b f(x)^2\\,dx",
       sourceRefs: [
         {
@@ -791,7 +791,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R11 Logarithms Revision",
       bodyMarkdown:
-        "The logarithms revision asks for simplification and solving. Use product, quotient, and power laws, then convert exponential equations to a single base where possible. For $\\ln x=3\\ln2+2\\ln3$, combine the right side as $\\ln(2^3 3^2)$.",
+        "What this means:\nThe logarithms revision asks for simplification and solving. Use product, quotient, and power laws, then convert exponential equations to a single base where possible. For $\\ln x=3\\ln2+2\\ln3$, combine the right side as $\\ln(2^3 3^2)$.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\log_4 12-\\log_4 3=\\log_4 4=1",
       sourceRefs: [
         {
@@ -822,7 +822,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "R12 Remainder Theorem",
       bodyMarkdown:
-        "The remainder theorem says that when $p(x)$ is divided by $x-a$, the remainder is $p(a)$. A linear factor $x-a$ is a factor exactly when $p(a)=0$. This lets you test remainders without polynomial division.",
+        "What this means:\nThe remainder theorem says that when $p(x)$ is divided by $x-a$, the remainder is $p(a)$. A linear factor $x-a$ is a factor exactly when $p(a)=0$. This lets you test remainders without polynomial division.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "p(x)\\text{ divided by }x-a\\text{ has remainder }p(a)",
       sourceRefs: [
         {
@@ -851,7 +851,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "R13 Binomial Theorem",
       bodyMarkdown:
-        "The binomial theorem expands powers of two-term expressions. Track the coefficient, the power chosen from each term, and the target power of $x$. Pascal's triangle is a quick way to expand small powers such as $(x+y)^5$.",
+        "What this means:\nThe binomial theorem expands powers of two-term expressions. Track the coefficient, the power chosen from each term, and the target power of $x$. Pascal's triangle is a quick way to expand small powers such as $(x+y)^5$.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "(a+b)^n=\\sum_{k=0}^n\\binom nk a^{n-k}b^k",
       sourceRefs: [
         {
@@ -880,7 +880,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "R14 Revision Answer Data",
       bodyMarkdown:
-        "The answer section supplies validation targets for the revision gauntlet and warmup remediation. It covers all 32 revision questions across inequalities, trig, functions, rational limits, differentiation, tangents/normals, stationary points, integration, substitution, area/volume, logarithms, the remainder theorem, and the binomial theorem. Treat the answers as checks after doing the method, not as a replacement for the worked solution.",
+        "What this means:\nThe answer section supplies validation targets for the revision gauntlet and warmup remediation. It covers all 32 revision questions across inequalities, trig, functions, rational limits, differentiation, tangents/normals, stationary points, integration, substitution, area/volume, logarithms, the remainder theorem, and the binomial theorem. Treat the answers as checks after doing the method, not as a replacement for the worked solution.\n\nWhy this matters:\nRevision problems train topic recognition under exam conditions. The aim is to classify the problem, choose the correct course technique, and check the answer form.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the topic, choose the matching course technique, and complete the calculation under exam timing.\n\nSmall example to anchor it:\nIf a revision question mixes algebra and calculus, first label the topic, then write the matching rule before calculating.\n\nCommon trap:\nJumping to a memorised method before classifying the problem.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor mixed prerequisite technique, then try the worked example without looking at the solution steps.",
       bodyLatex: "32\\text{ revision questions with selected-answer validation}",
       sourceRefs: [
         {
@@ -909,11 +909,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000344",
       inventoryCode: "R1-Q",
       title: "Solve a polynomial inequality",
-      promptMarkdown: "Solve $x(x-1)>0$.",
+      promptMarkdown:
+        "Goal: Solve $x(x-1)>0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: sketch regions, solve polynomial/rational/absolute inequalities.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Find critical points $x=0$ and $x=1$.",
         "Test the signs on $(-\\infty,0)$, $(0,1)$, and $(1,\\infty)$.",
-        "Keep intervals where the product is positive."
+        "Keep intervals where the product is positive.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "The solution is $x<0$ or $x>1$.",
       sourceRefs: [
@@ -935,11 +941,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "R2-Q",
       title: "Use compound angles",
       promptMarkdown:
-        "If $\\sin A=3/5$ and $\\tan B=12/5$ with $A,B$ acute, find $\\sin(A+B)$.",
+        "Goal: If $\\sin A=3/5$ and $\\tan B=12/5$ with $A,B$ acute, find $\\sin(A+B)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: exact values, compound/double-angle formulae, amplitude/period, single-sine form.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Find $\\cos A=4/5$.",
         "From $\\tan B=12/5$, use a $5$-$12$-$13$ triangle.",
-        "Use $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$."
+        "Use $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "$\\sin(A+B)=63/65$.",
       sourceRefs: [
@@ -960,11 +971,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000346",
       inventoryCode: "R3-Q",
       title: "Compose two functions",
-      promptMarkdown: "Given $f(x)=x+5$ and $g(x)=x^2-3$, find $g(f(x))$.",
+      promptMarkdown:
+        "Goal: Given $f(x)=x+5$ and $g(x)=x^2-3$, find $g(f(x))$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: domain/range, graph sketching, split functions, tangent identity.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Substitute $f(x)$ into $g$.",
         "Compute $(x+5)^2-3$.",
-        "Expand and simplify."
+        "Expand and simplify.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "$g(f(x))=x^2+10x+22$.",
       sourceRefs: [
@@ -985,11 +1002,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000347",
       inventoryCode: "R4-Q",
       title: "Factor a removable limit",
-      promptMarkdown: "Evaluate $\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: evaluate finite and infinite rational limits.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Factor the denominator as $(x-2)(x-3)$.",
         "Cancel the common factor for the limit calculation.",
-        "Substitute $x=2$ into $1/(x-3)$."
+        "Substitute $x=2$ into $1/(x-3)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "The limit is $-1$.",
       sourceRefs: [
@@ -1010,11 +1033,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000348",
       inventoryCode: "R5-Q",
       title: "Differentiate a product with a logarithm",
-      promptMarkdown: "Differentiate $h(x)=x\\ln x$.",
+      promptMarkdown:
+        "Goal: Differentiate $h(x)=x\\ln x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the product rule with $u=x$ and $v=\\ln x$.",
         "Compute $u'=1$ and $v'=1/x$.",
-        "Simplify $1\\cdot\\ln x+x\\cdot1/x$."
+        "Simplify $1\\cdot\\ln x+x\\cdot1/x$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "$h'(x)=1+ln x$.",
       sourceRefs: [
@@ -1036,11 +1065,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "R6-Q",
       title: "Find tangent and normal lines",
       promptMarkdown:
-        "For $y=4x+1/x$ at $(1,5)$, find the tangent and normal equations.",
+        "Goal: For $y=4x+1/x$ at $(1,5)$, find the tangent and normal equations. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: compute tangent/normal equations from derivatives.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate: $y'=4-1/x^2$.",
         "At $x=1$, the tangent slope is $3$.",
-        "Use slopes $3$ and $-1/3$ through $(1,5)$."
+        "Use slopes $3$ and $-1/3$ through $(1,5)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "The tangent is $y=3x+2$ and the normal is $x+3y=16$.",
       sourceRefs: [
@@ -1061,11 +1095,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000350",
       inventoryCode: "R7-Q",
       title: "Classify cubic stationary points",
-      promptMarkdown: "Classify the stationary points of $y=2x^3-9x^2+12x-3$.",
+      promptMarkdown:
+        "Goal: Classify the stationary points of $y=2x^3-9x^2+12x-3$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: locate and classify stationary points.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate to get $y'=6(x-1)(x-2)$.",
         "Stationary points occur at $x=1$ and $x=2$.",
-        "Check the sign of $y'$ across those points."
+        "Check the sign of $y'$ across those points.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "$(1,2)$ is a local maximum and $(2,1)$ is a local minimum.",
       sourceRefs: [
@@ -1086,11 +1126,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000351",
       inventoryCode: "R8-Q",
       title: "Recover a function from its derivative",
-      promptMarkdown: "If $f'(x)=3x^2-2x+1$ and $f(2)=3$, find $f(x)$.",
+      promptMarkdown:
+        "Goal: If $f'(x)=3x^2-2x+1$ and $f(2)=3$, find $f(x)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: basic antiderivatives and definite integrals.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Integrate to get $f(x)=x^3-x^2+x+C$.",
         "Substitute $x=2$ and $f(2)=3$.",
-        "Solve for $C$."
+        "Solve for $C$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "$f(x)=x^3-x^2+x-3$.",
       sourceRefs: [
@@ -1111,11 +1157,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000352",
       inventoryCode: "R9-Q",
       title: "Use a suggested substitution",
-      promptMarkdown: "Evaluate $\\int x^2(x^3+1)^5\\,dx$ using $u=x^3+1$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\int x^2(x^3+1)^5\\,dx$ using $u=x^3+1$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: choose substitutions and evaluate.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $du=3x^2\\,dx$.",
         "Rewrite the integral as $\\frac13\\int u^5\\,du$.",
-        "Integrate and substitute back."
+        "Integrate and substitute back.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "$\\int x^2(x^3+1)^5\\,dx=\\frac1{18}(x^3+1)^6+C$.",
       sourceRefs: [
@@ -1136,11 +1188,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000353",
       inventoryCode: "R10-Q",
       title: "Area under a positive curve",
-      promptMarkdown: "Find the area under $f(x)=2x^2-1$ from $x=1$ to $2$.",
+      promptMarkdown:
+        "Goal: Find the area under $f(x)=2x^2-1$ from $x=1$ to $2$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: areas under/between curves and volumes where included.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The function is positive on $[1,2]$.",
         "Integrate $2x^2-1$.",
-        "Evaluate from $1$ to $2$."
+        "Evaluate from $1$ to $2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "The area is $11/3$.",
       sourceRefs: [
@@ -1161,11 +1219,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000354",
       inventoryCode: "R11-Q",
       title: "Solve a logarithmic equation",
-      promptMarkdown: "Solve $\\ln x=3\\ln2+2\\ln3$.",
+      promptMarkdown:
+        "Goal: Solve $\\ln x=3\\ln2+2\\ln3$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: simplify and solve logarithmic expressions/equations.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $3\\ln2=\\ln2^3$ and $2\\ln3=\\ln3^2$.",
         "Combine logs to get $\\ln(2^3\\cdot3^2)$.",
-        "Use one-to-one behaviour of $\\ln$."
+        "Use one-to-one behaviour of $\\ln$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "$x=72$.",
       sourceRefs: [
@@ -1187,11 +1251,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "R12-Q",
       title: "Find a remainder without division",
       promptMarkdown:
-        "For $p(x)=x^3-5x^2+10x-6$, find the remainder on division by $x-2$.",
+        "Goal: For $p(x)=x^3-5x^2+10x-6$, find the remainder on division by $x-2$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: use polynomial division/remainders.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the remainder theorem with $a=2$.",
         "Compute $p(2)=8-20+20-6$.",
-        "Simplify."
+        "Simplify.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "The remainder is $2$.",
       sourceRefs: [
@@ -1212,11 +1281,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000356",
       inventoryCode: "R13-Q",
       title: "Expand with Pascal's triangle",
-      promptMarkdown: "Expand $(x+y)^5$.",
+      promptMarkdown:
+        "Goal: Expand $(x+y)^5$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: expand and identify binomial coefficients/terms.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use row $1,5,10,10,5,1$.",
         "Decrease powers of $x$ from $5$ to $0$.",
-        "Increase powers of $y$ from $0$ to $5$."
+        "Increase powers of $y$ from $0$ to $5$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown: "$(x+y)^5=x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5$.",
       sourceRefs: [
@@ -1237,11 +1312,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000357",
       inventoryCode: "R14-C",
       title: "Use answers as validation",
-      promptMarkdown: "Explain how the revision answers should be used in the app.",
+      promptMarkdown:
+        "Goal: Explain how the revision answers should be used in the app. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation.",
+        "Write the formal anchor before calculating: mixed prerequisite technique.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Attempt the revision problem first.",
         "Submit the answer in the relevant format.",
-        "Use the answer section to validate and trigger remediation when needed."
+        "Use the answer section to validate and trigger remediation when needed.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Jumping to a memorised method before classifying the problem."
       ],
       conclusionMarkdown:
         "The answer data closes the local-first revision loop without requiring the PDF.",
@@ -4543,7 +4624,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "revision-gauntlet",
       title: "R1: Revision Gauntlet",
       promptMarkdown:
-        "Use the revision gauntlet to connect the visual model to the formal chapter method.",
+        "Use the revision gauntlet to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -4565,7 +4646,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "revision-gauntlet",
       title: "R1: Revision Gauntlet",
       promptMarkdown:
-        "Use the revision gauntlet to connect the visual model to the formal chapter method.",
+        "Use the revision gauntlet to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

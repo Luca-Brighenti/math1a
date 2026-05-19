@@ -88,7 +88,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003105"
       ],
       lessonMarkdown:
-        "Chapter 9 begins by reviewing the algebra of powers and logarithms. For $b>0$ and rational $p/q$ with $q>0$, the notes define\n\n$$b^{p/q}=\\sqrt[q]{b^p}.$$\n\nThe familiar laws are then used as prerequisites: $\\log_b1=0$, $\\log_bb=1$, $\\log_b(xy)=\\log_bx+\\log_by$, $\\log_b(x/y)=\\log_bx-\\log_by$, and $\\log_b(x^r)=r\\log_bx$. The important caveat is that the early definition only handles values known to be powers of $b$ with rational exponent; later sections replace it with a complete definition."
+        "What this means:\nChapter 9 begins by reviewing the algebra of powers and logarithms. For $b>0$ and rational $p/q$ with $q>0$, the notes define\n\n$$b^{p/q}=\\sqrt[q]{b^p}.$$\n\nThe familiar laws are then used as prerequisites: $\\log_b1=0$, $\\log_bb=1$, $\\log_b(xy)=\\log_bx+\\log_by$, $\\log_b(x/y)=\\log_bx-\\log_by$, and $\\log_b(x^r)=r\\log_bx$. The important caveat is that the early definition only handles values known to be powers of $b$ with rational exponent; later sections replace it with a complete definition.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000312",
@@ -118,7 +118,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003115"
       ],
       lessonMarkdown:
-        "The natural logarithm is defined rigorously by an integral:\n\n$$\\ln x=\\int_1^x\\frac1t\\,dt,\\qquad x>0.$$\n\nFor $x>1$ this is area under $y=1/t$ from $1$ to $x$; for $0<x<1$ the reversed orientation makes the value negative. The domain is $(0,\\infty)$ and the range is all real numbers."
+        "What this means:\nThe natural logarithm is defined rigorously by an integral:\n\n$$\\ln x=\\int_1^x\\frac1t\\,dt,\\qquad x>0.$$\n\nFor $x>1$ this is area under $y=1/t$ from $1$ to $x$; for $0<x<1$ the reversed orientation makes the value negative. The domain is $(0,\\infty)$ and the range is all real numbers.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000313",
@@ -148,7 +148,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003125"
       ],
       lessonMarkdown:
-        "By FTC I, $\\ln x$ is differentiable on $(0,\\infty)$ and\n\n$$\\frac{d}{dx}\\ln x=\\frac1x.$$\n\nThe function is increasing, satisfies $\\ln x<0$ for $0<x<1$, $\\ln1=0$, and $\\ln x>0$ for $x>1$. It obeys the logarithm laws $\\ln(xy)=\\ln x+\\ln y$, $\\ln(x/y)=\\ln x-\\ln y$, and $\\ln(x^r)=r\\ln x$ for rational $r$. The number $e$ is defined by the unique solution of $\\ln e=1$."
+        "What this means:\nBy FTC I, $\\ln x$ is differentiable on $(0,\\infty)$ and\n\n$$\\frac{d}{dx}\\ln x=\\frac1x.$$\n\nThe function is increasing, satisfies $\\ln x<0$ for $0<x<1$, $\\ln1=0$, and $\\ln x>0$ for $x>1$. It obeys the logarithm laws $\\ln(xy)=\\ln x+\\ln y$, $\\ln(x/y)=\\ln x-\\ln y$, and $\\ln(x^r)=r\\ln x$ for rational $r$. The number $e$ is defined by the unique solution of $\\ln e=1$.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000314",
@@ -178,7 +178,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003135"
       ],
       lessonMarkdown:
-        "Logarithm computations combine the derivative $d(\\ln x)/dx=1/x$ with the chain rule. For a positive differentiable function $g$,\n\n$$\\frac{d}{dx}\\ln(g(x))=\\frac{g'(x)}{g(x)}.$$\n\nLog laws are also used to simplify before differentiating, especially products, quotients, and powers."
+        "What this means:\nLogarithm computations combine the derivative $d(\\ln x)/dx=1/x$ with the chain rule. For a positive differentiable function $g$,\n\n$$\\frac{d}{dx}\\ln(g(x))=\\frac{g'(x)}{g(x)}.$$\n\nLog laws are also used to simplify before differentiating, especially products, quotients, and powers.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000315",
@@ -207,7 +207,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003145"
       ],
       lessonMarkdown:
-        "The exponential function is defined as the inverse of $\\ln:(0,\\infty)\\to\\mathbb R$:\n\n$$\\exp:\\mathbb R\\to(0,\\infty).$$\n\nThus $\\exp(\\ln x)=x$ for $x>0$ and $\\ln(\\exp x)=x$ for all real $x$. Reflecting $y=\\ln x$ in the line $y=x$ gives the graph of $y=\\exp x$."
+        "What this means:\nThe exponential function is defined as the inverse of $\\ln:(0,\\infty)\\to\\mathbb R$:\n\n$$\\exp:\\mathbb R\\to(0,\\infty).$$\n\nThus $\\exp(\\ln x)=x$ for $x>0$ and $\\ln(\\exp x)=x$ for all real $x$. Reflecting $y=\\ln x$ in the line $y=x$ gives the graph of $y=\\exp x$.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000316",
@@ -237,7 +237,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003155"
       ],
       lessonMarkdown:
-        "The exponential function satisfies $\\exp0=1$, $\\exp1=e$, $\\exp x\\to\\infty$ as $x\\to\\infty$, and $\\exp x\\to0$ as $x\\to-\\infty$. Differentiating $\\ln(\\exp x)=x$ gives\n\n$$\\frac{d}{dx}\\exp x=\\exp x.$$\n\nThe addition law $\\exp(x+y)=\\exp x\\exp y$ follows from the logarithm product law."
+        "What this means:\nThe exponential function satisfies $\\exp0=1$, $\\exp1=e$, $\\exp x\\to\\infty$ as $x\\to\\infty$, and $\\exp x\\to0$ as $x\\to-\\infty$. Differentiating $\\ln(\\exp x)=x$ gives\n\n$$\\frac{d}{dx}\\exp x=\\exp x.$$\n\nThe addition law $\\exp(x+y)=\\exp x\\exp y$ follows from the logarithm product law.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000317",
@@ -266,7 +266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003165"
       ],
       lessonMarkdown:
-        "Once $\\exp x=e^x$, exponential differentiation and integration become direct. The derivative of $e^{kx}$ is $ke^{kx}$, and the antiderivative is $e^{kx}/k+C$ for $k\\ne0$. Always check whether a constant multiplier belongs inside or outside the exponent."
+        "What this means:\nOnce $\\exp x=e^x$, exponential differentiation and integration become direct. The derivative of $e^{kx}$ is $ke^{kx}$, and the antiderivative is $e^{kx}/k+C$ for $k\\ne0$. Always check whether a constant multiplier belongs inside or outside the exponent.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000318",
@@ -296,7 +296,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003175"
       ],
       lessonMarkdown:
-        "For any positive base $b$, the notes define real powers by\n\n$$b^x=e^{x\\ln b}.$$\n\nThis extends the rational-power definition to irrational exponents. If $b>0$ and $b\\ne1$, the logarithm $\\log_bx$ is then defined as the inverse of $b^x$ on $(0,\\infty)$."
+        "What this means:\nFor any positive base $b$, the notes define real powers by\n\n$$b^x=e^{x\\ln b}.$$\n\nThis extends the rational-power definition to irrational exponents. If $b>0$ and $b\\ne1$, the logarithm $\\log_bx$ is then defined as the inverse of $b^x$ on $(0,\\infty)$.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000319",
@@ -326,7 +326,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003185"
       ],
       lessonMarkdown:
-        "The change-of-base formula is\n\n$$\\log_bx=\\frac{\\ln x}{\\ln b}.$$\n\nTogether with $b^x=e^{x\\ln b}$, this gives the derivative rules\n\n$$\\frac{d}{dx}b^x=(\\ln b)b^x,\\qquad \\frac{d}{dx}\\log_bx=\\frac1{x\\ln b}.$$\n\nThese formulas are valid for $b>0$ and $b\\ne1$ where required."
+        "What this means:\nThe change-of-base formula is\n\n$$\\log_bx=\\frac{\\ln x}{\\ln b}.$$\n\nTogether with $b^x=e^{x\\ln b}$, this gives the derivative rules\n\n$$\\frac{d}{dx}b^x=(\\ln b)b^x,\\qquad \\frac{d}{dx}\\log_bx=\\frac1{x\\ln b}.$$\n\nThese formulas are valid for $b>0$ and $b\\ne1$ where required.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000320",
@@ -356,7 +356,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003195"
       ],
       lessonMarkdown:
-        "Other-base logarithms are best handled by converting to $\\ln$. For example,\n\n$$\\log_2x=\\frac{\\ln x}{\\ln2},$$\n\nso\n\n$$\\frac{d}{dx}\\log_2x=\\frac1{x\\ln2}.$$\n\nThis avoids memorising separate rules for each base."
+        "What this means:\nOther-base logarithms are best handled by converting to $\\ln$. For example,\n\n$$\\log_2x=\\frac{\\ln x}{\\ln2},$$\n\nso\n\n$$\\frac{d}{dx}\\log_2x=\\frac1{x\\ln2}.$$\n\nThis avoids memorising separate rules for each base.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000321",
@@ -385,7 +385,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003205"
       ],
       lessonMarkdown:
-        "The logarithmic integral rule is\n\n$$\\int\\frac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C,$$\n\nprovided $f$ is not zero on the interval. The absolute value matters because $d(\\ln|x|)/dx=1/x$ on any interval not containing zero. The notes use this to compute $\\int\\tan x\\,dx=-\\ln|\\cos x|+C$ and $\\int\\sec x\\,dx=\\ln|\\sec x+\\tan x|+C$."
+        "What this means:\nThe logarithmic integral rule is\n\n$$\\int\\frac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C,$$\n\nprovided $f$ is not zero on the interval. The absolute value matters because $d(\\ln|x|)/dx=1/x$ on any interval not containing zero. The notes use this to compute $\\int\\tan x\\,dx=-\\ln|\\cos x|+C$ and $\\int\\sec x\\,dx=\\ln|\\sec x+\\tan x|+C$.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000322",
@@ -415,7 +415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003215"
       ],
       lessonMarkdown:
-        "Logarithmic differentiation is used when $y$ is a product, quotient, power, or variable-base expression. The method is: assume $y>0$, take $\\ln$ of both sides, simplify using log laws, differentiate implicitly, then multiply by $y$. The positivity condition matters because logarithms are only defined for positive inputs."
+        "What this means:\nLogarithmic differentiation is used when $y$ is a product, quotient, power, or variable-base expression. The method is: assume $y>0$, take $\\ln$ of both sides, simplify using log laws, differentiate implicitly, then multiply by $y$. The positivity condition matters because logarithms are only defined for positive inputs.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000323",
@@ -444,7 +444,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003225"
       ],
       lessonMarkdown:
-        "Power limits of type $0^0$, $1^\\infty$, and $\\infty^0$ are indeterminate. The standard move is to take logs:\n\n$$a(x)^{b(x)}=\\exp(b(x)\\ln a(x)).$$\n\nThen evaluate the exponent limit, often using algebra or L'Hopital's rule, and finally exponentiate the result."
+        "What this means:\nPower limits of type $0^0$, $1^\\infty$, and $\\infty^0$ are indeterminate. The standard move is to take logs:\n\n$$a(x)^{b(x)}=\\exp(b(x)\\ln a(x)).$$\n\nThen evaluate the exponent limit, often using algebra or L'Hopital's rule, and finally exponentiate the result.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000324",
@@ -473,7 +473,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003235"
       ],
       lessonMarkdown:
-        "The notes' model example evaluates $\\lim_{x\\to0^+}x^{2x}$. Taking logs gives $2x\\ln x=\\ln x/(1/(2x))$, an $\\infty/\\infty$ form after signs are considered. L'Hopital's rule reduces the exponent limit to $\\lim_{x\\to0^+}(-2x)=0$, so the original limit is $e^0=1$."
+        "What this means:\nThe notes' model example evaluates $\\lim_{x\\to0^+}x^{2x}$. Taking logs gives $2x\\ln x=\\ln x/(1/(2x))$, an $\\infty/\\infty$ form after signs are considered. L'Hopital's rule reduces the exponent limit to $\\lim_{x\\to0^+}(-2x)=0$, so the original limit is $e^0=1$.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000325",
@@ -503,7 +503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003245"
       ],
       lessonMarkdown:
-        "The Chapter 9 problem set mixes log laws, rigorous $\\ln$ and $\\exp$ definitions, derivatives and integrals involving logs/exponentials, other bases, logarithmic differentiation, and indeterminate power limits. The main exam habit is to convert everything back to $\\ln$ and $e^x$ when the base or exponent structure becomes complicated."
+        "What this means:\nThe Chapter 9 problem set mixes log laws, rigorous $\\ln$ and $\\exp$ definitions, derivatives and integrals involving logs/exponentials, other bases, logarithmic differentiation, and indeterminate power limits. The main exam habit is to convert everything back to $\\ln$ and $e^x$ when the base or exponent structure becomes complicated.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -518,7 +518,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C9.1 Powers And Logarithm Laws",
       bodyMarkdown:
-        "Chapter 9 begins by reviewing the algebra of powers and logarithms. For $b>0$ and rational $p/q$ with $q>0$, the notes define\n\n$$b^{p/q}=\\sqrt[q]{b^p}.$$\n\nThe familiar laws are then used as prerequisites: $\\log_b1=0$, $\\log_bb=1$, $\\log_b(xy)=\\log_bx+\\log_by$, $\\log_b(x/y)=\\log_bx-\\log_by$, and $\\log_b(x^r)=r\\log_bx$. The important caveat is that the early definition only handles values known to be powers of $b$ with rational exponent; later sections replace it with a complete definition.",
+        "What this means:\nChapter 9 begins by reviewing the algebra of powers and logarithms. For $b>0$ and rational $p/q$ with $q>0$, the notes define\n\n$$b^{p/q}=\\sqrt[q]{b^p}.$$\n\nThe familiar laws are then used as prerequisites: $\\log_b1=0$, $\\log_bb=1$, $\\log_b(xy)=\\log_bx+\\log_by$, $\\log_b(x/y)=\\log_bx-\\log_by$, and $\\log_b(x^r)=r\\log_bx$. The important caveat is that the early definition only handles values known to be powers of $b$ with rational exponent; later sections replace it with a complete definition.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\log_b(xy)=\\log_bx+\\log_by,\\qquad \\log_b(x^r)=r\\log_bx",
       sourceRefs: [
         {
@@ -549,7 +549,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C9.2 Natural Logarithm Definition",
       bodyMarkdown:
-        "The natural logarithm is defined rigorously by an integral:\n\n$$\\ln x=\\int_1^x\\frac1t\\,dt,\\qquad x>0.$$\n\nFor $x>1$ this is area under $y=1/t$ from $1$ to $x$; for $0<x<1$ the reversed orientation makes the value negative. The domain is $(0,\\infty)$ and the range is all real numbers.",
+        "What this means:\nThe natural logarithm is defined rigorously by an integral:\n\n$$\\ln x=\\int_1^x\\frac1t\\,dt,\\qquad x>0.$$\n\nFor $x>1$ this is area under $y=1/t$ from $1$ to $x$; for $0<x<1$ the reversed orientation makes the value negative. The domain is $(0,\\infty)$ and the range is all real numbers.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\ln x=\\int_1^x\\frac1t\\,dt",
       sourceRefs: [
         {
@@ -580,7 +580,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C9.2 Properties Of The Natural Logarithm",
       bodyMarkdown:
-        "By FTC I, $\\ln x$ is differentiable on $(0,\\infty)$ and\n\n$$\\frac{d}{dx}\\ln x=\\frac1x.$$\n\nThe function is increasing, satisfies $\\ln x<0$ for $0<x<1$, $\\ln1=0$, and $\\ln x>0$ for $x>1$. It obeys the logarithm laws $\\ln(xy)=\\ln x+\\ln y$, $\\ln(x/y)=\\ln x-\\ln y$, and $\\ln(x^r)=r\\ln x$ for rational $r$. The number $e$ is defined by the unique solution of $\\ln e=1$.",
+        "What this means:\nBy FTC I, $\\ln x$ is differentiable on $(0,\\infty)$ and\n\n$$\\frac{d}{dx}\\ln x=\\frac1x.$$\n\nThe function is increasing, satisfies $\\ln x<0$ for $0<x<1$, $\\ln1=0$, and $\\ln x>0$ for $x>1$. It obeys the logarithm laws $\\ln(xy)=\\ln x+\\ln y$, $\\ln(x/y)=\\ln x-\\ln y$, and $\\ln(x^r)=r\\ln x$ for rational $r$. The number $e$ is defined by the unique solution of $\\ln e=1$.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{d}{dx}\\ln x=\\frac1x,\\qquad \\ln(xy)=\\ln x+\\ln y",
       sourceRefs: [
         {
@@ -611,7 +611,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.2 Logarithm Computations",
       bodyMarkdown:
-        "Logarithm computations combine the derivative $d(\\ln x)/dx=1/x$ with the chain rule. For a positive differentiable function $g$,\n\n$$\\frac{d}{dx}\\ln(g(x))=\\frac{g'(x)}{g(x)}.$$\n\nLog laws are also used to simplify before differentiating, especially products, quotients, and powers.",
+        "What this means:\nLogarithm computations combine the derivative $d(\\ln x)/dx=1/x$ with the chain rule. For a positive differentiable function $g$,\n\n$$\\frac{d}{dx}\\ln(g(x))=\\frac{g'(x)}{g(x)}.$$\n\nLog laws are also used to simplify before differentiating, especially products, quotients, and powers.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{d}{dx}\\ln(g(x))=\\frac{g'(x)}{g(x)}",
       sourceRefs: [
         {
@@ -642,7 +642,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C9.3 Exponential Function Definition",
       bodyMarkdown:
-        "The exponential function is defined as the inverse of $\\ln:(0,\\infty)\\to\\mathbb R$:\n\n$$\\exp:\\mathbb R\\to(0,\\infty).$$\n\nThus $\\exp(\\ln x)=x$ for $x>0$ and $\\ln(\\exp x)=x$ for all real $x$. Reflecting $y=\\ln x$ in the line $y=x$ gives the graph of $y=\\exp x$.",
+        "What this means:\nThe exponential function is defined as the inverse of $\\ln:(0,\\infty)\\to\\mathbb R$:\n\n$$\\exp:\\mathbb R\\to(0,\\infty).$$\n\nThus $\\exp(\\ln x)=x$ for $x>0$ and $\\ln(\\exp x)=x$ for all real $x$. Reflecting $y=\\ln x$ in the line $y=x$ gives the graph of $y=\\exp x$.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\exp=\\ln^{-1}",
       sourceRefs: [
         {
@@ -673,7 +673,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C9.3 Exponential Properties",
       bodyMarkdown:
-        "The exponential function satisfies $\\exp0=1$, $\\exp1=e$, $\\exp x\\to\\infty$ as $x\\to\\infty$, and $\\exp x\\to0$ as $x\\to-\\infty$. Differentiating $\\ln(\\exp x)=x$ gives\n\n$$\\frac{d}{dx}\\exp x=\\exp x.$$\n\nThe addition law $\\exp(x+y)=\\exp x\\exp y$ follows from the logarithm product law.",
+        "What this means:\nThe exponential function satisfies $\\exp0=1$, $\\exp1=e$, $\\exp x\\to\\infty$ as $x\\to\\infty$, and $\\exp x\\to0$ as $x\\to-\\infty$. Differentiating $\\ln(\\exp x)=x$ gives\n\n$$\\frac{d}{dx}\\exp x=\\exp x.$$\n\nThe addition law $\\exp(x+y)=\\exp x\\exp y$ follows from the logarithm product law.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{d}{dx}\\exp x=\\exp x,\\qquad \\exp(x+y)=\\exp x\\exp y",
       sourceRefs: [
         {
@@ -704,7 +704,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.3 Exponential Calculations",
       bodyMarkdown:
-        "Once $\\exp x=e^x$, exponential differentiation and integration become direct. The derivative of $e^{kx}$ is $ke^{kx}$, and the antiderivative is $e^{kx}/k+C$ for $k\\ne0$. Always check whether a constant multiplier belongs inside or outside the exponent.",
+        "What this means:\nOnce $\\exp x=e^x$, exponential differentiation and integration become direct. The derivative of $e^{kx}$ is $ke^{kx}$, and the antiderivative is $e^{kx}/k+C$ for $k\\ne0$. Always check whether a constant multiplier belongs inside or outside the exponent.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int e^{kx}\\,dx=\\frac1k e^{kx}+C",
       sourceRefs: [
         {
@@ -735,7 +735,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C9.4 Exponentials And Logarithms With Other Bases",
       bodyMarkdown:
-        "For any positive base $b$, the notes define real powers by\n\n$$b^x=e^{x\\ln b}.$$\n\nThis extends the rational-power definition to irrational exponents. If $b>0$ and $b\\ne1$, the logarithm $\\log_bx$ is then defined as the inverse of $b^x$ on $(0,\\infty)$.",
+        "What this means:\nFor any positive base $b$, the notes define real powers by\n\n$$b^x=e^{x\\ln b}.$$\n\nThis extends the rational-power definition to irrational exponents. If $b>0$ and $b\\ne1$, the logarithm $\\log_bx$ is then defined as the inverse of $b^x$ on $(0,\\infty)$.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "b^x=e^{x\\ln b}",
       sourceRefs: [
         {
@@ -766,7 +766,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C9.4 Change Of Base And Derivative Rules",
       bodyMarkdown:
-        "The change-of-base formula is\n\n$$\\log_bx=\\frac{\\ln x}{\\ln b}.$$\n\nTogether with $b^x=e^{x\\ln b}$, this gives the derivative rules\n\n$$\\frac{d}{dx}b^x=(\\ln b)b^x,\\qquad \\frac{d}{dx}\\log_bx=\\frac1{x\\ln b}.$$\n\nThese formulas are valid for $b>0$ and $b\\ne1$ where required.",
+        "What this means:\nThe change-of-base formula is\n\n$$\\log_bx=\\frac{\\ln x}{\\ln b}.$$\n\nTogether with $b^x=e^{x\\ln b}$, this gives the derivative rules\n\n$$\\frac{d}{dx}b^x=(\\ln b)b^x,\\qquad \\frac{d}{dx}\\log_bx=\\frac1{x\\ln b}.$$\n\nThese formulas are valid for $b>0$ and $b\\ne1$ where required.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\log_bx=\\frac{\\ln x}{\\ln b},\\qquad \\frac{d}{dx}b^x=(\\ln b)b^x",
       sourceRefs: [
         {
@@ -797,7 +797,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.4 Other-Base Worked Examples",
       bodyMarkdown:
-        "Other-base logarithms are best handled by converting to $\\ln$. For example,\n\n$$\\log_2x=\\frac{\\ln x}{\\ln2},$$\n\nso\n\n$$\\frac{d}{dx}\\log_2x=\\frac1{x\\ln2}.$$\n\nThis avoids memorising separate rules for each base.",
+        "What this means:\nOther-base logarithms are best handled by converting to $\\ln$. For example,\n\n$$\\log_2x=\\frac{\\ln x}{\\ln2},$$\n\nso\n\n$$\\frac{d}{dx}\\log_2x=\\frac1{x\\ln2}.$$\n\nThis avoids memorising separate rules for each base.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{d}{dx}\\log_2x=\\frac1{x\\ln2}",
       sourceRefs: [
         {
@@ -828,7 +828,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.5 Integration Leading To $\\ln|u|$",
       bodyMarkdown:
-        "The logarithmic integral rule is\n\n$$\\int\\frac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C,$$\n\nprovided $f$ is not zero on the interval. The absolute value matters because $d(\\ln|x|)/dx=1/x$ on any interval not containing zero. The notes use this to compute $\\int\\tan x\\,dx=-\\ln|\\cos x|+C$ and $\\int\\sec x\\,dx=\\ln|\\sec x+\\tan x|+C$.",
+        "What this means:\nThe logarithmic integral rule is\n\n$$\\int\\frac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C,$$\n\nprovided $f$ is not zero on the interval. The absolute value matters because $d(\\ln|x|)/dx=1/x$ on any interval not containing zero. The notes use this to compute $\\int\\tan x\\,dx=-\\ln|\\cos x|+C$ and $\\int\\sec x\\,dx=\\ln|\\sec x+\\tan x|+C$.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int\\frac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C",
       sourceRefs: [
         {
@@ -859,7 +859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.6 Logarithmic Differentiation",
       bodyMarkdown:
-        "Logarithmic differentiation is used when $y$ is a product, quotient, power, or variable-base expression. The method is: assume $y>0$, take $\\ln$ of both sides, simplify using log laws, differentiate implicitly, then multiply by $y$. The positivity condition matters because logarithms are only defined for positive inputs.",
+        "What this means:\nLogarithmic differentiation is used when $y$ is a product, quotient, power, or variable-base expression. The method is: assume $y>0$, take $\\ln$ of both sides, simplify using log laws, differentiate implicitly, then multiply by $y$. The positivity condition matters because logarithms are only defined for positive inputs.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\ln y\\text{ turns products into sums and powers into products}",
       sourceRefs: [
         {
@@ -890,7 +890,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C9.7 Indeterminate Powers",
       bodyMarkdown:
-        "Power limits of type $0^0$, $1^\\infty$, and $\\infty^0$ are indeterminate. The standard move is to take logs:\n\n$$a(x)^{b(x)}=\\exp(b(x)\\ln a(x)).$$\n\nThen evaluate the exponent limit, often using algebra or L'Hopital's rule, and finally exponentiate the result.",
+        "What this means:\nPower limits of type $0^0$, $1^\\infty$, and $\\infty^0$ are indeterminate. The standard move is to take logs:\n\n$$a(x)^{b(x)}=\\exp(b(x)\\ln a(x)).$$\n\nThen evaluate the exponent limit, often using algebra or L'Hopital's rule, and finally exponentiate the result.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim a(x)^{b(x)}=\\exp\\left(\\lim b(x)\\ln a(x)\\right)",
       sourceRefs: [
         {
@@ -921,7 +921,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.7 Indeterminate Power Examples",
       bodyMarkdown:
-        "The notes' model example evaluates $\\lim_{x\\to0^+}x^{2x}$. Taking logs gives $2x\\ln x=\\ln x/(1/(2x))$, an $\\infty/\\infty$ form after signs are considered. L'Hopital's rule reduces the exponent limit to $\\lim_{x\\to0^+}(-2x)=0$, so the original limit is $e^0=1$.",
+        "What this means:\nThe notes' model example evaluates $\\lim_{x\\to0^+}x^{2x}$. Taking logs gives $2x\\ln x=\\ln x/(1/(2x))$, an $\\infty/\\infty$ form after signs are considered. L'Hopital's rule reduces the exponent limit to $\\lim_{x\\to0^+}(-2x)=0$, so the original limit is $e^0=1$.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to0^+}x^{2x}=1",
       sourceRefs: [
         {
@@ -952,7 +952,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9 Problems Log-Exp Review",
       bodyMarkdown:
-        "The Chapter 9 problem set mixes log laws, rigorous $\\ln$ and $\\exp$ definitions, derivatives and integrals involving logs/exponentials, other bases, logarithmic differentiation, and indeterminate power limits. The main exam habit is to convert everything back to $\\ln$ and $e^x$ when the base or exponent structure becomes complicated.",
+        "What this means:\nThe Chapter 9 problem set mixes log laws, rigorous $\\ln$ and $\\exp$ definitions, derivatives and integrals involving logs/exponentials, other bases, logarithmic differentiation, and indeterminate power limits. The main exam habit is to convert everything back to $\\ln$ and $e^x$ when the base or exponent structure becomes complicated.\n\nWhy this matters:\nLogarithms and exponentials are inverse growth models. Their laws, derivatives, and integrals appear throughout calculus applications.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use log laws and inverse relationships before differentiating or solving.\n\nSmall example to anchor it:\nBefore using $\\ln(ab)=\\ln a+\\ln b$, check that $a>0$ and $b>0$.\n\nCommon trap:\nApplying log laws outside their domains.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\ln x\\text{ and }e^x\\text{ are inverses}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{laws}\\to\\ln\\text{ and }e^x\\to\\text{other bases}\\to\\text{log differentiation}\\to\\text{power limits}",
       sourceRefs: [
@@ -984,11 +984,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000311",
       inventoryCode: "C9.1-T",
       title: "Use a logarithm law",
-      promptMarkdown: "Simplify $\\log_b(x^3y)$ using log laws.",
+      promptMarkdown:
+        "Goal: Simplify $\\log_b(x^3y)$ using log laws. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: power laws and logarithm laws as calculus prerequisites.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Split the product using $\\log_b(xy)=\\log_bx+\\log_by$.",
         "Move the rational power down using $\\log_b(x^r)=r\\log_bx$.",
-        "Keep the domain assumption $x>0$, $y>0$."
+        "Keep the domain assumption $x>0$, $y>0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\log_b(x^3y)=3\\log_bx+\\log_by$.",
       sourceRefs: [
@@ -1009,11 +1015,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000312",
       inventoryCode: "C9.2-D",
       title: "Read $\\ln x$ as signed area",
-      promptMarkdown: "Explain why $\\ln 1=0$ from the definition.",
+      promptMarkdown:
+        "Goal: Explain why $\\ln 1=0$ from the definition. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: natural logarithm via integral/area viewpoint where introduced; domain/range.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Set $x=1$ in $\\ln x=\\int_1^x1/t\\,dt$.",
         "The lower and upper limits are both $1$.",
-        "An integral over a zero-width interval is $0$."
+        "An integral over a zero-width interval is $0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\ln1=0$.",
       sourceRefs: [
@@ -1034,11 +1046,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000313",
       inventoryCode: "C9.2-H",
       title: "Prove a log law by differentiating",
-      promptMarkdown: "Outline why $\\ln(xy)=\\ln x+\\ln y$ for fixed $y>0$.",
+      promptMarkdown:
+        "Goal: Outline why $\\ln(xy)=\\ln x+\\ln y$ for fixed $y>0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate $\\ln(xy)$ with respect to $x$.",
         "The derivative is $1/x$, the same as the derivative of $\\ln x$.",
-        "Therefore the two functions differ by a constant; set $x=1$ to find the constant $\\ln y$."
+        "Therefore the two functions differ by a constant; set $x=1$ to find the constant $\\ln y$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\ln(xy)=\\ln x+\\ln y$.",
       sourceRefs: [
@@ -1059,11 +1077,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000314",
       inventoryCode: "C9.2-C",
       title: "Differentiate a composite logarithm",
-      promptMarkdown: "Differentiate $f(x)=\\ln(x^3+1)$.",
+      promptMarkdown:
+        "Goal: Differentiate $f(x)=\\ln(x^3+1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: simplify logarithms and differentiate/integrate ln-related expressions.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Identify the inside function $g(x)=x^3+1$.",
         "Compute $g'(x)=3x^2$.",
-        "Use $g'(x)/g(x)$."
+        "Use $g'(x)/g(x)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$f'(x)=\\frac{3x^2}{x^3+1}$.",
       sourceRefs: [
@@ -1084,11 +1108,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000315",
       inventoryCode: "C9.3-D",
       title: "Use inverse identities",
-      promptMarkdown: "Simplify $\\ln(\\exp(3))$.",
+      promptMarkdown:
+        "Goal: Simplify $\\ln(\\exp(3))$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: exponential as inverse of ln; e^x.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Recognise that $\\ln$ and $\\exp$ are inverse functions.",
         "The input $3$ is a real number, so $\\ln(\\exp3)=3$.",
-        "No logarithm law is needed."
+        "No logarithm law is needed.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\ln(\\exp3)=3$.",
       sourceRefs: [
@@ -1109,11 +1139,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000316",
       inventoryCode: "C9.3-H",
       title: "Differentiate exp from the inverse identity",
-      promptMarkdown: "Derive $\\frac{d}{dx}\\exp x=\\exp x$.",
+      promptMarkdown:
+        "Goal: Derive $\\frac{d}{dx}\\exp x=\\exp x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Start with $\\ln(\\exp x)=x$.",
         "Differentiate both sides.",
-        "Solve for $d(\\exp x)/dx$."
+        "Solve for $d(\\exp x)/dx$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\frac{d}{dx}\\exp x=\\exp x$.",
       sourceRefs: [
@@ -1134,11 +1170,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000317",
       inventoryCode: "C9.3-C",
       title: "Integrate an exponential",
-      promptMarkdown: "Find $\\int e^{2x}\\,dx$.",
+      promptMarkdown:
+        "Goal: Find $\\int e^{2x}\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: differentiate and integrate exponentials.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The inside derivative of $2x$ is $2$.",
         "Divide by the inside derivative.",
-        "Add the constant of integration."
+        "Add the constant of integration.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\int e^{2x}\\,dx=\\frac12e^{2x}+C$.",
       sourceRefs: [
@@ -1159,11 +1201,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000318",
       inventoryCode: "C9.4-D",
       title: "Rewrite an irrational power",
-      promptMarkdown: "Rewrite $2^{\\sqrt3}$ using $e$ and $\\ln$.",
+      promptMarkdown:
+        "Goal: Rewrite $2^{\\sqrt3}$ using $e$ and $\\ln$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: exponentials and logarithms with other bases, including irrational powers and log_b(x).",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the definition $b^x=e^{x\\ln b}$.",
         "Set $b=2$ and $x=\\sqrt3$.",
-        "Keep the result exact."
+        "Keep the result exact.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$2^{\\sqrt3}=e^{\\sqrt3\\ln2}$.",
       sourceRefs: [
@@ -1184,11 +1232,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000319",
       inventoryCode: "C9.4-H",
       title: "Differentiate another base",
-      promptMarkdown: "Differentiate $2^x$.",
+      promptMarkdown:
+        "Goal: Differentiate $2^x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: a^x and log_a(x) definitions, laws, change of base, and differentiation rules.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Rewrite $2^x=e^{x\\ln2}$.",
         "Differentiate using the chain rule.",
-        "Substitute back to $2^x$."
+        "Substitute back to $2^x$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\frac{d}{dx}2^x=(\\ln2)2^x$.",
       sourceRefs: [
@@ -1209,11 +1263,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000320",
       inventoryCode: "C9.4-C",
       title: "Change base before differentiating",
-      promptMarkdown: "Differentiate $\\log_3x$.",
+      promptMarkdown:
+        "Goal: Differentiate $\\log_3x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: change base and differentiate other-base exponential/log functions.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Write $\\log_3x=\\ln x/\\ln3$.",
         "Treat $1/\\ln3$ as a constant.",
-        "Differentiate $\\ln x$."
+        "Differentiate $\\ln x$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\frac{d}{dx}\\log_3x=\\frac1{x\\ln3}$.",
       sourceRefs: [
@@ -1234,11 +1294,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000321",
       inventoryCode: "C9.5-C",
       title: "Integrate tangent",
-      promptMarkdown: "Find $\\int\\tan x\\,dx$.",
+      promptMarkdown:
+        "Goal: Find $\\int\\tan x\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: integrate forms leading to ln|u|.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Rewrite $\\tan x=\\sin x/\\cos x$.",
         "Insert a minus sign so the numerator is the derivative of $\\cos x$.",
-        "Apply the $f'/f$ logarithm rule."
+        "Apply the $f'/f$ logarithm rule.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\int\\tan x\\,dx=-\\ln|\\cos x|+C$.",
       sourceRefs: [
@@ -1259,11 +1325,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000322",
       inventoryCode: "C9.6-C",
       title: "Differentiate $10^x$ logarithmically",
-      promptMarkdown: "Use logarithmic differentiation to find $d(10^x)/dx$.",
+      promptMarkdown:
+        "Goal: Use logarithmic differentiation to find $d(10^x)/dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Set $y=10^x$ and take logs: $\\ln y=x\\ln10$.",
         "Differentiate implicitly to get $y'/y=\\ln10$.",
-        "Multiply by $y=10^x$."
+        "Multiply by $y=10^x$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\frac{d}{dx}10^x=(\\ln10)10^x$.",
       sourceRefs: [
@@ -1284,11 +1356,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000323",
       inventoryCode: "C9.7-A",
       title: "Transform a power limit",
-      promptMarkdown: "Set up $\\lim_{x\\to0^+}x^{2x}$ using logs.",
+      promptMarkdown:
+        "Goal: Set up $\\lim_{x\\to0^+}x^{2x}$ using logs. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Write $x^{2x}=\\exp(2x\\ln x)$.",
         "Evaluate $\\lim_{x\\to0^+}2x\\ln x$.",
-        "Exponentiate the exponent limit."
+        "Exponentiate the exponent limit.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "$\\lim_{x\\to0^+}x^{2x}=\\exp(\\lim_{x\\to0^+}2x\\ln x)$.",
       sourceRefs: [
@@ -1309,11 +1387,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000324",
       inventoryCode: "C9.7-C",
       title: "Evaluate $x^{2x}$",
-      promptMarkdown: "Evaluate $\\lim_{x\\to0^+}x^{2x}$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\lim_{x\\to0^+}x^{2x}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: evaluate indeterminate power limits.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Write the expression as $\\exp(2x\\ln x)$.",
         "Convert $2x\\ln x$ to $\\ln x/(1/(2x))$.",
-        "Use L'Hopital to get exponent limit $0$."
+        "Use L'Hopital to get exponent limit $0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown: "The limit is $e^0=1$.",
       sourceRefs: [
@@ -1335,11 +1419,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C9.P-Q",
       title: "Choose a C9 method",
       promptMarkdown:
-        "Give a decision order for a mixed logarithm/exponential problem.",
+        "Goal: Give a decision order for a mixed logarithm/exponential problem. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers.",
+        "Write the formal anchor before calculating: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use log laws first if the expression is a product, quotient, or power.",
         "Convert other bases using $b^x=e^{x\\ln b}$ and $\\log_bx=\\ln x/\\ln b$.",
-        "For power limits, take logs before applying L'Hopital."
+        "For power limits, take logs before applying L'Hopital.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying log laws outside their domains."
       ],
       conclusionMarkdown:
         "Most C9 questions become standard once rewritten in terms of $\\ln$ and $e^x$.",
@@ -5132,7 +5221,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "log-exp",
       title: "C9: Log and Exponential Visualiser",
       promptMarkdown:
-        "Use the log and exponential visualiser to connect the visual model to the formal chapter method.",
+        "Use the log and exponential visualiser to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5154,7 +5243,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "integration-technique",
       title: "C9: Integration Technique Trainer",
       promptMarkdown:
-        "Use the integration technique trainer to connect the visual model to the formal chapter method.",
+        "Use the integration technique trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5176,7 +5265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "function-inequality-refresher",
       title: "C9: Functions and Inequality Refresher",
       promptMarkdown:
-        "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+        "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5198,7 +5287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "proof-step-fill",
       title: "C9: Proof Step-Fill Trainer",
       promptMarkdown:
-        "Use the proof step-fill trainer to connect the visual model to the formal chapter method.",
+        "Use the proof step-fill trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5220,7 +5309,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "limit-explorer",
       title: "C9: Limit Explorer",
       promptMarkdown:
-        "Use the limit explorer to connect the visual model to the formal chapter method.",
+        "Use the limit explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5242,7 +5331,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "secant-tangent",
       title: "C9: Secant to Tangent Explorer",
       promptMarkdown:
-        "Use the secant to tangent explorer to connect the visual model to the formal chapter method.",
+        "Use the secant to tangent explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

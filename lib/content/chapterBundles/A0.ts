@@ -75,7 +75,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000003"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Core method: Use the problem markers, Maple expectations, and selected answers as study logistics. Formal anchor: course structure and notation. Common trap: Treating source logistics as examinable theory instead of workflow guidance. Exam move: Use the references to choose representative practice and verify answers. This lesson is tied to A0.1 Preface, syllabus, and problem schedule and is included as an exam-ready study unit for A0. Algebra Source Logistics and Back Matter."
+        "What this means:\nAn application starts by translating words, diagrams, or graphs into mathematical objects before using a rule. The focus here is algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. The formal anchor is course structure and notation.\n\nWhy this matters:\nThis reference chapter explains how the course material is organised, how answer conventions work, and how to use Maple-style support locally without depending on it for reasoning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use the problem markers, Maple expectations, and selected answers as study logistics.\n\nSmall example to anchor it:\nIf a selected answer gives $2\\sqrt{3}$, use it to check your final form after you have written your own method.\n\nCommon trap:\nTreating source logistics as examinable theory instead of workflow guidance.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor course structure and notation, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000002",
@@ -103,7 +103,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000013"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Core method: Use the problem markers, Maple expectations, and selected answers as study logistics. Formal anchor: course structure and notation. Common trap: Treating source logistics as examinable theory instead of workflow guidance. Exam move: Use the references to choose representative practice and verify answers. This lesson is tied to A0.1 Preface, syllabus, and problem schedule and is included as an exam-ready study unit for A0. Algebra Source Logistics and Back Matter."
+        "What this means:\nAn application starts by translating words, diagrams, or graphs into mathematical objects before using a rule. The focus here is algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. The formal anchor is course structure and notation.\n\nWhy this matters:\nThis reference chapter explains how the course material is organised, how answer conventions work, and how to use Maple-style support locally without depending on it for reasoning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use the problem markers, Maple expectations, and selected answers as study logistics.\n\nSmall example to anchor it:\nIf a selected answer gives $2\\sqrt{3}$, use it to check your final form after you have written your own method.\n\nCommon trap:\nTreating source logistics as examinable theory instead of workflow guidance.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor course structure and notation, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000003",
@@ -131,7 +131,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000023"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Core method: Use the problem markers, Maple expectations, and selected answers as study logistics. Formal anchor: course structure and notation. Common trap: Treating source logistics as examinable theory instead of workflow guidance. Exam move: Use the references to choose representative practice and verify answers. This lesson is tied to A0.2 Algebra selected answers and is included as an exam-ready study unit for A0. Algebra Source Logistics and Back Matter."
+        "What this means:\nA computation is a repeatable method. Set up the notation first, then carry out the algebra one small step at a time. The focus here is selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. The formal anchor is course structure and notation.\n\nWhy this matters:\nThis reference chapter explains how the course material is organised, how answer conventions work, and how to use Maple-style support locally without depending on it for reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use the problem markers, Maple expectations, and selected answers as study logistics.\n\nSmall example to anchor it:\nIf a selected answer gives $2\\sqrt{3}$, use it to check your final form after you have written your own method.\n\nCommon trap:\nTreating source logistics as examinable theory instead of workflow guidance.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor course structure and notation, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -146,7 +146,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A0.1-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Core method: Use the problem markers, Maple expectations, and selected answers as study logistics. Formal anchor: course structure and notation. Common trap: Treating source logistics as examinable theory instead of workflow guidance. Exam move: Use the references to choose representative practice and verify answers. This lesson is tied to A0.1 Preface, syllabus, and problem schedule and is included as an exam-ready study unit for A0. Algebra Source Logistics and Back Matter.",
+        "What this means:\nAn application starts by translating words, diagrams, or graphs into mathematical objects before using a rule. The focus here is algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. The formal anchor is course structure and notation.\n\nWhy this matters:\nThis reference chapter explains how the course material is organised, how answer conventions work, and how to use Maple-style support locally without depending on it for reasoning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use the problem markers, Maple expectations, and selected answers as study logistics.\n\nSmall example to anchor it:\nIf a selected answer gives $2\\sqrt{3}$, use it to check your final form after you have written your own method.\n\nCommon trap:\nTreating source logistics as examinable theory instead of workflow guidance.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor course structure and notation, then try the worked example without looking at the solution steps.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -175,7 +175,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A0.1-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Core method: Use the problem markers, Maple expectations, and selected answers as study logistics. Formal anchor: course structure and notation. Common trap: Treating source logistics as examinable theory instead of workflow guidance. Exam move: Use the references to choose representative practice and verify answers. This lesson is tied to A0.1 Preface, syllabus, and problem schedule and is included as an exam-ready study unit for A0. Algebra Source Logistics and Back Matter.",
+        "What this means:\nAn application starts by translating words, diagrams, or graphs into mathematical objects before using a rule. The focus here is algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. The formal anchor is course structure and notation.\n\nWhy this matters:\nThis reference chapter explains how the course material is organised, how answer conventions work, and how to use Maple-style support locally without depending on it for reasoning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use the problem markers, Maple expectations, and selected answers as study logistics.\n\nSmall example to anchor it:\nIf a selected answer gives $2\\sqrt{3}$, use it to check your final form after you have written your own method.\n\nCommon trap:\nTreating source logistics as examinable theory instead of workflow guidance.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor course structure and notation, then try the worked example without looking at the solution steps.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -204,7 +204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A0.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Core method: Use the problem markers, Maple expectations, and selected answers as study logistics. Formal anchor: course structure and notation. Common trap: Treating source logistics as examinable theory instead of workflow guidance. Exam move: Use the references to choose representative practice and verify answers. This lesson is tied to A0.2 Algebra selected answers and is included as an exam-ready study unit for A0. Algebra Source Logistics and Back Matter.",
+        "What this means:\nA computation is a repeatable method. Set up the notation first, then carry out the algebra one small step at a time. The focus here is selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. The formal anchor is course structure and notation.\n\nWhy this matters:\nThis reference chapter explains how the course material is organised, how answer conventions work, and how to use Maple-style support locally without depending on it for reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use the problem markers, Maple expectations, and selected answers as study logistics.\n\nSmall example to anchor it:\nIf a selected answer gives $2\\sqrt{3}$, use it to check your final form after you have written your own method.\n\nCommon trap:\nTreating source logistics as examinable theory instead of workflow guidance.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor course structure and notation, then try the worked example without looking at the solution steps.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -234,16 +234,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A0.1-A",
       title: "Worked example for A0.1-A",
       promptMarkdown:
-        "Use the notes' application material to handle: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat.",
+        "Goal: Handle this application task: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
-        "Identify the item as a application task from A0.1 Preface, syllabus, and problem schedule.",
+        "Read the problem and identify the chapter idea: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat.",
+        "Write the formal anchor before calculating: course structure and notation.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
+        "Identify the target as a application task and write the quantity or statement you need to find.",
         "Write the formal anchor first: course structure and notation.",
         "Use the problem markers, Maple expectations, and selected answers as study logistics.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Use the references to choose representative practice and verify answers."
+        "Carry out the algebra or reasoning one line at a time, checking every condition from the lesson.",
+        "Exam check: Use the references to choose representative practice and verify answers.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Treating source logistics as examinable theory instead of workflow guidance."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The exam move is to use the references to choose representative practice and verify answers. You should now be able to explain why the method applies, not just copy the final answer.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -263,16 +268,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A0.1-A",
       title: "Worked example for A0.1-A",
       promptMarkdown:
-        "Use the notes' application material to handle: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems.",
+        "Goal: Handle this application task: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
-        "Identify the item as a application task from A0.1 Preface, syllabus, and problem schedule.",
+        "Read the problem and identify the chapter idea: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems.",
+        "Write the formal anchor before calculating: course structure and notation.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
+        "Identify the target as a application task and write the quantity or statement you need to find.",
         "Write the formal anchor first: course structure and notation.",
         "Use the problem markers, Maple expectations, and selected answers as study logistics.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Use the references to choose representative practice and verify answers."
+        "Carry out the algebra or reasoning one line at a time, checking every condition from the lesson.",
+        "Exam check: Use the references to choose representative practice and verify answers.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Treating source logistics as examinable theory instead of workflow guidance."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The exam move is to use the references to choose representative practice and verify answers. You should now be able to explain why the method applies, not just copy the final answer.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -292,16 +302,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A0.2-C",
       title: "Worked example for A0.2-C",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking.",
+        "Goal: Handle this worked examples task: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A0.2 Algebra selected answers.",
+        "Read the problem and identify the chapter idea: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking.",
+        "Write the formal anchor before calculating: course structure and notation.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
+        "Identify the target as a computation task and write the quantity or statement you need to find.",
         "Write the formal anchor first: course structure and notation.",
         "Use the problem markers, Maple expectations, and selected answers as study logistics.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Use the references to choose representative practice and verify answers."
+        "Carry out the algebra or reasoning one line at a time, checking every condition from the lesson.",
+        "Exam check: Use the references to choose representative practice and verify answers.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Treating source logistics as examinable theory instead of workflow guidance."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The exam move is to use the references to choose representative practice and verify answers. You should now be able to explain why the method applies, not just copy the final answer.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -408,7 +423,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -442,7 +457,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "4",
       sourceRefs: [
         {
@@ -471,7 +486,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           id: "00000007-0000-4000-8000-000000000003-3",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use the problem markers, Maple expectations, and selected answers as study logistics."
+            "Apply the course technique: Use the problem markers, Maple expectations, and selected answers as study logistics."
         },
         {
           id: "00000007-0000-4000-8000-000000000003-4",
@@ -495,7 +510,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -529,7 +544,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -563,7 +578,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "4",
       sourceRefs: [
         {
@@ -592,7 +607,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           id: "00000007-0000-4000-8000-000000000013-3",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use the problem markers, Maple expectations, and selected answers as study logistics."
+            "Apply the course technique: Use the problem markers, Maple expectations, and selected answers as study logistics."
         },
         {
           id: "00000007-0000-4000-8000-000000000013-4",
@@ -616,7 +631,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -650,7 +665,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -684,7 +699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "4",
       sourceRefs: [
         {
@@ -713,7 +728,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           id: "00000007-0000-4000-8000-000000000023-3",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use the problem markers, Maple expectations, and selected answers as study logistics."
+            "Apply the course technique: Use the problem markers, Maple expectations, and selected answers as study logistics."
         },
         {
           id: "00000007-0000-4000-8000-000000000023-4",
@@ -737,7 +752,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {

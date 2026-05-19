@@ -87,7 +87,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002465"
       ],
       lessonMarkdown:
-        "An inverse function undoes another function. If $f$ sends an input $x$ to an output $y$, then its inverse $g$ sends that output back to the original input:\n\n$$y=f(x)\\quad\\Longleftrightarrow\\quad x=g(y).$$\n\nFor $f(x)=x^2$, the inverse depends on the domain. On $[0,\\infty)$ the inverse is $g(x)=\\sqrt{x}$; on $(-\\infty,0]$ the inverse is $g(x)=-\\sqrt{x}$. On all of $\\mathbb{R}$, $x^2$ has no inverse function because most outputs come from two inputs."
+        "What this means:\nAn inverse function undoes another function. If $f$ sends an input $x$ to an output $y$, then its inverse $g$ sends that output back to the original input:\n\n$$y=f(x)\\quad\\Longleftrightarrow\\quad x=g(y).$$\n\nFor $f(x)=x^2$, the inverse depends on the domain. On $[0,\\infty)$ the inverse is $g(x)=\\sqrt{x}$; on $(-\\infty,0]$ the inverse is $g(x)=-\\sqrt{x}$. On all of $\\mathbb{R}$, $x^2$ has no inverse function because most outputs come from two inputs.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000248",
@@ -116,7 +116,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002475"
       ],
       lessonMarkdown:
-        "A function is one-to-one, or injective, when each output comes from at most one input. Algebraically,\n\n$$f(x_1)=f(x_2)\\Rightarrow x_1=x_2.$$\n\nEquivalently, different inputs must give different outputs. This is exactly the condition needed before a function can have an inverse function."
+        "What this means:\nA function is one-to-one, or injective, when each output comes from at most one input. Algebraically,\n\n$$f(x_1)=f(x_2)\\Rightarrow x_1=x_2.$$\n\nEquivalently, different inputs must give different outputs. This is exactly the condition needed before a function can have an inverse function.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000249",
@@ -145,7 +145,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002485"
       ],
       lessonMarkdown:
-        "For real-valued functions, the horizontal line test says that $f$ is one-to-one exactly when every horizontal line meets the graph at most once. A useful sufficient test is monotonicity:\n\n$$f\\text{ increasing or decreasing}\\Rightarrow f\\text{ one-to-one}.$$\n\nThe domain must be a single interval for derivative-sign monotonicity arguments. The tangent function has positive derivative on its pieces but is not one-to-one on its disconnected full domain."
+        "What this means:\nFor real-valued functions, the horizontal line test says that $f$ is one-to-one exactly when every horizontal line meets the graph at most once. A useful sufficient test is monotonicity:\n\n$$f\\text{ increasing or decreasing}\\Rightarrow f\\text{ one-to-one}.$$\n\nThe domain must be a single interval for derivative-sign monotonicity arguments. The tangent function has positive derivative on its pieces but is not one-to-one on its disconnected full domain.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000250",
@@ -174,7 +174,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002495"
       ],
       lessonMarkdown:
-        "To disprove one-to-one behaviour, find two different inputs with the same output. For $f(x)=x^2$ on $\\mathbb{R}$,\n\n$$f(-2)=4=f(2),\\qquad -2\\ne2,$$\n\nso $f$ is not one-to-one. Restricting the domain to $[0,\\infty)$ or $(-\\infty,0]$ makes $x^2$ one-to-one."
+        "What this means:\nTo disprove one-to-one behaviour, find two different inputs with the same output. For $f(x)=x^2$ on $\\mathbb{R}$,\n\n$$f(-2)=4=f(2),\\qquad -2\\ne2,$$\n\nso $f$ is not one-to-one. Restricting the domain to $[0,\\infty)$ or $(-\\infty,0]$ makes $x^2$ one-to-one.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000251",
@@ -204,7 +204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002505"
       ],
       lessonMarkdown:
-        "If $f$ is one-to-one, its inverse is written $f^{-1}$. The inverse has domain equal to the range of $f$ and range equal to the domain of $f$. The composition identities are\n\n$$f^{-1}(f(x))=x\\quad(x\\in\\operatorname{Dom}(f)),$$\n\n$$f(f^{-1}(y))=y\\quad(y\\in\\operatorname{Range}(f)).$$\n\nThe notation $f^{-1}$ means inverse function, not reciprocal."
+        "What this means:\nIf $f$ is one-to-one, its inverse is written $f^{-1}$. The inverse has domain equal to the range of $f$ and range equal to the domain of $f$. The composition identities are\n\n$$f^{-1}(f(x))=x\\quad(x\\in\\operatorname{Dom}(f)),$$\n\n$$f(f^{-1}(y))=y\\quad(y\\in\\operatorname{Range}(f)).$$\n\nThe notation $f^{-1}$ means inverse function, not reciprocal.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000252",
@@ -234,7 +234,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002515"
       ],
       lessonMarkdown:
-        "The inverse-existence theorem says that a one-to-one function has a unique inverse function. For every output $y$ in the range of $f$, there is a unique input $x$ in the domain with $f(x)=y$. Define $f^{-1}(y)=x$. This is why one-to-one behaviour is the exact condition needed for inverse functions."
+        "What this means:\nThe inverse-existence theorem says that a one-to-one function has a unique inverse function. For every output $y$ in the range of $f$, there is a unique input $x$ in the domain with $f(x)=y$. Define $f^{-1}(y)=x$. This is why one-to-one behaviour is the exact condition needed for inverse functions.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000253",
@@ -263,7 +263,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002525"
       ],
       lessonMarkdown:
-        "To find an inverse formula, write $y=f(x)$, solve for $x$ in terms of $y$, then rename the input. For $f(x)=3x+1$,\n\n$$y=3x+1\\Longrightarrow x=\\frac{y-1}{3},$$\n\nso\n\n$$f^{-1}(x)=\\frac{x-1}{3}.$$\n\nGraphs of inverse functions are reflections of each other in the line $y=x$."
+        "What this means:\nTo find an inverse formula, write $y=f(x)$, solve for $x$ in terms of $y$, then rename the input. For $f(x)=3x+1$,\n\n$$y=3x+1\\Longrightarrow x=\\frac{y-1}{3},$$\n\nso\n\n$$f^{-1}(x)=\\frac{x-1}{3}.$$\n\nGraphs of inverse functions are reflections of each other in the line $y=x$.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000254",
@@ -291,7 +291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002533"
       ],
       lessonMarkdown:
-        "If $I$ is an open interval, $f:I\\to\\mathbb{R}$ is differentiable, and $f'(x)\\ne0$ on $I$, then $f$ is one-to-one and its inverse $g$ is differentiable on $\\operatorname{Range}(f)$. The derivative is\n\n$$g'(x)=\\frac{1}{f'(g(x))}.$$\n\nThe formula comes from differentiating $f(g(x))=x$ and solving for $g'(x)$."
+        "What this means:\nIf $I$ is an open interval, $f:I\\to\\mathbb{R}$ is differentiable, and $f'(x)\\ne0$ on $I$, then $f$ is one-to-one and its inverse $g$ is differentiable on $\\operatorname{Range}(f)$. The derivative is\n\n$$g'(x)=\\frac{1}{f'(g(x))}.$$\n\nThe formula comes from differentiating $f(g(x))=x$ and solving for $g'(x)$.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000255",
@@ -321,7 +321,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002545"
       ],
       lessonMarkdown:
-        "To compute an inverse derivative at a target output $a$, first find the input $u$ such that $f(u)=a$. Then\n\n$$g'(a)=\\frac{1}{f'(u)}.$$\n\nFor $f(x)=4x+\\cos x$, the inverse value at $2\\pi$ is $g(2\\pi)=\\frac{\\pi}{2}$ because $f(\\frac{\\pi}{2})=2\\pi$. Since $f'(x)=4-\\sin x$, $f'(\\frac{\\pi}{2})=3$, so $g'(2\\pi)=\\frac13$."
+        "What this means:\nTo compute an inverse derivative at a target output $a$, first find the input $u$ such that $f(u)=a$. Then\n\n$$g'(a)=\\frac{1}{f'(u)}.$$\n\nFor $f(x)=4x+\\cos x$, the inverse value at $2\\pi$ is $g(2\\pi)=\\frac{\\pi}{2}$ because $f(\\frac{\\pi}{2})=2\\pi$. Since $f'(x)=4-\\sin x$, $f'(\\frac{\\pi}{2})=3$, so $g'(2\\pi)=\\frac13$.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000256",
@@ -350,7 +350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002555"
       ],
       lessonMarkdown:
-        "The ordinary sine, cosine, and tangent functions must be restricted before they have inverses. The principal inverse trig functions are\n\n$$\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],$$\n\n$$\\cos^{-1}:[-1,1]\\to[0,\\pi],$$\n\n$$\\tan^{-1}:\\mathbb{R}\\to(-\\pi/2,\\pi/2).$$\n\nThese ranges determine the correct signs in exact-value questions."
+        "What this means:\nThe ordinary sine, cosine, and tangent functions must be restricted before they have inverses. The principal inverse trig functions are\n\n$$\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],$$\n\n$$\\cos^{-1}:[-1,1]\\to[0,\\pi],$$\n\n$$\\tan^{-1}:\\mathbb{R}\\to(-\\pi/2,\\pi/2).$$\n\nThese ranges determine the correct signs in exact-value questions.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000257",
@@ -379,7 +379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002565"
       ],
       lessonMarkdown:
-        "The inverse trig derivatives are\n\n$$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}.$$\n\nThey can be derived using implicit differentiation and the principal ranges. A key identity is $\\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}$ for $-1\\le x\\le1$."
+        "What this means:\nThe inverse trig derivatives are\n\n$$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}.$$\n\nThey can be derived using implicit differentiation and the principal ranges. A key identity is $\\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}$ for $-1\\le x\\le1$.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000258",
@@ -409,7 +409,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002575"
       ],
       lessonMarkdown:
-        "For mixed inverse trig expressions, introduce an angle in the principal range. If $\\theta=\\cos^{-1}(3/5)$, then $\\cos\\theta=3/5$ and $0\\le\\theta\\le\\pi$. Since the sine is non-negative in this range,\n\n$$\\sin\\theta=\\sqrt{1-(3/5)^2}=4/5.$$\n\nFor derivatives, combine the inverse trig derivative with the chain rule."
+        "What this means:\nFor mixed inverse trig expressions, introduce an angle in the principal range. If $\\theta=\\cos^{-1}(3/5)$, then $\\cos\\theta=3/5$ and $0\\le\\theta\\le\\pi$. Since the sine is non-negative in this range,\n\n$$\\sin\\theta=\\sqrt{1-(3/5)^2}=4/5.$$\n\nFor derivatives, combine the inverse trig derivative with the chain rule.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000259",
@@ -436,7 +436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002583"
       ],
       lessonMarkdown:
-        "Maple writes inverse trigonometric functions with arc names:\n\n$$\\sin^{-1}x\\leftrightarrow\\texttt{arcsin}(x),\\quad \\cos^{-1}x\\leftrightarrow\\texttt{arccos}(x),\\quad \\tan^{-1}x\\leftrightarrow\\texttt{arctan}(x).$$\n\nIt also recognises $\\texttt{arccsc}$, $\\texttt{arcsec}$, and $\\texttt{arccot}$. The notes' plot example compares $\\texttt{arctan}(x)$ and $\\texttt{arccsc}(x)$ and asks students to explain the gap around zero in $\\texttt{arccsc}(x)$."
+        "What this means:\nMaple writes inverse trigonometric functions with arc names:\n\n$$\\sin^{-1}x\\leftrightarrow\\texttt{arcsin}(x),\\quad \\cos^{-1}x\\leftrightarrow\\texttt{arccos}(x),\\quad \\tan^{-1}x\\leftrightarrow\\texttt{arctan}(x).$$\n\nIt also recognises $\\texttt{arccsc}$, $\\texttt{arcsec}$, and $\\texttt{arccot}$. The notes' plot example compares $\\texttt{arctan}(x)$ and $\\texttt{arccsc}(x)$ and asks students to explain the gap around zero in $\\texttt{arccsc}(x)$.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000260",
@@ -464,7 +464,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002593"
       ],
       lessonMarkdown:
-        "C6 questions usually ask for one of four moves: prove one-to-one, find or interpret an inverse, compute an inverse derivative, or handle inverse trig principal ranges. A complete answer tracks the domain and range at every step. The common trap is treating $f^{-1}$ as $1/f$ or ignoring a required domain restriction."
+        "What this means:\nC6 questions usually ask for one of four moves: prove one-to-one, find or interpret an inverse, compute an inverse derivative, or handle inverse trig principal ranges. A complete answer tracks the domain and range at every step. The common trap is treating $f^{-1}$ as $1/f$ or ignoring a required domain restriction.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -479,7 +479,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C6.1 Undoing Functions",
       bodyMarkdown:
-        "An inverse function undoes another function. If $f$ sends an input $x$ to an output $y$, then its inverse $g$ sends that output back to the original input:\n\n$$y=f(x)\\quad\\Longleftrightarrow\\quad x=g(y).$$\n\nFor $f(x)=x^2$, the inverse depends on the domain. On $[0,\\infty)$ the inverse is $g(x)=\\sqrt{x}$; on $(-\\infty,0]$ the inverse is $g(x)=-\\sqrt{x}$. On all of $\\mathbb{R}$, $x^2$ has no inverse function because most outputs come from two inputs.",
+        "What this means:\nAn inverse function undoes another function. If $f$ sends an input $x$ to an output $y$, then its inverse $g$ sends that output back to the original input:\n\n$$y=f(x)\\quad\\Longleftrightarrow\\quad x=g(y).$$\n\nFor $f(x)=x^2$, the inverse depends on the domain. On $[0,\\infty)$ the inverse is $g(x)=\\sqrt{x}$; on $(-\\infty,0]$ the inverse is $g(x)=-\\sqrt{x}$. On all of $\\mathbb{R}$, $x^2$ has no inverse function because most outputs come from two inputs.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "g(f(x))=x,\\qquad f(g(y))=y",
       sourceRefs: [
         {
@@ -510,7 +510,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C6.2 One-to-One Functions",
       bodyMarkdown:
-        "A function is one-to-one, or injective, when each output comes from at most one input. Algebraically,\n\n$$f(x_1)=f(x_2)\\Rightarrow x_1=x_2.$$\n\nEquivalently, different inputs must give different outputs. This is exactly the condition needed before a function can have an inverse function.",
+        "What this means:\nA function is one-to-one, or injective, when each output comes from at most one input. Algebraically,\n\n$$f(x_1)=f(x_2)\\Rightarrow x_1=x_2.$$\n\nEquivalently, different inputs must give different outputs. This is exactly the condition needed before a function can have an inverse function.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
       sourceRefs: [
         {
@@ -541,7 +541,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C6.2 Horizontal Line Test and Monotonicity",
       bodyMarkdown:
-        "For real-valued functions, the horizontal line test says that $f$ is one-to-one exactly when every horizontal line meets the graph at most once. A useful sufficient test is monotonicity:\n\n$$f\\text{ increasing or decreasing}\\Rightarrow f\\text{ one-to-one}.$$\n\nThe domain must be a single interval for derivative-sign monotonicity arguments. The tangent function has positive derivative on its pieces but is not one-to-one on its disconnected full domain.",
+        "What this means:\nFor real-valued functions, the horizontal line test says that $f$ is one-to-one exactly when every horizontal line meets the graph at most once. A useful sufficient test is monotonicity:\n\n$$f\\text{ increasing or decreasing}\\Rightarrow f\\text{ one-to-one}.$$\n\nThe domain must be a single interval for derivative-sign monotonicity arguments. The tangent function has positive derivative on its pieces but is not one-to-one on its disconnected full domain.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{one-to-one}\\Longleftrightarrow\\text{every horizontal line cuts the graph at most once}",
       sourceRefs: [
@@ -573,7 +573,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C6.2 Testing and Restricting Domains",
       bodyMarkdown:
-        "To disprove one-to-one behaviour, find two different inputs with the same output. For $f(x)=x^2$ on $\\mathbb{R}$,\n\n$$f(-2)=4=f(2),\\qquad -2\\ne2,$$\n\nso $f$ is not one-to-one. Restricting the domain to $[0,\\infty)$ or $(-\\infty,0]$ makes $x^2$ one-to-one.",
+        "What this means:\nTo disprove one-to-one behaviour, find two different inputs with the same output. For $f(x)=x^2$ on $\\mathbb{R}$,\n\n$$f(-2)=4=f(2),\\qquad -2\\ne2,$$\n\nso $f$ is not one-to-one. Restricting the domain to $[0,\\infty)$ or $(-\\infty,0]$ makes $x^2$ one-to-one.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "f(-2)=f(2)\\text{ but }-2\\ne2",
       sourceRefs: [
         {
@@ -604,7 +604,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C6.3 Inverse Function Definition",
       bodyMarkdown:
-        "If $f$ is one-to-one, its inverse is written $f^{-1}$. The inverse has domain equal to the range of $f$ and range equal to the domain of $f$. The composition identities are\n\n$$f^{-1}(f(x))=x\\quad(x\\in\\operatorname{Dom}(f)),$$\n\n$$f(f^{-1}(y))=y\\quad(y\\in\\operatorname{Range}(f)).$$\n\nThe notation $f^{-1}$ means inverse function, not reciprocal.",
+        "What this means:\nIf $f$ is one-to-one, its inverse is written $f^{-1}$. The inverse has domain equal to the range of $f$ and range equal to the domain of $f$. The composition identities are\n\n$$f^{-1}(f(x))=x\\quad(x\\in\\operatorname{Dom}(f)),$$\n\n$$f(f^{-1}(y))=y\\quad(y\\in\\operatorname{Range}(f)).$$\n\nThe notation $f^{-1}$ means inverse function, not reciprocal.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "f^{-1}(f(x))=x,\\qquad f(f^{-1}(y))=y",
       sourceRefs: [
         {
@@ -635,7 +635,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C6.3 Existence and Uniqueness of Inverses",
       bodyMarkdown:
-        "The inverse-existence theorem says that a one-to-one function has a unique inverse function. For every output $y$ in the range of $f$, there is a unique input $x$ in the domain with $f(x)=y$. Define $f^{-1}(y)=x$. This is why one-to-one behaviour is the exact condition needed for inverse functions.",
+        "What this means:\nThe inverse-existence theorem says that a one-to-one function has a unique inverse function. For every output $y$ in the range of $f$, there is a unique input $x$ in the domain with $f(x)=y$. Define $f^{-1}(y)=x$. This is why one-to-one behaviour is the exact condition needed for inverse functions.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "f\\text{ one-to-one}\\Rightarrow \\exists!\\ f^{-1}:\\operatorname{Range}(f)\\to\\operatorname{Dom}(f)",
       sourceRefs: [
@@ -667,7 +667,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C6.3 Finding Inverse Formulae",
       bodyMarkdown:
-        "To find an inverse formula, write $y=f(x)$, solve for $x$ in terms of $y$, then rename the input. For $f(x)=3x+1$,\n\n$$y=3x+1\\Longrightarrow x=\\frac{y-1}{3},$$\n\nso\n\n$$f^{-1}(x)=\\frac{x-1}{3}.$$\n\nGraphs of inverse functions are reflections of each other in the line $y=x$.",
+        "What this means:\nTo find an inverse formula, write $y=f(x)$, solve for $x$ in terms of $y$, then rename the input. For $f(x)=3x+1$,\n\n$$y=3x+1\\Longrightarrow x=\\frac{y-1}{3},$$\n\nso\n\n$$f^{-1}(x)=\\frac{x-1}{3}.$$\n\nGraphs of inverse functions are reflections of each other in the line $y=x$.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "y=3x+1\\quad\\Longrightarrow\\quad x=\\frac{y-1}{3}",
       sourceRefs: [
         {
@@ -698,7 +698,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C6.4 Inverse Function Theorem",
       bodyMarkdown:
-        "If $I$ is an open interval, $f:I\\to\\mathbb{R}$ is differentiable, and $f'(x)\\ne0$ on $I$, then $f$ is one-to-one and its inverse $g$ is differentiable on $\\operatorname{Range}(f)$. The derivative is\n\n$$g'(x)=\\frac{1}{f'(g(x))}.$$\n\nThe formula comes from differentiating $f(g(x))=x$ and solving for $g'(x)$.",
+        "What this means:\nIf $I$ is an open interval, $f:I\\to\\mathbb{R}$ is differentiable, and $f'(x)\\ne0$ on $I$, then $f$ is one-to-one and its inverse $g$ is differentiable on $\\operatorname{Range}(f)$. The derivative is\n\n$$g'(x)=\\frac{1}{f'(g(x))}.$$\n\nThe formula comes from differentiating $f(g(x))=x$ and solving for $g'(x)$.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "g'(x)=\\frac{1}{f'(g(x))}",
       sourceRefs: [
         {
@@ -727,7 +727,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C6.4 Computing Inverse Derivatives",
       bodyMarkdown:
-        "To compute an inverse derivative at a target output $a$, first find the input $u$ such that $f(u)=a$. Then\n\n$$g'(a)=\\frac{1}{f'(u)}.$$\n\nFor $f(x)=4x+\\cos x$, the inverse value at $2\\pi$ is $g(2\\pi)=\\frac{\\pi}{2}$ because $f(\\frac{\\pi}{2})=2\\pi$. Since $f'(x)=4-\\sin x$, $f'(\\frac{\\pi}{2})=3$, so $g'(2\\pi)=\\frac13$.",
+        "What this means:\nTo compute an inverse derivative at a target output $a$, first find the input $u$ such that $f(u)=a$. Then\n\n$$g'(a)=\\frac{1}{f'(u)}.$$\n\nFor $f(x)=4x+\\cos x$, the inverse value at $2\\pi$ is $g(2\\pi)=\\frac{\\pi}{2}$ because $f(\\frac{\\pi}{2})=2\\pi$. Since $f'(x)=4-\\sin x$, $f'(\\frac{\\pi}{2})=3$, so $g'(2\\pi)=\\frac13$.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "g'(a)=\\frac{1}{f'(g(a))}",
       sourceRefs: [
         {
@@ -758,7 +758,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C6.5 Inverse Trigonometric Functions",
       bodyMarkdown:
-        "The ordinary sine, cosine, and tangent functions must be restricted before they have inverses. The principal inverse trig functions are\n\n$$\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],$$\n\n$$\\cos^{-1}:[-1,1]\\to[0,\\pi],$$\n\n$$\\tan^{-1}:\\mathbb{R}\\to(-\\pi/2,\\pi/2).$$\n\nThese ranges determine the correct signs in exact-value questions.",
+        "What this means:\nThe ordinary sine, cosine, and tangent functions must be restricted before they have inverses. The principal inverse trig functions are\n\n$$\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],$$\n\n$$\\cos^{-1}:[-1,1]\\to[0,\\pi],$$\n\n$$\\tan^{-1}:\\mathbb{R}\\to(-\\pi/2,\\pi/2).$$\n\nThese ranges determine the correct signs in exact-value questions.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],\\quad \\cos^{-1}:[-1,1]\\to[0,\\pi]",
       sourceRefs: [
@@ -790,7 +790,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C6.5 Inverse Trig Derivatives and Identities",
       bodyMarkdown:
-        "The inverse trig derivatives are\n\n$$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}.$$\n\nThey can be derived using implicit differentiation and the principal ranges. A key identity is $\\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}$ for $-1\\le x\\le1$.",
+        "What this means:\nThe inverse trig derivatives are\n\n$$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}.$$\n\nThey can be derived using implicit differentiation and the principal ranges. A key identity is $\\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}$ for $-1\\le x\\le1$.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},\\quad \\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},\\quad \\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}",
       sourceRefs: [
@@ -822,7 +822,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C6.5 Exact Values and Differentiation",
       bodyMarkdown:
-        "For mixed inverse trig expressions, introduce an angle in the principal range. If $\\theta=\\cos^{-1}(3/5)$, then $\\cos\\theta=3/5$ and $0\\le\\theta\\le\\pi$. Since the sine is non-negative in this range,\n\n$$\\sin\\theta=\\sqrt{1-(3/5)^2}=4/5.$$\n\nFor derivatives, combine the inverse trig derivative with the chain rule.",
+        "What this means:\nFor mixed inverse trig expressions, introduce an angle in the principal range. If $\\theta=\\cos^{-1}(3/5)$, then $\\cos\\theta=3/5$ and $0\\le\\theta\\le\\pi$. Since the sine is non-negative in this range,\n\n$$\\sin\\theta=\\sqrt{1-(3/5)^2}=4/5.$$\n\nFor derivatives, combine the inverse trig derivative with the chain rule.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\sin(\\cos^{-1}(3/5))=4/5",
       sourceRefs: [
         {
@@ -853,7 +853,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C6.6 Maple Inverse-Function Syntax",
       bodyMarkdown:
-        "Maple writes inverse trigonometric functions with arc names:\n\n$$\\sin^{-1}x\\leftrightarrow\\texttt{arcsin}(x),\\quad \\cos^{-1}x\\leftrightarrow\\texttt{arccos}(x),\\quad \\tan^{-1}x\\leftrightarrow\\texttt{arctan}(x).$$\n\nIt also recognises $\\texttt{arccsc}$, $\\texttt{arcsec}$, and $\\texttt{arccot}$. The notes' plot example compares $\\texttt{arctan}(x)$ and $\\texttt{arccsc}(x)$ and asks students to explain the gap around zero in $\\texttt{arccsc}(x)$.",
+        "What this means:\nMaple writes inverse trigonometric functions with arc names:\n\n$$\\sin^{-1}x\\leftrightarrow\\texttt{arcsin}(x),\\quad \\cos^{-1}x\\leftrightarrow\\texttt{arccos}(x),\\quad \\tan^{-1}x\\leftrightarrow\\texttt{arctan}(x).$$\n\nIt also recognises $\\texttt{arccsc}$, $\\texttt{arcsec}$, and $\\texttt{arccot}$. The notes' plot example compares $\\texttt{arctan}(x)$ and $\\texttt{arccsc}(x)$ and asks students to explain the gap around zero in $\\texttt{arccsc}(x)$.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\texttt{arcsin},\\ \\texttt{arccos},\\ \\texttt{arctan}",
       sourceRefs: [
         {
@@ -882,7 +882,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C6 Practice Strategy",
       bodyMarkdown:
-        "C6 questions usually ask for one of four moves: prove one-to-one, find or interpret an inverse, compute an inverse derivative, or handle inverse trig principal ranges. A complete answer tracks the domain and range at every step. The common trap is treating $f^{-1}$ as $1/f$ or ignoring a required domain restriction.",
+        "What this means:\nC6 questions usually ask for one of four moves: prove one-to-one, find or interpret an inverse, compute an inverse derivative, or handle inverse trig principal ranges. A complete answer tracks the domain and range at every step. The common trap is treating $f^{-1}$ as $1/f$ or ignoring a required domain restriction.\n\nWhy this matters:\nInverse functions reverse a relationship. Understanding their domains and derivatives is essential for logarithms, inverse trig, and change-of-variable reasoning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Restrict to one-to-one intervals and relate inverse values through the original function.\n\nSmall example to anchor it:\nThe graph of $f^{-1}$ is the graph of $f$ reflected in the line $y=x$, but only after $f$ is one-to-one on the chosen domain.\n\nCommon trap:\nForgetting the domain restriction for inverse trig functions.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $(f^{-1})'(y)=\\frac{1}{f'(x)}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{one-to-one}\\to\\text{inverse}\\to\\text{domain/range}\\to\\text{derivative}",
       sourceRefs: [
@@ -913,11 +913,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C6.1-T",
       title: "Verify that square and square root undo each other",
       promptMarkdown:
-        "Let $f:[0,\\infty)\\to[0,\\infty)$ be $f(x)=x^2$ and $g(x)=\\sqrt{x}$. Verify that $g$ is the inverse of $f$.",
+        "Goal: Let $f:[0,\\infty)\\to[0,\\infty)$ be $f(x)=x^2$ and $g(x)=\\sqrt{x}$. Verify that $g$ is the inverse of $f$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: undoing functions and graphical intuition for inverses.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For $x\\ge0$, $g(f(x))=\\sqrt{x^2}=x$.",
         "For $y\\ge0$, $f(g(y))=(\\sqrt{y})^2=y$.",
-        "Both compositions return the starting input on the relevant domain."
+        "Both compositions return the starting input on the relevant domain.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "The functions are inverses on the stated domains.",
       sourceRefs: [
@@ -938,11 +943,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000248",
       inventoryCode: "C6.2-D",
       title: "Prove a linear function is one-to-one",
-      promptMarkdown: "Show that $f(x)=2x-3$ is one-to-one.",
+      promptMarkdown:
+        "Goal: Show that $f(x)=2x-3$ is one-to-one. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: one-to-one/injective function and horizontal-line test.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Assume $f(x_1)=f(x_2)$.",
         "Then $2x_1-3=2x_2-3$.",
-        "Add $3$ and divide by $2$."
+        "Add $3$ and divide by $2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "Since $x_1=x_2$, the function is one-to-one.",
       sourceRefs: [
@@ -963,11 +974,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000249",
       inventoryCode: "C6.2-H",
       title: "Use a derivative to prove injectivity",
-      promptMarkdown: "Show that $f(x)=2x^5+x^3+x-10$ is one-to-one.",
+      promptMarkdown:
+        "Goal: Show that $f(x)=2x^5+x^3+x-10$ is one-to-one. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: horizontal line test; monotone increasing or decreasing functions are one-to-one.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $f'(x)=10x^4+3x^2+1$.",
         "Since $f'(x)\\ge1$ for all $x$, the function is increasing on $\\mathbb{R}$.",
-        "An increasing function is one-to-one."
+        "An increasing function is one-to-one.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "Therefore $f$ has an inverse function on its range.",
       sourceRefs: [
@@ -989,11 +1006,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C6.2-C",
       title: "Diagnose a failed inverse",
       promptMarkdown:
-        "Explain why $f:\\mathbb{R}\\to[0,\\infty)$, $f(x)=x^2$, has no inverse function.",
+        "Goal: Explain why $f:\\mathbb{R}\\to[0,\\infty)$, $f(x)=x^2$, has no inverse function. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: test one-to-one behaviour and restrict domains.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Find two different inputs with the same output.",
         "$f(-2)=f(2)=4$.",
-        "An inverse would need to send $4$ to both $-2$ and $2$, which is impossible for a function."
+        "An inverse would need to send $4$ to both $-2$ and $2$, which is impossible for a function.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "The unrestricted square function is not one-to-one.",
       sourceRefs: [
@@ -1014,11 +1036,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000251",
       inventoryCode: "C6.3-D",
       title: "Use the inverse identities",
-      promptMarkdown: "State the two composition identities for an inverse function.",
+      promptMarkdown:
+        "Goal: State the two composition identities for an inverse function. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: inverse function, inverse domain/range relationship, composition identity.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Start with an input of $f$, apply $f$, then apply $f^{-1}$.",
         "Start with an input in the range of $f$, apply $f^{-1}$, then apply $f$.",
-        "Both routes return the starting value."
+        "Both routes return the starting value.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown:
         "$f^{-1}(f(x))=x$ and $f(f^{-1}(y))=y$ on the appropriate domains.",
@@ -1041,11 +1069,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C6.3-H",
       title: "Build the inverse from unique preimages",
       promptMarkdown:
-        "Explain why one-to-one behaviour makes the inverse well-defined.",
+        "Goal: Explain why one-to-one behaviour makes the inverse well-defined. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: a one-to-one function has a unique inverse with swapped domain/range and composition identities.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Every $y$ in the range has at least one preimage because it is in the range.",
         "One-to-one behaviour says that preimage is unique.",
-        "So assigning $f^{-1}(y)$ to that preimage gives a genuine function."
+        "So assigning $f^{-1}(y)$ to that preimage gives a genuine function.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "The inverse exists uniquely on $\\operatorname{Range}(f)$.",
       sourceRefs: [
@@ -1066,11 +1099,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000253",
       inventoryCode: "C6.3-C",
       title: "Find a linear inverse",
-      promptMarkdown: "Find $f^{-1}(x)$ for $f(x)=3x+1$.",
+      promptMarkdown:
+        "Goal: Find $f^{-1}(x)$ for $f(x)=3x+1$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: find inverse formulae and graph inverse functions.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Write $y=3x+1$.",
         "Solve for $x$: $x=\\frac{y-1}{3}$.",
-        "Swap the input letter to write the inverse function."
+        "Swap the input letter to write the inverse function.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "$f^{-1}(x)=\\frac{x-1}{3}$.",
       sourceRefs: [
@@ -1091,11 +1130,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000254",
       inventoryCode: "C6.4-H",
       title: "Derive the inverse derivative formula",
-      promptMarkdown: "Derive $g'(x)=\\frac1{f'(g(x))}$ from $f(g(x))=x$.",
+      promptMarkdown:
+        "Goal: Derive $g'(x)=\\frac1{f'(g(x))}$ from $f(g(x))=x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: derivative of an inverse function and hypotheses for local inverse behaviour.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate both sides of $f(g(x))=x$.",
         "The chain rule gives $f'(g(x))g'(x)=1$.",
-        "Divide by $f'(g(x))$, which is non-zero under the theorem hypotheses."
+        "Divide by $f'(g(x))$, which is non-zero under the theorem hypotheses.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "$g'(x)=\\frac1{f'(g(x))}$.",
       sourceRefs: [
@@ -1116,11 +1161,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000255",
       inventoryCode: "C6.4-C",
       title: "Use the theorem without solving the whole inverse",
-      promptMarkdown: "Let $f(x)=4x+\\cos x$ and let $g=f^{-1}$. Find $g'(2\\pi)$.",
+      promptMarkdown:
+        "Goal: Let $f(x)=4x+\\cos x$ and let $g=f^{-1}$. Find $g'(2\\pi)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: compute inverse derivatives without explicitly finding the inverse.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Find the preimage: $f(\\frac{\\pi}{2})=2\\pi$.",
         "Differentiate: $f'(x)=4-\\sin x$.",
-        "Use $g'(2\\pi)=1/f'(\\frac{\\pi}{2})$."
+        "Use $g'(2\\pi)=1/f'(\\frac{\\pi}{2})$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "$g'(2\\pi)=\\frac13$.",
       sourceRefs: [
@@ -1141,11 +1192,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000256",
       inventoryCode: "C6.5-D",
       title: "Use the principal range",
-      promptMarkdown: "Evaluate $\\sin^{-1}(\\sin(5\\pi/4))$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\sin^{-1}(\\sin(5\\pi/4))$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: arcsin, arccos, arctan and their restricted domains/ranges.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$5\\pi/4$ is not in the principal range $[-\\pi/2,\\pi/2]$.",
         "$\\sin(5\\pi/4)=-\\sqrt{2}/2$.",
-        "The principal angle with sine $-\\sqrt{2}/2$ is $-\\pi/4$."
+        "The principal angle with sine $-\\sqrt{2}/2$ is $-\\pi/4$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "$\\sin^{-1}(\\sin(5\\pi/4))=-\\pi/4$.",
       sourceRefs: [
@@ -1166,11 +1223,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000257",
       inventoryCode: "C6.5-H",
       title: "Derive the derivative of arcsine",
-      promptMarkdown: "Derive $\\frac{d}{dx}\\sin^{-1}x$.",
+      promptMarkdown:
+        "Goal: Derive $\\frac{d}{dx}\\sin^{-1}x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $y=\\sin^{-1}x$, so $\\sin y=x$.",
         "Differentiate implicitly: $\\cos y\\,dy/dx=1$.",
-        "Use $\\cos y=\\sqrt{1-x^2}$ on the principal range."
+        "Use $\\cos y=\\sqrt{1-x^2}$ on the principal range.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}$.",
       sourceRefs: [
@@ -1191,11 +1254,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000258",
       inventoryCode: "C6.5-C",
       title: "Evaluate a mixed inverse trig expression",
-      promptMarkdown: "Evaluate $\\sin(\\cos^{-1}(3/5))$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\sin(\\cos^{-1}(3/5))$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: evaluate inverse trig expressions and differentiate inverse trig functions.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $\\theta=\\cos^{-1}(3/5)$.",
         "Then $\\cos\\theta=3/5$ and $\\theta\\in[0,\\pi]$.",
-        "Use $\\sin^2\\theta=1-\\cos^2\\theta$ and choose the non-negative sine."
+        "Use $\\sin^2\\theta=1-\\cos^2\\theta$ and choose the non-negative sine.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "$\\sin(\\cos^{-1}(3/5))=4/5$.",
       sourceRefs: [
@@ -1216,11 +1285,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000259",
       inventoryCode: "C6.6-A",
       title: "Translate inverse trig into Maple syntax",
-      promptMarkdown: "Write a Maple-style expression for $\\tan^{-1}x$.",
+      promptMarkdown:
+        "Goal: Write a Maple-style expression for $\\tan^{-1}x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Maple inverse-function and inverse-trig syntax.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the arc prefix for inverse trig functions.",
         "Use ordinary function-call parentheses.",
-        "Keep the variable inside the parentheses."
+        "Keep the variable inside the parentheses.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown: "Maple-style syntax is $\\texttt{arctan}(x)$.",
       sourceRefs: [
@@ -1241,11 +1316,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000260",
       inventoryCode: "C6.P-Q",
       title: "Choose the correct C6 workflow",
-      promptMarkdown: "Build a checklist for inverse-function exam questions.",
+      promptMarkdown:
+        "Goal: Build a checklist for inverse-function exam questions. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: injectivity, inverse functions, inverse derivatives, inverse trig, Maple.",
+        "Write the formal anchor before calculating: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Check one-to-one behaviour before claiming an inverse.",
         "Swap domain and range when writing the inverse.",
-        "Use the inverse function theorem only after identifying the relevant preimage."
+        "Use the inverse function theorem only after identifying the relevant preimage.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting the domain restriction for inverse trig functions."
       ],
       conclusionMarkdown:
         "The safe workflow is one-to-one, inverse relation, domain/range, then derivative or exact-value work.",
@@ -4501,7 +4582,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "inverse-function",
       title: "C6: Inverse Function Visualiser",
       promptMarkdown:
-        "Use the inverse function visualiser to connect the visual model to the formal chapter method.",
+        "Use the inverse function visualiser to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -4523,7 +4604,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "function-inequality-refresher",
       title: "C6: Functions and Inequality Refresher",
       promptMarkdown:
-        "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+        "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -4545,7 +4626,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "line-plane-explorer",
       title: "C6: Line and Plane Explorer",
       promptMarkdown:
-        "Use the line and plane explorer to connect the visual model to the formal chapter method.",
+        "Use the line and plane explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -4567,7 +4648,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "maple-sandbox",
       title: "C6: Maple-Style Command Sandbox",
       promptMarkdown:
-        "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+        "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

@@ -90,7 +90,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002603"
       ],
       lessonMarkdown:
-        "For a Cartesian curve $y=f(x)$, build the sketch from structural information before drawing. The notes' checklist is: domain, symmetry, intercepts, vertical asymptotes, behaviour as $x\\to\\pm\\infty$, and calculus features such as stationary points, monotonicity, concavity, and tangents. A good exam sketch labels the evidence used to place the curve."
+        "What this means:\nFor a Cartesian curve $y=f(x)$, build the sketch from structural information before drawing. The notes' checklist is: domain, symmetry, intercepts, vertical asymptotes, behaviour as $x\\to\\pm\\infty$, and calculus features such as stationary points, monotonicity, concavity, and tangents. A good exam sketch labels the evidence used to place the curve.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000262",
@@ -119,7 +119,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002615"
       ],
       lessonMarkdown:
-        "A vertical asymptote occurs when the curve becomes unbounded near a vertical line $x=a$. A horizontal asymptote records a finite long-run value. An oblique asymptote is a non-horizontal line $y=ax+b$ with $a\\ne0$ such that\n\n$$\\lim_{x\\to\\infty}(f(x)-(ax+b))=0.$$\n\nTurning points come from derivative sign changes. Concavity features come from the sign of $f''$ or from geometric reasoning."
+        "What this means:\nA vertical asymptote occurs when the curve becomes unbounded near a vertical line $x=a$. A horizontal asymptote records a finite long-run value. An oblique asymptote is a non-horizontal line $y=ax+b$ with $a\\ne0$ such that\n\n$$\\lim_{x\\to\\infty}(f(x)-(ax+b))=0.$$\n\nTurning points come from derivative sign changes. Concavity features come from the sign of $f''$ or from geometric reasoning.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000263",
@@ -148,7 +148,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002625"
       ],
       lessonMarkdown:
-        "The Cartesian checklist becomes efficient when each feature has a purpose. Domain catches holes and vertical asymptotes. Symmetry reduces work: $f(-x)=f(x)$ gives even symmetry about the $y$-axis, while $f(-x)=-f(x)$ gives odd symmetry about the origin. Intercepts anchor the sketch. First and second derivatives refine turning points, monotonicity, and concavity."
+        "What this means:\nThe Cartesian checklist becomes efficient when each feature has a purpose. Domain catches holes and vertical asymptotes. Symmetry reduces work: $f(-x)=f(x)$ gives even symmetry about the $y$-axis, while $f(-x)=-f(x)$ gives odd symmetry about the origin. Intercepts anchor the sketch. First and second derivatives refine turning points, monotonicity, and concavity.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000264",
@@ -177,7 +177,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002635"
       ],
       lessonMarkdown:
-        "For rational functions where the numerator degree is one more than the denominator degree, polynomial division often reveals an oblique asymptote. For\n\n$$f(x)=\\frac{x^2-4}{x+1},$$\n\nwe rewrite\n\n$$f(x)=x-1-\\frac{3}{x+1}.$$\n\nThe remainder term tends to $0$, so $y=x-1$ is the oblique asymptote, while $x=-1$ is a vertical asymptote."
+        "What this means:\nFor rational functions where the numerator degree is one more than the denominator degree, polynomial division often reveals an oblique asymptote. For\n\n$$f(x)=\\frac{x^2-4}{x+1},$$\n\nwe rewrite\n\n$$f(x)=x-1-\\frac{3}{x+1}.$$\n\nThe remainder term tends to $0$, so $y=x-1$ is the oblique asymptote, while $x=-1$ is a vertical asymptote.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000265",
@@ -206,7 +206,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002645"
       ],
       lessonMarkdown:
-        "A worked Cartesian sketch should combine algebraic anchors with derivative information. For $f(x)=xe^{-x^2}$, the function is odd and has intercept $(0,0)$. L'Hopital or dominance of $e^{x^2}$ gives $y=0$ as a horizontal asymptote. The derivative\n\n$$f'(x)=(1-2x^2)e^{-x^2}$$\n\nplaces stationary points at $x=\\pm1/\\sqrt2$."
+        "What this means:\nA worked Cartesian sketch should combine algebraic anchors with derivative information. For $f(x)=xe^{-x^2}$, the function is odd and has intercept $(0,0)$. L'Hopital or dominance of $e^{x^2}$ gives $y=0$ as a horizontal asymptote. The derivative\n\n$$f'(x)=(1-2x^2)e^{-x^2}$$\n\nplaces stationary points at $x=\\pm1/\\sqrt2$.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000266",
@@ -235,7 +235,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002655"
       ],
       lessonMarkdown:
-        "A parametric curve gives both coordinates as functions of a parameter:\n\n$$x=x(t),\\qquad y=y(t).$$\n\nThe parameter can represent time, angle, or another variable. Unlike a Cartesian equation alone, a parametrisation records direction of motion and where the point is at each parameter value."
+        "What this means:\nA parametric curve gives both coordinates as functions of a parameter:\n\n$$x=x(t),\\qquad y=y(t).$$\n\nThe parameter can represent time, angle, or another variable. Unlike a Cartesian equation alone, a parametrisation records direction of motion and where the point is at each parameter value.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000267",
@@ -262,7 +262,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002663"
       ],
       lessonMarkdown:
-        "The notes give standard parametrisations for conics. An ellipse\n\n$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$$\n\ncan be parametrised by\n\n$$x=a\\cos t,qquad y=b\\sin t,qquad 0\\le t\\le2\\pi.$$\n\nThis works because $\\cos^2t+\\sin^2t=1$."
+        "What this means:\nThe notes give standard parametrisations for conics. An ellipse\n\n$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$$\n\ncan be parametrised by\n\n$$x=a\\cos t,qquad y=b\\sin t,qquad 0\\le t\\le2\\pi.$$\n\nThis works because $\\cos^2t+\\sin^2t=1$.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000268",
@@ -291,7 +291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002675"
       ],
       lessonMarkdown:
-        "For a smooth parametric curve, the gradient can be found without eliminating the parameter. If $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}=\\frac{y'(t)}{x'(t)}.$$\n\nThis formula comes from the chain rule applied to $y=f(x(t))$."
+        "What this means:\nFor a smooth parametric curve, the gradient can be found without eliminating the parameter. If $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}=\\frac{y'(t)}{x'(t)}.$$\n\nThis formula comes from the chain rule applied to $y=f(x(t))$.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000269",
@@ -321,7 +321,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002685"
       ],
       lessonMarkdown:
-        "The parametric derivative proposition states: if $x(t)$ and $y(t)$ are differentiable and $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}.$$\n\nFor higher derivatives, differentiate $dy/dx$ with respect to $t$ and divide by $dx/dt$ again. Always find the parameter value for the requested point before substituting."
+        "What this means:\nThe parametric derivative proposition states: if $x(t)$ and $y(t)$ are differentiable and $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}.$$\n\nFor higher derivatives, differentiate $dy/dx$ with respect to $t$ and divide by $dx/dt$ again. Always find the parameter value for the requested point before substituting.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000270",
@@ -350,7 +350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002695"
       ],
       lessonMarkdown:
-        "The cycloid is traced by a point on the rim of a circle rolling without slipping. For a circle of radius $r$ rolling along the $x$-axis, the locus is\n\n$$x=r(t-\\sin t),qquad y=r(1-\\cos t),qquad t\\ge0.$$\n\nThe notes connect the cycloid to the brachistochrone, the curve of fastest descent under gravity."
+        "What this means:\nThe cycloid is traced by a point on the rim of a circle rolling without slipping. For a circle of radius $r$ rolling along the $x$-axis, the locus is\n\n$$x=r(t-\\sin t),qquad y=r(1-\\cos t),qquad t\\ge0.$$\n\nThe notes connect the cycloid to the brachistochrone, the curve of fastest descent under gravity.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000271",
@@ -379,7 +379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002705"
       ],
       lessonMarkdown:
-        "Parametric sketches can be built from known shapes, parameter tables, and derivative information. The spiral example\n\n$$x=t^2\\cos t,qquad y=t^2\\sin t$$\n\nhas angle $t$ and radius $t^2$, so the point rotates while moving farther from the origin. Tables at $t=0,\\pi/2,\\pi,3\\pi/2,\\ldots$ anchor the sketch."
+        "What this means:\nParametric sketches can be built from known shapes, parameter tables, and derivative information. The spiral example\n\n$$x=t^2\\cos t,qquad y=t^2\\sin t$$\n\nhas angle $t$ and radius $t^2$, so the point rotates while moving farther from the origin. Tables at $t=0,\\pi/2,\\pi,3\\pi/2,\\ldots$ anchor the sketch.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000272",
@@ -408,7 +408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002715"
       ],
       lessonMarkdown:
-        "Polar coordinates describe a point by distance from the origin and angle from the positive $x$-axis. The conversion formulae are\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,$$\n\n$$r=\\sqrt{x^2+y^2},qquad \\tan\\theta=\\frac{y}{x}$$\n\nwith quadrant care. Polar coordinates are not unique because adding $2\\pi$ to the angle gives the same point."
+        "What this means:\nPolar coordinates describe a point by distance from the origin and angle from the positive $x$-axis. The conversion formulae are\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,$$\n\n$$r=\\sqrt{x^2+y^2},qquad \\tan\\theta=\\frac{y}{x}$$\n\nwith quadrant care. Polar coordinates are not unique because adding $2\\pi$ to the angle gives the same point.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000273",
@@ -437,7 +437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002725"
       ],
       lessonMarkdown:
-        "A polar curve $r=f(\\theta)$ can often be sketched by first plotting $r$ against $\\theta$. Constant $r$ gives a circle centred at the origin. Constant $\\theta$ gives a ray from the origin. Symmetry checks help: if $f(-\\theta)=f(\\theta)$, the polar curve is symmetric about the $x$-axis."
+        "What this means:\nA polar curve $r=f(\\theta)$ can often be sketched by first plotting $r$ against $\\theta$. Constant $r$ gives a circle centred at the origin. Constant $\\theta$ gives a ray from the origin. Symmetry checks help: if $f(-\\theta)=f(\\theta)$, the polar curve is symmetric about the $x$-axis.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000274",
@@ -466,7 +466,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002735"
       ],
       lessonMarkdown:
-        "A polar curve can be treated as a parametric curve with parameter $\\theta$:\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta.$$\n\nDifferentiating gives\n\n$$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}.$$\n\nUse this to locate horizontal and vertical tangents after a basic sketch is already understood."
+        "What this means:\nA polar curve can be treated as a parametric curve with parameter $\\theta$:\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta.$$\n\nDifferentiating gives\n\n$$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}.$$\n\nUse this to locate horizontal and vertical tangents after a basic sketch is already understood.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000275",
@@ -496,7 +496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002745"
       ],
       lessonMarkdown:
-        "The key polar formulae are the Cartesian conversions\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,qquad r^2=x^2+y^2,$$\n\nand the polar slope formula derived from parametric differentiation. Rather than memorising it alone, derive it from $x=r\\cos\\theta$ and $y=r\\sin\\theta$ so signs are correct."
+        "What this means:\nThe key polar formulae are the Cartesian conversions\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,qquad r^2=x^2+y^2,$$\n\nand the polar slope formula derived from parametric differentiation. Rather than memorising it alone, derive it from $x=r\\cos\\theta$ and $y=r\\sin\\theta$ so signs are correct.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000276",
@@ -525,7 +525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002755"
       ],
       lessonMarkdown:
-        "For a polar worked example, first understand the $r$-values, symmetry, and zeros. Then use calculus only if the sketch needs tangent accuracy. For $r=1-\\sin\\theta$, $r=0$ at $\\theta=\\pi/2$ and $r=2$ at $\\theta=3\\pi/2$, giving a cardioid with a cusp at the origin."
+        "What this means:\nFor a polar worked example, first understand the $r$-values, symmetry, and zeros. Then use calculus only if the sketch needs tangent accuracy. For $r=1-\\sin\\theta$, $r=0$ at $\\theta=\\pi/2$ and $r=2$ at $\\theta=3\\pi/2$, giving a cardioid with a cusp at the origin.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000277",
@@ -552,7 +552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002763"
       ],
       lessonMarkdown:
-        "Maple can plot Cartesian, parametric, and polar curves. Parametric plots use a list such as\n\n$$\\texttt{plot}([3*\\texttt{sec}(t),2*\\texttt{tan}(t),t=-Pi/2..3*Pi/2]).$$\n\nPolar plots use the option\n\n$$\\texttt{coords=polar}.$$\n\nThe notes warn that Maple allows negative $r$, so polar plots may include features that need interpretation."
+        "What this means:\nMaple can plot Cartesian, parametric, and polar curves. Parametric plots use a list such as\n\n$$\\texttt{plot}([3*\\texttt{sec}(t),2*\\texttt{tan}(t),t=-Pi/2..3*Pi/2]).$$\n\nPolar plots use the option\n\n$$\\texttt{coords=polar}.$$\n\nThe notes warn that Maple allows negative $r$, so polar plots may include features that need interpretation.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000278",
@@ -580,7 +580,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002773"
       ],
       lessonMarkdown:
-        "C7 practice is about choosing the correct representation. Cartesian curves need domain, symmetry, intercepts, asymptotes, and derivative features. Parametric curves need parameter values, direction, and $dy/dx$. Polar curves need conversion formulae, $r$-value anchors, symmetry, and occasionally the polar slope formula. The final sketch must label the mathematical evidence."
+        "What this means:\nC7 practice is about choosing the correct representation. Cartesian curves need domain, symmetry, intercepts, asymptotes, and derivative features. Parametric curves need parameter values, direction, and $dy/dx$. Polar curves need conversion formulae, $r$-value anchors, symmetry, and occasionally the polar slope formula. The final sketch must label the mathematical evidence.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -595,7 +595,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.1 Cartesian Curve-Sketching Overview",
       bodyMarkdown:
-        "For a Cartesian curve $y=f(x)$, build the sketch from structural information before drawing. The notes' checklist is: domain, symmetry, intercepts, vertical asymptotes, behaviour as $x\\to\\pm\\infty$, and calculus features such as stationary points, monotonicity, concavity, and tangents. A good exam sketch labels the evidence used to place the curve.",
+        "What this means:\nFor a Cartesian curve $y=f(x)$, build the sketch from structural information before drawing. The notes' checklist is: domain, symmetry, intercepts, vertical asymptotes, behaviour as $x\\to\\pm\\infty$, and calculus features such as stationary points, monotonicity, concavity, and tangents. A good exam sketch labels the evidence used to place the curve.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{domain}\\to\\text{symmetry}\\to\\text{intercepts}\\to\\text{asymptotes}\\to\\text{calculus features}",
       sourceRefs: [
@@ -625,7 +625,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C7.1 Sketching Features and Asymptotes",
       bodyMarkdown:
-        "A vertical asymptote occurs when the curve becomes unbounded near a vertical line $x=a$. A horizontal asymptote records a finite long-run value. An oblique asymptote is a non-horizontal line $y=ax+b$ with $a\\ne0$ such that\n\n$$\\lim_{x\\to\\infty}(f(x)-(ax+b))=0.$$\n\nTurning points come from derivative sign changes. Concavity features come from the sign of $f''$ or from geometric reasoning.",
+        "What this means:\nA vertical asymptote occurs when the curve becomes unbounded near a vertical line $x=a$. A horizontal asymptote records a finite long-run value. An oblique asymptote is a non-horizontal line $y=ax+b$ with $a\\ne0$ such that\n\n$$\\lim_{x\\to\\infty}(f(x)-(ax+b))=0.$$\n\nTurning points come from derivative sign changes. Concavity features come from the sign of $f''$ or from geometric reasoning.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to\\infty}(f(x)-(ax+b))=0",
       sourceRefs: [
         {
@@ -656,7 +656,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.1 Cartesian Sketching Checklist",
       bodyMarkdown:
-        "The Cartesian checklist becomes efficient when each feature has a purpose. Domain catches holes and vertical asymptotes. Symmetry reduces work: $f(-x)=f(x)$ gives even symmetry about the $y$-axis, while $f(-x)=-f(x)$ gives odd symmetry about the origin. Intercepts anchor the sketch. First and second derivatives refine turning points, monotonicity, and concavity.",
+        "What this means:\nThe Cartesian checklist becomes efficient when each feature has a purpose. Domain catches holes and vertical asymptotes. Symmetry reduces work: $f(-x)=f(x)$ gives even symmetry about the $y$-axis, while $f(-x)=-f(x)$ gives odd symmetry about the origin. Intercepts anchor the sketch. First and second derivatives refine turning points, monotonicity, and concavity.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "f(-x)=f(x),\\qquad f(-x)=-f(x)",
       sourceRefs: [
         {
@@ -687,7 +687,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C7.1 Oblique Asymptotes",
       bodyMarkdown:
-        "For rational functions where the numerator degree is one more than the denominator degree, polynomial division often reveals an oblique asymptote. For\n\n$$f(x)=\\frac{x^2-4}{x+1},$$\n\nwe rewrite\n\n$$f(x)=x-1-\\frac{3}{x+1}.$$\n\nThe remainder term tends to $0$, so $y=x-1$ is the oblique asymptote, while $x=-1$ is a vertical asymptote.",
+        "What this means:\nFor rational functions where the numerator degree is one more than the denominator degree, polynomial division often reveals an oblique asymptote. For\n\n$$f(x)=\\frac{x^2-4}{x+1},$$\n\nwe rewrite\n\n$$f(x)=x-1-\\frac{3}{x+1}.$$\n\nThe remainder term tends to $0$, so $y=x-1$ is the oblique asymptote, while $x=-1$ is a vertical asymptote.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{x^2-4}{x+1}=x-1-\\frac{3}{x+1}",
       sourceRefs: [
         {
@@ -718,7 +718,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C7.1 Cartesian Worked Sketches",
       bodyMarkdown:
-        "A worked Cartesian sketch should combine algebraic anchors with derivative information. For $f(x)=xe^{-x^2}$, the function is odd and has intercept $(0,0)$. L'Hopital or dominance of $e^{x^2}$ gives $y=0$ as a horizontal asymptote. The derivative\n\n$$f'(x)=(1-2x^2)e^{-x^2}$$\n\nplaces stationary points at $x=\\pm1/\\sqrt2$.",
+        "What this means:\nA worked Cartesian sketch should combine algebraic anchors with derivative information. For $f(x)=xe^{-x^2}$, the function is odd and has intercept $(0,0)$. L'Hopital or dominance of $e^{x^2}$ gives $y=0$ as a horizontal asymptote. The derivative\n\n$$f'(x)=(1-2x^2)e^{-x^2}$$\n\nplaces stationary points at $x=\\pm1/\\sqrt2$.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "f(x)=xe^{-x^2}",
       sourceRefs: [
         {
@@ -749,7 +749,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C7.2 Parametric Curves",
       bodyMarkdown:
-        "A parametric curve gives both coordinates as functions of a parameter:\n\n$$x=x(t),\\qquad y=y(t).$$\n\nThe parameter can represent time, angle, or another variable. Unlike a Cartesian equation alone, a parametrisation records direction of motion and where the point is at each parameter value.",
+        "What this means:\nA parametric curve gives both coordinates as functions of a parameter:\n\n$$x=x(t),\\qquad y=y(t).$$\n\nThe parameter can represent time, angle, or another variable. Unlike a Cartesian equation alone, a parametrisation records direction of motion and where the point is at each parameter value.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(x(t),y(t))",
       sourceRefs: [
         {
@@ -780,7 +780,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C7.2 Parametrising Conic Sections",
       bodyMarkdown:
-        "The notes give standard parametrisations for conics. An ellipse\n\n$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$$\n\ncan be parametrised by\n\n$$x=a\\cos t,qquad y=b\\sin t,qquad 0\\le t\\le2\\pi.$$\n\nThis works because $\\cos^2t+\\sin^2t=1$.",
+        "What this means:\nThe notes give standard parametrisations for conics. An ellipse\n\n$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$$\n\ncan be parametrised by\n\n$$x=a\\cos t,qquad y=b\\sin t,qquad 0\\le t\\le2\\pi.$$\n\nThis works because $\\cos^2t+\\sin^2t=1$.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x=a\\cos t,\\qquad y=b\\sin t",
       sourceRefs: [
         {
@@ -809,7 +809,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.2 Calculus with Parametric Curves",
       bodyMarkdown:
-        "For a smooth parametric curve, the gradient can be found without eliminating the parameter. If $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}=\\frac{y'(t)}{x'(t)}.$$\n\nThis formula comes from the chain rule applied to $y=f(x(t))$.",
+        "What this means:\nFor a smooth parametric curve, the gradient can be found without eliminating the parameter. If $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}=\\frac{y'(t)}{x'(t)}.$$\n\nThis formula comes from the chain rule applied to $y=f(x(t))$.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
       sourceRefs: [
         {
@@ -840,7 +840,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C7.2 Parametric Derivative Formula",
       bodyMarkdown:
-        "The parametric derivative proposition states: if $x(t)$ and $y(t)$ are differentiable and $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}.$$\n\nFor higher derivatives, differentiate $dy/dx$ with respect to $t$ and divide by $dx/dt$ again. Always find the parameter value for the requested point before substituting.",
+        "What this means:\nThe parametric derivative proposition states: if $x(t)$ and $y(t)$ are differentiable and $x'(t)\\ne0$, then\n\n$$\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}.$$\n\nFor higher derivatives, differentiate $dy/dx$ with respect to $t$ and divide by $dx/dt$ again. Always find the parameter value for the requested point before substituting.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}",
       sourceRefs: [
         {
@@ -871,7 +871,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.2 Cycloid and Brachistochrone Context",
       bodyMarkdown:
-        "The cycloid is traced by a point on the rim of a circle rolling without slipping. For a circle of radius $r$ rolling along the $x$-axis, the locus is\n\n$$x=r(t-\\sin t),qquad y=r(1-\\cos t),qquad t\\ge0.$$\n\nThe notes connect the cycloid to the brachistochrone, the curve of fastest descent under gravity.",
+        "What this means:\nThe cycloid is traced by a point on the rim of a circle rolling without slipping. For a circle of radius $r$ rolling along the $x$-axis, the locus is\n\n$$x=r(t-\\sin t),qquad y=r(1-\\cos t),qquad t\\ge0.$$\n\nThe notes connect the cycloid to the brachistochrone, the curve of fastest descent under gravity.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x=r(t-\\sin t),\\qquad y=r(1-\\cos t)",
       sourceRefs: [
         {
@@ -902,7 +902,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C7.2 Parametric Worked Examples",
       bodyMarkdown:
-        "Parametric sketches can be built from known shapes, parameter tables, and derivative information. The spiral example\n\n$$x=t^2\\cos t,qquad y=t^2\\sin t$$\n\nhas angle $t$ and radius $t^2$, so the point rotates while moving farther from the origin. Tables at $t=0,\\pi/2,\\pi,3\\pi/2,\\ldots$ anchor the sketch.",
+        "What this means:\nParametric sketches can be built from known shapes, parameter tables, and derivative information. The spiral example\n\n$$x=t^2\\cos t,qquad y=t^2\\sin t$$\n\nhas angle $t$ and radius $t^2$, so the point rotates while moving farther from the origin. Tables at $t=0,\\pi/2,\\pi,3\\pi/2,\\ldots$ anchor the sketch.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x=t^2\\cos t,\\qquad y=t^2\\sin t",
       sourceRefs: [
         {
@@ -933,7 +933,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C7.3 Polar Coordinates",
       bodyMarkdown:
-        "Polar coordinates describe a point by distance from the origin and angle from the positive $x$-axis. The conversion formulae are\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,$$\n\n$$r=\\sqrt{x^2+y^2},qquad \\tan\\theta=\\frac{y}{x}$$\n\nwith quadrant care. Polar coordinates are not unique because adding $2\\pi$ to the angle gives the same point.",
+        "What this means:\nPolar coordinates describe a point by distance from the origin and angle from the positive $x$-axis. The conversion formulae are\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,$$\n\n$$r=\\sqrt{x^2+y^2},qquad \\tan\\theta=\\frac{y}{x}$$\n\nwith quadrant care. Polar coordinates are not unique because adding $2\\pi$ to the angle gives the same point.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x=r\\cos\\theta,\\qquad y=r\\sin\\theta",
       sourceRefs: [
         {
@@ -964,7 +964,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.3 Basic Polar Sketches",
       bodyMarkdown:
-        "A polar curve $r=f(\\theta)$ can often be sketched by first plotting $r$ against $\\theta$. Constant $r$ gives a circle centred at the origin. Constant $\\theta$ gives a ray from the origin. Symmetry checks help: if $f(-\\theta)=f(\\theta)$, the polar curve is symmetric about the $x$-axis.",
+        "What this means:\nA polar curve $r=f(\\theta)$ can often be sketched by first plotting $r$ against $\\theta$. Constant $r$ gives a circle centred at the origin. Constant $\\theta$ gives a ray from the origin. Symmetry checks help: if $f(-\\theta)=f(\\theta)$, the polar curve is symmetric about the $x$-axis.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "r=f(\\theta)",
       sourceRefs: [
         {
@@ -995,7 +995,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.3 Polar Curves with Calculus",
       bodyMarkdown:
-        "A polar curve can be treated as a parametric curve with parameter $\\theta$:\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta.$$\n\nDifferentiating gives\n\n$$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}.$$\n\nUse this to locate horizontal and vertical tangents after a basic sketch is already understood.",
+        "What this means:\nA polar curve can be treated as a parametric curve with parameter $\\theta$:\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta.$$\n\nDifferentiating gives\n\n$$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}.$$\n\nUse this to locate horizontal and vertical tangents after a basic sketch is already understood.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}",
       sourceRefs: [
@@ -1027,7 +1027,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C7.3 Polar Conversion and Slope Formulae",
       bodyMarkdown:
-        "The key polar formulae are the Cartesian conversions\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,qquad r^2=x^2+y^2,$$\n\nand the polar slope formula derived from parametric differentiation. Rather than memorising it alone, derive it from $x=r\\cos\\theta$ and $y=r\\sin\\theta$ so signs are correct.",
+        "What this means:\nThe key polar formulae are the Cartesian conversions\n\n$$x=r\\cos\\theta,qquad y=r\\sin\\theta,qquad r^2=x^2+y^2,$$\n\nand the polar slope formula derived from parametric differentiation. Rather than memorising it alone, derive it from $x=r\\cos\\theta$ and $y=r\\sin\\theta$ so signs are correct.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x=r\\cos\\theta,\\quad y=r\\sin\\theta,\\quad r^2=x^2+y^2",
       sourceRefs: [
         {
@@ -1058,7 +1058,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C7.3 Polar Worked Sketches",
       bodyMarkdown:
-        "For a polar worked example, first understand the $r$-values, symmetry, and zeros. Then use calculus only if the sketch needs tangent accuracy. For $r=1-\\sin\\theta$, $r=0$ at $\\theta=\\pi/2$ and $r=2$ at $\\theta=3\\pi/2$, giving a cardioid with a cusp at the origin.",
+        "What this means:\nFor a polar worked example, first understand the $r$-values, symmetry, and zeros. Then use calculus only if the sketch needs tangent accuracy. For $r=1-\\sin\\theta$, $r=0$ at $\\theta=\\pi/2$ and $r=2$ at $\\theta=3\\pi/2$, giving a cardioid with a cusp at the origin.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "r=1-\\sin\\theta",
       sourceRefs: [
         {
@@ -1089,7 +1089,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.4 Maple Plotting for Curves",
       bodyMarkdown:
-        "Maple can plot Cartesian, parametric, and polar curves. Parametric plots use a list such as\n\n$$\\texttt{plot}([3*\\texttt{sec}(t),2*\\texttt{tan}(t),t=-Pi/2..3*Pi/2]).$$\n\nPolar plots use the option\n\n$$\\texttt{coords=polar}.$$\n\nThe notes warn that Maple allows negative $r$, so polar plots may include features that need interpretation.",
+        "What this means:\nMaple can plot Cartesian, parametric, and polar curves. Parametric plots use a list such as\n\n$$\\texttt{plot}([3*\\texttt{sec}(t),2*\\texttt{tan}(t),t=-Pi/2..3*Pi/2]).$$\n\nPolar plots use the option\n\n$$\\texttt{coords=polar}.$$\n\nThe notes warn that Maple allows negative $r$, so polar plots may include features that need interpretation.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\texttt{coords=polar}",
       sourceRefs: [
         {
@@ -1118,7 +1118,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C7 Practice Strategy",
       bodyMarkdown:
-        "C7 practice is about choosing the correct representation. Cartesian curves need domain, symmetry, intercepts, asymptotes, and derivative features. Parametric curves need parameter values, direction, and $dy/dx$. Polar curves need conversion formulae, $r$-value anchors, symmetry, and occasionally the polar slope formula. The final sketch must label the mathematical evidence.",
+        "What this means:\nC7 practice is about choosing the correct representation. Cartesian curves need domain, symmetry, intercepts, asymptotes, and derivative features. Parametric curves need parameter values, direction, and $dy/dx$. Polar curves need conversion formulae, $r$-value anchors, symmetry, and occasionally the polar slope formula. The final sketch must label the mathematical evidence.\n\nWhy this matters:\nCurve sketching combines everything known about a function into a readable graph, including Cartesian, parametric, and polar descriptions.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.\n\nSmall example to anchor it:\nA useful sketch table records domain, intercepts, asymptotes, signs of $f'$, and signs of $f''$ before drawing.\n\nCommon trap:\nSketching from a graph shape without derivative evidence.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{coordinate form}\\to\\text{features}\\to\\text{derivatives}\\to\\text{labelled sketch}",
       sourceRefs: [
@@ -1148,11 +1148,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000261",
       inventoryCode: "C7.1-T",
       title: "Plan a sketch before drawing",
-      promptMarkdown: "List the first decisions for sketching a Cartesian curve.",
+      promptMarkdown:
+        "Goal: List the first decisions for sketching a Cartesian curve. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Find the domain and excluded points.",
         "Check symmetry and intercepts.",
-        "Find asymptotes before using derivatives for local shape."
+        "Find asymptotes before using derivatives for local shape.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown:
         "The reliable order is domain, symmetry/intercepts, asymptotes, then derivative information.",
@@ -1175,11 +1181,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C7.1-D",
       title: "Identify an oblique asymptote",
       promptMarkdown:
-        "Show that $y=x+1$ is an oblique asymptote for $f(x)=x+1+\\frac{2}{x-2}$.",
+        "Goal: Show that $y=x+1$ is an oblique asymptote for $f(x)=x+1+\\frac{2}{x-2}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute the difference $f(x)-(x+1)=\\frac{2}{x-2}$.",
         "Take the limit as $x\\to\\infty$.",
-        "The difference tends to $0$."
+        "The difference tends to $0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "Therefore $y=x+1$ is an oblique asymptote.",
       sourceRefs: [
@@ -1200,11 +1211,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000263",
       inventoryCode: "C7.1-T",
       title: "Use odd symmetry",
-      promptMarkdown: "Explain why $f(x)=xe^{-x^2}$ is odd.",
+      promptMarkdown:
+        "Goal: Explain why $f(x)=xe^{-x^2}$ is odd. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: checklist for sketching curves from a Cartesian equation.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Substitute $-x$ into the formula.",
         "$f(-x)=(-x)e^{-(-x)^2}=-xe^{-x^2}$.",
-        "Compare with $-f(x)$."
+        "Compare with $-f(x)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "Since $f(-x)=-f(x)$, the graph has origin symmetry.",
       sourceRefs: [
@@ -1225,11 +1242,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000264",
       inventoryCode: "C7.1-T",
       title: "Find the oblique asymptote by division",
-      promptMarkdown: "Find the oblique asymptote of $f(x)=\\frac{x^2-4}{x+1}$.",
+      promptMarkdown:
+        "Goal: Find the oblique asymptote of $f(x)=\\frac{x^2-4}{x+1}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: oblique asymptotes and long-run linear behaviour.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Divide $x^2-4$ by $x+1$.",
         "Get quotient $x-1$ and remainder $-3$.",
-        "The remainder term $-3/(x+1)$ tends to $0$."
+        "The remainder term $-3/(x+1)$ tends to $0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "The oblique asymptote is $y=x-1$.",
       sourceRefs: [
@@ -1250,11 +1273,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000265",
       inventoryCode: "C7.1-C",
       title: "Sketch $xe^{-x^2}$",
-      promptMarkdown: "Identify the main sketching features of $f(x)=xe^{-x^2}$.",
+      promptMarkdown:
+        "Goal: Identify the main sketching features of $f(x)=xe^{-x^2}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: sketch Cartesian curves from calculus data.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Domain is all real numbers and the function is odd.",
         "The only intercept is $(0,0)$.",
-        "$f'(x)=0$ at $x=\\pm1/\\sqrt2$, and $y=0$ is a horizontal asymptote."
+        "$f'(x)=0$ at $x=\\pm1/\\sqrt2$, and $y=0$ is a horizontal asymptote.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown:
         "The sketch has origin symmetry, approaches the $x$-axis at both ends, and has one positive peak and one negative trough.",
@@ -1277,11 +1306,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C7.2-D",
       title: "Eliminate the parameter in projectile motion",
       promptMarkdown:
-        "Given $x(t)=20t$ and $y(t)=50-5t^2$, find the Cartesian equation.",
+        "Goal: Given $x(t)=20t$ and $y(t)=50-5t^2$, find the Cartesian equation. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: parametric curve; parameter; parametrisation of conics.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "From $x=20t$, get $t=x/20$.",
         "Substitute into $y=50-5t^2$.",
-        "Simplify the square."
+        "Simplify the square.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "The trajectory is $y=50-\\frac{x^2}{80}$.",
       sourceRefs: [
@@ -1302,11 +1336,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000267",
       inventoryCode: "C7.2-T",
       title: "Verify an ellipse parametrisation",
-      promptMarkdown: "Show that $x=a\\cos t$, $y=b\\sin t$ lies on the ellipse.",
+      promptMarkdown:
+        "Goal: Show that $x=a\\cos t$, $y=b\\sin t$ lies on the ellipse. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: parametrisation of conic sections.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $x^2/a^2=\\cos^2t$.",
         "Compute $y^2/b^2=\\sin^2t$.",
-        "Add the two expressions."
+        "Add the two expressions.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "$x^2/a^2+y^2/b^2=1$.",
       sourceRefs: [
@@ -1327,11 +1367,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000268",
       inventoryCode: "C7.2-T",
       title: "Use a parameter to find a tangent slope",
-      promptMarkdown: "For $x=t^2-1$, $y=t^3+2t$, find $dy/dx$.",
+      promptMarkdown:
+        "Goal: For $x=t^2-1$, $y=t^3+2t$, find $dy/dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: calculus and parametric curves.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate $x$ and $y$ with respect to $t$.",
         "$x'(t)=2t$ and $y'(t)=3t^2+2$.",
-        "Divide $y'(t)$ by $x'(t)$ where $t\\ne0$."
+        "Divide $y'(t)$ by $x'(t)$ where $t\\ne0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "$\\frac{dy}{dx}=\\frac{3t^2+2}{2t}$.",
       sourceRefs: [
@@ -1352,11 +1398,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000269",
       inventoryCode: "C7.2-H",
       title: "Find a tangent at a specified point",
-      promptMarkdown: "Find the tangent to $x=t^2-1$, $y=t^3+2t$ at $(0,3)$.",
+      promptMarkdown:
+        "Goal: Find the tangent to $x=t^2-1$, $y=t^3+2t$ at $(0,3)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: dy/dx and higher derivative relationships for parametric curves.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The point $(0,3)$ occurs at $t=1$.",
         "$dy/dx=(3t^2+2)/(2t)$.",
-        "At $t=1$, the slope is $5/2$."
+        "At $t=1$, the slope is $5/2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "The tangent is $y=\\frac52x+3$.",
       sourceRefs: [
@@ -1378,11 +1430,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C7.2-A",
       title: "Write the cycloid parametrisation",
       promptMarkdown:
-        "State the cycloid parametrisation for a rolling circle of radius $r$.",
+        "Goal: State the cycloid parametrisation for a rolling circle of radius $r$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: cycloid and curve of fastest descent context.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "A rolling distance of $rt$ moves the centre horizontally.",
         "The point on the rim contributes $-r\\sin t$ horizontally.",
-        "The vertical displacement after shifting up is $r(1-\\cos t)$."
+        "The vertical displacement after shifting up is $r(1-\\cos t)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "$x=r(t-\\sin t)$ and $y=r(1-\\cos t)$.",
       sourceRefs: [
@@ -1403,11 +1460,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000271",
       inventoryCode: "C7.2-C",
       title: "Recognise a spiral from polar-style parametrics",
-      promptMarkdown: "Explain why $x=t^2\\cos t$, $y=t^2\\sin t$ gives a spiral.",
+      promptMarkdown:
+        "Goal: Explain why $x=t^2\\cos t$, $y=t^2\\sin t$ gives a spiral. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compare with $x=r\\cos t$, $y=r\\sin t$.",
         "Here the radius is $r=t^2$.",
-        "As $t$ increases, the angle turns and the radius grows."
+        "As $t$ increases, the angle turns and the radius grows.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "The curve winds around the origin while moving outward.",
       sourceRefs: [
@@ -1428,11 +1491,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000272",
       inventoryCode: "C7.3-D",
       title: "Convert from polar to Cartesian",
-      promptMarkdown: "Convert $(2,\\pi/4)$ to Cartesian coordinates.",
+      promptMarkdown:
+        "Goal: Convert $(2,\\pi/4)$ to Cartesian coordinates. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: polar coordinates; polar curve r=f(theta).",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $x=2\\cos(\\pi/4)$.",
         "Use $y=2\\sin(\\pi/4)$.",
-        "Simplify the square-root values."
+        "Simplify the square-root values.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "The point is $(\\sqrt2,\\sqrt2)$.",
       sourceRefs: [
@@ -1453,11 +1522,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000273",
       inventoryCode: "C7.3-T",
       title: "Convert a simple polar circle",
-      promptMarkdown: "Show that $r=2\\sin\\theta$ is a circle.",
+      promptMarkdown:
+        "Goal: Show that $r=2\\sin\\theta$ is a circle. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: basic sketches of polar curves.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Multiply by $r$ to get $r^2=2r\\sin\\theta$.",
         "Use $r^2=x^2+y^2$ and $r\\sin\\theta=y$.",
-        "Complete the square."
+        "Complete the square.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "$x^2+(y-1)^2=1$, a circle centred at $(0,1)$.",
       sourceRefs: [
@@ -1478,11 +1553,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000274",
       inventoryCode: "C7.3-T",
       title: "Set up the derivative for a cardioid",
-      promptMarkdown: "For $r=1-\\sin\\theta$, write $x(\\theta)$ and $y(\\theta)$.",
+      promptMarkdown:
+        "Goal: For $r=1-\\sin\\theta$, write $x(\\theta)$ and $y(\\theta)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: sketching polar curves using calculus.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $x=r\\cos\\theta$.",
         "Use $y=r\\sin\\theta$.",
-        "Substitute $r=1-\\sin\\theta$."
+        "Substitute $r=1-\\sin\\theta$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown:
         "$x=(1-\\sin\\theta)\\cos\\theta$ and $y=(1-\\sin\\theta)\\sin\\theta$.",
@@ -1505,11 +1586,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C7.3-H",
       title: "Derive the polar slope numerator and denominator",
       promptMarkdown:
-        "Differentiate $x=r\\cos\\theta$ and $y=r\\sin\\theta$ with respect to $\\theta$.",
+        "Goal: Differentiate $x=r\\cos\\theta$ and $y=r\\sin\\theta$ with respect to $\\theta$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Cartesian-polar conversion and calculus features for polar curves.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$dx/d\\theta=(dr/d\\theta)\\cos\\theta-r\\sin\\theta$.",
         "$dy/d\\theta=(dr/d\\theta)\\sin\\theta+r\\cos\\theta$.",
-        "Divide $dy/d\\theta$ by $dx/d\\theta$."
+        "Divide $dy/d\\theta$ by $dx/d\\theta$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown:
         "$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}$.",
@@ -1531,11 +1617,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000276",
       inventoryCode: "C7.3-C",
       title: "Sketch a cardioid from values",
-      promptMarkdown: "Find the key $r$-values for $r=1-\\sin\\theta$.",
+      promptMarkdown:
+        "Goal: Find the key $r$-values for $r=1-\\sin\\theta$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: sketch basic polar curves; use calculus to analyze polar curves.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "At $\\theta=0$, $r=1$.",
         "At $\\theta=\\pi/2$, $r=0$.",
-        "At $\\theta=3\\pi/2$, $r=2$."
+        "At $\\theta=3\\pi/2$, $r=2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown:
         "These anchors produce a downward cardioid with a cusp at the origin.",
@@ -1557,11 +1649,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000277",
       inventoryCode: "C7.4-A",
       title: "Select the polar plotting option",
-      promptMarkdown: "What Maple option requests polar coordinates in a plot?",
+      promptMarkdown:
+        "Goal: What Maple option requests polar coordinates in a plot? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Maple plotting for Cartesian, parametric, and polar curves.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Write the radial expression and angle range.",
         "Pass the coordinate system as a plot option.",
-        "Remember that Maple may plot negative $r$ values."
+        "Remember that Maple may plot negative $r$ values.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown: "Use $\\texttt{coords=polar}$.",
       sourceRefs: [
@@ -1582,11 +1680,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000278",
       inventoryCode: "C7.P-Q",
       title: "Choose a sketching workflow",
-      promptMarkdown: "Write a chapter-wide curve-sketching checklist.",
+      promptMarkdown:
+        "Goal: Write a chapter-wide curve-sketching checklist. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple.",
+        "Write the formal anchor before calculating: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Identify whether the curve is Cartesian, parametric, or polar.",
         "Find anchors: domain, intercepts, parameter values, or polar radii.",
-        "Use derivatives to refine slope, turning points, and tangents."
+        "Use derivatives to refine slope, turning points, and tangents.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Sketching from a graph shape without derivative evidence."
       ],
       conclusionMarkdown:
         "A polished sketch is evidence-driven: every visible feature should come from a calculation or symmetry.",
@@ -5849,7 +5953,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "curve-sketching",
       title: "C7: Curve Sketching Lab",
       promptMarkdown:
-        "Use the curve sketching lab to connect the visual model to the formal chapter method.",
+        "Use the curve sketching lab to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5871,7 +5975,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "line-plane-explorer",
       title: "C7: Line and Plane Explorer",
       promptMarkdown:
-        "Use the line and plane explorer to connect the visual model to the formal chapter method.",
+        "Use the line and plane explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5893,7 +5997,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "parameter-gaussian-trainer",
       title: "C7: Parameter System and Gaussian Elimination Trainer",
       promptMarkdown:
-        "Use the parameter system and gaussian elimination trainer to connect the visual model to the formal chapter method.",
+        "Use the parameter system and gaussian elimination trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5915,7 +6019,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "secant-tangent",
       title: "C7: Secant to Tangent Explorer",
       promptMarkdown:
-        "Use the secant to tangent explorer to connect the visual model to the formal chapter method.",
+        "Use the secant to tangent explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -5937,7 +6041,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "maple-sandbox",
       title: "C7: Maple-Style Command Sandbox",
       promptMarkdown:
-        "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+        "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

@@ -100,7 +100,7 @@
         "00000007-0000-4000-8000-000000000364",
         "00000007-0000-4000-8000-000000000365"
       ],
-      "lessonMarkdown": "The length, or norm, of a vector is the geometric size of the vector. In $\\mathbb{R}^n$, use the square-root-of-squares rule:\n\n$$\\|\\mathbf{u}\\|=\\sqrt{u_1^2+\\cdots+u_n^2}.$$\n\nDistance between points is the length of the displacement vector. If $P$ and $Q$ have position vectors $\\mathbf{p}$ and $\\mathbf{q}$, then $d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|$."
+      "lessonMarkdown": "What this means:\nThe length, or norm, of a vector is the geometric size of the vector. In $\\mathbb{R}^n$, use the square-root-of-squares rule:\n\n$$\\|\\mathbf{u}\\|=\\sqrt{u_1^2+\\cdots+u_n^2}.$$\n\nDistance between points is the length of the displacement vector. If $P$ and $Q$ have position vectors $\\mathbf{p}$ and $\\mathbf{q}$, then $d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|$.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000038",
@@ -128,7 +128,7 @@
         "00000007-0000-4000-8000-000000000374",
         "00000007-0000-4000-8000-000000000375"
       ],
-      "lessonMarkdown": "Length computations are usually one of two forms: find $\\|\\mathbf{u}\\|$ directly, or first form a displacement vector and then take its length. For points, always subtract before taking the norm:\n\n$$d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|.$$\n\nThe common trap is to square coordinates of the points separately instead of squaring their differences."
+      "lessonMarkdown": "What this means:\nLength computations are usually one of two forms: find $\\|\\mathbf{u}\\|$ directly, or first form a displacement vector and then take its length. For points, always subtract before taking the norm:\n\n$$d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|.$$\n\nThe common trap is to square coordinates of the points separately instead of squaring their differences.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000039",
@@ -156,7 +156,7 @@
         "00000007-0000-4000-8000-000000000384",
         "00000007-0000-4000-8000-000000000385"
       ],
-      "lessonMarkdown": "The dot product combines two vectors into a scalar. Algebraically,\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=u_1v_1+\\cdots+u_nv_n.$$\n\nGeometrically, for non-zero vectors it satisfies\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta.$$\n\nThat formula is how the dot product detects angles, perpendicularity, and projection lengths."
+      "lessonMarkdown": "What this means:\nThe dot product combines two vectors into a scalar. Algebraically,\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=u_1v_1+\\cdots+u_nv_n.$$\n\nGeometrically, for non-zero vectors it satisfies\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta.$$\n\nThat formula is how the dot product detects angles, perpendicularity, and projection lengths.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000040",
@@ -184,7 +184,7 @@
         "00000007-0000-4000-8000-000000000394",
         "00000007-0000-4000-8000-000000000395"
       ],
-      "lessonMarkdown": "For vectors in $\\mathbb{R}^n$, the dot product is\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\sum_{i=1}^n u_iv_i.$$\n\nThe angle between non-zero vectors is defined by $\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}$ with $0\\leq\\theta\\leq\\pi$. The zero vector has no angle with another vector because the denominator would be zero."
+      "lessonMarkdown": "What this means:\nFor vectors in $\\mathbb{R}^n$, the dot product is\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\sum_{i=1}^n u_iv_i.$$\n\nThe angle between non-zero vectors is defined by $\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}$ with $0\\leq\\theta\\leq\\pi$. The zero vector has no angle with another vector because the denominator would be zero.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000041",
@@ -212,7 +212,7 @@
         "00000007-0000-4000-8000-000000000404",
         "00000007-0000-4000-8000-000000000405"
       ],
-      "lessonMarkdown": "The dot product obeys arithmetic laws such as commutativity, distributivity, and scalar compatibility. The geometric formula gives major inequalities, especially Cauchy-Schwarz:\n\n$$|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|.$$\n\nThe triangle inequality follows from these ideas and controls vector lengths under addition."
+      "lessonMarkdown": "What this means:\nThe dot product obeys arithmetic laws such as commutativity, distributivity, and scalar compatibility. The geometric formula gives major inequalities, especially Cauchy-Schwarz:\n\n$$|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|.$$\n\nThe triangle inequality follows from these ideas and controls vector lengths under addition.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000042",
@@ -240,7 +240,7 @@
         "00000007-0000-4000-8000-000000000414",
         "00000007-0000-4000-8000-000000000415"
       ],
-      "lessonMarkdown": "Dot product examples have a consistent order: compute the scalar dot product, compute any needed lengths, then substitute into the relevant formula. For angles use\n\n$$\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}.$$\n\nFor identities, expand both sides componentwise or use the dot product laws."
+      "lessonMarkdown": "What this means:\nDot product examples have a consistent order: compute the scalar dot product, compute any needed lengths, then substitute into the relevant formula. For angles use\n\n$$\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}.$$\n\nFor identities, expand both sides componentwise or use the dot product laws.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000043",
@@ -268,7 +268,7 @@
         "00000007-0000-4000-8000-000000000424",
         "00000007-0000-4000-8000-000000000425"
       ],
-      "lessonMarkdown": "Orthogonality means a zero dot product. Projection resolves a vector into a part parallel to a direction and a perpendicular remainder:\n\n$$\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}.$$\n\nDistance from a point to a line is the length of the perpendicular component from the line point to the external point."
+      "lessonMarkdown": "What this means:\nOrthogonality means a zero dot product. Projection resolves a vector into a part parallel to a direction and a perpendicular remainder:\n\n$$\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}.$$\n\nDistance from a point to a line is the length of the perpendicular component from the line point to the external point.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000044",
@@ -296,7 +296,7 @@
         "00000007-0000-4000-8000-000000000434",
         "00000007-0000-4000-8000-000000000435"
       ],
-      "lessonMarkdown": "Projection is the main application of the dot product after angle-finding. It decomposes $\\mathbf{a}$ into a component parallel to $\\mathbf{b}$ and a residual component perpendicular to $\\mathbf{b}$:\n\n$$\\mathbf{a}=\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}+\\mathbf{a}_{\\perp}.$$\n\nThe residual is $\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}$."
+      "lessonMarkdown": "What this means:\nProjection is the main application of the dot product after angle-finding. It decomposes $\\mathbf{a}$ into a component parallel to $\\mathbf{b}$ and a residual component perpendicular to $\\mathbf{b}$:\n\n$$\\mathbf{a}=\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}+\\mathbf{a}_{\\perp}.$$\n\nThe residual is $\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}$.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000045",
@@ -324,7 +324,7 @@
         "00000007-0000-4000-8000-000000000444",
         "00000007-0000-4000-8000-000000000445"
       ],
-      "lessonMarkdown": "Two vectors are orthogonal when their dot product is zero:\n\n$$\\mathbf{u}\\perp\\mathbf{v}\\iff\\mathbf{u}\\cdot\\mathbf{v}=0.$$\n\nThe standard basis vectors are mutually orthogonal because each pair has no overlapping non-zero component. This is why component formulas for lengths and dot products are so clean."
+      "lessonMarkdown": "What this means:\nTwo vectors are orthogonal when their dot product is zero:\n\n$$\\mathbf{u}\\perp\\mathbf{v}\\iff\\mathbf{u}\\cdot\\mathbf{v}=0.$$\n\nThe standard basis vectors are mutually orthogonal because each pair has no overlapping non-zero component. This is why component formulas for lengths and dot products are so clean.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000046",
@@ -352,7 +352,7 @@
         "00000007-0000-4000-8000-000000000454",
         "00000007-0000-4000-8000-000000000455"
       ],
-      "lessonMarkdown": "For a line with point $P$ and direction $\\mathbf{d}$, and an external point $Q$, form $\\mathbf{a}=\\overrightarrow{PQ}$. The distance from $Q$ to the line is the length of the component of $\\mathbf{a}$ perpendicular to $\\mathbf{d}$:\n\n$$d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|.$$\n\nThis formula is safest before cross products are available."
+      "lessonMarkdown": "What this means:\nFor a line with point $P$ and direction $\\mathbf{d}$, and an external point $Q$, form $\\mathbf{a}=\\overrightarrow{PQ}$. The distance from $Q$ to the line is the length of the component of $\\mathbf{a}$ perpendicular to $\\mathbf{d}$:\n\n$$d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|.$$\n\nThis formula is safest before cross products are available.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000047",
@@ -380,7 +380,7 @@
         "00000007-0000-4000-8000-000000000464",
         "00000007-0000-4000-8000-000000000465"
       ],
-      "lessonMarkdown": "The scalar projection of $\\mathbf{a}$ on $\\mathbf{b}$ is the signed length of the component in the $\\mathbf{b}$ direction:\n\n$$\\operatorname{scal}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\|\\mathbf{b}\\|}.$$\n\nThe vector projection is that length converted back into a vector parallel to $\\mathbf{b}$. Orthogonality and projection are both dot product tools."
+      "lessonMarkdown": "What this means:\nThe scalar projection of $\\mathbf{a}$ on $\\mathbf{b}$ is the signed length of the component in the $\\mathbf{b}$ direction:\n\n$$\\operatorname{scal}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\|\\mathbf{b}\\|}.$$\n\nThe vector projection is that length converted back into a vector parallel to $\\mathbf{b}$. Orthogonality and projection are both dot product tools.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000048",
@@ -406,7 +406,7 @@
         "00000007-0000-4000-8000-000000000472",
         "00000007-0000-4000-8000-000000000473"
       ],
-      "lessonMarkdown": "The projection coefficient is chosen so the residual is perpendicular to the projection direction. If $\\lambda\\mathbf{b}$ is the parallel part, then\n\n$$(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0.$$\n\nSolving this equation gives $\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}$, which is exactly the projection formula."
+      "lessonMarkdown": "What this means:\nThe projection coefficient is chosen so the residual is perpendicular to the projection direction. If $\\lambda\\mathbf{b}$ is the parallel part, then\n\n$$(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0.$$\n\nSolving this equation gives $\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}$, which is exactly the projection formula.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000049",
@@ -434,7 +434,7 @@
         "00000007-0000-4000-8000-000000000484",
         "00000007-0000-4000-8000-000000000485"
       ],
-      "lessonMarkdown": "Projection computations ask you to find parallel and perpendicular components, then interpret the perpendicular part as a distance when geometry is involved. The key line is\n\n$$\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}.$$\n\nAlways check that the perpendicular component has zero dot product with the direction vector."
+      "lessonMarkdown": "What this means:\nProjection computations ask you to find parallel and perpendicular components, then interpret the perpendicular part as a distance when geometry is involved. The key line is\n\n$$\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}.$$\n\nAlways check that the perpendicular component has zero dot product with the direction vector.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000050",
@@ -462,7 +462,7 @@
         "00000007-0000-4000-8000-000000000494",
         "00000007-0000-4000-8000-000000000495"
       ],
-      "lessonMarkdown": "The cross product is defined for vectors in $\\mathbb{R}^3$. The vector $\\mathbf{u}\\times\\mathbf{v}$ is perpendicular to both $\\mathbf{u}$ and $\\mathbf{v}$, with direction chosen by the right-hand rule. Its magnitude is\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nThat magnitude is the area of the parallelogram spanned by the two vectors."
+      "lessonMarkdown": "What this means:\nThe cross product is defined for vectors in $\\mathbb{R}^3$. The vector $\\mathbf{u}\\times\\mathbf{v}$ is perpendicular to both $\\mathbf{u}$ and $\\mathbf{v}$, with direction chosen by the right-hand rule. Its magnitude is\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nThat magnitude is the area of the parallelogram spanned by the two vectors.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000051",
@@ -488,7 +488,7 @@
         "00000007-0000-4000-8000-000000000502",
         "00000007-0000-4000-8000-000000000503"
       ],
-      "lessonMarkdown": "The cross product is anti-commutative:\n\n$$\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u}).$$\n\nIt distributes over addition and interacts with scalar multiplication in the expected way, but it is not commutative. The order of the vectors matters for orientation."
+      "lessonMarkdown": "What this means:\nThe cross product is anti-commutative:\n\n$$\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u}).$$\n\nIt distributes over addition and interacts with scalar multiplication in the expected way, but it is not commutative. The order of the vectors matters for orientation.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000052",
@@ -516,7 +516,7 @@
         "00000007-0000-4000-8000-000000000514",
         "00000007-0000-4000-8000-000000000515"
       ],
-      "lessonMarkdown": "The cross product packages two geometric facts: it points perpendicular to the two input vectors, and its magnitude records the sine-area factor:\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nIf the vectors are parallel, $\\theta=0$ or $\\pi$, so the cross product is $\\mathbf{0}$."
+      "lessonMarkdown": "What this means:\nThe cross product packages two geometric facts: it points perpendicular to the two input vectors, and its magnitude records the sine-area factor:\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nIf the vectors are parallel, $\\theta=0$ or $\\pi$, so the cross product is $\\mathbf{0}$.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000053",
@@ -544,7 +544,7 @@
         "00000007-0000-4000-8000-000000000524",
         "00000007-0000-4000-8000-000000000525"
       ],
-      "lessonMarkdown": "The area of the parallelogram spanned by $\\mathbf{u}$ and $\\mathbf{v}$ is $\\|\\mathbf{u}\\times\\mathbf{v}\\|$. The triangle with those side vectors has half that area:\n\n$$A_{\\triangle}=\\frac12\\|\\mathbf{u}\\times\\mathbf{v}\\|.$$\n\nFor points, first form two side vectors from a common vertex."
+      "lessonMarkdown": "What this means:\nThe area of the parallelogram spanned by $\\mathbf{u}$ and $\\mathbf{v}$ is $\\|\\mathbf{u}\\times\\mathbf{v}\\|$. The triangle with those side vectors has half that area:\n\n$$A_{\\triangle}=\\frac12\\|\\mathbf{u}\\times\\mathbf{v}\\|.$$\n\nFor points, first form two side vectors from a common vertex.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000054",
@@ -572,7 +572,7 @@
         "00000007-0000-4000-8000-000000000534",
         "00000007-0000-4000-8000-000000000535"
       ],
-      "lessonMarkdown": "The cross product is a vector operation in $\\mathbb{R}^3$. The standard orientation is encoded by\n\n$$\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k},\\quad \\mathbf{j}\\times\\mathbf{k}=\\mathbf{i},\\quad \\mathbf{k}\\times\\mathbf{i}=\\mathbf{j}.$$\n\nReversing the order changes the sign. The result is often called an area vector because its magnitude is an area and its direction is normal to the plane of the inputs."
+      "lessonMarkdown": "What this means:\nThe cross product is a vector operation in $\\mathbb{R}^3$. The standard orientation is encoded by\n\n$$\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k},\\quad \\mathbf{j}\\times\\mathbf{k}=\\mathbf{i},\\quad \\mathbf{k}\\times\\mathbf{i}=\\mathbf{j}.$$\n\nReversing the order changes the sign. The result is often called an area vector because its magnitude is an area and its direction is normal to the plane of the inputs.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000055",
@@ -600,7 +600,7 @@
         "00000007-0000-4000-8000-000000000544",
         "00000007-0000-4000-8000-000000000545"
       ],
-      "lessonMarkdown": "The cross product theorem family covers arithmetic, standard-basis products, perpendicularity, magnitude, and area formulae. A key check is\n\n$$(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0,\\quad (\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0.$$\n\nThis confirms the cross product is normal to the plane spanned by the two vectors."
+      "lessonMarkdown": "What this means:\nThe cross product theorem family covers arithmetic, standard-basis products, perpendicularity, magnitude, and area formulae. A key check is\n\n$$(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0,\\quad (\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0.$$\n\nThis confirms the cross product is normal to the plane spanned by the two vectors.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000056",
@@ -628,7 +628,7 @@
         "00000007-0000-4000-8000-000000000554",
         "00000007-0000-4000-8000-000000000555"
       ],
-      "lessonMarkdown": "Cross product computations usually ask for a perpendicular vector, a parallelogram area, or a triangle area. The computation order is: choose two vectors, compute $\\mathbf{u}\\times\\mathbf{v}$, then take the magnitude only if the question asks for area."
+      "lessonMarkdown": "What this means:\nCross product computations usually ask for a perpendicular vector, a parallelogram area, or a triangle area. The computation order is: choose two vectors, compute $\\mathbf{u}\\times\\mathbf{v}$, then take the magnitude only if the question asks for area.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000057",
@@ -656,7 +656,7 @@
         "00000007-0000-4000-8000-000000000564",
         "00000007-0000-4000-8000-000000000565"
       ],
-      "lessonMarkdown": "The scalar triple product is\n\n$$[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c}).$$\n\nIt is a signed volume. The absolute value is the volume of the parallelepiped spanned by the three vectors. A zero scalar triple product means the three vectors are coplanar."
+      "lessonMarkdown": "What this means:\nThe scalar triple product is\n\n$$[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c}).$$\n\nIt is a signed volume. The absolute value is the volume of the parallelepiped spanned by the three vectors. A zero scalar triple product means the three vectors are coplanar.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000058",
@@ -684,7 +684,7 @@
         "00000007-0000-4000-8000-000000000574",
         "00000007-0000-4000-8000-000000000575"
       ],
-      "lessonMarkdown": "The volume of the parallelepiped spanned by three vectors in $\\mathbb{R}^3$ is\n\n$$V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|.$$\n\nThe sign of the scalar triple product records orientation; the absolute value records ordinary volume. If the value is zero, the vectors lie in a common plane."
+      "lessonMarkdown": "What this means:\nThe volume of the parallelepiped spanned by three vectors in $\\mathbb{R}^3$ is\n\n$$V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|.$$\n\nThe sign of the scalar triple product records orientation; the absolute value records ordinary volume. If the value is zero, the vectors lie in a common plane.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000059",
@@ -712,7 +712,7 @@
         "00000007-0000-4000-8000-000000000584",
         "00000007-0000-4000-8000-000000000585"
       ],
-      "lessonMarkdown": "Scalar triple product computations can be done as a dot-cross calculation or as a determinant with the three vectors as columns. The determinant viewpoint is efficient, but the geometric meaning is still signed volume.\n\nUse $|\\det[\\mathbf{a}\\ \\mathbf{b}\\ \\mathbf{c}]|$ for parallelepiped volume."
+      "lessonMarkdown": "What this means:\nScalar triple product computations can be done as a dot-cross calculation or as a determinant with the three vectors as columns. The determinant viewpoint is efficient, but the geometric meaning is still signed volume.\n\nUse $|\\det[\\mathbf{a}\\ \\mathbf{b}\\ \\mathbf{c}]|$ for parallelepiped volume.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000060",
@@ -740,7 +740,7 @@
         "00000007-0000-4000-8000-000000000594",
         "00000007-0000-4000-8000-000000000595"
       ],
-      "lessonMarkdown": "A plane in $\\mathbb{R}^3$ can be described by a point $\\mathbf{a}$ and a normal vector $\\mathbf{n}$:\n\n$$\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0.$$\n\nThe normal vector is perpendicular to every direction vector in the plane. Point-plane distance is computed by projecting the point offset onto the normal direction."
+      "lessonMarkdown": "What this means:\nA plane in $\\mathbb{R}^3$ can be described by a point $\\mathbf{a}$ and a normal vector $\\mathbf{n}$:\n\n$$\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0.$$\n\nThe normal vector is perpendicular to every direction vector in the plane. Point-plane distance is computed by projecting the point offset onto the normal direction.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000061",
@@ -768,7 +768,7 @@
         "00000007-0000-4000-8000-000000000604",
         "00000007-0000-4000-8000-000000000605"
       ],
-      "lessonMarkdown": "When a plane is given by a point and two spanning directions $\\mathbf{u}$ and $\\mathbf{v}$, find a normal vector with\n\n$$\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}.$$\n\nThen use $\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0$. This converts parametric plane data into Cartesian form."
+      "lessonMarkdown": "What this means:\nWhen a plane is given by a point and two spanning directions $\\mathbf{u}$ and $\\mathbf{v}$, find a normal vector with\n\n$$\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}.$$\n\nThen use $\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0$. This converts parametric plane data into Cartesian form.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000062",
@@ -796,7 +796,7 @@
         "00000007-0000-4000-8000-000000000614",
         "00000007-0000-4000-8000-000000000615"
       ],
-      "lessonMarkdown": "For a plane through $\\mathbf{a}$ with normal $\\mathbf{n}$, the distance from point $P$ with position vector $\\mathbf{p}$ is\n\n$$d=\\frac{|\\mathbf{n}\\cdot(\\mathbf{p}-\\mathbf{a})|}{\\|\\mathbf{n}\\|}.$$\n\nFor a Cartesian plane $ax+by+cz=d_0$, the same formula becomes $\\frac{|ap_x+bp_y+cp_z-d_0|}{\\sqrt{a^2+b^2+c^2}}$."
+      "lessonMarkdown": "What this means:\nFor a plane through $\\mathbf{a}$ with normal $\\mathbf{n}$, the distance from point $P$ with position vector $\\mathbf{p}$ is\n\n$$d=\\frac{|\\mathbf{n}\\cdot(\\mathbf{p}-\\mathbf{a})|}{\\|\\mathbf{n}\\|}.$$\n\nFor a Cartesian plane $ax+by+cz=d_0$, the same formula becomes $\\frac{|ap_x+bp_y+cp_z-d_0|}{\\sqrt{a^2+b^2+c^2}}$.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000063",
@@ -824,7 +824,7 @@
         "00000007-0000-4000-8000-000000000624",
         "00000007-0000-4000-8000-000000000625"
       ],
-      "lessonMarkdown": "The Cartesian plane $ax+by+cz=d$ has normal vector $(a,b,c)$. A point lies on the plane exactly when its coordinates satisfy the equation. Distance from a point to the plane is the absolute signed normal projection divided by the normal length."
+      "lessonMarkdown": "What this means:\nThe Cartesian plane $ax+by+cz=d$ has normal vector $(a,b,c)$. A point lies on the plane exactly when its coordinates satisfy the equation. Distance from a point to the plane is the absolute signed normal projection divided by the normal length.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000064",
@@ -852,7 +852,7 @@
         "00000007-0000-4000-8000-000000000634",
         "00000007-0000-4000-8000-000000000635"
       ],
-      "lessonMarkdown": "Plane computations ask you to construct an equation, convert data, or compute a distance. The point-plane distance formula for $ax+by+cz=d$ and point $(x_0,y_0,z_0)$ is\n\n$$\\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}.$$\n\nThe common mistake is using a direction vector instead of a normal vector."
+      "lessonMarkdown": "What this means:\nPlane computations ask you to construct an equation, convert data, or compute a distance. The point-plane distance formula for $ax+by+cz=d$ and point $(x_0,y_0,z_0)$ is\n\n$$\\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}.$$\n\nThe common mistake is using a direction vector instead of a normal vector.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000065",
@@ -878,7 +878,7 @@
         "00000007-0000-4000-8000-000000000642",
         "00000007-0000-4000-8000-000000000643"
       ],
-      "lessonMarkdown": "Maple-style work in A2 supports dot products, cross products, projections, plane equations, and distances. The local app keeps this as a math.js-backed sandbox, so the mathematical setup still comes first. Use software to check arithmetic after writing the vector formula, such as $\\mathbf{u}\\cdot\\mathbf{v}$ or $\\mathbf{u}\\times\\mathbf{v}$."
+      "lessonMarkdown": "What this means:\nMaple-style work in A2 supports dot products, cross products, projections, plane equations, and distances. The local app keeps this as a math.js-backed sandbox, so the mathematical setup still comes first. Use software to check arithmetic after writing the vector formula, such as $\\mathbf{u}\\cdot\\mathbf{v}$ or $\\mathbf{u}\\times\\mathbf{v}$.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000066",
@@ -904,7 +904,7 @@
         "00000007-0000-4000-8000-000000000652",
         "00000007-0000-4000-8000-000000000653"
       ],
-      "lessonMarkdown": "Maple-assisted A2 computations are most useful for longer cross products, scalar triple products, and distance checks. The exam-quality workflow is still: choose the vectors, state the formula, compute, and interpret the output as a scalar, vector, area, or volume."
+      "lessonMarkdown": "What this means:\nMaple-assisted A2 computations are most useful for longer cross products, scalar triple products, and distance checks. The exam-quality workflow is still: choose the vectors, state the formula, compute, and interpret the output as a scalar, vector, area, or volume.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000067",
@@ -930,7 +930,7 @@
         "00000007-0000-4000-8000-000000000662",
         "00000007-0000-4000-8000-000000000663"
       ],
-      "lessonMarkdown": "Chapter 2 practice mixes lengths, dot products, projections, cross products, areas, scalar triple products, volumes, plane equations, point-line distances, point-plane distances, and Maple checks. The key exam decision is choosing the right product: dot product for angles and projections, cross product for perpendicular vectors and area, scalar triple product for volume, and a normal vector for planes."
+      "lessonMarkdown": "What this means:\nChapter 2 practice mixes lengths, dot products, projections, cross products, areas, scalar triple products, volumes, plane equations, point-line distances, point-plane distances, and Maple checks. The key exam decision is choosing the right product: dot product for angles and projections, cross product for perpendicular vectors and area, scalar triple product for volume, and a normal vector for planes.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps."
     }
   ],
   "lessonBlocks": [
@@ -944,7 +944,7 @@
       "inventoryCode": "A2.1-T",
       "kind": "definition",
       "title": "A2.1 Lengths and Distance",
-      "bodyMarkdown": "The length, or norm, of a vector is the geometric size of the vector. In $\\mathbb{R}^n$, use the square-root-of-squares rule:\n\n$$\\|\\mathbf{u}\\|=\\sqrt{u_1^2+\\cdots+u_n^2}.$$\n\nDistance between points is the length of the displacement vector. If $P$ and $Q$ have position vectors $\\mathbf{p}$ and $\\mathbf{q}$, then $d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|$.",
+      "bodyMarkdown": "What this means:\nThe length, or norm, of a vector is the geometric size of the vector. In $\\mathbb{R}^n$, use the square-root-of-squares rule:\n\n$$\\|\\mathbf{u}\\|=\\sqrt{u_1^2+\\cdots+u_n^2}.$$\n\nDistance between points is the length of the displacement vector. If $P$ and $Q$ have position vectors $\\mathbf{p}$ and $\\mathbf{q}$, then $d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|$.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\|\\mathbf{u}\\|=\\sqrt{\\mathbf{u}\\cdot\\mathbf{u}}",
       "sourceRefs": [
         {
@@ -974,7 +974,7 @@
       "inventoryCode": "A2.1-C",
       "kind": "computation",
       "title": "A2.1 Length Computations",
-      "bodyMarkdown": "Length computations are usually one of two forms: find $\\|\\mathbf{u}\\|$ directly, or first form a displacement vector and then take its length. For points, always subtract before taking the norm:\n\n$$d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|.$$\n\nThe common trap is to square coordinates of the points separately instead of squaring their differences.",
+      "bodyMarkdown": "What this means:\nLength computations are usually one of two forms: find $\\|\\mathbf{u}\\|$ directly, or first form a displacement vector and then take its length. For points, always subtract before taking the norm:\n\n$$d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|.$$\n\nThe common trap is to square coordinates of the points separately instead of squaring their differences.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
       "sourceRefs": [
         {
@@ -1004,7 +1004,7 @@
       "inventoryCode": "A2.2-T",
       "kind": "definition",
       "title": "A2.2 Dot Product, Laws, and Angles",
-      "bodyMarkdown": "The dot product combines two vectors into a scalar. Algebraically,\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=u_1v_1+\\cdots+u_nv_n.$$\n\nGeometrically, for non-zero vectors it satisfies\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta.$$\n\nThat formula is how the dot product detects angles, perpendicularity, and projection lengths.",
+      "bodyMarkdown": "What this means:\nThe dot product combines two vectors into a scalar. Algebraically,\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=u_1v_1+\\cdots+u_nv_n.$$\n\nGeometrically, for non-zero vectors it satisfies\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta.$$\n\nThat formula is how the dot product detects angles, perpendicularity, and projection lengths.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta",
       "sourceRefs": [
         {
@@ -1034,7 +1034,7 @@
       "inventoryCode": "A2.2-D",
       "kind": "definition",
       "title": "A2.2 Dot Product and Angle Definitions",
-      "bodyMarkdown": "For vectors in $\\mathbb{R}^n$, the dot product is\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\sum_{i=1}^n u_iv_i.$$\n\nThe angle between non-zero vectors is defined by $\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}$ with $0\\leq\\theta\\leq\\pi$. The zero vector has no angle with another vector because the denominator would be zero.",
+      "bodyMarkdown": "What this means:\nFor vectors in $\\mathbb{R}^n$, the dot product is\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\sum_{i=1}^n u_iv_i.$$\n\nThe angle between non-zero vectors is defined by $\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}$ with $0\\leq\\theta\\leq\\pi$. The zero vector has no angle with another vector because the denominator would be zero.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{u}\\cdot\\mathbf{v}=\\sum_{i=1}^n u_iv_i",
       "sourceRefs": [
         {
@@ -1064,7 +1064,7 @@
       "inventoryCode": "A2.2-H",
       "kind": "theorem",
       "title": "A2.2 Dot Product Theorems and Inequalities",
-      "bodyMarkdown": "The dot product obeys arithmetic laws such as commutativity, distributivity, and scalar compatibility. The geometric formula gives major inequalities, especially Cauchy-Schwarz:\n\n$$|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|.$$\n\nThe triangle inequality follows from these ideas and controls vector lengths under addition.",
+      "bodyMarkdown": "What this means:\nThe dot product obeys arithmetic laws such as commutativity, distributivity, and scalar compatibility. The geometric formula gives major inequalities, especially Cauchy-Schwarz:\n\n$$|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|.$$\n\nThe triangle inequality follows from these ideas and controls vector lengths under addition.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
       "sourceRefs": [
         {
@@ -1094,7 +1094,7 @@
       "inventoryCode": "A2.2-C",
       "kind": "computation",
       "title": "A2.2 Dot Product Computations",
-      "bodyMarkdown": "Dot product examples have a consistent order: compute the scalar dot product, compute any needed lengths, then substitute into the relevant formula. For angles use\n\n$$\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}.$$\n\nFor identities, expand both sides componentwise or use the dot product laws.",
+      "bodyMarkdown": "What this means:\nDot product examples have a consistent order: compute the scalar dot product, compute any needed lengths, then substitute into the relevant formula. For angles use\n\n$$\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}.$$\n\nFor identities, expand both sides componentwise or use the dot product laws.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}",
       "sourceRefs": [
         {
@@ -1124,7 +1124,7 @@
       "inventoryCode": "A2.3-T",
       "kind": "definition",
       "title": "A2.3 Orthogonality, Projections, and Line Distance",
-      "bodyMarkdown": "Orthogonality means a zero dot product. Projection resolves a vector into a part parallel to a direction and a perpendicular remainder:\n\n$$\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}.$$\n\nDistance from a point to a line is the length of the perpendicular component from the line point to the external point.",
+      "bodyMarkdown": "What this means:\nOrthogonality means a zero dot product. Projection resolves a vector into a part parallel to a direction and a perpendicular remainder:\n\n$$\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}.$$\n\nDistance from a point to a line is the length of the perpendicular component from the line point to the external point.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
       "sourceRefs": [
         {
@@ -1154,7 +1154,7 @@
       "inventoryCode": "A2.3-T",
       "kind": "application",
       "title": "A2.3 Projection as a Dot Product Application",
-      "bodyMarkdown": "Projection is the main application of the dot product after angle-finding. It decomposes $\\mathbf{a}$ into a component parallel to $\\mathbf{b}$ and a residual component perpendicular to $\\mathbf{b}$:\n\n$$\\mathbf{a}=\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}+\\mathbf{a}_{\\perp}.$$\n\nThe residual is $\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}$.",
+      "bodyMarkdown": "What this means:\nProjection is the main application of the dot product after angle-finding. It decomposes $\\mathbf{a}$ into a component parallel to $\\mathbf{b}$ and a residual component perpendicular to $\\mathbf{b}$:\n\n$$\\mathbf{a}=\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}+\\mathbf{a}_{\\perp}.$$\n\nThe residual is $\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}$.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{a}=\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}+\\mathbf{a}_{\\perp}",
       "sourceRefs": [
         {
@@ -1184,7 +1184,7 @@
       "inventoryCode": "A2.3-T",
       "kind": "definition",
       "title": "A2.3 Orthogonal Vectors and Basis Directions",
-      "bodyMarkdown": "Two vectors are orthogonal when their dot product is zero:\n\n$$\\mathbf{u}\\perp\\mathbf{v}\\iff\\mathbf{u}\\cdot\\mathbf{v}=0.$$\n\nThe standard basis vectors are mutually orthogonal because each pair has no overlapping non-zero component. This is why component formulas for lengths and dot products are so clean.",
+      "bodyMarkdown": "What this means:\nTwo vectors are orthogonal when their dot product is zero:\n\n$$\\mathbf{u}\\perp\\mathbf{v}\\iff\\mathbf{u}\\cdot\\mathbf{v}=0.$$\n\nThe standard basis vectors are mutually orthogonal because each pair has no overlapping non-zero component. This is why component formulas for lengths and dot products are so clean.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{u}\\perp\\mathbf{v}\\iff\\mathbf{u}\\cdot\\mathbf{v}=0",
       "sourceRefs": [
         {
@@ -1214,7 +1214,7 @@
       "inventoryCode": "A2.3-T",
       "kind": "application",
       "title": "A2.3 Distance from a Point to a Line",
-      "bodyMarkdown": "For a line with point $P$ and direction $\\mathbf{d}$, and an external point $Q$, form $\\mathbf{a}=\\overrightarrow{PQ}$. The distance from $Q$ to the line is the length of the component of $\\mathbf{a}$ perpendicular to $\\mathbf{d}$:\n\n$$d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|.$$\n\nThis formula is safest before cross products are available.",
+      "bodyMarkdown": "What this means:\nFor a line with point $P$ and direction $\\mathbf{d}$, and an external point $Q$, form $\\mathbf{a}=\\overrightarrow{PQ}$. The distance from $Q$ to the line is the length of the component of $\\mathbf{a}$ perpendicular to $\\mathbf{d}$:\n\n$$d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|.$$\n\nThis formula is safest before cross products are available.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       "sourceRefs": [
         {
@@ -1244,7 +1244,7 @@
       "inventoryCode": "A2.3-D",
       "kind": "definition",
       "title": "A2.3 Projection Definitions",
-      "bodyMarkdown": "The scalar projection of $\\mathbf{a}$ on $\\mathbf{b}$ is the signed length of the component in the $\\mathbf{b}$ direction:\n\n$$\\operatorname{scal}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\|\\mathbf{b}\\|}.$$\n\nThe vector projection is that length converted back into a vector parallel to $\\mathbf{b}$. Orthogonality and projection are both dot product tools.",
+      "bodyMarkdown": "What this means:\nThe scalar projection of $\\mathbf{a}$ on $\\mathbf{b}$ is the signed length of the component in the $\\mathbf{b}$ direction:\n\n$$\\operatorname{scal}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\|\\mathbf{b}\\|}.$$\n\nThe vector projection is that length converted back into a vector parallel to $\\mathbf{b}$. Orthogonality and projection are both dot product tools.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\operatorname{scal}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\|\\mathbf{b}\\|}",
       "sourceRefs": [
         {
@@ -1274,7 +1274,7 @@
       "inventoryCode": "A2.3-H",
       "kind": "theorem",
       "title": "A2.3 Projection Uniqueness",
-      "bodyMarkdown": "The projection coefficient is chosen so the residual is perpendicular to the projection direction. If $\\lambda\\mathbf{b}$ is the parallel part, then\n\n$$(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0.$$\n\nSolving this equation gives $\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}$, which is exactly the projection formula.",
+      "bodyMarkdown": "What this means:\nThe projection coefficient is chosen so the residual is perpendicular to the projection direction. If $\\lambda\\mathbf{b}$ is the parallel part, then\n\n$$(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0.$$\n\nSolving this equation gives $\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}$, which is exactly the projection formula.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0",
       "sourceRefs": [
         {
@@ -1302,7 +1302,7 @@
       "inventoryCode": "A2.3-C",
       "kind": "computation",
       "title": "A2.3 Projection and Distance Computations",
-      "bodyMarkdown": "Projection computations ask you to find parallel and perpendicular components, then interpret the perpendicular part as a distance when geometry is involved. The key line is\n\n$$\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}.$$\n\nAlways check that the perpendicular component has zero dot product with the direction vector.",
+      "bodyMarkdown": "What this means:\nProjection computations ask you to find parallel and perpendicular components, then interpret the perpendicular part as a distance when geometry is involved. The key line is\n\n$$\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}.$$\n\nAlways check that the perpendicular component has zero dot product with the direction vector.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
       "sourceRefs": [
         {
@@ -1332,7 +1332,7 @@
       "inventoryCode": "A2.4-T",
       "kind": "definition",
       "title": "A2.4 Cross Product Definition and Meaning",
-      "bodyMarkdown": "The cross product is defined for vectors in $\\mathbb{R}^3$. The vector $\\mathbf{u}\\times\\mathbf{v}$ is perpendicular to both $\\mathbf{u}$ and $\\mathbf{v}$, with direction chosen by the right-hand rule. Its magnitude is\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nThat magnitude is the area of the parallelogram spanned by the two vectors.",
+      "bodyMarkdown": "What this means:\nThe cross product is defined for vectors in $\\mathbb{R}^3$. The vector $\\mathbf{u}\\times\\mathbf{v}$ is perpendicular to both $\\mathbf{u}$ and $\\mathbf{v}$, with direction chosen by the right-hand rule. Its magnitude is\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nThat magnitude is the area of the parallelogram spanned by the two vectors.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{u}\\times\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1362,7 +1362,7 @@
       "inventoryCode": "A2.4-T",
       "kind": "theorem",
       "title": "A2.4 Cross Product Arithmetic Properties",
-      "bodyMarkdown": "The cross product is anti-commutative:\n\n$$\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u}).$$\n\nIt distributes over addition and interacts with scalar multiplication in the expected way, but it is not commutative. The order of the vectors matters for orientation.",
+      "bodyMarkdown": "What this means:\nThe cross product is anti-commutative:\n\n$$\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u}).$$\n\nIt distributes over addition and interacts with scalar multiplication in the expected way, but it is not commutative. The order of the vectors matters for orientation.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
       "sourceRefs": [
         {
@@ -1390,7 +1390,7 @@
       "inventoryCode": "A2.4-T",
       "kind": "theorem",
       "title": "A2.4 Cross Product Geometry",
-      "bodyMarkdown": "The cross product packages two geometric facts: it points perpendicular to the two input vectors, and its magnitude records the sine-area factor:\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nIf the vectors are parallel, $\\theta=0$ or $\\pi$, so the cross product is $\\mathbf{0}$.",
+      "bodyMarkdown": "What this means:\nThe cross product packages two geometric facts: it points perpendicular to the two input vectors, and its magnitude records the sine-area factor:\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nIf the vectors are parallel, $\\theta=0$ or $\\pi$, so the cross product is $\\mathbf{0}$.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta",
       "sourceRefs": [
         {
@@ -1420,7 +1420,7 @@
       "inventoryCode": "A2.4-T",
       "kind": "application",
       "title": "A2.4 Areas from Cross Products",
-      "bodyMarkdown": "The area of the parallelogram spanned by $\\mathbf{u}$ and $\\mathbf{v}$ is $\\|\\mathbf{u}\\times\\mathbf{v}\\|$. The triangle with those side vectors has half that area:\n\n$$A_{\\triangle}=\\frac12\\|\\mathbf{u}\\times\\mathbf{v}\\|.$$\n\nFor points, first form two side vectors from a common vertex.",
+      "bodyMarkdown": "What this means:\nThe area of the parallelogram spanned by $\\mathbf{u}$ and $\\mathbf{v}$ is $\\|\\mathbf{u}\\times\\mathbf{v}\\|$. The triangle with those side vectors has half that area:\n\n$$A_{\\triangle}=\\frac12\\|\\mathbf{u}\\times\\mathbf{v}\\|.$$\n\nFor points, first form two side vectors from a common vertex.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "A_{\\triangle}=\\frac12\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       "sourceRefs": [
         {
@@ -1450,7 +1450,7 @@
       "inventoryCode": "A2.4-D",
       "kind": "definition",
       "title": "A2.4 Cross Product Definitions",
-      "bodyMarkdown": "The cross product is a vector operation in $\\mathbb{R}^3$. The standard orientation is encoded by\n\n$$\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k},\\quad \\mathbf{j}\\times\\mathbf{k}=\\mathbf{i},\\quad \\mathbf{k}\\times\\mathbf{i}=\\mathbf{j}.$$\n\nReversing the order changes the sign. The result is often called an area vector because its magnitude is an area and its direction is normal to the plane of the inputs.",
+      "bodyMarkdown": "What this means:\nThe cross product is a vector operation in $\\mathbb{R}^3$. The standard orientation is encoded by\n\n$$\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k},\\quad \\mathbf{j}\\times\\mathbf{k}=\\mathbf{i},\\quad \\mathbf{k}\\times\\mathbf{i}=\\mathbf{j}.$$\n\nReversing the order changes the sign. The result is often called an area vector because its magnitude is an area and its direction is normal to the plane of the inputs.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k}",
       "sourceRefs": [
         {
@@ -1480,7 +1480,7 @@
       "inventoryCode": "A2.4-H",
       "kind": "theorem",
       "title": "A2.4 Cross Product Theorem Family",
-      "bodyMarkdown": "The cross product theorem family covers arithmetic, standard-basis products, perpendicularity, magnitude, and area formulae. A key check is\n\n$$(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0,\\quad (\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0.$$\n\nThis confirms the cross product is normal to the plane spanned by the two vectors.",
+      "bodyMarkdown": "What this means:\nThe cross product theorem family covers arithmetic, standard-basis products, perpendicularity, magnitude, and area formulae. A key check is\n\n$$(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0,\\quad (\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0.$$\n\nThis confirms the cross product is normal to the plane spanned by the two vectors.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0",
       "sourceRefs": [
         {
@@ -1510,7 +1510,7 @@
       "inventoryCode": "A2.4-C",
       "kind": "computation",
       "title": "A2.4 Cross Product Computations",
-      "bodyMarkdown": "Cross product computations usually ask for a perpendicular vector, a parallelogram area, or a triangle area. The computation order is: choose two vectors, compute $\\mathbf{u}\\times\\mathbf{v}$, then take the magnitude only if the question asks for area.",
+      "bodyMarkdown": "What this means:\nCross product computations usually ask for a perpendicular vector, a parallelogram area, or a triangle area. The computation order is: choose two vectors, compute $\\mathbf{u}\\times\\mathbf{v}$, then take the magnitude only if the question asks for area.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       "sourceRefs": [
         {
@@ -1540,7 +1540,7 @@
       "inventoryCode": "A2.5-T",
       "kind": "application",
       "title": "A2.5 Scalar Triple Product and Volume",
-      "bodyMarkdown": "The scalar triple product is\n\n$$[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c}).$$\n\nIt is a signed volume. The absolute value is the volume of the parallelepiped spanned by the three vectors. A zero scalar triple product means the three vectors are coplanar.",
+      "bodyMarkdown": "What this means:\nThe scalar triple product is\n\n$$[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c}).$$\n\nIt is a signed volume. The absolute value is the volume of the parallelepiped spanned by the three vectors. A zero scalar triple product means the three vectors are coplanar.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})",
       "sourceRefs": [
         {
@@ -1570,7 +1570,7 @@
       "inventoryCode": "A2.5-D",
       "kind": "definition",
       "title": "A2.5 Volume Definitions",
-      "bodyMarkdown": "The volume of the parallelepiped spanned by three vectors in $\\mathbb{R}^3$ is\n\n$$V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|.$$\n\nThe sign of the scalar triple product records orientation; the absolute value records ordinary volume. If the value is zero, the vectors lie in a common plane.",
+      "bodyMarkdown": "What this means:\nThe volume of the parallelepiped spanned by three vectors in $\\mathbb{R}^3$ is\n\n$$V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|.$$\n\nThe sign of the scalar triple product records orientation; the absolute value records ordinary volume. If the value is zero, the vectors lie in a common plane.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
       "sourceRefs": [
         {
@@ -1600,7 +1600,7 @@
       "inventoryCode": "A2.5-C",
       "kind": "computation",
       "title": "A2.5 Triple Product Computations",
-      "bodyMarkdown": "Scalar triple product computations can be done as a dot-cross calculation or as a determinant with the three vectors as columns. The determinant viewpoint is efficient, but the geometric meaning is still signed volume.\n\nUse $|\\det[\\mathbf{a}\\ \\mathbf{b}\\ \\mathbf{c}]|$ for parallelepiped volume.",
+      "bodyMarkdown": "What this means:\nScalar triple product computations can be done as a dot-cross calculation or as a determinant with the three vectors as columns. The determinant viewpoint is efficient, but the geometric meaning is still signed volume.\n\nUse $|\\det[\\mathbf{a}\\ \\mathbf{b}\\ \\mathbf{c}]|$ for parallelepiped volume.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\det[\\mathbf{a}\\ \\mathbf{b}\\ \\mathbf{c}]",
       "sourceRefs": [
         {
@@ -1630,7 +1630,7 @@
       "inventoryCode": "A2.6-T",
       "kind": "definition",
       "title": "A2.6 Normal Vectors, Planes, and Distances",
-      "bodyMarkdown": "A plane in $\\mathbb{R}^3$ can be described by a point $\\mathbf{a}$ and a normal vector $\\mathbf{n}$:\n\n$$\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0.$$\n\nThe normal vector is perpendicular to every direction vector in the plane. Point-plane distance is computed by projecting the point offset onto the normal direction.",
+      "bodyMarkdown": "What this means:\nA plane in $\\mathbb{R}^3$ can be described by a point $\\mathbf{a}$ and a normal vector $\\mathbf{n}$:\n\n$$\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0.$$\n\nThe normal vector is perpendicular to every direction vector in the plane. Point-plane distance is computed by projecting the point offset onto the normal direction.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       "sourceRefs": [
         {
@@ -1660,7 +1660,7 @@
       "inventoryCode": "A2.6-T",
       "kind": "definition",
       "title": "A2.6 Plane Equations from Points and Directions",
-      "bodyMarkdown": "When a plane is given by a point and two spanning directions $\\mathbf{u}$ and $\\mathbf{v}$, find a normal vector with\n\n$$\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}.$$\n\nThen use $\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0$. This converts parametric plane data into Cartesian form.",
+      "bodyMarkdown": "What this means:\nWhen a plane is given by a point and two spanning directions $\\mathbf{u}$ and $\\mathbf{v}$, find a normal vector with\n\n$$\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}.$$\n\nThen use $\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0$. This converts parametric plane data into Cartesian form.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1690,7 +1690,7 @@
       "inventoryCode": "A2.6-T",
       "kind": "application",
       "title": "A2.6 Distance from a Point to a Plane",
-      "bodyMarkdown": "For a plane through $\\mathbf{a}$ with normal $\\mathbf{n}$, the distance from point $P$ with position vector $\\mathbf{p}$ is\n\n$$d=\\frac{|\\mathbf{n}\\cdot(\\mathbf{p}-\\mathbf{a})|}{\\|\\mathbf{n}\\|}.$$\n\nFor a Cartesian plane $ax+by+cz=d_0$, the same formula becomes $\\frac{|ap_x+bp_y+cp_z-d_0|}{\\sqrt{a^2+b^2+c^2}}$.",
+      "bodyMarkdown": "What this means:\nFor a plane through $\\mathbf{a}$ with normal $\\mathbf{n}$, the distance from point $P$ with position vector $\\mathbf{p}$ is\n\n$$d=\\frac{|\\mathbf{n}\\cdot(\\mathbf{p}-\\mathbf{a})|}{\\|\\mathbf{n}\\|}.$$\n\nFor a Cartesian plane $ax+by+cz=d_0$, the same formula becomes $\\frac{|ap_x+bp_y+cp_z-d_0|}{\\sqrt{a^2+b^2+c^2}}$.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "d=\\frac{|\\mathbf{n}\\cdot(\\mathbf{p}-\\mathbf{a})|}{\\|\\mathbf{n}\\|}",
       "sourceRefs": [
         {
@@ -1720,7 +1720,7 @@
       "inventoryCode": "A2.6-D",
       "kind": "definition",
       "title": "A2.6 Plane and Distance Definitions",
-      "bodyMarkdown": "The Cartesian plane $ax+by+cz=d$ has normal vector $(a,b,c)$. A point lies on the plane exactly when its coordinates satisfy the equation. Distance from a point to the plane is the absolute signed normal projection divided by the normal length.",
+      "bodyMarkdown": "What this means:\nThe Cartesian plane $ax+by+cz=d$ has normal vector $(a,b,c)$. A point lies on the plane exactly when its coordinates satisfy the equation. Distance from a point to the plane is the absolute signed normal projection divided by the normal length.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "ax+by+cz=d",
       "sourceRefs": [
         {
@@ -1750,7 +1750,7 @@
       "inventoryCode": "A2.6-C",
       "kind": "computation",
       "title": "A2.6 Plane and Distance Computations",
-      "bodyMarkdown": "Plane computations ask you to construct an equation, convert data, or compute a distance. The point-plane distance formula for $ax+by+cz=d$ and point $(x_0,y_0,z_0)$ is\n\n$$\\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}.$$\n\nThe common mistake is using a direction vector instead of a normal vector.",
+      "bodyMarkdown": "What this means:\nPlane computations ask you to construct an equation, convert data, or compute a distance. The point-plane distance formula for $ax+by+cz=d$ and point $(x_0,y_0,z_0)$ is\n\n$$\\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}.$$\n\nThe common mistake is using a direction vector instead of a normal vector.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}",
       "sourceRefs": [
         {
@@ -1780,7 +1780,7 @@
       "inventoryCode": "A2.7-A",
       "kind": "application",
       "title": "A2.7 Maple-Style Vector Geometry Commands",
-      "bodyMarkdown": "Maple-style work in A2 supports dot products, cross products, projections, plane equations, and distances. The local app keeps this as a math.js-backed sandbox, so the mathematical setup still comes first. Use software to check arithmetic after writing the vector formula, such as $\\mathbf{u}\\cdot\\mathbf{v}$ or $\\mathbf{u}\\times\\mathbf{v}$.",
+      "bodyMarkdown": "What this means:\nMaple-style work in A2 supports dot products, cross products, projections, plane equations, and distances. The local app keeps this as a math.js-backed sandbox, so the mathematical setup still comes first. Use software to check arithmetic after writing the vector formula, such as $\\mathbf{u}\\cdot\\mathbf{v}$ or $\\mathbf{u}\\times\\mathbf{v}$.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{u}\\cdot\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1808,7 +1808,7 @@
       "inventoryCode": "A2.7-C",
       "kind": "computation",
       "title": "A2.7 Maple-Assisted Geometry Computations",
-      "bodyMarkdown": "Maple-assisted A2 computations are most useful for longer cross products, scalar triple products, and distance checks. The exam-quality workflow is still: choose the vectors, state the formula, compute, and interpret the output as a scalar, vector, area, or volume.",
+      "bodyMarkdown": "What this means:\nMaple-assisted A2 computations are most useful for longer cross products, scalar triple products, and distance checks. The exam-quality workflow is still: choose the vectors, state the formula, compute, and interpret the output as a scalar, vector, area, or volume.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1836,7 +1836,7 @@
       "inventoryCode": "A2.P-Q",
       "kind": "computation",
       "title": "A2 Practice Strategy",
-      "bodyMarkdown": "Chapter 2 practice mixes lengths, dot products, projections, cross products, areas, scalar triple products, volumes, plane equations, point-line distances, point-plane distances, and Maple checks. The key exam decision is choosing the right product: dot product for angles and projections, cross product for perpendicular vectors and area, scalar triple product for volume, and a normal vector for planes.",
+      "bodyMarkdown": "What this means:\nChapter 2 practice mixes lengths, dot products, projections, cross products, areas, scalar triple products, volumes, plane equations, point-line distances, point-plane distances, and Maple checks. The key exam decision is choosing the right product: dot product for angles and projections, cross product for perpendicular vectors and area, scalar triple product for volume, and a normal vector for planes.\n\nWhy this matters:\nVector geometry turns lines, planes, distances, angles, areas, and volumes into dot and cross product calculations.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.\n\nSmall example to anchor it:\nFor a line through $\\mathbf{a}$ with direction $\\mathbf{d}$, start with $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ before substituting points.\n\nCommon trap:\nUsing a line direction vector where a plane normal is required.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       "sourceRefs": [
         {
@@ -1865,11 +1865,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000037",
       "inventoryCode": "A2.1-T",
       "title": "Compute a vector length",
-      "promptMarkdown": "Find the length of $\\mathbf{u}=(2,-3,6)$.",
+      "promptMarkdown": "Goal: Find the length of $\\mathbf{u}=(2,-3,6)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: vector norm as length in R^n and geometric distance.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $\\|\\mathbf{u}\\|=\\sqrt{2^2+(-3)^2+6^2}$.",
         "Add the squares: $4+9+36=49$.",
-        "Therefore $\\|\\mathbf{u}\\|=\\sqrt{49}=7$."
+        "Therefore $\\|\\mathbf{u}\\|=\\sqrt{49}=7$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Length is a scalar. Keep it separate from the vector whose size it measures.",
       "sourceRefs": [
@@ -1890,11 +1895,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000038",
       "inventoryCode": "A2.1-C",
       "title": "Compute distance between two points",
-      "promptMarkdown": "Find the distance from $P=(1,2,-1)$ to $Q=(4,-2,1)$.",
+      "promptMarkdown": "Goal: Find the distance from $P=(1,2,-1)$ to $Q=(4,-2,1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: compute vector lengths; interpret length geometrically.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute the displacement $\\mathbf{q}-\\mathbf{p}=(3,-4,2)$.",
         "Take its length: $\\sqrt{3^2+(-4)^2+2^2}$.",
-        "The distance is $\\sqrt{29}$."
+        "The distance is $\\sqrt{29}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Distance is the norm of endpoint minus start point, so the order only affects the displacement direction, not the distance.",
       "sourceRefs": [
@@ -1915,12 +1925,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000039",
       "inventoryCode": "A2.2-T",
       "title": "Find an angle using the dot product",
-      "promptMarkdown": "Find the angle between $\\mathbf{u}=(1,2,2)$ and $\\mathbf{v}=(2,0,1)$.",
+      "promptMarkdown": "Goal: Find the angle between $\\mathbf{u}=(1,2,2)$ and $\\mathbf{v}=(2,0,1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: dot product definition, arithmetic properties, and angle interpretation.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $\\mathbf{u}\\cdot\\mathbf{v}=1\\cdot2+2\\cdot0+2\\cdot1=4$.",
         "Compute $\\|\\mathbf{u}\\|=3$ and $\\|\\mathbf{v}\\|=\\sqrt{5}$.",
         "Use $\\cos\\theta=\\frac{4}{3\\sqrt{5}}$.",
-        "Therefore $\\theta=\\cos^{-1}\\left(\\frac{4}{3\\sqrt{5}}\\right)$."
+        "Therefore $\\theta=\\cos^{-1}\\left(\\frac{4}{3\\sqrt{5}}\\right)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "The dot product gives the cosine of the angle only after dividing by both vector lengths.",
       "sourceRefs": [
@@ -1941,11 +1956,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000040",
       "inventoryCode": "A2.2-D",
       "title": "Calculate a dot product",
-      "promptMarkdown": "Calculate $(3,-1,4)\\cdot(2,5,-2)$.",
+      "promptMarkdown": "Goal: Calculate $(3,-1,4)\\cdot(2,5,-2)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: dot product of two vectors in R^n; angle between non-zero vectors.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Multiply matching components.",
         "$(3,-1,4)\\cdot(2,5,-2)=3\\cdot2+(-1)\\cdot5+4\\cdot(-2)$.",
-        "The result is $6-5-8=-7$."
+        "The result is $6-5-8=-7$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "The dot product is a scalar, not a vector.",
       "sourceRefs": [
@@ -1966,11 +1986,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000041",
       "inventoryCode": "A2.2-H",
       "title": "Verify Cauchy-Schwarz in a case",
-      "promptMarkdown": "Check Cauchy-Schwarz for $\\mathbf{u}=(1,2)$ and $\\mathbf{v}=(2,-1)$.",
+      "promptMarkdown": "Goal: Check Cauchy-Schwarz for $\\mathbf{u}=(1,2)$ and $\\mathbf{v}=(2,-1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $\\mathbf{u}\\cdot\\mathbf{v}=1\\cdot2+2\\cdot(-1)=0$.",
         "Compute $\\|\\mathbf{u}\\|=\\sqrt{5}$ and $\\|\\mathbf{v}\\|=\\sqrt{5}$.",
-        "The inequality says $|0|\\leq5$, which is true."
+        "The inequality says $|0|\\leq5$, which is true.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "When proving or using inequalities, keep the absolute value on the dot product.",
       "sourceRefs": [
@@ -1991,11 +2016,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000042",
       "inventoryCode": "A2.2-C",
       "title": "Use dot product to test an angle",
-      "promptMarkdown": "Determine whether $(1,1,0)$ and $(1,-1,2)$ are perpendicular.",
+      "promptMarkdown": "Goal: Determine whether $(1,1,0)$ and $(1,-1,2)$ are perpendicular. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: calculate dot products; use dot product to find angles; verify dot product identities.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute the dot product: $1\\cdot1+1\\cdot(-1)+0\\cdot2=0$.",
         "Both vectors are non-zero.",
-        "A zero dot product means the vectors are perpendicular."
+        "A zero dot product means the vectors are perpendicular.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Orthogonality is a dot product test: non-zero vectors are perpendicular exactly when their dot product is zero.",
       "sourceRefs": [
@@ -2016,12 +2046,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000043",
       "inventoryCode": "A2.3-T",
       "title": "Project one vector onto another",
-      "promptMarkdown": "Find $\\operatorname{proj}_{(1,2,0)}(3,0,1)$.",
+      "promptMarkdown": "Goal: Find $\\operatorname{proj}_{(1,2,0)}(3,0,1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: orthogonal vectors, projections, resolving components, and distances to lines.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $\\mathbf{a}=(3,0,1)$ and $\\mathbf{b}=(1,2,0)$.",
         "Compute $\\mathbf{a}\\cdot\\mathbf{b}=3$ and $\\mathbf{b}\\cdot\\mathbf{b}=5$.",
         "The projection is $\\frac{3}{5}(1,2,0)$.",
-        "So $\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\left(\\frac35,\\frac65,0\\right)$."
+        "So $\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\left(\\frac35,\\frac65,0\\right)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "The denominator is $\\mathbf{b}\\cdot\\mathbf{b}$, not $\\|\\mathbf{b}\\|$.",
       "sourceRefs": [
@@ -2042,12 +2077,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000044",
       "inventoryCode": "A2.3-T",
       "title": "Find a perpendicular residual",
-      "promptMarkdown": "For $\\mathbf{a}=(3,0,1)$ and $\\mathbf{b}=(1,2,0)$, find the residual after projecting $\\mathbf{a}$ onto $\\mathbf{b}$.",
+      "promptMarkdown": "Goal: For $\\mathbf{a}=(3,0,1)$ and $\\mathbf{b}=(1,2,0)$, find the residual after projecting $\\mathbf{a}$ onto $\\mathbf{b}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: applications of the dot product to orthogonality and projection.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "From the projection calculation, $\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\left(\\frac35,\\frac65,0\\right)$.",
         "Subtract from $\\mathbf{a}$.",
         "$\\mathbf{a}_{\\perp}=\\left(3,0,1\\right)-\\left(\\frac35,\\frac65,0\\right)$.",
-        "Thus $\\mathbf{a}_{\\perp}=\\left(\\frac{12}{5},-\\frac65,1\\right)$."
+        "Thus $\\mathbf{a}_{\\perp}=\\left(\\frac{12}{5},-\\frac65,1\\right)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Check the result by confirming $\\mathbf{a}_{\\perp}\\cdot\\mathbf{b}=0$.",
       "sourceRefs": [
@@ -2068,12 +2108,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000045",
       "inventoryCode": "A2.3-T",
       "title": "Find a missing component for orthogonality",
-      "promptMarkdown": "Find $k$ so that $(2,k,1)$ is orthogonal to $(3,-1,4)$.",
+      "promptMarkdown": "Goal: Find $k$ so that $(2,k,1)$ is orthogonal to $(3,-1,4)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: orthogonality of vectors and basis-vector orthogonality.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Set the dot product equal to zero.",
         "$(2,k,1)\\cdot(3,-1,4)=6-k+4$.",
         "Solve $10-k=0$.",
-        "Thus $k=10$."
+        "Thus $k=10$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Orthogonality problems often become one scalar equation.",
       "sourceRefs": [
@@ -2094,12 +2139,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000046",
       "inventoryCode": "A2.3-T",
       "title": "Compute point-line distance",
-      "promptMarkdown": "Find the distance from $Q=(1,2,2)$ to the line through $P=(1,0,0)$ in direction $(0,1,0)$.",
+      "promptMarkdown": "Goal: Find the distance from $Q=(1,2,2)$ to the line through $P=(1,0,0)$ in direction $(0,1,0)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: distance between a point and a line in R^3 via perpendicular components.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $\\mathbf{a}=\\overrightarrow{PQ}=(0,2,2)$.",
         "Project onto $\\mathbf{d}=(0,1,0)$: $\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}=(0,2,0)$.",
         "The perpendicular component is $(0,2,2)-(0,2,0)=(0,0,2)$.",
-        "The distance is $2$."
+        "The distance is $2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Use the vector from the line to the point, then remove the parallel part.",
       "sourceRefs": [
@@ -2120,11 +2170,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000047",
       "inventoryCode": "A2.3-D",
       "title": "Compare scalar and vector projections",
-      "promptMarkdown": "For $\\mathbf{a}=(3,4)$ and $\\mathbf{b}=(1,0)$, find the scalar and vector projection of $\\mathbf{a}$ on $\\mathbf{b}$.",
+      "promptMarkdown": "Goal: For $\\mathbf{a}=(3,4)$ and $\\mathbf{b}=(1,0)$, find the scalar and vector projection of $\\mathbf{a}$ on $\\mathbf{b}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: orthogonality; scalar projection; vector projection; point-line distance in R^3.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The scalar projection is $\\frac{(3,4)\\cdot(1,0)}{\\|(1,0)\\|}=3$.",
         "The vector projection is $3(1,0)=(3,0)$.",
-        "The residual is $(0,4)$, perpendicular to $\\mathbf{b}$."
+        "The residual is $(0,4)$, perpendicular to $\\mathbf{b}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Scalar projection is a number; vector projection is a vector.",
       "sourceRefs": [
@@ -2145,11 +2200,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000048",
       "inventoryCode": "A2.3-H",
       "title": "Derive the projection coefficient",
-      "promptMarkdown": "Derive the coefficient $\\lambda$ for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$.",
+      "promptMarkdown": "Goal: Derive the coefficient $\\lambda$ for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: projection uniqueness as the vector parallel to b whose residual is orthogonal to b.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Require the residual to be orthogonal: $(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0$.",
         "Expand: $\\mathbf{a}\\cdot\\mathbf{b}-\\lambda(\\mathbf{b}\\cdot\\mathbf{b})=0$.",
-        "Solve for $\\lambda$: $\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}$."
+        "Solve for $\\lambda$: $\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Projection is not a memorised trick; it is the unique parallel vector whose error is perpendicular.",
       "sourceRefs": [
@@ -2170,11 +2230,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000049",
       "inventoryCode": "A2.3-C",
       "title": "Decompose into parallel and perpendicular parts",
-      "promptMarkdown": "Decompose $\\mathbf{a}=(2,3)$ into parts parallel and perpendicular to $\\mathbf{b}=(1,1)$.",
+      "promptMarkdown": "Goal: Decompose $\\mathbf{a}=(2,3)$ into parts parallel and perpendicular to $\\mathbf{b}=(1,1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{5}{2}(1,1)=\\left(\\frac52,\\frac52\\right)$.",
         "The perpendicular part is $(2,3)-\\left(\\frac52,\\frac52\\right)=\\left(-\\frac12,\\frac12\\right)$.",
-        "Check: $\\left(-\\frac12,\\frac12\\right)\\cdot(1,1)=0$."
+        "Check: $\\left(-\\frac12,\\frac12\\right)\\cdot(1,1)=0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "A projection answer is incomplete unless you know which part is parallel and which part is perpendicular.",
       "sourceRefs": [
@@ -2195,11 +2260,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000050",
       "inventoryCode": "A2.4-T",
       "title": "Compute a cross product",
-      "promptMarkdown": "Find $(1,2,3)\\times(0,1,4)$.",
+      "promptMarkdown": "Goal: Find $(1,2,3)\\times(0,1,4)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: cross product definition, properties, orientation, and geometric meaning.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $\\mathbf{u}\\times\\mathbf{v}=(u_2v_3-u_3v_2,u_3v_1-u_1v_3,u_1v_2-u_2v_1)$.",
         "Compute $(2\\cdot4-3\\cdot1,3\\cdot0-1\\cdot4,1\\cdot1-2\\cdot0)$.",
-        "The result is $(5,-4,1)$."
+        "The result is $(5,-4,1)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Check a cross product by dotting it with both original vectors; both dot products should be zero.",
       "sourceRefs": [
@@ -2220,11 +2290,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000051",
       "inventoryCode": "A2.4-T",
       "title": "Use anti-commutativity",
-      "promptMarkdown": "If $\\mathbf{u}\\times\\mathbf{v}=(2,-1,5)$, find $\\mathbf{v}\\times\\mathbf{u}$.",
+      "promptMarkdown": "Goal: If $\\mathbf{u}\\times\\mathbf{v}=(2,-1,5)$, find $\\mathbf{v}\\times\\mathbf{u}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: arithmetic properties of the cross product.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Reverse the order of the cross product.",
         "Use $\\mathbf{v}\\times\\mathbf{u}=-(\\mathbf{u}\\times\\mathbf{v})$.",
-        "Therefore $\\mathbf{v}\\times\\mathbf{u}=(-2,1,-5)$."
+        "Therefore $\\mathbf{v}\\times\\mathbf{u}=(-2,1,-5)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Changing the order changes the sign of the cross product.",
       "sourceRefs": [
@@ -2245,11 +2320,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000052",
       "inventoryCode": "A2.4-T",
       "title": "Detect parallel vectors with a cross product",
-      "promptMarkdown": "Use the cross product idea to classify $(1,2,3)$ and $(2,4,6)$.",
+      "promptMarkdown": "Goal: Use the cross product idea to classify $(1,2,3)$ and $(2,4,6)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The second vector is $2(1,2,3)$.",
         "The vectors are parallel, so the sine of the angle between them is zero.",
-        "Therefore their cross product is $\\mathbf{0}$."
+        "Therefore their cross product is $\\mathbf{0}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "A zero cross product for non-zero vectors means the vectors are parallel.",
       "sourceRefs": [
@@ -2270,12 +2350,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000053",
       "inventoryCode": "A2.4-T",
       "title": "Find a triangle area",
-      "promptMarkdown": "Find the area of the triangle with vertices $A=(0,0,0)$, $B=(1,2,0)$, and $C=(0,1,2)$.",
+      "promptMarkdown": "Goal: Find the area of the triangle with vertices $A=(0,0,0)$, $B=(1,2,0)$, and $C=(0,1,2)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: areas of parallelograms and triangles from cross products.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use side vectors $\\overrightarrow{AB}=(1,2,0)$ and $\\overrightarrow{AC}=(0,1,2)$.",
         "$\\overrightarrow{AB}\\times\\overrightarrow{AC}=(4,-2,1)$.",
         "The parallelogram area is $\\sqrt{4^2+(-2)^2+1^2}=\\sqrt{21}$.",
-        "The triangle area is $\\frac{\\sqrt{21}}{2}$."
+        "The triangle area is $\\frac{\\sqrt{21}}{2}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Use half the cross-product magnitude for a triangle.",
       "sourceRefs": [
@@ -2296,11 +2381,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000054",
       "inventoryCode": "A2.4-D",
       "title": "Use standard basis orientation",
-      "promptMarkdown": "Find $\\mathbf{j}\\times\\mathbf{i}$.",
+      "promptMarkdown": "Goal: Find $\\mathbf{j}\\times\\mathbf{i}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: cross product in R^3; right-hand orientation; area vector.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Known orientation gives $\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k}$.",
         "Reverse the order to change the sign.",
-        "Thus $\\mathbf{j}\\times\\mathbf{i}=-\\mathbf{k}$."
+        "Thus $\\mathbf{j}\\times\\mathbf{i}=-\\mathbf{k}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Right-hand orientation is part of the definition, not a diagram-only convention.",
       "sourceRefs": [
@@ -2321,11 +2411,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000055",
       "inventoryCode": "A2.4-H",
       "title": "Verify perpendicularity of a cross product",
-      "promptMarkdown": "For $(1,2,3)\\times(0,1,4)=(5,-4,1)$, verify perpendicularity to $(1,2,3)$.",
+      "promptMarkdown": "Goal: For $(1,2,3)\\times(0,1,4)=(5,-4,1)$, verify perpendicularity to $(1,2,3)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $(5,-4,1)\\cdot(1,2,3)$.",
         "The dot product is $5-8+3=0$.",
-        "Therefore $(5,-4,1)$ is perpendicular to $(1,2,3)$."
+        "Therefore $(5,-4,1)$ is perpendicular to $(1,2,3)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Dot-product checks are a fast way to catch cross-product arithmetic errors.",
       "sourceRefs": [
@@ -2346,11 +2441,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000056",
       "inventoryCode": "A2.4-C",
       "title": "Find a perpendicular vector",
-      "promptMarkdown": "Find a vector perpendicular to $(1,1,0)$ and $(2,0,1)$.",
+      "promptMarkdown": "Goal: Find a vector perpendicular to $(1,1,0)$ and $(2,0,1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute the cross product $(1,1,0)\\times(2,0,1)$.",
         "The result is $(1,-1,-2)$.",
-        "This vector is perpendicular to both input vectors."
+        "This vector is perpendicular to both input vectors.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Any non-zero scalar multiple of the cross product is also a valid perpendicular vector.",
       "sourceRefs": [
@@ -2371,11 +2471,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000057",
       "inventoryCode": "A2.5-T",
       "title": "Compute a scalar triple product",
-      "promptMarkdown": "Compute $\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})$ for $\\mathbf{a}=(1,0,2)$, $\\mathbf{b}=(0,1,1)$, and $\\mathbf{c}=(2,1,0)$.",
+      "promptMarkdown": "Goal: Compute $\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})$ for $\\mathbf{a}=(1,0,2)$, $\\mathbf{b}=(0,1,1)$, and $\\mathbf{c}=(2,1,0)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: scalar triple product and signed/absolute volume.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "First compute $\\mathbf{b}\\times\\mathbf{c}=(-1,2,-2)$.",
         "Dot with $\\mathbf{a}$: $(1,0,2)\\cdot(-1,2,-2)$.",
-        "The scalar triple product is $-1+0-4=-5$."
+        "The scalar triple product is $-1+0-4=-5$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "The parallelepiped volume is $|-5|=5$.",
       "sourceRefs": [
@@ -2396,11 +2501,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000058",
       "inventoryCode": "A2.5-D",
       "title": "Detect coplanarity",
-      "promptMarkdown": "Show that $(1,0,0)$, $(0,1,0)$, and $(2,3,0)$ are coplanar.",
+      "promptMarkdown": "Goal: Show that $(1,0,0)$, $(0,1,0)$, and $(2,3,0)$ are coplanar. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: scalar triple product; parallelepiped volume.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $(0,1,0)\\times(2,3,0)=(0,0,-2)$.",
         "Dot with $(1,0,0)$ to get 0.",
-        "The scalar triple product is zero."
+        "The scalar triple product is zero.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "A zero scalar triple product means zero volume, so the vectors are coplanar.",
       "sourceRefs": [
@@ -2421,11 +2531,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000059",
       "inventoryCode": "A2.5-C",
       "title": "Find a parallelepiped volume",
-      "promptMarkdown": "Find the volume spanned by $(1,0,2)$, $(0,1,1)$, and $(2,1,0)$.",
+      "promptMarkdown": "Goal: Find the volume spanned by $(1,0,2)$, $(0,1,1)$, and $(2,1,0)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "From the scalar triple product calculation, the signed value is $-5$.",
         "Volume uses the absolute value.",
-        "Therefore the volume is $5$."
+        "Therefore the volume is $5$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Do not report a negative ordinary volume; use the absolute value.",
       "sourceRefs": [
@@ -2446,12 +2561,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000060",
       "inventoryCode": "A2.6-T",
       "title": "Build a plane from a point and normal",
-      "promptMarkdown": "Find the plane through $(1,2,0)$ with normal $(3,-1,2)$.",
+      "promptMarkdown": "Goal: Find the plane through $(1,2,0)$ with normal $(3,-1,2)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: normal vectors, Cartesian plane equations, and point-plane distances.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0$.",
         "$(3,-1,2)\\cdot((x,y,z)-(1,2,0))=0$.",
         "Expand: $3(x-1)-(y-2)+2z=0$.",
-        "The Cartesian equation is $3x-y+2z=1$."
+        "The Cartesian equation is $3x-y+2z=1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "A normal vector gives the coefficients of the Cartesian plane equation.",
       "sourceRefs": [
@@ -2472,12 +2592,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000061",
       "inventoryCode": "A2.6-T",
       "title": "Convert spanning directions to a plane equation",
-      "promptMarkdown": "Find a Cartesian equation for the plane through $(1,0,0)$ with directions $(1,1,0)$ and $(0,1,2)$.",
+      "promptMarkdown": "Goal: Find a Cartesian equation for the plane through $(1,0,0)$ with directions $(1,1,0)$ and $(0,1,2)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: equations of planes in R^3 from points, normal vectors, and spanning directions.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute the normal: $(1,1,0)\\times(0,1,2)=(2,-2,1)$.",
         "Use the point $(1,0,0)$.",
         "$(2,-2,1)\\cdot((x,y,z)-(1,0,0))=0$.",
-        "So $2x-2y+z=2$."
+        "So $2x-2y+z=2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "The cross product turns two in-plane directions into a normal vector.",
       "sourceRefs": [
@@ -2498,12 +2623,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000062",
       "inventoryCode": "A2.6-T",
       "title": "Compute point-plane distance",
-      "promptMarkdown": "Find the distance from $(1,2,3)$ to the plane $2x-y+2z=4$.",
+      "promptMarkdown": "Goal: Find the distance from $(1,2,3)$ to the plane $2x-y+2z=4$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: distance between a point and a plane in R^3.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use normal $\\mathbf{n}=(2,-1,2)$.",
         "Compute $|2(1)-2+2(3)-4|=|2|=2$.",
         "Compute $\\|\\mathbf{n}\\|=\\sqrt{2^2+(-1)^2+2^2}=3$.",
-        "The distance is $\\frac{2}{3}$."
+        "The distance is $\\frac{2}{3}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "The absolute value makes distance non-negative.",
       "sourceRefs": [
@@ -2524,11 +2654,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000063",
       "inventoryCode": "A2.6-D",
       "title": "Read a normal vector from a plane",
-      "promptMarkdown": "For the plane $4x-y+3z=7$, state a normal vector.",
+      "promptMarkdown": "Goal: For the plane $4x-y+3z=7$, state a normal vector. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: plane equation via normal vector; distance from point to plane.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Read the coefficients of $x$, $y$, and $z$.",
         "A normal vector is $(4,-1,3)$.",
-        "Any non-zero scalar multiple of this vector is also normal."
+        "Any non-zero scalar multiple of this vector is also normal.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Plane coefficients are normal-vector components.",
       "sourceRefs": [
@@ -2549,12 +2684,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000064",
       "inventoryCode": "A2.6-C",
       "title": "Distance from a point to a Cartesian plane",
-      "promptMarkdown": "Find the distance from $(0,1,2)$ to $x+2y+2z=3$.",
+      "promptMarkdown": "Goal: Find the distance from $(0,1,2)$ to $x+2y+2z=3$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: construct plane equations from points/vectors; convert plane data; compute point-plane distance.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Substitute the point: $0+2(1)+2(2)-3=3$.",
         "Take absolute value: $|3|=3$.",
         "Compute the normal length: $\\sqrt{1^2+2^2+2^2}=3$.",
-        "The distance is $1$."
+        "The distance is $1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "Use the normal length in the denominator.",
       "sourceRefs": [
@@ -2575,11 +2715,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000065",
       "inventoryCode": "A2.7-A",
       "title": "Check a dot product with software",
-      "promptMarkdown": "Use a Maple-style workflow to check $(1,2,3)\\cdot(4,0,-1)$.",
+      "promptMarkdown": "Goal: Use a Maple-style workflow to check $(1,2,3)\\cdot(4,0,-1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: Maple commands for dot products, cross products, projections, plane equations, and distances.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Set up the mathematical calculation: $1\\cdot4+2\\cdot0+3\\cdot(-1)$.",
         "The value is $1$.",
-        "A software check should reproduce this scalar, not replace the setup."
+        "A software check should reproduce this scalar, not replace the setup.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "For exam work, show the dot product expression before relying on a computed value.",
       "sourceRefs": [
@@ -2600,11 +2745,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000066",
       "inventoryCode": "A2.7-C",
       "title": "Check a plane normal with software",
-      "promptMarkdown": "Use a Maple-style check for the normal to directions $(1,1,0)$ and $(0,1,2)$.",
+      "promptMarkdown": "Goal: Use a Maple-style check for the normal to directions $(1,1,0)$ and $(0,1,2)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: Maple-assisted vector geometry computations.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Mathematically, compute $(1,1,0)\\times(0,1,2)$.",
         "The result is $(2,-2,1)$.",
-        "Software can verify the cross product, then dot checks confirm it is perpendicular to both directions."
+        "Software can verify the cross product, then dot checks confirm it is perpendicular to both directions.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "A software normal is useful only after you know why a normal is needed.",
       "sourceRefs": [
@@ -2625,12 +2775,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000067",
       "inventoryCode": "A2.P-Q",
       "title": "Choose the right A2 tool",
-      "promptMarkdown": "A problem asks for the area of a triangle in $\\mathbb{R}^3$. What product should you use first?",
+      "promptMarkdown": "Goal: A problem asks for the area of a triangle in $\\mathbb{R}^3$. What product should you use first? Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple.",
+        "Write the formal anchor before calculating: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Form two side vectors from a common vertex.",
         "Compute their cross product.",
         "Take half the magnitude for the triangle area.",
-        "Use the dot product only as a check for perpendicularity, not as the area calculation."
+        "Use the dot product only as a check for perpendicularity, not as the area calculation.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Using a line direction vector where a plane normal is required."
       ],
       "conclusionMarkdown": "A2 exam fluency is mostly product selection followed by careful vector arithmetic.",
       "sourceRefs": [
@@ -9719,7 +9874,7 @@
       "topicId": "00000002-0000-4000-8000-000000000003",
       "widgetKey": "line-plane-explorer",
       "title": "A2: Line and Plane Explorer",
-      "promptMarkdown": "Use the line and plane explorer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the line and plane explorer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -9739,7 +9894,7 @@
       "topicId": "00000002-0000-4000-8000-000000000003",
       "widgetKey": "scalar-triple-volume",
       "title": "A2: Scalar Triple Product and Volume Lab",
-      "promptMarkdown": "Use the scalar triple product and volume lab to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the scalar triple product and volume lab to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -9759,7 +9914,7 @@
       "topicId": "00000002-0000-4000-8000-000000000003",
       "widgetKey": "point-plane-distance",
       "title": "A2: Point-Plane Distance Lab",
-      "promptMarkdown": "Use the point-plane distance lab to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the point-plane distance lab to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -9779,7 +9934,7 @@
       "topicId": "00000002-0000-4000-8000-000000000003",
       "widgetKey": "function-inequality-refresher",
       "title": "A2: Functions and Inequality Refresher",
-      "promptMarkdown": "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -9799,7 +9954,7 @@
       "topicId": "00000002-0000-4000-8000-000000000003",
       "widgetKey": "proof-step-fill",
       "title": "A2: Proof Step-Fill Trainer",
-      "promptMarkdown": "Use the proof step-fill trainer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the proof step-fill trainer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -9819,7 +9974,7 @@
       "topicId": "00000002-0000-4000-8000-000000000003",
       "widgetKey": "maple-sandbox",
       "title": "A2: Maple-Style Command Sandbox",
-      "promptMarkdown": "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [

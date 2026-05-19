@@ -88,7 +88,7 @@
         "00000007-0000-4000-8000-000000002034",
         "00000007-0000-4000-8000-000000002035"
       ],
-      "lessonMarkdown": "The derivative is the limiting gradient of secants through a point. If $f$ is defined on an open interval containing $x$, then $f$ is differentiable at $x$ when\n\n$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\nexists. The fraction is the difference quotient. Geometrically, $f'(x)$ is the gradient of the tangent line at $x$."
+      "lessonMarkdown": "What this means:\nThe derivative is the limiting gradient of secants through a point. If $f$ is defined on an open interval containing $x$, then $f$ is differentiable at $x$ when\n\n$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\nexists. The fraction is the difference quotient. Geometrically, $f'(x)$ is the gradient of the tangent line at $x$.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000205",
@@ -116,7 +116,7 @@
         "00000007-0000-4000-8000-000000002044",
         "00000007-0000-4000-8000-000000002045"
       ],
-      "lessonMarkdown": "A first-principles tangent problem has two targets: the derivative value and the tangent equation. Once the derivative at $a$ is known, use\n\n$$y-f(a)=f'(a)(x-a).$$\n\nRoot expressions often need rationalisation before the limit can be evaluated."
+      "lessonMarkdown": "What this means:\nA first-principles tangent problem has two targets: the derivative value and the tangent equation. Once the derivative at $a$ is known, use\n\n$$y-f(a)=f'(a)(x-a).$$\n\nRoot expressions often need rationalisation before the limit can be evaluated.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000206",
@@ -144,7 +144,7 @@
         "00000007-0000-4000-8000-000000002054",
         "00000007-0000-4000-8000-000000002055"
       ],
-      "lessonMarkdown": "C4.2 replaces repeated first-principles work with rules. The core table includes constants, powers, $\\sin x$, and $e^x$. The main rules are\n\n$$(f+g)'=f'+g',\\qquad (Cf)'=Cf',$$\n\n$$(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},$$\n\nand the chain rule\n\n$$(f\\circ g)'(x)=f'(g(x))g'(x).$$"
+      "lessonMarkdown": "What this means:\nC4.2 replaces repeated first-principles work with rules. The core table includes constants, powers, $\\sin x$, and $e^x$. The main rules are\n\n$$(f+g)'=f'+g',\\qquad (Cf)'=Cf',$$\n\n$$(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},$$\n\nand the chain rule\n\n$$(f\\circ g)'(x)=f'(g(x))g'(x).$$\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000207",
@@ -172,7 +172,7 @@
         "00000007-0000-4000-8000-000000002064",
         "00000007-0000-4000-8000-000000002065"
       ],
-      "lessonMarkdown": "Mixed derivative computations usually require choosing the outer structure first. Products need the product rule, quotients need the quotient rule, and powers of composite expressions need the chain rule. Write the rule before simplifying so signs and factors are visible."
+      "lessonMarkdown": "What this means:\nMixed derivative computations usually require choosing the outer structure first. Products need the product rule, quotients need the quotient rule, and powers of composite expressions need the chain rule. Write the rule before simplifying so signs and factors are visible.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000208",
@@ -198,7 +198,7 @@
         "00000007-0000-4000-8000-000000002072",
         "00000007-0000-4000-8000-000000002073"
       ],
-      "lessonMarkdown": "Proofs of differentiation rules return to the difference quotient. The product-rule proof adds and subtracts the same middle term:\n\n$$f(x+h)g(x+h)-f(x)g(x+h)+f(x)g(x+h)-f(x)g(x).$$\n\nThis separates the quotient into one derivative for $f$ and one derivative for $g$."
+      "lessonMarkdown": "What this means:\nProofs of differentiation rules return to the difference quotient. The product-rule proof adds and subtracts the same middle term:\n\n$$f(x+h)g(x+h)-f(x)g(x+h)+f(x)g(x+h)-f(x)g(x).$$\n\nThis separates the quotient into one derivative for $f$ and one derivative for $g$.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the starting assumption, the reason for each transformation, and the final conclusion as a connected chain. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000209",
@@ -224,7 +224,7 @@
         "00000007-0000-4000-8000-000000002082",
         "00000007-0000-4000-8000-000000002083"
       ],
-      "lessonMarkdown": "The notes prove $\\frac{d}{dx}\\sin x=\\cos x$ using the angle-sum identity and the standard limit\n\n$$\\lim_{h\\to0}\\frac{\\sin h}{h}=1.$$\n\nThey also extend the power rule to rational exponents by implicit differentiation: if $y=x^q$, raise both sides to an integer power and differentiate."
+      "lessonMarkdown": "What this means:\nThe notes prove $\\frac{d}{dx}\\sin x=\\cos x$ using the angle-sum identity and the standard limit\n\n$$\\lim_{h\\to0}\\frac{\\sin h}{h}=1.$$\n\nThey also extend the power rule to rational exponents by implicit differentiation: if $y=x^q$, raise both sides to an integer power and differentiate.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000210",
@@ -252,7 +252,7 @@
         "00000007-0000-4000-8000-000000002094",
         "00000007-0000-4000-8000-000000002095"
       ],
-      "lessonMarkdown": "Implicit differentiation treats $y$ as a function of $x$. When differentiating a term involving $y$, the chain rule contributes a factor of $\\frac{dy}{dx}$:\n\n$$\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}.$$\n\nAfter differentiating both sides, collect the $\\frac{dy}{dx}$ terms and solve for $\\frac{dy}{dx}$."
+      "lessonMarkdown": "What this means:\nImplicit differentiation treats $y$ as a function of $x$. When differentiating a term involving $y$, the chain rule contributes a factor of $\\frac{dy}{dx}$:\n\n$$\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}.$$\n\nAfter differentiating both sides, collect the $\\frac{dy}{dx}$ terms and solve for $\\frac{dy}{dx}$.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000211",
@@ -280,7 +280,7 @@
         "00000007-0000-4000-8000-000000002104",
         "00000007-0000-4000-8000-000000002105"
       ],
-      "lessonMarkdown": "For a tangent to an implicit curve, first differentiate the relation, then substitute the point to find the gradient. The point must lie on the curve. Once the gradient is known, use the point-gradient line equation."
+      "lessonMarkdown": "What this means:\nFor a tangent to an implicit curve, first differentiate the relation, then substitute the point to find the gradient. The point must lie on the curve. Once the gradient is known, use the point-gradient line equation.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000212",
@@ -308,7 +308,7 @@
         "00000007-0000-4000-8000-000000002114",
         "00000007-0000-4000-8000-000000002115"
       ],
-      "lessonMarkdown": "Differentiability is stronger than continuity. The theorem is\n\n$$f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a.$$\n\nThe contrapositive is also exam-useful: if $f$ is not continuous at $a$, then $f$ is not differentiable at $a$. The converse is false: $|x|$ is continuous at $0$ but not differentiable there."
+      "lessonMarkdown": "What this means:\nDifferentiability is stronger than continuity. The theorem is\n\n$$f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a.$$\n\nThe contrapositive is also exam-useful: if $f$ is not continuous at $a$, then $f$ is not differentiable at $a$. The converse is false: $|x|$ is continuous at $0$ but not differentiable there.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000213",
@@ -336,7 +336,7 @@
         "00000007-0000-4000-8000-000000002124",
         "00000007-0000-4000-8000-000000002125"
       ],
-      "lessonMarkdown": "At a split point, first force continuity, then compare left and right difference quotients. If the pieces are differentiable around the join and the function is continuous there, it is enough to match the one-sided derivatives."
+      "lessonMarkdown": "What this means:\nAt a split point, first force continuity, then compare left and right difference quotients. If the pieces are differentiable around the join and the function is continuous there, it is enough to match the one-sided derivatives.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000214",
@@ -364,7 +364,7 @@
         "00000007-0000-4000-8000-000000002134",
         "00000007-0000-4000-8000-000000002135"
       ],
-      "lessonMarkdown": "A differentiable function is locally close to its tangent line. Near $x=a$,\n\n$$f(x)\\approx f(a)+f'(a)(x-a).$$\n\nThis approximation is useful when $x$ is close to a value where $f(a)$ and $f'(a)$ are easy to compute."
+      "lessonMarkdown": "What this means:\nA differentiable function is locally close to its tangent line. Near $x=a$,\n\n$$f(x)\\approx f(a)+f'(a)(x-a).$$\n\nThis approximation is useful when $x$ is close to a value where $f(a)$ and $f'(a)$ are easy to compute.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000215",
@@ -392,7 +392,7 @@
         "00000007-0000-4000-8000-000000002144",
         "00000007-0000-4000-8000-000000002145"
       ],
-      "lessonMarkdown": "For approximation questions, choose the nearby clean input first. Then compute the tangent line once and substitute the nearby target value. The method is more accurate than using the function value alone because it includes the first-order rate of change."
+      "lessonMarkdown": "What this means:\nFor approximation questions, choose the nearby clean input first. Then compute the tangent line once and substitute the nearby target value. The method is more accurate than using the function value alone because it includes the first-order rate of change.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000216",
@@ -420,7 +420,7 @@
         "00000007-0000-4000-8000-000000002154",
         "00000007-0000-4000-8000-000000002155"
       ],
-      "lessonMarkdown": "A derivative with respect to time is a rate of change. Related-rates questions use the chain rule to connect rates of related variables:\n\n$$\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}.$$\n\nThe reliable setup is variables, known rates, target rate, relation equation, then differentiate."
+      "lessonMarkdown": "What this means:\nA derivative with respect to time is a rate of change. Related-rates questions use the chain rule to connect rates of related variables:\n\n$$\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}.$$\n\nThe reliable setup is variables, known rates, target rate, relation equation, then differentiate.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000217",
@@ -448,7 +448,7 @@
         "00000007-0000-4000-8000-000000002164",
         "00000007-0000-4000-8000-000000002165"
       ],
-      "lessonMarkdown": "A related-rates solution translates the geometry or physics into an equation before differentiating. For moving points on axes, the distance relation is usually\n\n$$x^2+y^2=s^2.$$\n\nDifferentiate with respect to time and only then substitute the instant values."
+      "lessonMarkdown": "What this means:\nA related-rates solution translates the geometry or physics into an equation before differentiating. For moving points on axes, the distance relation is usually\n\n$$x^2+y^2=s^2.$$\n\nDifferentiate with respect to time and only then substitute the instant values.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000218",
@@ -476,7 +476,7 @@
         "00000007-0000-4000-8000-000000002174",
         "00000007-0000-4000-8000-000000002175"
       ],
-      "lessonMarkdown": "A local minimum point is lower than nearby values; a local maximum point is higher than nearby values. If $f$ is differentiable at an interior local maximum or minimum point $c$, then\n\n$$f'(c)=0.$$\n\nA point where $f'(c)=0$ is called a stationary point, but a stationary point need not be a local maximum or minimum."
+      "lessonMarkdown": "What this means:\nA local minimum point is lower than nearby values; a local maximum point is higher than nearby values. If $f$ is differentiable at an interior local maximum or minimum point $c$, then\n\n$$f'(c)=0.$$\n\nA point where $f'(c)=0$ is called a stationary point, but a stationary point need not be a local maximum or minimum.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000219",
@@ -502,7 +502,7 @@
         "00000007-0000-4000-8000-000000002182",
         "00000007-0000-4000-8000-000000002183"
       ],
-      "lessonMarkdown": "The derivative-zero condition is necessary, not sufficient. It only applies to interior points where the derivative exists. It gives candidates for local extrema, but later tools are needed to classify them."
+      "lessonMarkdown": "What this means:\nThe derivative-zero condition is necessary, not sufficient. It only applies to interior points where the derivative exists. It gives candidates for local extrema, but later tools are needed to classify them.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000220",
@@ -530,7 +530,7 @@
         "00000007-0000-4000-8000-000000002194",
         "00000007-0000-4000-8000-000000002195"
       ],
-      "lessonMarkdown": "To find stationary points, differentiate and solve $f'(x)=0$. In C4, classification is introductory: you can identify the stationary values, but the systematic max/min tests are developed in the next chapter."
+      "lessonMarkdown": "What this means:\nTo find stationary points, differentiate and solve $f'(x)=0$. In C4, classification is introductory: you can identify the stationary values, but the systematic max/min tests are developed in the next chapter.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000221",
@@ -556,7 +556,7 @@
         "00000007-0000-4000-8000-000000002202",
         "00000007-0000-4000-8000-000000002203"
       ],
-      "lessonMarkdown": "Maple-style derivative syntax uses `diff`. A first derivative is entered as\n\n$$\\texttt{diff}(f(x),x)$$\n\nand an $n$th derivative as\n\n$$\\texttt{diff}(f(x),x\\$n).$$\n\nUse software output as a check, then still interpret the derivative rule and simplify the result for exam work."
+      "lessonMarkdown": "What this means:\nMaple-style derivative syntax uses `diff`. A first derivative is entered as\n\n$$\\texttt{diff}(f(x),x)$$\n\nand an $n$th derivative as\n\n$$\\texttt{diff}(f(x),x\\$n).$$\n\nUse software output as a check, then still interpret the derivative rule and simplify the result for exam work.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000222",
@@ -582,7 +582,7 @@
         "00000007-0000-4000-8000-000000002212",
         "00000007-0000-4000-8000-000000002213"
       ],
-      "lessonMarkdown": "C4 practice mixes derivative definitions, rules, implicit differentiation, split functions, approximation, rates, stationary points, and Maple. The reliable workflow is\n\n$$\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}.$$\n\nUse first principles when requested, otherwise choose the derivative rule, interpret the result in context, and check continuity, domain, or units."
+      "lessonMarkdown": "What this means:\nC4 practice mixes derivative definitions, rules, implicit differentiation, split functions, approximation, rates, stationary points, and Maple. The reliable workflow is\n\n$$\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}.$$\n\nUse first principles when requested, otherwise choose the derivative rule, interpret the result in context, and check continuity, domain, or units.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps."
     }
   ],
   "lessonBlocks": [
@@ -596,7 +596,7 @@
       "inventoryCode": "C4.1-D",
       "kind": "definition",
       "title": "C4.1 Tangents, Difference Quotients, and Derivatives",
-      "bodyMarkdown": "The derivative is the limiting gradient of secants through a point. If $f$ is defined on an open interval containing $x$, then $f$ is differentiable at $x$ when\n\n$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\nexists. The fraction is the difference quotient. Geometrically, $f'(x)$ is the gradient of the tangent line at $x$.",
+      "bodyMarkdown": "What this means:\nThe derivative is the limiting gradient of secants through a point. If $f$ is defined on an open interval containing $x$, then $f$ is differentiable at $x$ when\n\n$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\nexists. The fraction is the difference quotient. Geometrically, $f'(x)$ is the gradient of the tangent line at $x$.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
       "sourceRefs": [
         {
@@ -626,7 +626,7 @@
       "inventoryCode": "C4.1-C",
       "kind": "computation",
       "title": "C4.1 First-Principles and Tangent-Line Examples",
-      "bodyMarkdown": "A first-principles tangent problem has two targets: the derivative value and the tangent equation. Once the derivative at $a$ is known, use\n\n$$y-f(a)=f'(a)(x-a).$$\n\nRoot expressions often need rationalisation before the limit can be evaluated.",
+      "bodyMarkdown": "What this means:\nA first-principles tangent problem has two targets: the derivative value and the tangent equation. Once the derivative at $a$ is known, use\n\n$$y-f(a)=f'(a)(x-a).$$\n\nRoot expressions often need rationalisation before the limit can be evaluated.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "y-f(a)=f'(a)(x-a)",
       "sourceRefs": [
         {
@@ -656,7 +656,7 @@
       "inventoryCode": "C4.2-H",
       "kind": "theorem",
       "title": "C4.2 Differentiation Rules",
-      "bodyMarkdown": "C4.2 replaces repeated first-principles work with rules. The core table includes constants, powers, $\\sin x$, and $e^x$. The main rules are\n\n$$(f+g)'=f'+g',\\qquad (Cf)'=Cf',$$\n\n$$(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},$$\n\nand the chain rule\n\n$$(f\\circ g)'(x)=f'(g(x))g'(x).$$",
+      "bodyMarkdown": "What this means:\nC4.2 replaces repeated first-principles work with rules. The core table includes constants, powers, $\\sin x$, and $e^x$. The main rules are\n\n$$(f+g)'=f'+g',\\qquad (Cf)'=Cf',$$\n\n$$(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},$$\n\nand the chain rule\n\n$$(f\\circ g)'(x)=f'(g(x))g'(x).$$\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},\\qquad (f\\circ g)'=f'(g)g'",
       "sourceRefs": [
         {
@@ -686,7 +686,7 @@
       "inventoryCode": "C4.2-C",
       "kind": "computation",
       "title": "C4.2 Differentiating Mixed Expressions",
-      "bodyMarkdown": "Mixed derivative computations usually require choosing the outer structure first. Products need the product rule, quotients need the quotient rule, and powers of composite expressions need the chain rule. Write the rule before simplifying so signs and factors are visible.",
+      "bodyMarkdown": "What this means:\nMixed derivative computations usually require choosing the outer structure first. Products need the product rule, quotients need the quotient rule, and powers of composite expressions need the chain rule. Write the rule before simplifying so signs and factors are visible.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\frac{d}{dx}\\left[x(x^2-4)^{1/2}\\right]",
       "sourceRefs": [
         {
@@ -716,7 +716,7 @@
       "inventoryCode": "C4.3-P",
       "kind": "proof",
       "title": "C4.3 Proofs of Differentiation Rules",
-      "bodyMarkdown": "Proofs of differentiation rules return to the difference quotient. The product-rule proof adds and subtracts the same middle term:\n\n$$f(x+h)g(x+h)-f(x)g(x+h)+f(x)g(x+h)-f(x)g(x).$$\n\nThis separates the quotient into one derivative for $f$ and one derivative for $g$.",
+      "bodyMarkdown": "What this means:\nProofs of differentiation rules return to the difference quotient. The product-rule proof adds and subtracts the same middle term:\n\n$$f(x+h)g(x+h)-f(x)g(x+h)+f(x)g(x+h)-f(x)g(x).$$\n\nThis separates the quotient into one derivative for $f$ and one derivative for $g$.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the starting assumption, the reason for each transformation, and the final conclusion as a connected chain. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\frac{(fg)(x+h)-(fg)(x)}{h}",
       "sourceRefs": [
         {
@@ -744,7 +744,7 @@
       "inventoryCode": "C4.3-H",
       "kind": "theorem",
       "title": "C4.3 Derivatives of Sine and Rational Powers",
-      "bodyMarkdown": "The notes prove $\\frac{d}{dx}\\sin x=\\cos x$ using the angle-sum identity and the standard limit\n\n$$\\lim_{h\\to0}\\frac{\\sin h}{h}=1.$$\n\nThey also extend the power rule to rational exponents by implicit differentiation: if $y=x^q$, raise both sides to an integer power and differentiate.",
+      "bodyMarkdown": "What this means:\nThe notes prove $\\frac{d}{dx}\\sin x=\\cos x$ using the angle-sum identity and the standard limit\n\n$$\\lim_{h\\to0}\\frac{\\sin h}{h}=1.$$\n\nThey also extend the power rule to rational exponents by implicit differentiation: if $y=x^q$, raise both sides to an integer power and differentiate.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\lim_{h\\to0}\\frac{\\sin h}{h}=1,\\qquad \\frac{d}{dx}x^q=qx^{q-1}",
       "sourceRefs": [
         {
@@ -772,7 +772,7 @@
       "inventoryCode": "C4.4-T",
       "kind": "definition",
       "title": "C4.4 Implicit Differentiation",
-      "bodyMarkdown": "Implicit differentiation treats $y$ as a function of $x$. When differentiating a term involving $y$, the chain rule contributes a factor of $\\frac{dy}{dx}$:\n\n$$\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}.$$\n\nAfter differentiating both sides, collect the $\\frac{dy}{dx}$ terms and solve for $\\frac{dy}{dx}$.",
+      "bodyMarkdown": "What this means:\nImplicit differentiation treats $y$ as a function of $x$. When differentiating a term involving $y$, the chain rule contributes a factor of $\\frac{dy}{dx}$:\n\n$$\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}.$$\n\nAfter differentiating both sides, collect the $\\frac{dy}{dx}$ terms and solve for $\\frac{dy}{dx}$.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}",
       "sourceRefs": [
         {
@@ -802,7 +802,7 @@
       "inventoryCode": "C4.4-C",
       "kind": "computation",
       "title": "C4.4 Tangents to Implicit Curves",
-      "bodyMarkdown": "For a tangent to an implicit curve, first differentiate the relation, then substitute the point to find the gradient. The point must lie on the curve. Once the gradient is known, use the point-gradient line equation.",
+      "bodyMarkdown": "What this means:\nFor a tangent to an implicit curve, first differentiate the relation, then substitute the point to find the gradient. The point must lie on the curve. Once the gradient is known, use the point-gradient line equation.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "x^3+y^3=3(x+y)",
       "sourceRefs": [
         {
@@ -832,7 +832,7 @@
       "inventoryCode": "C4.5-H",
       "kind": "theorem",
       "title": "C4.5 Differentiability, Continuity, and Split Functions",
-      "bodyMarkdown": "Differentiability is stronger than continuity. The theorem is\n\n$$f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a.$$\n\nThe contrapositive is also exam-useful: if $f$ is not continuous at $a$, then $f$ is not differentiable at $a$. The converse is false: $|x|$ is continuous at $0$ but not differentiable there.",
+      "bodyMarkdown": "What this means:\nDifferentiability is stronger than continuity. The theorem is\n\n$$f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a.$$\n\nThe contrapositive is also exam-useful: if $f$ is not continuous at $a$, then $f$ is not differentiable at $a$. The converse is false: $|x|$ is continuous at $0$ but not differentiable there.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a",
       "sourceRefs": [
         {
@@ -862,7 +862,7 @@
       "inventoryCode": "C4.5-C",
       "kind": "computation",
       "title": "C4.5 Split-Function Differentiability Checks",
-      "bodyMarkdown": "At a split point, first force continuity, then compare left and right difference quotients. If the pieces are differentiable around the join and the function is continuous there, it is enough to match the one-sided derivatives.",
+      "bodyMarkdown": "What this means:\nAt a split point, first force continuity, then compare left and right difference quotients. If the pieces are differentiable around the join and the function is continuous there, it is enough to match the one-sided derivatives.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\lim_{h\\to0^-}\\frac{f(a+h)-f(a)}{h}=\\lim_{h\\to0^+}\\frac{f(a+h)-f(a)}{h}",
       "sourceRefs": [
         {
@@ -892,7 +892,7 @@
       "inventoryCode": "C4.6-T",
       "kind": "definition",
       "title": "C4.6 Linear Approximation",
-      "bodyMarkdown": "A differentiable function is locally close to its tangent line. Near $x=a$,\n\n$$f(x)\\approx f(a)+f'(a)(x-a).$$\n\nThis approximation is useful when $x$ is close to a value where $f(a)$ and $f'(a)$ are easy to compute.",
+      "bodyMarkdown": "What this means:\nA differentiable function is locally close to its tangent line. Near $x=a$,\n\n$$f(x)\\approx f(a)+f'(a)(x-a).$$\n\nThis approximation is useful when $x$ is close to a value where $f(a)$ and $f'(a)$ are easy to compute.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f(x)\\approx f(a)+f'(a)(x-a)",
       "sourceRefs": [
         {
@@ -922,7 +922,7 @@
       "inventoryCode": "C4.6-C",
       "kind": "computation",
       "title": "C4.6 Approximation Computations",
-      "bodyMarkdown": "For approximation questions, choose the nearby clean input first. Then compute the tangent line once and substitute the nearby target value. The method is more accurate than using the function value alone because it includes the first-order rate of change.",
+      "bodyMarkdown": "What this means:\nFor approximation questions, choose the nearby clean input first. Then compute the tangent line once and substitute the nearby target value. The method is more accurate than using the function value alone because it includes the first-order rate of change.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\sqrt[3]{8.01}\\approx 2+\\frac{0.01}{12}",
       "sourceRefs": [
         {
@@ -952,7 +952,7 @@
       "inventoryCode": "C4.7-A",
       "kind": "application",
       "title": "C4.7 Derivatives as Rates of Change",
-      "bodyMarkdown": "A derivative with respect to time is a rate of change. Related-rates questions use the chain rule to connect rates of related variables:\n\n$$\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}.$$\n\nThe reliable setup is variables, known rates, target rate, relation equation, then differentiate.",
+      "bodyMarkdown": "What this means:\nA derivative with respect to time is a rate of change. Related-rates questions use the chain rule to connect rates of related variables:\n\n$$\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}.$$\n\nThe reliable setup is variables, known rates, target rate, relation equation, then differentiate.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
       "sourceRefs": [
         {
@@ -982,7 +982,7 @@
       "inventoryCode": "C4.7-C",
       "kind": "computation",
       "title": "C4.7 Related-Rates Workflows",
-      "bodyMarkdown": "A related-rates solution translates the geometry or physics into an equation before differentiating. For moving points on axes, the distance relation is usually\n\n$$x^2+y^2=s^2.$$\n\nDifferentiate with respect to time and only then substitute the instant values.",
+      "bodyMarkdown": "What this means:\nA related-rates solution translates the geometry or physics into an equation before differentiating. For moving points on axes, the distance relation is usually\n\n$$x^2+y^2=s^2.$$\n\nDifferentiate with respect to time and only then substitute the instant values.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "x^2+y^2=s^2",
       "sourceRefs": [
         {
@@ -1012,7 +1012,7 @@
       "inventoryCode": "C4.8-D",
       "kind": "definition",
       "title": "C4.8 Local Extrema and Stationary Points",
-      "bodyMarkdown": "A local minimum point is lower than nearby values; a local maximum point is higher than nearby values. If $f$ is differentiable at an interior local maximum or minimum point $c$, then\n\n$$f'(c)=0.$$\n\nA point where $f'(c)=0$ is called a stationary point, but a stationary point need not be a local maximum or minimum.",
+      "bodyMarkdown": "What this means:\nA local minimum point is lower than nearby values; a local maximum point is higher than nearby values. If $f$ is differentiable at an interior local maximum or minimum point $c$, then\n\n$$f'(c)=0.$$\n\nA point where $f'(c)=0$ is called a stationary point, but a stationary point need not be a local maximum or minimum.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f'(c)=0",
       "sourceRefs": [
         {
@@ -1042,7 +1042,7 @@
       "inventoryCode": "C4.8-H",
       "kind": "theorem",
       "title": "C4.8 Derivative-Zero Necessary Condition",
-      "bodyMarkdown": "The derivative-zero condition is necessary, not sufficient. It only applies to interior points where the derivative exists. It gives candidates for local extrema, but later tools are needed to classify them.",
+      "bodyMarkdown": "What this means:\nThe derivative-zero condition is necessary, not sufficient. It only applies to interior points where the derivative exists. It gives candidates for local extrema, but later tools are needed to classify them.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "c\\text{ interior local extremum and }f\\text{ differentiable at }c\\Rightarrow f'(c)=0",
       "sourceRefs": [
         {
@@ -1070,7 +1070,7 @@
       "inventoryCode": "C4.8-C",
       "kind": "computation",
       "title": "C4.8 Finding Stationary Points",
-      "bodyMarkdown": "To find stationary points, differentiate and solve $f'(x)=0$. In C4, classification is introductory: you can identify the stationary values, but the systematic max/min tests are developed in the next chapter.",
+      "bodyMarkdown": "What this means:\nTo find stationary points, differentiate and solve $f'(x)=0$. In C4, classification is introductory: you can identify the stationary values, but the systematic max/min tests are developed in the next chapter.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "f'(x)=20x^2(x+2)(x-3)",
       "sourceRefs": [
         {
@@ -1100,7 +1100,7 @@
       "inventoryCode": "C4.9-A",
       "kind": "application",
       "title": "C4.9 Maple Derivative Syntax",
-      "bodyMarkdown": "Maple-style derivative syntax uses `diff`. A first derivative is entered as\n\n$$\\texttt{diff}(f(x),x)$$\n\nand an $n$th derivative as\n\n$$\\texttt{diff}(f(x),x\\$n).$$\n\nUse software output as a check, then still interpret the derivative rule and simplify the result for exam work.",
+      "bodyMarkdown": "What this means:\nMaple-style derivative syntax uses `diff`. A first derivative is entered as\n\n$$\\texttt{diff}(f(x),x)$$\n\nand an $n$th derivative as\n\n$$\\texttt{diff}(f(x),x\\$n).$$\n\nUse software output as a check, then still interpret the derivative rule and simplify the result for exam work.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\texttt{diff}(f(x),x),\\qquad \\texttt{diff}(f(x),x\\$2)",
       "sourceRefs": [
         {
@@ -1128,7 +1128,7 @@
       "inventoryCode": "C4.P-Q",
       "kind": "computation",
       "title": "C4.P Chapter 4 Exam Practice Checklist",
-      "bodyMarkdown": "C4 practice mixes derivative definitions, rules, implicit differentiation, split functions, approximation, rates, stationary points, and Maple. The reliable workflow is\n\n$$\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}.$$\n\nUse first principles when requested, otherwise choose the derivative rule, interpret the result in context, and check continuity, domain, or units.",
+      "bodyMarkdown": "What this means:\nC4 practice mixes derivative definitions, rules, implicit differentiation, split functions, approximation, rates, stationary points, and Maple. The reliable workflow is\n\n$$\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}.$$\n\nUse first principles when requested, otherwise choose the derivative rule, interpret the result in context, and check continuity, domain, or units.\n\nWhy this matters:\nDifferentiation measures instantaneous change. It connects symbolic rules, tangent lines, rates, and local behaviour of graphs.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose the derivative rule, compute cleanly, and interpret the derivative in context.\n\nSmall example to anchor it:\nFor $f(x)=x^2$, the derivative $f'(x)=2x$ gives tangent slope $6$ at $x=3$.\n\nCommon trap:\nDifferentiating a composite function without the chain rule.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}",
       "sourceRefs": [
         {
@@ -1157,11 +1157,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000204",
       "inventoryCode": "C4.1-D",
       "title": "Compute a derivative from the definition",
-      "promptMarkdown": "Use the definition to find the derivative of $f(x)=x^2$.",
+      "promptMarkdown": "Goal: Use the definition to find the derivative of $f(x)=x^2$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Start with $\\frac{f(x+h)-f(x)}{h}$.",
         "Substitute $f(x)=x^2$: $\\frac{(x+h)^2-x^2}{h}$.",
-        "Simplify to $2x+h$, then let $h\\to0$."
+        "Simplify to $2x+h$, then let $h\\to0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "The derivative is $f'(x)=2x$.",
       "sourceRefs": [
@@ -1182,11 +1187,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000205",
       "inventoryCode": "C4.1-C",
       "title": "Tangent to a square-root curve",
-      "promptMarkdown": "Find the tangent to $f(x)=\\sqrt{x}$ at $x=16$.",
+      "promptMarkdown": "Goal: Find the tangent to $f(x)=\\sqrt{x}$ at $x=16$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: compute derivatives from first principles; interpret tangent slopes.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Rationalise the difference quotient $\\frac{\\sqrt{16+h}-4}{h}$.",
         "It becomes $\\frac{1}{\\sqrt{16+h}+4}$, so the derivative value is $1/8$.",
-        "Use the point $(16,4)$ and gradient $1/8$."
+        "Use the point $(16,4)$ and gradient $1/8$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "The tangent is $y-4=\\frac18(x-16)$.",
       "sourceRefs": [
@@ -1207,11 +1217,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000206",
       "inventoryCode": "C4.2-H",
       "title": "Identify the correct rule",
-      "promptMarkdown": "Differentiate $y=(\\sin x+1)^7$.",
+      "promptMarkdown": "Goal: Differentiate $y=(\\sin x+1)^7$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: constant, power, sum, product, quotient, and chain rules.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the chain rule with outside function $u^7$ and inside function $u=\\sin x+1$.",
         "Differentiate the outside to get $7u^6$.",
-        "Multiply by the inside derivative $\\cos x$."
+        "Multiply by the inside derivative $\\cos x$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "$y'=7(\\sin x+1)^6\\cos x$.",
       "sourceRefs": [
@@ -1232,11 +1247,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000207",
       "inventoryCode": "C4.2-C",
       "title": "Differentiate a product with a chain-rule factor",
-      "promptMarkdown": "Differentiate $f(x)=x(x^2-4)^{1/2}$.",
+      "promptMarkdown": "Goal: Differentiate $f(x)=x(x^2-4)^{1/2}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: differentiate algebraic, trig, composite, product, and quotient expressions.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the product rule with $u=x$ and $v=(x^2-4)^{1/2}$.",
         "The derivative of $v$ is $x(x^2-4)^{-1/2}$ by the chain rule.",
-        "Combine the two product-rule terms."
+        "Combine the two product-rule terms.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "$f'(x)=(x^2-4)^{1/2}+x^2(x^2-4)^{-1/2}$.",
       "sourceRefs": [
@@ -1257,11 +1277,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000208",
       "inventoryCode": "C4.3-P",
       "title": "Product-rule proof split",
-      "promptMarkdown": "What term is added and subtracted in the product-rule proof?",
+      "promptMarkdown": "Goal: What term is added and subtracted in the product-rule proof? Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: proofs of results in Section 4.2; derivations of rules from the derivative definition.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Start from $f(x+h)g(x+h)-f(x)g(x)$.",
         "Insert a term that contains $f(x)$ and $g(x+h)$.",
-        "This creates one difference in $f$ and one difference in $g$."
+        "This creates one difference in $f$ and one difference in $g$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "Add and subtract $f(x)g(x+h)$.",
       "sourceRefs": [
@@ -1282,11 +1307,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000209",
       "inventoryCode": "C4.3-H",
       "title": "Use rational-power differentiation",
-      "promptMarkdown": "Differentiate $x^{1/2}$.",
+      "promptMarkdown": "Goal: Differentiate $x^{1/2}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: derivative of sin x from first principles and rational-power derivative rules where proved.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the rational-power rule with $q=1/2$.",
         "Compute $q-1=-1/2$.",
-        "Write the derivative in radical form if useful."
+        "Write the derivative in radical form if useful.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "$\\frac{d}{dx}x^{1/2}=\\frac12x^{-1/2}=\\frac{1}{2\\sqrt{x}}$.",
       "sourceRefs": [
@@ -1307,11 +1337,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000210",
       "inventoryCode": "C4.4-T",
       "title": "Differentiate the unit circle implicitly",
-      "promptMarkdown": "Find $\\frac{dy}{dx}$ from $x^2+y^2=1$.",
+      "promptMarkdown": "Goal: Find $\\frac{dy}{dx}$ from $x^2+y^2=1$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: differentiating implicitly defined relations.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate both sides with respect to $x$.",
         "Use $\\frac{d}{dx}(y^2)=2y\\frac{dy}{dx}$.",
-        "Solve $2x+2y\\frac{dy}{dx}=0$."
+        "Solve $2x+2y\\frac{dy}{dx}=0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "$\\frac{dy}{dx}=-\\frac{x}{y}$.",
       "sourceRefs": [
@@ -1332,11 +1367,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000211",
       "inventoryCode": "C4.4-C",
       "title": "Find an implicit tangent gradient",
-      "promptMarkdown": "Find $\\frac{dy}{dx}$ for $x^2-xy+y^2=6$.",
+      "promptMarkdown": "Goal: Find $\\frac{dy}{dx}$ for $x^2-xy+y^2=6$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: find dy/dx from implicit equations; tangent lines to implicit curves.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate term by term: $2x-(y+x\\frac{dy}{dx})+2y\\frac{dy}{dx}=0$.",
         "Collect the $\\frac{dy}{dx}$ terms.",
-        "Solve for $\\frac{dy}{dx}$."
+        "Solve for $\\frac{dy}{dx}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "$\\frac{dy}{dx}=\\frac{y-2x}{2y-x}$.",
       "sourceRefs": [
@@ -1357,11 +1397,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000212",
       "inventoryCode": "C4.5-H",
       "title": "Use the contrapositive",
-      "promptMarkdown": "If a function has a jump discontinuity at $a$, what can you conclude about differentiability at $a$?",
+      "promptMarkdown": "Goal: If a function has a jump discontinuity at $a$, what can you conclude about differentiability at $a$? Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "A jump discontinuity means the function is not continuous at $a$.",
         "Differentiability would imply continuity.",
-        "Use the contrapositive."
+        "Use the contrapositive.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "The function is not differentiable at $a$.",
       "sourceRefs": [
@@ -1382,11 +1427,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000213",
       "inventoryCode": "C4.5-C",
       "title": "Match a sine-polynomial split",
-      "promptMarkdown": "Let $f(x)=\\sin x$ for $x\\ge0$ and $f(x)=x^2+bx+c$ for $x<0$. Find $b,c$ for differentiability at $0$.",
+      "promptMarkdown": "Goal: Let $f(x)=\\sin x$ for $x\\ge0$ and $f(x)=x^2+bx+c$ for $x<0$. Find $b,c$ for differentiability at $0$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: test differentiability and continuity of piecewise/split functions.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Continuity gives $c=0$.",
         "The right derivative is $\\cos0=1$.",
-        "The left derivative is $b$."
+        "The left derivative is $b$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "Differentiability requires $b=1$ and $c=0$.",
       "sourceRefs": [
@@ -1407,11 +1457,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000214",
       "inventoryCode": "C4.6-T",
       "title": "Build a tangent approximation",
-      "promptMarkdown": "Use a tangent line at $a=9$ to approximate $\\sqrt{9.001}$.",
+      "promptMarkdown": "Goal: Use a tangent line at $a=9$ to approximate $\\sqrt{9.001}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: derivatives and function approximation; linear approximation and local tangent-line approximation.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For $f(x)=\\sqrt{x}$, $f(9)=3$.",
         "The derivative is $f'(x)=\\frac{1}{2\\sqrt{x}}$, so $f'(9)=\\frac16$.",
-        "Use $f(x)\\approx3+\\frac16(x-9)$."
+        "Use $f(x)\\approx3+\\frac16(x-9)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "$\\sqrt{9.001}\\approx3+\\frac{1}{6000}$.",
       "sourceRefs": [
@@ -1432,11 +1487,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000215",
       "inventoryCode": "C4.6-C",
       "title": "Approximate a cube root",
-      "promptMarkdown": "Approximate $\\sqrt[3]{8.01}$ using a tangent at $8$.",
+      "promptMarkdown": "Goal: Approximate $\\sqrt[3]{8.01}$ using a tangent at $8$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: approximate function values using derivatives.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $f(x)=x^{1/3}$ and choose $a=8$.",
         "$f(8)=2$ and $f'(x)=\\frac13x^{-2/3}$, so $f'(8)=\\frac1{12}$.",
-        "Substitute $x=8.01$ into the tangent approximation."
+        "Substitute $x=8.01$ into the tangent approximation.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "$\\sqrt[3]{8.01}\\approx 2+\\frac{0.01}{12}$.",
       "sourceRefs": [
@@ -1457,11 +1517,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000216",
       "inventoryCode": "C4.7-A",
       "title": "Balloon volume rate",
-      "promptMarkdown": "A sphere has $V=\\frac43\\pi r^3$ and $\\frac{dr}{dt}=6$. Find $\\frac{dV}{dt}$ when $r=20$.",
+      "promptMarkdown": "Goal: A sphere has $V=\\frac43\\pi r^3$ and $\\frac{dr}{dt}=6$. Find $\\frac{dV}{dt}$ when $r=20$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: derivatives and rates of change, including related-rate style interpretations.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate $V$ with respect to $r$: $\\frac{dV}{dr}=4\\pi r^2$.",
         "Use $\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}$.",
-        "Substitute $r=20$ and $\\frac{dr}{dt}=6$."
+        "Substitute $r=20$ and $\\frac{dr}{dt}=6$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "$\\frac{dV}{dt}=9600\\pi$.",
       "sourceRefs": [
@@ -1482,11 +1547,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000217",
       "inventoryCode": "C4.7-C",
       "title": "Distance between moving points",
-      "promptMarkdown": "If $x=30$, $y=40$, $\\frac{dx}{dt}=5$, and $\\frac{dy}{dt}=10$, find $\\frac{ds}{dt}$ for $s^2=x^2+y^2$.",
+      "promptMarkdown": "Goal: If $x=30$, $y=40$, $\\frac{dx}{dt}=5$, and $\\frac{dy}{dt}=10$, find $\\frac{ds}{dt}$ for $s^2=x^2+y^2$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: translate physical/geometric rate statements into derivative equations.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate: $2s\\frac{ds}{dt}=2x\\frac{dx}{dt}+2y\\frac{dy}{dt}$.",
         "At the instant, $s=50$.",
-        "Substitute the rates and lengths."
+        "Substitute the rates and lengths.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "$\\frac{ds}{dt}=\\frac{30(5)+40(10)}{50}=11$.",
       "sourceRefs": [
@@ -1507,11 +1577,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000218",
       "inventoryCode": "C4.8-D",
       "title": "Identify stationary point candidates",
-      "promptMarkdown": "Why must an interior differentiable local extremum have horizontal tangent?",
+      "promptMarkdown": "Goal: Why must an interior differentiable local extremum have horizontal tangent? Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: local maximum, local minimum and stationary points; critical point where introduced.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "At a local maximum, nearby right-hand difference quotients are non-positive.",
         "Nearby left-hand difference quotients are non-negative.",
-        "If the two-sided derivative exists, the only possible common value is $0$."
+        "If the two-sided derivative exists, the only possible common value is $0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "Thus $f'(c)=0$.",
       "sourceRefs": [
@@ -1532,11 +1607,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000219",
       "inventoryCode": "C4.8-H",
       "title": "Use the necessary condition carefully",
-      "promptMarkdown": "Does $f'(c)=0$ by itself prove that $c$ is a local maximum or minimum?",
+      "promptMarkdown": "Goal: Does $f'(c)=0$ by itself prove that $c$ is a local maximum or minimum? Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: derivative-zero necessary condition for interior extrema.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The theorem gives one implication: local extremum plus differentiability implies derivative zero.",
         "It does not give the reverse implication.",
-        "A stationary point can be neither a maximum nor a minimum."
+        "A stationary point can be neither a maximum nor a minimum.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "No. $f'(c)=0$ identifies a candidate, not a classification.",
       "sourceRefs": [
@@ -1557,11 +1637,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000220",
       "inventoryCode": "C4.8-C",
       "title": "Factor a derivative",
-      "promptMarkdown": "Find the stationary points of $f(x)=4x^5-5x^4-40x^3-2$.",
+      "promptMarkdown": "Goal: Find the stationary points of $f(x)=4x^5-5x^4-40x^3-2$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: find and classify stationary points at an introductory level.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Differentiate: $f'(x)=20x^4-20x^3-120x^2$.",
         "Factor: $f'(x)=20x^2(x+2)(x-3)$.",
-        "Set each factor equal to zero."
+        "Set each factor equal to zero.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "The stationary points occur at $x=-2,0,3$.",
       "sourceRefs": [
@@ -1582,11 +1667,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000221",
       "inventoryCode": "C4.9-A",
       "title": "Write a Maple derivative command",
-      "promptMarkdown": "Write a Maple-style command for the second derivative of $x^3e^{5x}$.",
+      "promptMarkdown": "Goal: Write a Maple-style command for the second derivative of $x^3e^{5x}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: Maple derivative syntax, implicit differentiation, and plotting derivatives.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use `diff` with the expression first.",
         "Use `x$2` for the second derivative with respect to $x$.",
-        "Keep the command local and deterministic."
+        "Keep the command local and deterministic.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "A valid command is $\\texttt{diff}(x^3*exp(5*x),x\\$2)$.",
       "sourceRefs": [
@@ -1607,11 +1697,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000222",
       "inventoryCode": "C4.P-Q",
       "title": "Choose the C4 method",
-      "promptMarkdown": "A problem asks for the rate at which a volume changes as a radius changes. What is the C4 method?",
+      "promptMarkdown": "Goal: A problem asks for the rate at which a volume changes as a radius changes. What is the C4 method? Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple.",
+        "Write the formal anchor before calculating: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Define the variables and known rates.",
         "Write the relation between volume and radius.",
-        "Differentiate with respect to time using the chain rule."
+        "Differentiate with respect to time using the chain rule.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Differentiating a composite function without the chain rule."
       ],
       "conclusionMarkdown": "This is a related-rates problem, so use the chain rule after setting up the relation.",
       "sourceRefs": [
@@ -5821,7 +5916,7 @@
       "topicId": "00000002-0000-4000-8000-000000000011",
       "widgetKey": "secant-tangent",
       "title": "C4: Secant to Tangent Explorer",
-      "promptMarkdown": "Use the secant to tangent explorer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the secant to tangent explorer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -5841,7 +5936,7 @@
       "topicId": "00000002-0000-4000-8000-000000000011",
       "widgetKey": "implicit-differentiation",
       "title": "C4: Implicit Differentiation Walk-through",
-      "promptMarkdown": "Use the implicit differentiation walk-through to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the implicit differentiation walk-through to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -5861,7 +5956,7 @@
       "topicId": "00000002-0000-4000-8000-000000000011",
       "widgetKey": "limit-explorer",
       "title": "C4: Limit Explorer",
-      "promptMarkdown": "Use the limit explorer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the limit explorer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -5881,7 +5976,7 @@
       "topicId": "00000002-0000-4000-8000-000000000011",
       "widgetKey": "proof-step-fill",
       "title": "C4: Proof Step-Fill Trainer",
-      "promptMarkdown": "Use the proof step-fill trainer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the proof step-fill trainer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -5901,7 +5996,7 @@
       "topicId": "00000002-0000-4000-8000-000000000011",
       "widgetKey": "function-inequality-refresher",
       "title": "C4: Functions and Inequality Refresher",
-      "promptMarkdown": "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -5921,7 +6016,7 @@
       "topicId": "00000002-0000-4000-8000-000000000011",
       "widgetKey": "line-plane-explorer",
       "title": "C4: Line and Plane Explorer",
-      "promptMarkdown": "Use the line and plane explorer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the line and plane explorer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -5941,7 +6036,7 @@
       "topicId": "00000002-0000-4000-8000-000000000011",
       "widgetKey": "mvt-optimization",
       "title": "C4: MVT and Optimisation Explorer",
-      "promptMarkdown": "Use the mvt and optimisation explorer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the mvt and optimisation explorer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -5961,7 +6056,7 @@
       "topicId": "00000002-0000-4000-8000-000000000011",
       "widgetKey": "maple-sandbox",
       "title": "C4: Maple-Style Command Sandbox",
-      "promptMarkdown": "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [

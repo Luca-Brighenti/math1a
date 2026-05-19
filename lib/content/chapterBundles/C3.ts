@@ -83,7 +83,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001945"
       ],
       lessonMarkdown:
-        "Continuity is stable under the main algebraic operations. If $f$ and $g$ are continuous at $a$, then\n\n$$f+g,\\qquad f-g,\\qquad fg$$\n\nare continuous at $a$. The quotient $f/g$ is continuous at $a$ when $g(a)\\ne0$. Composition has its own hypothesis: if $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$."
+        "What this means:\nContinuity is stable under the main algebraic operations. If $f$ and $g$ are continuous at $a$, then\n\n$$f+g,\\qquad f-g,\\qquad fg$$\n\nare continuous at $a$. The quotient $f/g$ is continuous at $a$ when $g(a)\\ne0$. Composition has its own hypothesis: if $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000196",
@@ -112,7 +112,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001955"
       ],
       lessonMarkdown:
-        "For combined and piecewise functions, use the theorem when the function is built from known continuous pieces, but check joins separately. At a join point $a$, continuity requires\n\n$$\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x).$$\n\nThis is the common exam move for split functions."
+        "What this means:\nFor combined and piecewise functions, use the theorem when the function is built from known continuous pieces, but check joins separately. At a join point $a$, continuity requires\n\n$$\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x).$$\n\nThis is the common exam move for split functions.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000197",
@@ -141,7 +141,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001965"
       ],
       lessonMarkdown:
-        "Continuity on an open interval means continuity at every point inside the interval. For a closed interval $[a,b]$, endpoints are checked one-sidedly:\n\n$$\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b).$$\n\nThus $f$ is continuous on $[a,b]$ when it is continuous on $(a,b)$ and continuous from the correct side at both endpoints."
+        "What this means:\nContinuity on an open interval means continuity at every point inside the interval. For a closed interval $[a,b]$, endpoints are checked one-sidedly:\n\n$$\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b).$$\n\nThus $f$ is continuous on $[a,b]$ when it is continuous on $(a,b)$ and continuous from the correct side at both endpoints.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000198",
@@ -171,7 +171,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001975"
       ],
       lessonMarkdown:
-        "Interval-continuity questions combine domain restrictions with join checks. If a formula is changed at one point, compute the limiting value from nearby points and choose the defined value to match it when possible."
+        "What this means:\nInterval-continuity questions combine domain restrictions with join checks. If a formula is changed at one point, compute the limiting value from nearby points and choose the defined value to match it when possible.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000199",
@@ -200,7 +200,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001985"
       ],
       lessonMarkdown:
-        "The intermediate value theorem says that a continuous function on a closed interval takes every value between its endpoint values. Formally, if $f$ is continuous on $[a,b]$ and $z$ lies between $f(a)$ and $f(b)$, then\n\n$$\\exists c\\in[a,b]\\quad\\text{such that}\\quad f(c)=z.$$\n\nFor root-existence questions, set $z=0$ and look for opposite signs at the endpoints."
+        "What this means:\nThe intermediate value theorem says that a continuous function on a closed interval takes every value between its endpoint values. Formally, if $f$ is continuous on $[a,b]$ and $z$ lies between $f(a)$ and $f(b)$, then\n\n$$\\exists c\\in[a,b]\\quad\\text{such that}\\quad f(c)=z.$$\n\nFor root-existence questions, set $z=0$ and look for opposite signs at the endpoints.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000200",
@@ -229,7 +229,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001995"
       ],
       lessonMarkdown:
-        "To prove an equation has a solution, move all terms to one side and apply IVT to the new continuous function. The notes' model is\n\n$$F(x)=e^{2x}-\\sin x-4.$$\n\nIf $F$ changes sign on a closed interval, then the original equation has a solution inside that interval."
+        "What this means:\nTo prove an equation has a solution, move all terms to one side and apply IVT to the new continuous function. The notes' model is\n\n$$F(x)=e^{2x}-\\sin x-4.$$\n\nIf $F$ changes sign on a closed interval, then the original equation has a solution inside that interval.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000201",
@@ -258,7 +258,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002005"
       ],
       lessonMarkdown:
-        "The maximum-minimum theorem gives existence, not a recipe for finding the points. If $f$ is continuous on a closed interval $[a,b]$, then $f$ attains both an absolute minimum and an absolute maximum:\n\n$$\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)\\quad\\text{for all }x\\in[a,b].$$\n\nA corollary is that every continuous function on a closed interval is bounded."
+        "What this means:\nThe maximum-minimum theorem gives existence, not a recipe for finding the points. If $f$ is continuous on a closed interval $[a,b]$, then $f$ attains both an absolute minimum and an absolute maximum:\n\n$$\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)\\quad\\text{for all }x\\in[a,b].$$\n\nA corollary is that every continuous function on a closed interval is bounded.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000202",
@@ -287,7 +287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002015"
       ],
       lessonMarkdown:
-        "Worked extrema questions in C3 focus on whether the theorem guarantees existence and on simple cases where the graph is easy to read. Hypotheses matter: continuity alone on an open interval does not force a maximum or minimum to be attained."
+        "What this means:\nWorked extrema questions in C3 focus on whether the theorem guarantees existence and on simple cases where the graph is easy to read. Hypotheses matter: continuity alone on an open interval does not force a maximum or minimum to be attained.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000203",
@@ -317,7 +317,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002025"
       ],
       lessonMarkdown:
-        "C3 practice is theorem-driven. The reliable workflow is\n\n$$\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}.$$\n\nCheck continuity, interval type, endpoint values, and domain first. Then name the theorem: combination rule, interval-continuity definition, IVT, maximum-minimum theorem, or boundedness corollary. Only then write the guaranteed conclusion."
+        "What this means:\nC3 practice is theorem-driven. The reliable workflow is\n\n$$\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}.$$\n\nCheck continuity, interval type, endpoint values, and domain first. Then name the theorem: combination rule, interval-continuity definition, IVT, maximum-minimum theorem, or boundedness corollary. Only then write the guaranteed conclusion.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -332,7 +332,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C3.1 Combining Continuous Functions",
       bodyMarkdown:
-        "Continuity is stable under the main algebraic operations. If $f$ and $g$ are continuous at $a$, then\n\n$$f+g,\\qquad f-g,\\qquad fg$$\n\nare continuous at $a$. The quotient $f/g$ is continuous at $a$ when $g(a)\\ne0$. Composition has its own hypothesis: if $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$.",
+        "What this means:\nContinuity is stable under the main algebraic operations. If $f$ and $g$ are continuous at $a$, then\n\n$$f+g,\\qquad f-g,\\qquad fg$$\n\nare continuous at $a$. The quotient $f/g$ is continuous at $a$ when $g(a)\\ne0$. Composition has its own hypothesis: if $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "f,g\\text{ continuous at }a\\Rightarrow f+g,\\ f-g,\\ fg\\text{ continuous at }a",
       sourceRefs: [
@@ -364,7 +364,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C3.1 Classifying Continuity of Combined Functions",
       bodyMarkdown:
-        "For combined and piecewise functions, use the theorem when the function is built from known continuous pieces, but check joins separately. At a join point $a$, continuity requires\n\n$$\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x).$$\n\nThis is the common exam move for split functions.",
+        "What this means:\nFor combined and piecewise functions, use the theorem when the function is built from known continuous pieces, but check joins separately. At a join point $a$, continuity requires\n\n$$\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x).$$\n\nThis is the common exam move for split functions.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to0^-}f(x)=f(0)=\\lim_{x\\to0^+}f(x)",
       sourceRefs: [
         {
@@ -395,7 +395,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C3.2 Continuity on Open and Closed Intervals",
       bodyMarkdown:
-        "Continuity on an open interval means continuity at every point inside the interval. For a closed interval $[a,b]$, endpoints are checked one-sidedly:\n\n$$\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b).$$\n\nThus $f$ is continuous on $[a,b]$ when it is continuous on $(a,b)$ and continuous from the correct side at both endpoints.",
+        "What this means:\nContinuity on an open interval means continuity at every point inside the interval. For a closed interval $[a,b]$, endpoints are checked one-sidedly:\n\n$$\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b).$$\n\nThus $f$ is continuous on $[a,b]$ when it is continuous on $(a,b)$ and continuous from the correct side at both endpoints.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b)",
       sourceRefs: [
         {
@@ -426,7 +426,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C3.2 Worked Interval Continuity Checks",
       bodyMarkdown:
-        "Interval-continuity questions combine domain restrictions with join checks. If a formula is changed at one point, compute the limiting value from nearby points and choose the defined value to match it when possible.",
+        "What this means:\nInterval-continuity questions combine domain restrictions with join checks. If a formula is changed at one point, compute the limiting value from nearby points and choose the defined value to match it when possible.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{x^2-16}{x-4}=x+4\\quad(x\\ne4)",
       sourceRefs: [
         {
@@ -457,7 +457,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C3.3 Intermediate Value Theorem",
       bodyMarkdown:
-        "The intermediate value theorem says that a continuous function on a closed interval takes every value between its endpoint values. Formally, if $f$ is continuous on $[a,b]$ and $z$ lies between $f(a)$ and $f(b)$, then\n\n$$\\exists c\\in[a,b]\\quad\\text{such that}\\quad f(c)=z.$$\n\nFor root-existence questions, set $z=0$ and look for opposite signs at the endpoints.",
+        "What this means:\nThe intermediate value theorem says that a continuous function on a closed interval takes every value between its endpoint values. Formally, if $f$ is continuous on $[a,b]$ and $z$ lies between $f(a)$ and $f(b)$, then\n\n$$\\exists c\\in[a,b]\\quad\\text{such that}\\quad f(c)=z.$$\n\nFor root-existence questions, set $z=0$ and look for opposite signs at the endpoints.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "f\\text{ continuous on }[a,b],\\ z\\text{ between }f(a)\\text{ and }f(b)\\Rightarrow \\exists c\\in[a,b]:f(c)=z",
       sourceRefs: [
@@ -489,7 +489,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C3.3 Existence and Location Examples",
       bodyMarkdown:
-        "To prove an equation has a solution, move all terms to one side and apply IVT to the new continuous function. The notes' model is\n\n$$F(x)=e^{2x}-\\sin x-4.$$\n\nIf $F$ changes sign on a closed interval, then the original equation has a solution inside that interval.",
+        "What this means:\nTo prove an equation has a solution, move all terms to one side and apply IVT to the new continuous function. The notes' model is\n\n$$F(x)=e^{2x}-\\sin x-4.$$\n\nIf $F$ changes sign on a closed interval, then the original equation has a solution inside that interval.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps.",
       bodyLatex: "F(x)=e^{2x}-\\sin x-4",
       sourceRefs: [
         {
@@ -520,7 +520,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C3.4 Maximum-Minimum Theorem and Boundedness",
       bodyMarkdown:
-        "The maximum-minimum theorem gives existence, not a recipe for finding the points. If $f$ is continuous on a closed interval $[a,b]$, then $f$ attains both an absolute minimum and an absolute maximum:\n\n$$\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)\\quad\\text{for all }x\\in[a,b].$$\n\nA corollary is that every continuous function on a closed interval is bounded.",
+        "What this means:\nThe maximum-minimum theorem gives existence, not a recipe for finding the points. If $f$ is continuous on a closed interval $[a,b]$, then $f$ attains both an absolute minimum and an absolute maximum:\n\n$$\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)\\quad\\text{for all }x\\in[a,b].$$\n\nA corollary is that every continuous function on a closed interval is bounded.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)",
       sourceRefs: [
@@ -552,7 +552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C3.4 Worked Extrema and Hypothesis Checks",
       bodyMarkdown:
-        "Worked extrema questions in C3 focus on whether the theorem guarantees existence and on simple cases where the graph is easy to read. Hypotheses matter: continuity alone on an open interval does not force a maximum or minimum to be attained.",
+        "What this means:\nWorked extrema questions in C3 focus on whether the theorem guarantees existence and on simple cases where the graph is easy to read. Hypotheses matter: continuity alone on an open interval does not force a maximum or minimum to be attained.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps.",
       bodyLatex: "f(x)=x^2-10x+16",
       sourceRefs: [
         {
@@ -583,7 +583,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C3.P Chapter 3 Exam Practice Checklist",
       bodyMarkdown:
-        "C3 practice is theorem-driven. The reliable workflow is\n\n$$\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}.$$\n\nCheck continuity, interval type, endpoint values, and domain first. Then name the theorem: combination rule, interval-continuity definition, IVT, maximum-minimum theorem, or boundedness corollary. Only then write the guaranteed conclusion.",
+        "What this means:\nC3 practice is theorem-driven. The reliable workflow is\n\n$$\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}.$$\n\nCheck continuity, interval type, endpoint values, and domain first. Then name the theorem: combination rule, interval-continuity definition, IVT, maximum-minimum theorem, or boundedness corollary. Only then write the guaranteed conclusion.\n\nWhy this matters:\nContinuity allows graph intuition to become theorem-based reasoning, especially for existence results such as the intermediate value theorem.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.\n\nSmall example to anchor it:\nIf $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$, the intermediate value theorem guarantees a zero between $a$ and $b$.\n\nCommon trap:\nApplying IVT without continuity on a closed interval.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f\\text{ continuous at }a$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}",
       sourceRefs: [
         {
@@ -614,11 +614,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000195",
       inventoryCode: "C3.1-H",
       title: "Prove a quotient is continuous",
-      promptMarkdown: "Explain why $r(x)=\\frac{x^2+1}{x-2}$ is continuous at $x=1$.",
+      promptMarkdown:
+        "Goal: Explain why $r(x)=\\frac{x^2+1}{x-2}$ is continuous at $x=1$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses.",
+        "Write the formal anchor before calculating: $f\\text{ continuous at }a$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Both $x^2+1$ and $x-2$ are polynomials, so they are continuous at $1$.",
         "The denominator value is $1-2=-1$, which is non-zero.",
-        "The quotient rule for continuous functions applies."
+        "The quotient rule for continuous functions applies.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying IVT without continuity on a closed interval."
       ],
       conclusionMarkdown:
         "Therefore $r$ is continuous at $1$. The same argument would fail at $x=2$.",
@@ -641,11 +647,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C3.1-C",
       title: "Match a piecewise join",
       promptMarkdown:
-        "Let $f(x)=e^{ax+b}$ for $x\\ge0$ and $f(x)=\\cos x$ for $x<0$. Find the condition for continuity at $0$.",
+        "Goal: Let $f(x)=e^{ax+b}$ for $x\\ge0$ and $f(x)=\\cos x$ for $x<0$. Find the condition for continuity at $0$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: prove or classify continuity of combined functions.",
+        "Write the formal anchor before calculating: $f\\text{ continuous at }a$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The left-hand limit is $\\lim_{x\\to0^-}\\cos x=1$.",
         "The value and right-hand limit are both $e^b$.",
-        "Continuity at $0$ requires $e^b=1$."
+        "Continuity at $0$ requires $e^b=1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying IVT without continuity on a closed interval."
       ],
       conclusionMarkdown: "The condition is $b=0$. There is no restriction on $a$.",
       sourceRefs: [
@@ -667,11 +678,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C3.2-D",
       title: "Check endpoint continuity",
       promptMarkdown:
-        "State the endpoint condition at the left endpoint $a$ for continuity on $[a,b]$.",
+        "Goal: State the endpoint condition at the left endpoint $a$ for continuity on $[a,b]$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: continuity on open, closed, and half-open intervals.",
+        "Write the formal anchor before calculating: $f\\text{ continuous at }a$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "At the left endpoint, the interval only approaches from the right.",
         "Use the right-hand limit $x\\to a^+$.",
-        "Compare that limit with the actual endpoint value $f(a)$."
+        "Compare that limit with the actual endpoint value $f(a)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying IVT without continuity on a closed interval."
       ],
       conclusionMarkdown: "The required condition is $\\lim_{x\\to a^+}f(x)=f(a)$.",
       sourceRefs: [
@@ -693,11 +709,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C3.2-C",
       title: "Choose a removable value",
       promptMarkdown:
-        "Let $f(x)=\\frac{x^2-16}{x-4}$ for $x\\ne4$ and $f(4)=k$. Find $k$ so that $f$ is continuous everywhere.",
+        "Goal: Let $f(x)=\\frac{x^2-16}{x-4}$ for $x\\ne4$ and $f(4)=k$. Find $k$ so that $f$ is continuous everywhere. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: determine interval continuity for piecewise and restricted-domain functions.",
+        "Write the formal anchor before calculating: $f\\text{ continuous at }a$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For $x\\ne4$, factor and cancel: $\\frac{x^2-16}{x-4}=x+4$.",
         "The limit as $x\\to4$ is $8$.",
-        "Continuity requires $f(4)=8$."
+        "Continuity requires $f(4)=8$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying IVT without continuity on a closed interval."
       ],
       conclusionMarkdown: "Choose $k=8$.",
       sourceRefs: [
@@ -718,11 +739,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000199",
       inventoryCode: "C3.3-H",
       title: "Use IVT to guarantee a root",
-      promptMarkdown: "Show that $f(x)=x^3-5x+3$ has a zero in $[0,1]$.",
+      promptMarkdown:
+        "Goal: Show that $f(x)=x^3-5x+3$ has a zero in $[0,1]$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: intermediate value theorem and existence of roots/solutions.",
+        "Write the formal anchor before calculating: $f\\text{ continuous at }a$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The polynomial $f$ is continuous on $[0,1]$.",
         "Compute $f(0)=3$ and $f(1)=-1$.",
-        "Since $0$ lies between $3$ and $-1$, IVT applies."
+        "Since $0$ lies between $3$ and $-1$, IVT applies.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying IVT without continuity on a closed interval."
       ],
       conclusionMarkdown: "There is at least one $c\\in[0,1]$ with $f(c)=0$.",
       sourceRefs: [
@@ -743,11 +770,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000200",
       inventoryCode: "C3.3-C",
       title: "Convert an equation into an IVT problem",
-      promptMarkdown: "Show that $e^{2x}=\\sin x+4$ has a positive solution.",
+      promptMarkdown:
+        "Goal: Show that $e^{2x}=\\sin x+4$ has a positive solution. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: prove existence of solutions; locate roots using sign changes and continuity.",
+        "Write the formal anchor before calculating: $f\\text{ continuous at }a$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Define $F(x)=e^{2x}-\\sin x-4$.",
         "Compute $F(0)=-3$.",
-        "Compute $F(\\pi/2)=e^{\\pi}-5$, which is positive."
+        "Compute $F(\\pi/2)=e^{\\pi}-5$, which is positive.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying IVT without continuity on a closed interval."
       ],
       conclusionMarkdown:
         "By IVT, some $c\\in(0,\\pi/2)$ satisfies $F(c)=0$, so $e^{2c}=\\sin c+4$.",
@@ -770,11 +803,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C3.4-H",
       title: "Check the theorem hypotheses",
       promptMarkdown:
-        "Why does $f(x)=\\sin(e^x)+2\\ln(x)/(x-1)$ attain a maximum and minimum on $[2,4]$?",
+        "Goal: Why does $f(x)=\\sin(e^x)+2\\ln(x)/(x-1)$ attain a maximum and minimum on $[2,4]$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded.",
+        "Write the formal anchor before calculating: $f\\text{ continuous at }a$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Each building block is continuous where it is defined.",
         "On $[2,4]$, the denominator $x-1$ is never zero and $\\ln x$ is defined.",
-        "The interval $[2,4]$ is closed and bounded."
+        "The interval $[2,4]$ is closed and bounded.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying IVT without continuity on a closed interval."
       ],
       conclusionMarkdown:
         "The maximum-minimum theorem guarantees both absolute extrema on $[2,4]$.",
@@ -797,11 +835,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C3.4-C",
       title: "Find extrema from a parabola",
       promptMarkdown:
-        "Find the absolute minimum and maximum values of $f(x)=x^2-10x+16$ on $[1,10]$.",
+        "Goal: Find the absolute minimum and maximum values of $f(x)=x^2-10x+16$ on $[1,10]$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: identify why hypotheses matter; find guaranteed extrema.",
+        "Write the formal anchor before calculating: $f\\text{ continuous at }a$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Rewrite $f(x)=(x-5)^2-9$, so the vertex is at $x=5$.",
         "The minimum value is $f(5)=-9$.",
-        "Check endpoints: $f(1)=7$ and $f(10)=16$."
+        "Check endpoints: $f(1)=7$ and $f(10)=16$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying IVT without continuity on a closed interval."
       ],
       conclusionMarkdown:
         "The absolute minimum value is $-9$ and the absolute maximum value is $16$.",
@@ -824,11 +867,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C3.P-Q",
       title: "Choose the theorem",
       promptMarkdown:
-        "You know $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$. Which theorem proves a root exists?",
+        "Goal: You know $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$. Which theorem proves a root exists? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: continuity combinations, interval continuity, IVT, maximum-minimum theorem.",
+        "Write the formal anchor before calculating: $f\\text{ continuous at }a$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The interval is closed.",
         "The function is continuous on the interval.",
-        "$0$ lies between the endpoint values."
+        "$0$ lies between the endpoint values.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Applying IVT without continuity on a closed interval."
       ],
       conclusionMarkdown:
         "Use IVT to conclude that some $c\\in[a,b]$ satisfies $f(c)=0$.",
@@ -3152,7 +3200,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "continuity-ivt",
       title: "C3: Continuity Classifier and IVT Visualiser",
       promptMarkdown:
-        "Use the continuity classifier and ivt visualiser to connect the visual model to the formal chapter method.",
+        "Use the continuity classifier and ivt visualiser to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -3174,7 +3222,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "function-inequality-refresher",
       title: "C3: Functions and Inequality Refresher",
       promptMarkdown:
-        "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+        "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

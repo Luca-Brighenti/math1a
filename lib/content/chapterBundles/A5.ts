@@ -98,7 +98,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001225"
       ],
       lessonMarkdown:
-        "An $m\\times n$ matrix has $m$ rows and $n$ columns. Two matrices are equal only when they have the same size and matching entries. Addition and scalar multiplication are entrywise and require matching sizes for addition. Matrix multiplication is defined only when the inner dimensions match:\n\n$$A\\in M_{m\\times n},\\quad B\\in M_{n\\times p}\\quad\\Rightarrow\\quad AB\\in M_{m\\times p}.$$"
+        "What this means:\nAn $m\\times n$ matrix has $m$ rows and $n$ columns. Two matrices are equal only when they have the same size and matching entries. Addition and scalar multiplication are entrywise and require matching sizes for addition. Matrix multiplication is defined only when the inner dimensions match:\n\n$$A\\in M_{m\\times n},\\quad B\\in M_{n\\times p}\\quad\\Rightarrow\\quad AB\\in M_{m\\times p}.$$\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000124",
@@ -127,7 +127,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001235"
       ],
       lessonMarkdown:
-        "The entry in row $i$, column $j$ of $AB$ is the dot product of row $i$ of $A$ with column $j$ of $B$:\n\n$$(AB)_{ij}=\\sum_k a_{ik}b_{kj}.$$\n\nThis row-column rule is why the number of columns of $A$ must equal the number of rows of $B$."
+        "What this means:\nThe entry in row $i$, column $j$ of $AB$ is the dot product of row $i$ of $A$ with column $j$ of $B$:\n\n$$(AB)_{ij}=\\sum_k a_{ik}b_{kj}.$$\n\nThis row-column rule is why the number of columns of $A$ must equal the number of rows of $B$.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000125",
@@ -156,7 +156,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001245"
       ],
       lessonMarkdown:
-        "Matrix multiplication was chosen so that a linear system can be written as $Ax=b$. The columns of $A$ store the coefficient vectors and the entries of $x$ weight those columns. This connects matrix algebra directly to Chapter 4 row reduction."
+        "What this means:\nMatrix multiplication was chosen so that a linear system can be written as $Ax=b$. The columns of $A$ store the coefficient vectors and the entries of $x$ weight those columns. This connects matrix algebra directly to Chapter 4 row reduction.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000126",
@@ -186,7 +186,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001255"
       ],
       lessonMarkdown:
-        "Matrix addition and scalar multiplication behave much like vector arithmetic. Matrix multiplication is associative and distributive when dimensions allow, but it is not commutative in general:\n\n$$AB\\neq BA.$$\n\nEven when both products exist and have the same size, their entries can differ."
+        "What this means:\nMatrix addition and scalar multiplication behave much like vector arithmetic. Matrix multiplication is associative and distributive when dimensions allow, but it is not commutative in general:\n\n$$AB\\neq BA.$$\n\nEven when both products exist and have the same size, their entries can differ.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000127",
@@ -215,7 +215,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001265"
       ],
       lessonMarkdown:
-        "In computations, separate the tasks: first check dimensions, then do entrywise operations or row-column products. For mixed expressions, respect the order of multiplication before addition."
+        "What this means:\nIn computations, separate the tasks: first check dimensions, then do entrywise operations or row-column products. For mixed expressions, respect the order of multiplication before addition.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000128",
@@ -244,7 +244,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001275"
       ],
       lessonMarkdown:
-        "The transpose swaps rows and columns:\n\n$$(A^T)_{ij}=A_{ji}.$$\n\nA square matrix is symmetric if $A^T=A$ and skew-symmetric if $A^T=-A$. A skew-symmetric matrix has zeros on the diagonal because each diagonal entry must equal its own negative."
+        "What this means:\nThe transpose swaps rows and columns:\n\n$$(A^T)_{ij}=A_{ji}.$$\n\nA square matrix is symmetric if $A^T=A$ and skew-symmetric if $A^T=-A$. A skew-symmetric matrix has zeros on the diagonal because each diagonal entry must equal its own negative.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000129",
@@ -272,7 +272,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001283"
       ],
       lessonMarkdown:
-        "Column-vector dot products can be written as matrix products:\n\n$$a\\cdot b=a^Tb.$$\n\nTranspose notation also makes outer products and symmetry checks concise. For example, $aa^T$ is symmetric for every column vector $a$."
+        "What this means:\nColumn-vector dot products can be written as matrix products:\n\n$$a\\cdot b=a^Tb.$$\n\nTranspose notation also makes outer products and symmetry checks concise. For example, $aa^T$ is symmetric for every column vector $a$.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000130",
@@ -301,7 +301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001295"
       ],
       lessonMarkdown:
-        "The core transpose laws are\n\n$$(A^T)^T=A,\\qquad (\\lambda A+\\mu B)^T=\\lambda A^T+\\mu B^T,\\qquad (AB)^T=B^TA^T.$$\n\nThe product law reverses order. That reversal is essential and is a common exam trap."
+        "What this means:\nThe core transpose laws are\n\n$$(A^T)^T=A,\\qquad (\\lambda A+\\mu B)^T=\\lambda A^T+\\mu B^T,\\qquad (AB)^T=B^TA^T.$$\n\nThe product law reverses order. That reversal is essential and is a common exam trap.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000131",
@@ -330,7 +330,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001305"
       ],
       lessonMarkdown:
-        "To test symmetry, compare mirrored entries across the main diagonal. To test skew-symmetry, compare mirrored entries with a sign change and check that all diagonal entries are zero."
+        "What this means:\nTo test symmetry, compare mirrored entries across the main diagonal. To test skew-symmetry, compare mirrored entries with a sign change and check that all diagonal entries are zero.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000132",
@@ -359,7 +359,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001315"
       ],
       lessonMarkdown:
-        "An inverse of a square matrix $A$ is a matrix $A^{-1}$ satisfying\n\n$$AA^{-1}=I=A^{-1}A.$$\n\nA matrix with an inverse is invertible; otherwise it is singular. Left and right inverses are defined separately for rectangular matrices, but for square matrices the course proves that a one-sided inverse becomes the two-sided inverse under the right hypotheses."
+        "What this means:\nAn inverse of a square matrix $A$ is a matrix $A^{-1}$ satisfying\n\n$$AA^{-1}=I=A^{-1}A.$$\n\nA matrix with an inverse is invertible; otherwise it is singular. Left and right inverses are defined separately for rectangular matrices, but for square matrices the course proves that a one-sided inverse becomes the two-sided inverse under the right hypotheses.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000133",
@@ -389,7 +389,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001325"
       ],
       lessonMarkdown:
-        "Useful inverse laws include\n\n$$(A^{-1})^{-1}=A,\\qquad (AB)^{-1}=B^{-1}A^{-1}.$$\n\nThe product inverse reverses order for the same reason transpose does: the rightmost factor must be undone first."
+        "What this means:\nUseful inverse laws include\n\n$$(A^{-1})^{-1}=A,\\qquad (AB)^{-1}=B^{-1}A^{-1}.$$\n\nThe product inverse reverses order for the same reason transpose does: the rightmost factor must be undone first.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000134",
@@ -418,7 +418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001335"
       ],
       lessonMarkdown:
-        "To find an inverse by row reduction, augment $A$ with the identity matrix and reduce the left side:\n\n$$(A\\mid I)\\sim(I\\mid A^{-1}).$$\n\nIf the left side cannot be reduced to $I$, then $A$ is not invertible."
+        "What this means:\nTo find an inverse by row reduction, augment $A$ with the identity matrix and reduce the left side:\n\n$$(A\\mid I)\\sim(I\\mid A^{-1}).$$\n\nIf the left side cannot be reduced to $I$, then $A$ is not invertible.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000135",
@@ -447,7 +447,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001345"
       ],
       lessonMarkdown:
-        "For a $2\\times2$ matrix, the inverse formula is\n\n$$\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix},$$\n\nprovided $ad-bc\\neq0$. The denominator is the determinant."
+        "What this means:\nFor a $2\\times2$ matrix, the inverse formula is\n\n$$\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix},$$\n\nprovided $ad-bc\\neq0$. The denominator is the determinant.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000136",
@@ -477,7 +477,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001355"
       ],
       lessonMarkdown:
-        "If $A$ is invertible, then $Ax=b$ has the unique solution\n\n$$x=A^{-1}b.$$\n\nFor hand computation and numerical work, Gaussian elimination is usually preferable to explicitly computing $A^{-1}$. The inverse method is best used as a theorem and for small exact examples."
+        "What this means:\nIf $A$ is invertible, then $Ax=b$ has the unique solution\n\n$$x=A^{-1}b.$$\n\nFor hand computation and numerical work, Gaussian elimination is usually preferable to explicitly computing $A^{-1}$. The inverse method is best used as a theorem and for small exact examples.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000137",
@@ -506,7 +506,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001365"
       ],
       lessonMarkdown:
-        "The course links invertibility, row reduction, and linear systems. For a square matrix,\n\n$$A\\text{ is invertible}\\iff Ax=0\\text{ has only }x=0\\iff Ax=b\\text{ has a unique solution for every }b.$$\n\nRow-reducing $(A\\mid I)$ is the constructive version of this theorem."
+        "What this means:\nThe course links invertibility, row reduction, and linear systems. For a square matrix,\n\n$$A\\text{ is invertible}\\iff Ax=0\\text{ has only }x=0\\iff Ax=b\\text{ has a unique solution for every }b.$$\n\nRow-reducing $(A\\mid I)$ is the constructive version of this theorem.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000138",
@@ -535,7 +535,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001375"
       ],
       lessonMarkdown:
-        "In inverse problems, first decide whether an inverse exists. For $2\\times2$ matrices, use the determinant. For larger matrices, row-reduce. If an inverse exists, use the required method and verify by multiplying if time permits."
+        "What this means:\nIn inverse problems, first decide whether an inverse exists. For $2\\times2$ matrices, use the determinant. For larger matrices, row-reduce. If an inverse exists, use the required method and verify by multiplying if time permits.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000139",
@@ -564,7 +564,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001385"
       ],
       lessonMarkdown:
-        "The determinant is a number attached to a square matrix. For $2\\times2$ matrices,\n\n$$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc.$$\n\nFor larger matrices the course defines determinants recursively using minors. Geometrically, determinants measure signed area or volume scale."
+        "What this means:\nThe determinant is a number attached to a square matrix. For $2\\times2$ matrices,\n\n$$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc.$$\n\nFor larger matrices the course defines determinants recursively using minors. Geometrically, determinants measure signed area or volume scale.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000140",
@@ -594,7 +594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001395"
       ],
       lessonMarkdown:
-        "For an $n\\times n$ matrix, expand along a row or column by using minors and alternating signs. Along the first row,\n\n$$\\det A=\\sum_j(-1)^{1+j}a_{1j}M_{1j}.$$\n\nChoose rows or columns with zeros to reduce arithmetic."
+        "What this means:\nFor an $n\\times n$ matrix, expand along a row or column by using minors and alternating signs. Along the first row,\n\n$$\\det A=\\sum_j(-1)^{1+j}a_{1j}M_{1j}.$$\n\nChoose rows or columns with zeros to reduce arithmetic.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000141",
@@ -624,7 +624,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001405"
       ],
       lessonMarkdown:
-        "Key determinant properties: swapping two rows changes the sign, multiplying a row by $\\lambda$ multiplies the determinant by $\\lambda$, adding a multiple of one row to another does not change the determinant, and\n\n$$\\det(AB)=\\det(A)\\det(B).$$"
+        "What this means:\nKey determinant properties: swapping two rows changes the sign, multiplying a row by $\\lambda$ multiplies the determinant by $\\lambda$, adding a multiple of one row to another does not change the determinant, and\n\n$$\\det(AB)=\\det(A)\\det(B).$$\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000142",
@@ -654,7 +654,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001415"
       ],
       lessonMarkdown:
-        "If $U$ is square and in row-echelon form, then\n\n$$\\det U=u_{11}u_{22}\\cdots u_{nn}.$$\n\nTo compute determinants efficiently, reduce to echelon form, multiply the diagonal entries, and adjust for row swaps and row scalings. Row replacement operations do not change the determinant."
+        "What this means:\nIf $U$ is square and in row-echelon form, then\n\n$$\\det U=u_{11}u_{22}\\cdots u_{nn}.$$\n\nTo compute determinants efficiently, reduce to echelon form, multiply the diagonal entries, and adjust for row swaps and row scalings. Row replacement operations do not change the determinant.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000143",
@@ -684,7 +684,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001425"
       ],
       lessonMarkdown:
-        "For a square matrix,\n\n$$\\det(A)\\neq0\\iff A\\text{ is invertible}.$$\n\nTherefore $Ax=b$ has a unique solution for every $b$ exactly when $\\det(A)\\neq0$. If $\\det(A)=0$, the matrix is singular and the system may have no solution or infinitely many solutions depending on $b$."
+        "What this means:\nFor a square matrix,\n\n$$\\det(A)\\neq0\\iff A\\text{ is invertible}.$$\n\nTherefore $Ax=b$ has a unique solution for every $b$ exactly when $\\det(A)\\neq0$. If $\\det(A)=0$, the matrix is singular and the system may have no solution or infinitely many solutions depending on $b$.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000144",
@@ -713,7 +713,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001435"
       ],
       lessonMarkdown:
-        "The determinant criteria combine the chapter: zero determinant means singular; non-zero determinant means invertible, unique solutions for all right-hand sides, and only the trivial homogeneous solution. If $A$ is invertible, then\n\n$$\\det(A^{-1})=\\frac{1}{\\det(A)}.$$"
+        "What this means:\nThe determinant criteria combine the chapter: zero determinant means singular; non-zero determinant means invertible, unique solutions for all right-hand sides, and only the trivial homogeneous solution. If $A$ is invertible, then\n\n$$\\det(A^{-1})=\\frac{1}{\\det(A)}.$$\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000145",
@@ -742,7 +742,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001445"
       ],
       lessonMarkdown:
-        "Determinant practice asks you to choose the fastest method: direct $2\\times2$ formula, expansion along a sparse row or column, or row reduction with determinant bookkeeping. After computing, interpret the value when the question asks about invertibility or systems."
+        "What this means:\nDeterminant practice asks you to choose the fastest method: direct $2\\times2$ formula, expansion along a sparse row or column, or row reduction with determinant bookkeeping. After computing, interpret the value when the question asks about invertibility or systems.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000146",
@@ -770,7 +770,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001453"
       ],
       lessonMarkdown:
-        "The Maple-style workflow uses the LinearAlgebra package. Common commands include `Transpose(A)`, `MatrixInverse(A)`, `Determinant(A)`, and `LinearSolve(A,b)`. Use software to check arithmetic, but still state the mathematical criterion: compatible dimensions, invertibility, determinant value, or solution type."
+        "What this means:\nThe Maple-style workflow uses the LinearAlgebra package. Common commands include `Transpose(A)`, `MatrixInverse(A)`, `Determinant(A)`, and `LinearSolve(A,b)`. Use software to check arithmetic, but still state the mathematical criterion: compatible dimensions, invertibility, determinant value, or solution type.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000147",
@@ -798,7 +798,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001463"
       ],
       lessonMarkdown:
-        "Chapter 5 problems mix matrix arithmetic, transposes, inverses, determinants, systems, and Maple checks. The reliable order is\n\n$$\\text{dimensions}\\to\\text{operation}\\to\\text{criterion}\\to\\text{interpretation}.$$\n\nCheck whether products exist, whether inverse/determinant tests apply, and whether the final answer should be a matrix, scalar, vector, or classification."
+        "What this means:\nChapter 5 problems mix matrix arithmetic, transposes, inverses, determinants, systems, and Maple checks. The reliable order is\n\n$$\\text{dimensions}\\to\\text{operation}\\to\\text{criterion}\\to\\text{interpretation}.$$\n\nCheck whether products exist, whether inverse/determinant tests apply, and whether the final answer should be a matrix, scalar, vector, or classification.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -814,7 +814,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       title:
         "A5.1 Matrix Size, Equality, Addition, Scalar Multiplication, and Products",
       bodyMarkdown:
-        "An $m\\times n$ matrix has $m$ rows and $n$ columns. Two matrices are equal only when they have the same size and matching entries. Addition and scalar multiplication are entrywise and require matching sizes for addition. Matrix multiplication is defined only when the inner dimensions match:\n\n$$A\\in M_{m\\times n},\\quad B\\in M_{n\\times p}\\quad\\Rightarrow\\quad AB\\in M_{m\\times p}.$$",
+        "What this means:\nAn $m\\times n$ matrix has $m$ rows and $n$ columns. Two matrices are equal only when they have the same size and matching entries. Addition and scalar multiplication are entrywise and require matching sizes for addition. Matrix multiplication is defined only when the inner dimensions match:\n\n$$A\\in M_{m\\times n},\\quad B\\in M_{n\\times p}\\quad\\Rightarrow\\quad AB\\in M_{m\\times p}.$$\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "A\\in M_{m\\times n}",
       sourceRefs: [
         {
@@ -845,7 +845,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.1 Matrix Multiplication",
       bodyMarkdown:
-        "The entry in row $i$, column $j$ of $AB$ is the dot product of row $i$ of $A$ with column $j$ of $B$:\n\n$$(AB)_{ij}=\\sum_k a_{ik}b_{kj}.$$\n\nThis row-column rule is why the number of columns of $A$ must equal the number of rows of $B$.",
+        "What this means:\nThe entry in row $i$, column $j$ of $AB$ is the dot product of row $i$ of $A$ with column $j$ of $B$:\n\n$$(AB)_{ij}=\\sum_k a_{ik}b_{kj}.$$\n\nThis row-column rule is why the number of columns of $A$ must equal the number of rows of $B$.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(AB)_{ij}=\\sum_k a_{ik}b_{kj}",
       sourceRefs: [
         {
@@ -876,7 +876,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A5.1 Matrices Encode Linear Systems",
       bodyMarkdown:
-        "Matrix multiplication was chosen so that a linear system can be written as $Ax=b$. The columns of $A$ store the coefficient vectors and the entries of $x$ weight those columns. This connects matrix algebra directly to Chapter 4 row reduction.",
+        "What this means:\nMatrix multiplication was chosen so that a linear system can be written as $Ax=b$. The columns of $A$ store the coefficient vectors and the entries of $x$ weight those columns. This connects matrix algebra directly to Chapter 4 row reduction.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "Ax=b",
       sourceRefs: [
         {
@@ -907,7 +907,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.1 Matrix Algebra Laws and Non-Commutativity",
       bodyMarkdown:
-        "Matrix addition and scalar multiplication behave much like vector arithmetic. Matrix multiplication is associative and distributive when dimensions allow, but it is not commutative in general:\n\n$$AB\\neq BA.$$\n\nEven when both products exist and have the same size, their entries can differ.",
+        "What this means:\nMatrix addition and scalar multiplication behave much like vector arithmetic. Matrix multiplication is associative and distributive when dimensions allow, but it is not commutative in general:\n\n$$AB\\neq BA.$$\n\nEven when both products exist and have the same size, their entries can differ.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "AB\\neq BA\\text{ in general}",
       sourceRefs: [
         {
@@ -938,7 +938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.1 Matrix Arithmetic Worked Practice",
       bodyMarkdown:
-        "In computations, separate the tasks: first check dimensions, then do entrywise operations or row-column products. For mixed expressions, respect the order of multiplication before addition.",
+        "What this means:\nIn computations, separate the tasks: first check dimensions, then do entrywise operations or row-column products. For mixed expressions, respect the order of multiplication before addition.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "2A-B",
       sourceRefs: [
         {
@@ -969,7 +969,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A5.2 Transpose, Symmetric, and Skew-Symmetric Matrices",
       bodyMarkdown:
-        "The transpose swaps rows and columns:\n\n$$(A^T)_{ij}=A_{ji}.$$\n\nA square matrix is symmetric if $A^T=A$ and skew-symmetric if $A^T=-A$. A skew-symmetric matrix has zeros on the diagonal because each diagonal entry must equal its own negative.",
+        "What this means:\nThe transpose swaps rows and columns:\n\n$$(A^T)_{ij}=A_{ji}.$$\n\nA square matrix is symmetric if $A^T=A$ and skew-symmetric if $A^T=-A$. A skew-symmetric matrix has zeros on the diagonal because each diagonal entry must equal its own negative.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(A^T)_{ij}=A_{ji}",
       sourceRefs: [
         {
@@ -1000,7 +1000,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A5.2 Transposes in Dot Products and Symmetry Checks",
       bodyMarkdown:
-        "Column-vector dot products can be written as matrix products:\n\n$$a\\cdot b=a^Tb.$$\n\nTranspose notation also makes outer products and symmetry checks concise. For example, $aa^T$ is symmetric for every column vector $a$.",
+        "What this means:\nColumn-vector dot products can be written as matrix products:\n\n$$a\\cdot b=a^Tb.$$\n\nTranspose notation also makes outer products and symmetry checks concise. For example, $aa^T$ is symmetric for every column vector $a$.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "a\\cdot b=a^Tb",
       sourceRefs: [
         {
@@ -1029,7 +1029,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.2 Transpose Laws",
       bodyMarkdown:
-        "The core transpose laws are\n\n$$(A^T)^T=A,\\qquad (\\lambda A+\\mu B)^T=\\lambda A^T+\\mu B^T,\\qquad (AB)^T=B^TA^T.$$\n\nThe product law reverses order. That reversal is essential and is a common exam trap.",
+        "What this means:\nThe core transpose laws are\n\n$$(A^T)^T=A,\\qquad (\\lambda A+\\mu B)^T=\\lambda A^T+\\mu B^T,\\qquad (AB)^T=B^TA^T.$$\n\nThe product law reverses order. That reversal is essential and is a common exam trap.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(AB)^T=B^TA^T",
       sourceRefs: [
         {
@@ -1060,7 +1060,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.2 Transpose Computation Practice",
       bodyMarkdown:
-        "To test symmetry, compare mirrored entries across the main diagonal. To test skew-symmetry, compare mirrored entries with a sign change and check that all diagonal entries are zero.",
+        "What this means:\nTo test symmetry, compare mirrored entries across the main diagonal. To test skew-symmetry, compare mirrored entries with a sign change and check that all diagonal entries are zero.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "A^T=A",
       sourceRefs: [
         {
@@ -1091,7 +1091,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A5.3 Inverse, Left Inverse, Right Inverse, and Singularity",
       bodyMarkdown:
-        "An inverse of a square matrix $A$ is a matrix $A^{-1}$ satisfying\n\n$$AA^{-1}=I=A^{-1}A.$$\n\nA matrix with an inverse is invertible; otherwise it is singular. Left and right inverses are defined separately for rectangular matrices, but for square matrices the course proves that a one-sided inverse becomes the two-sided inverse under the right hypotheses.",
+        "What this means:\nAn inverse of a square matrix $A$ is a matrix $A^{-1}$ satisfying\n\n$$AA^{-1}=I=A^{-1}A.$$\n\nA matrix with an inverse is invertible; otherwise it is singular. Left and right inverses are defined separately for rectangular matrices, but for square matrices the course proves that a one-sided inverse becomes the two-sided inverse under the right hypotheses.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "AA^{-1}=I=A^{-1}A",
       sourceRefs: [
         {
@@ -1122,7 +1122,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.3 Inverse Laws",
       bodyMarkdown:
-        "Useful inverse laws include\n\n$$(A^{-1})^{-1}=A,\\qquad (AB)^{-1}=B^{-1}A^{-1}.$$\n\nThe product inverse reverses order for the same reason transpose does: the rightmost factor must be undone first.",
+        "What this means:\nUseful inverse laws include\n\n$$(A^{-1})^{-1}=A,\\qquad (AB)^{-1}=B^{-1}A^{-1}.$$\n\nThe product inverse reverses order for the same reason transpose does: the rightmost factor must be undone first.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(AB)^{-1}=B^{-1}A^{-1}",
       sourceRefs: [
         {
@@ -1153,7 +1153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.3 Finding an Inverse by Row Reducing $(A\\mid I)$",
       bodyMarkdown:
-        "To find an inverse by row reduction, augment $A$ with the identity matrix and reduce the left side:\n\n$$(A\\mid I)\\sim(I\\mid A^{-1}).$$\n\nIf the left side cannot be reduced to $I$, then $A$ is not invertible.",
+        "What this means:\nTo find an inverse by row reduction, augment $A$ with the identity matrix and reduce the left side:\n\n$$(A\\mid I)\\sim(I\\mid A^{-1}).$$\n\nIf the left side cannot be reduced to $I$, then $A$ is not invertible.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
       sourceRefs: [
         {
@@ -1184,7 +1184,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.3 The $2\\times2$ Inverse Formula",
       bodyMarkdown:
-        "For a $2\\times2$ matrix, the inverse formula is\n\n$$\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix},$$\n\nprovided $ad-bc\\neq0$. The denominator is the determinant.",
+        "What this means:\nFor a $2\\times2$ matrix, the inverse formula is\n\n$$\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix},$$\n\nprovided $ad-bc\\neq0$. The denominator is the determinant.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}",
       sourceRefs: [
@@ -1216,7 +1216,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A5.3 Solving $Ax=b$ with an Inverse",
       bodyMarkdown:
-        "If $A$ is invertible, then $Ax=b$ has the unique solution\n\n$$x=A^{-1}b.$$\n\nFor hand computation and numerical work, Gaussian elimination is usually preferable to explicitly computing $A^{-1}$. The inverse method is best used as a theorem and for small exact examples.",
+        "What this means:\nIf $A$ is invertible, then $Ax=b$ has the unique solution\n\n$$x=A^{-1}b.$$\n\nFor hand computation and numerical work, Gaussian elimination is usually preferable to explicitly computing $A^{-1}$. The inverse method is best used as a theorem and for small exact examples.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "x=A^{-1}b",
       sourceRefs: [
         {
@@ -1247,7 +1247,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.3 Invertibility Criteria",
       bodyMarkdown:
-        "The course links invertibility, row reduction, and linear systems. For a square matrix,\n\n$$A\\text{ is invertible}\\iff Ax=0\\text{ has only }x=0\\iff Ax=b\\text{ has a unique solution for every }b.$$\n\nRow-reducing $(A\\mid I)$ is the constructive version of this theorem.",
+        "What this means:\nThe course links invertibility, row reduction, and linear systems. For a square matrix,\n\n$$A\\text{ is invertible}\\iff Ax=0\\text{ has only }x=0\\iff Ax=b\\text{ has a unique solution for every }b.$$\n\nRow-reducing $(A\\mid I)$ is the constructive version of this theorem.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "A\\text{ invertible}\\iff Ax=0\\Rightarrow x=0",
       sourceRefs: [
         {
@@ -1278,7 +1278,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.3 Inverse Worked Practice",
       bodyMarkdown:
-        "In inverse problems, first decide whether an inverse exists. For $2\\times2$ matrices, use the determinant. For larger matrices, row-reduce. If an inverse exists, use the required method and verify by multiplying if time permits.",
+        "What this means:\nIn inverse problems, first decide whether an inverse exists. For $2\\times2$ matrices, use the determinant. For larger matrices, row-reduce. If an inverse exists, use the required method and verify by multiplying if time permits.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\det A\\neq0",
       sourceRefs: [
         {
@@ -1309,7 +1309,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A5.4 Determinants, Minors, and Geometric Meaning",
       bodyMarkdown:
-        "The determinant is a number attached to a square matrix. For $2\\times2$ matrices,\n\n$$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc.$$\n\nFor larger matrices the course defines determinants recursively using minors. Geometrically, determinants measure signed area or volume scale.",
+        "What this means:\nThe determinant is a number attached to a square matrix. For $2\\times2$ matrices,\n\n$$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc.$$\n\nFor larger matrices the course defines determinants recursively using minors. Geometrically, determinants measure signed area or volume scale.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc",
       sourceRefs: [
         {
@@ -1340,7 +1340,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A5.4 Recursive Determinant Expansion",
       bodyMarkdown:
-        "For an $n\\times n$ matrix, expand along a row or column by using minors and alternating signs. Along the first row,\n\n$$\\det A=\\sum_j(-1)^{1+j}a_{1j}M_{1j}.$$\n\nChoose rows or columns with zeros to reduce arithmetic.",
+        "What this means:\nFor an $n\\times n$ matrix, expand along a row or column by using minors and alternating signs. Along the first row,\n\n$$\\det A=\\sum_j(-1)^{1+j}a_{1j}M_{1j}.$$\n\nChoose rows or columns with zeros to reduce arithmetic.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\det A=\\sum_j(-1)^{1+j}a_{1j}M_{1j}",
       sourceRefs: [
         {
@@ -1371,7 +1371,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.4 Determinant Row-Operation and Product Properties",
       bodyMarkdown:
-        "Key determinant properties: swapping two rows changes the sign, multiplying a row by $\\lambda$ multiplies the determinant by $\\lambda$, adding a multiple of one row to another does not change the determinant, and\n\n$$\\det(AB)=\\det(A)\\det(B).$$",
+        "What this means:\nKey determinant properties: swapping two rows changes the sign, multiplying a row by $\\lambda$ multiplies the determinant by $\\lambda$, adding a multiple of one row to another does not change the determinant, and\n\n$$\\det(AB)=\\det(A)\\det(B).$$\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\det(AB)=\\det(A)\\det(B)",
       sourceRefs: [
         {
@@ -1402,7 +1402,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.4 Efficient Determinant Evaluation",
       bodyMarkdown:
-        "If $U$ is square and in row-echelon form, then\n\n$$\\det U=u_{11}u_{22}\\cdots u_{nn}.$$\n\nTo compute determinants efficiently, reduce to echelon form, multiply the diagonal entries, and adjust for row swaps and row scalings. Row replacement operations do not change the determinant.",
+        "What this means:\nIf $U$ is square and in row-echelon form, then\n\n$$\\det U=u_{11}u_{22}\\cdots u_{nn}.$$\n\nTo compute determinants efficiently, reduce to echelon form, multiply the diagonal entries, and adjust for row swaps and row scalings. Row replacement operations do not change the determinant.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\det U=u_{11}u_{22}\\cdots u_{nn}",
       sourceRefs: [
         {
@@ -1433,7 +1433,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A5.4 Determinants and Solutions of $Ax=b$",
       bodyMarkdown:
-        "For a square matrix,\n\n$$\\det(A)\\neq0\\iff A\\text{ is invertible}.$$\n\nTherefore $Ax=b$ has a unique solution for every $b$ exactly when $\\det(A)\\neq0$. If $\\det(A)=0$, the matrix is singular and the system may have no solution or infinitely many solutions depending on $b$.",
+        "What this means:\nFor a square matrix,\n\n$$\\det(A)\\neq0\\iff A\\text{ is invertible}.$$\n\nTherefore $Ax=b$ has a unique solution for every $b$ exactly when $\\det(A)\\neq0$. If $\\det(A)=0$, the matrix is singular and the system may have no solution or infinitely many solutions depending on $b$.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\det(A)\\neq0\\iff A\\text{ invertible}",
       sourceRefs: [
         {
@@ -1464,7 +1464,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.4 Determinant Criteria and Inverse Determinant",
       bodyMarkdown:
-        "The determinant criteria combine the chapter: zero determinant means singular; non-zero determinant means invertible, unique solutions for all right-hand sides, and only the trivial homogeneous solution. If $A$ is invertible, then\n\n$$\\det(A^{-1})=\\frac{1}{\\det(A)}.$$",
+        "What this means:\nThe determinant criteria combine the chapter: zero determinant means singular; non-zero determinant means invertible, unique solutions for all right-hand sides, and only the trivial homogeneous solution. If $A$ is invertible, then\n\n$$\\det(A^{-1})=\\frac{1}{\\det(A)}.$$\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\det(A^{-1})=\\frac{1}{\\det(A)}",
       sourceRefs: [
         {
@@ -1495,7 +1495,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.4 Determinant Worked Practice",
       bodyMarkdown:
-        "Determinant practice asks you to choose the fastest method: direct $2\\times2$ formula, expansion along a sparse row or column, or row reduction with determinant bookkeeping. After computing, interpret the value when the question asks about invertibility or systems.",
+        "What this means:\nDeterminant practice asks you to choose the fastest method: direct $2\\times2$ formula, expansion along a sparse row or column, or row reduction with determinant bookkeeping. After computing, interpret the value when the question asks about invertibility or systems.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\det A=0",
       sourceRefs: [
         {
@@ -1526,7 +1526,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A5.5 Maple-Style Matrix Commands",
       bodyMarkdown:
-        "The Maple-style workflow uses the LinearAlgebra package. Common commands include `Transpose(A)`, `MatrixInverse(A)`, `Determinant(A)`, and `LinearSolve(A,b)`. Use software to check arithmetic, but still state the mathematical criterion: compatible dimensions, invertibility, determinant value, or solution type.",
+        "What this means:\nThe Maple-style workflow uses the LinearAlgebra package. Common commands include `Transpose(A)`, `MatrixInverse(A)`, `Determinant(A)`, and `LinearSolve(A,b)`. Use software to check arithmetic, but still state the mathematical criterion: compatible dimensions, invertibility, determinant value, or solution type.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\texttt{Transpose(A)},\\quad\\texttt{MatrixInverse(A)},\\quad\\texttt{Determinant(A)}",
       sourceRefs: [
@@ -1556,7 +1556,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.P Chapter 5 Problem Strategy",
       bodyMarkdown:
-        "Chapter 5 problems mix matrix arithmetic, transposes, inverses, determinants, systems, and Maple checks. The reliable order is\n\n$$\\text{dimensions}\\to\\text{operation}\\to\\text{criterion}\\to\\text{interpretation}.$$\n\nCheck whether products exist, whether inverse/determinant tests apply, and whether the final answer should be a matrix, scalar, vector, or classification.",
+        "What this means:\nChapter 5 problems mix matrix arithmetic, transposes, inverses, determinants, systems, and Maple checks. The reliable order is\n\n$$\\text{dimensions}\\to\\text{operation}\\to\\text{criterion}\\to\\text{interpretation}.$$\n\nCheck whether products exist, whether inverse/determinant tests apply, and whether the final answer should be a matrix, scalar, vector, or classification.\n\nWhy this matters:\nMatrices package linear transformations and systems into arithmetic. Determinants and inverses tell you when that arithmetic is reversible.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.\n\nSmall example to anchor it:\nA $2\\times2$ matrix with determinant $0$ has no inverse, so do not start an inverse calculation until that test is passed.\n\nCommon trap:\nMultiplying matrices in an invalid order.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{dimensions}\\to\\text{operation}\\to\\text{criterion}\\to\\text{interpretation}",
       sourceRefs: [
@@ -1587,11 +1587,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.1-D",
       title: "Check compatible dimensions",
       promptMarkdown:
-        "If $A$ is $2\\times3$ and $B$ is $3\\times4$, decide whether $AB$ exists and give its size.",
+        "Goal: If $A$ is $2\\times3$ and $B$ is $3\\times4$, decide whether $AB$ exists and give its size. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The inner dimensions are $3$ and $3$, so $AB$ exists.",
         "The outer dimensions are $2$ and $4$.",
-        "Therefore $AB$ is $2\\times4$."
+        "Therefore $AB$ is $2\\times4$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown:
         "Always check dimensions before multiplying; do not start entry calculations until compatibility is confirmed.",
@@ -1614,11 +1619,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.1-T",
       title: "Multiply two small matrices",
       promptMarkdown:
-        "Compute $AB$ for $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$ and $B=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$.",
+        "Goal: Compute $AB$ for $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$ and $B=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: matrix multiplication and compatible dimensions.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Entry $(1,1)$ is $1\\cdot0+2\\cdot1=2$.",
         "Entry $(1,2)$ is $1\\cdot1+2\\cdot0=1$.",
-        "Entry $(2,1)$ is $3\\cdot0+4\\cdot1=4$ and entry $(2,2)$ is $3\\cdot1+4\\cdot0=3$."
+        "Entry $(2,1)$ is $3\\cdot0+4\\cdot1=4$ and entry $(2,2)$ is $3\\cdot1+4\\cdot0=3$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "$AB=\\begin{pmatrix}2&1\\\\4&3\\end{pmatrix}$.",
       sourceRefs: [
@@ -1640,11 +1650,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.1-T",
       title: "Expand a matrix equation",
       promptMarkdown:
-        "Expand $\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}5\\\\11\\end{pmatrix}$ as equations.",
+        "Goal: Expand $\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}5\\\\11\\end{pmatrix}$ as equations. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: matrix arithmetic and systems of linear equations.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "First row: $x+2y=5$.",
         "Second row: $3x+4y=11$.",
-        "The matrix equation is exactly this system."
+        "The matrix equation is exactly this system.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown:
         "Every row of $A$ gives one equation; every column corresponds to one unknown.",
@@ -1667,11 +1682,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.1-H",
       title: "Show non-commutativity",
       promptMarkdown:
-        "Use $A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$ and $B=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}$ to show $AB\\neq BA$.",
+        "Goal: Use $A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$ and $B=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}$ to show $AB\\neq BA$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$AB=\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}$.",
         "$BA=\\begin{pmatrix}1&1\\\\1&2\\end{pmatrix}$.",
-        "The two products are not equal."
+        "The two products are not equal.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown:
         "Do not rearrange matrix products unless a theorem specifically allows it.",
@@ -1694,11 +1714,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.1-C",
       title: "Compute a mixed matrix expression",
       promptMarkdown:
-        "For $A=\\begin{pmatrix}1&2\\\\0&-1\\end{pmatrix}$ and $B=\\begin{pmatrix}3&0\\\\4&5\\end{pmatrix}$, compute $2A-B$.",
+        "Goal: For $A=\\begin{pmatrix}1&2\\\\0&-1\\end{pmatrix}$ and $B=\\begin{pmatrix}3&0\\\\4&5\\end{pmatrix}$, compute $2A-B$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$2A=\\begin{pmatrix}2&4\\\\0&-2\\end{pmatrix}$.",
         "Subtract entrywise.",
-        "$2A-B=\\begin{pmatrix}-1&4\\\\-4&-7\\end{pmatrix}$."
+        "$2A-B=\\begin{pmatrix}-1&4\\\\-4&-7\\end{pmatrix}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "Entrywise operations require equal-sized matrices.",
       sourceRefs: [
@@ -1720,11 +1745,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.2-D",
       title: "Transpose a matrix",
       promptMarkdown:
-        "Find the transpose of $A=\\begin{pmatrix}1&2&3\\\\4&5&6\\end{pmatrix}$.",
+        "Goal: Find the transpose of $A=\\begin{pmatrix}1&2&3\\\\4&5&6\\end{pmatrix}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: transpose of a matrix; symmetric matrix; skew-symmetric matrix.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The first row becomes the first column.",
         "The second row becomes the second column.",
-        "$A^T=\\begin{pmatrix}1&4\\\\2&5\\\\3&6\\end{pmatrix}$."
+        "$A^T=\\begin{pmatrix}1&4\\\\2&5\\\\3&6\\end{pmatrix}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "A $2\\times3$ matrix transposes to a $3\\times2$ matrix.",
       sourceRefs: [
@@ -1746,11 +1776,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.2-T",
       title: "Use transpose for a dot product",
       promptMarkdown:
-        "For $a=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}$ and $b=\\begin{pmatrix}4\\\\0\\\\-1\\end{pmatrix}$, compute $a^Tb$.",
+        "Goal: For $a=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}$ and $b=\\begin{pmatrix}4\\\\0\\\\-1\\end{pmatrix}$, compute $a^Tb$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: uses of transposes in dot products, products, and symmetry checks.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$a^Tb$ is a $1\\times1$ matrix.",
         "Compute $1\\cdot4+2\\cdot0+3\\cdot(-1)$.",
-        "The value is $1$."
+        "The value is $1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "The transpose product recovers the usual dot product.",
       sourceRefs: [
@@ -1771,11 +1806,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000130",
       inventoryCode: "A5.2-H",
       title: "Apply the product transpose law",
-      promptMarkdown: "Simplify $(ABC)^T$.",
+      promptMarkdown:
+        "Goal: Simplify $(ABC)^T$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: transpose of a transpose; transpose properties for sums, scalar multiples, and products.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Transpose reverses the order of a product.",
         "Apply the rule repeatedly.",
-        "$(ABC)^T=C^TB^TA^T$."
+        "$(ABC)^T=C^TB^TA^T$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "The order reversal is not optional.",
       sourceRefs: [
@@ -1797,11 +1838,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.2-C",
       title: "Classify a symmetric matrix",
       promptMarkdown:
-        "Decide whether $A=\\begin{pmatrix}2&-1\\\\-1&3\\end{pmatrix}$ is symmetric.",
+        "Goal: Decide whether $A=\\begin{pmatrix}2&-1\\\\-1&3\\end{pmatrix}$ is symmetric. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: calculate transposes; use transpose identities.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Transpose the matrix.",
         "$A^T=\\begin{pmatrix}2&-1\\\\-1&3\\end{pmatrix}$.",
-        "This equals $A$."
+        "This equals $A$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "The matrix is symmetric.",
       sourceRefs: [
@@ -1823,11 +1869,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.3-D",
       title: "Check an inverse",
       promptMarkdown:
-        "Check whether $B=\\begin{pmatrix}1&-1\\\\0&1\\end{pmatrix}$ is the inverse of $A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$.",
+        "Goal: Check whether $B=\\begin{pmatrix}1&-1\\\\0&1\\end{pmatrix}$ is the inverse of $A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: inverse of a matrix; left inverse; right inverse; invertible/singular matrix.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $AB=\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}$.",
         "Compute $BA=\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}$.",
-        "Both products equal $I$."
+        "Both products equal $I$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "Therefore $B=A^{-1}$.",
       sourceRefs: [
@@ -1848,11 +1899,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000133",
       inventoryCode: "A5.3-T",
       title: "Simplify an inverse product",
-      promptMarkdown: "Assuming all inverses exist, simplify $(FGH)^{-1}$.",
+      promptMarkdown:
+        "Goal: Assuming all inverses exist, simplify $(FGH)^{-1}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Reverse the order of the factors.",
         "Invert each factor.",
-        "$(FGH)^{-1}=H^{-1}G^{-1}F^{-1}$."
+        "$(FGH)^{-1}=H^{-1}G^{-1}F^{-1}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "Never write $F^{-1}G^{-1}H^{-1}$ for the inverse of $FGH$.",
       sourceRefs: [
@@ -1874,11 +1931,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.3-T",
       title: "Read the inverse from an augmented matrix",
       promptMarkdown:
-        "If row reduction gives $(I\\mid X)$ from $(A\\mid I)$, what is $X$?",
+        "Goal: If row reduction gives $(I\\mid X)$ from $(A\\mid I)$, what is $X$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: calculating the inverse of a matrix by row-reducing (A | I).",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The row operations turn $A$ into $I$.",
         "The same operations turn $I$ into the inverse of $A$.",
-        "Therefore the right-hand block is $A^{-1}$."
+        "Therefore the right-hand block is $A^{-1}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "$X=A^{-1}$.",
       sourceRefs: [
@@ -1900,11 +1962,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.3-T",
       title: "Use the $2\\times2$ inverse formula",
       promptMarkdown:
-        "Find the inverse of $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$.",
+        "Goal: Find the inverse of $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: inverse of a 2 x 2 matrix.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $ad-bc=1\\cdot4-2\\cdot3=-2$.",
         "Swap the diagonal entries and negate the off-diagonal entries.",
-        "$A^{-1}=\\frac{1}{-2}\\begin{pmatrix}4&-2\\\\-3&1\\end{pmatrix}$."
+        "$A^{-1}=\\frac{1}{-2}\\begin{pmatrix}4&-2\\\\-3&1\\end{pmatrix}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "$A^{-1}=\\begin{pmatrix}-2&1\\\\3/2&-1/2\\end{pmatrix}$.",
       sourceRefs: [
@@ -1926,11 +1993,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.3-T",
       title: "Solve using a known inverse",
       promptMarkdown:
-        "If $A^{-1}=\\begin{pmatrix}1&-1\\\\0&1\\end{pmatrix}$ and $b=\\begin{pmatrix}3\\\\5\\end{pmatrix}$, find $x$.",
+        "Goal: If $A^{-1}=\\begin{pmatrix}1&-1\\\\0&1\\end{pmatrix}$ and $b=\\begin{pmatrix}3\\\\5\\end{pmatrix}$, find $x$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $x=A^{-1}b$.",
         "Compute $\\begin{pmatrix}1&-1\\\\0&1\\end{pmatrix}\\begin{pmatrix}3\\\\5\\end{pmatrix}$.",
-        "The result is $\\begin{pmatrix}-2\\\\5\\end{pmatrix}$."
+        "The result is $\\begin{pmatrix}-2\\\\5\\end{pmatrix}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "The solution is $x=(-2,5)$.",
       sourceRefs: [
@@ -1952,11 +2024,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.3-H",
       title: "Use the homogeneous criterion",
       promptMarkdown:
-        "Explain why a square matrix with a non-zero solution of $Ax=0$ cannot be invertible.",
+        "Goal: Explain why a square matrix with a non-zero solution of $Ax=0$ cannot be invertible. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Assume $A$ were invertible.",
         "Multiply $Ax=0$ by $A^{-1}$ on the left.",
-        "Then $x=A^{-1}0=0$, contradicting the non-zero solution."
+        "Then $x=A^{-1}0=0$, contradicting the non-zero solution.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "A non-trivial homogeneous solution proves singularity.",
       sourceRefs: [
@@ -1977,11 +2054,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000138",
       inventoryCode: "A5.3-C",
       title: "Decide invertibility and compute",
-      promptMarkdown: "Find the inverse of $\\begin{pmatrix}2&1\\\\5&3\\end{pmatrix}$.",
+      promptMarkdown:
+        "Goal: Find the inverse of $\\begin{pmatrix}2&1\\\\5&3\\end{pmatrix}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute the determinant: $2\\cdot3-1\\cdot5=1$.",
         "Apply the formula.",
-        "The inverse is $\\begin{pmatrix}3&-1\\\\-5&2\\end{pmatrix}$."
+        "The inverse is $\\begin{pmatrix}3&-1\\\\-5&2\\end{pmatrix}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown:
         "Because the determinant is non-zero, the matrix is invertible.",
@@ -2003,11 +2086,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000139",
       inventoryCode: "A5.4-D",
       title: "Compute a $2\\times2$ determinant",
-      promptMarkdown: "Evaluate $\\det\\begin{pmatrix}2&-4\\\\-3&4\\end{pmatrix}$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\det\\begin{pmatrix}2&-4\\\\-3&4\\end{pmatrix}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $ad-bc$.",
         "$2\\cdot4-(-4)(-3)=8-12$.",
-        "The determinant is $-4$."
+        "The determinant is $-4$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "A negative determinant means orientation is reversed.",
       sourceRefs: [
@@ -2029,11 +2118,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.4-T",
       title: "Expand along a row",
       promptMarkdown:
-        "Evaluate $\\det\\begin{pmatrix}1&0&2\\\\0&3&0\\\\4&0&5\\end{pmatrix}$ by expanding along row 2.",
+        "Goal: Evaluate $\\det\\begin{pmatrix}1&0&2\\\\0&3&0\\\\4&0&5\\end{pmatrix}$ by expanding along row 2. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: definition of a determinant through minors and recursive expansion.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Only the middle entry of row 2 contributes.",
         "Its sign is positive because $(-1)^{2+2}=1$.",
-        "The minor is $\\det\\begin{pmatrix}1&2\\\\4&5\\end{pmatrix}=5-8=-3$."
+        "The minor is $\\det\\begin{pmatrix}1&2\\\\4&5\\end{pmatrix}=5-8=-3$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "The determinant is $3(-3)=-9$.",
       sourceRefs: [
@@ -2055,11 +2149,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.4-T",
       title: "Track a row swap",
       promptMarkdown:
-        "If $U$ is obtained from $A$ by one row swap and $\\det(U)=6$, find $\\det(A)$.",
+        "Goal: If $U$ is obtained from $A$ by one row swap and $\\det(U)=6$, find $\\det(A)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: properties of determinants, including row-operation effects and determinant of a product.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "One row swap changes the sign.",
         "$\\det(U)=-\\det(A)$.",
-        "So $\\det(A)=-6$."
+        "So $\\det(A)=-6$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown:
         "Track row-operation effects whenever using elimination for determinants.",
@@ -2082,11 +2181,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.4-T",
       title: "Use echelon form",
       promptMarkdown:
-        "A matrix is row-reduced to upper triangular form with diagonal entries $2,-3,4$ using one row swap and no row scaling. Find the original determinant.",
+        "Goal: A matrix is row-reduced to upper triangular form with diagonal entries $2,-3,4$ using one row swap and no row scaling. Find the original determinant. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: efficient numerical evaluation of determinants using row-echelon form.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The triangular determinant is $2(-3)4=-24$.",
         "One row swap reversed the sign.",
-        "The original determinant is $24$."
+        "The original determinant is $24$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown:
         "The determinant bookkeeping is as important as the elimination arithmetic.",
@@ -2109,11 +2213,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.4-T",
       title: "Use determinant to decide uniqueness",
       promptMarkdown:
-        "For $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$, decide whether $Ax=b$ has a unique solution for every $b\\in\\mathbb{R}^2$.",
+        "Goal: For $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$, decide whether $Ax=b$ has a unique solution for every $b\\in\\mathbb{R}^2$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: determinants and solutions of Ax = b, including determinant tests for invertibility.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$\\det(A)=1\\cdot4-2\\cdot3=-2$.",
         "The determinant is non-zero.",
-        "So $A$ is invertible."
+        "So $A$ is invertible.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "$Ax=b$ has a unique solution for every right-hand side $b$.",
       sourceRefs: [
@@ -2134,11 +2243,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000144",
       inventoryCode: "A5.4-H",
       title: "Find determinant of an inverse",
-      promptMarkdown: "If $\\det(A)=5$, find $\\det(A^{-1})$.",
+      promptMarkdown:
+        "Goal: If $\\det(A)=5$, find $\\det(A^{-1})$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $AA^{-1}=I$.",
         "$\\det(A)\\det(A^{-1})=\\det(I)=1$.",
-        "So $\\det(A^{-1})=1/5$."
+        "So $\\det(A^{-1})=1/5$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "The inverse determinant is reciprocal, not negative.",
       sourceRefs: [
@@ -2160,11 +2275,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.4-C",
       title: "Compute and interpret",
       promptMarkdown:
-        "Compute $\\det\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$ and interpret invertibility.",
+        "Goal: Compute $\\det\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$ and interpret invertibility. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$\\det=1\\cdot4-2\\cdot2=0$.",
         "A zero determinant means the matrix is singular.",
-        "So the matrix has no inverse."
+        "So the matrix has no inverse.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown:
         "The determinant calculation gives the invertibility classification.",
@@ -2186,11 +2306,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000146",
       inventoryCode: "A5.5-A",
       title: "Choose a Maple command",
-      promptMarkdown: "Which Maple-style command computes $\\det(A)$?",
+      promptMarkdown:
+        "Goal: Which Maple-style command computes $\\det(A)$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The determinant is a scalar attached to a square matrix.",
         "The LinearAlgebra command name is `Determinant`.",
-        "Apply it to the matrix argument."
+        "Apply it to the matrix argument.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown: "Use `Determinant(A)`.",
       sourceRefs: [
@@ -2212,11 +2338,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "A5.P-Q",
       title: "Use the A5 checklist",
       promptMarkdown:
-        "What should you check before multiplying $AB$ and before using $A^{-1}$?",
+        "Goal: What should you check before multiplying $AB$ and before using $A^{-1}$? Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: matrix operations, products, transpose, inverse, determinants, systems, applications, Maple.",
+        "Write the formal anchor before calculating: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For $AB$, check inner dimensions.",
         "For $A^{-1}$, check that $A$ is square and invertible.",
-        "Use determinant or row reduction to test invertibility when needed."
+        "Use determinant or row reduction to test invertibility when needed.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Multiplying matrices in an invalid order."
       ],
       conclusionMarkdown:
         "Most A5 errors come from using an operation before checking its hypotheses.",
@@ -8199,7 +8330,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "matrix-inverse-determinant",
       title: "A5: Inverse and Determinant Trainer",
       promptMarkdown:
-        "Use the inverse and determinant trainer to connect the visual model to the formal chapter method.",
+        "Use the inverse and determinant trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -8221,7 +8352,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "line-plane-explorer",
       title: "A5: Line and Plane Explorer",
       promptMarkdown:
-        "Use the line and plane explorer to connect the visual model to the formal chapter method.",
+        "Use the line and plane explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -8243,7 +8374,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "proof-step-fill",
       title: "A5: Proof Step-Fill Trainer",
       promptMarkdown:
-        "Use the proof step-fill trainer to connect the visual model to the formal chapter method.",
+        "Use the proof step-fill trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -8265,7 +8396,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "parameter-gaussian-trainer",
       title: "A5: Parameter System and Gaussian Elimination Trainer",
       promptMarkdown:
-        "Use the parameter system and gaussian elimination trainer to connect the visual model to the formal chapter method.",
+        "Use the parameter system and gaussian elimination trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -8287,7 +8418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "scalar-triple-volume",
       title: "A5: Scalar Triple Product and Volume Lab",
       promptMarkdown:
-        "Use the scalar triple product and volume lab to connect the visual model to the formal chapter method.",
+        "Use the scalar triple product and volume lab to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -8309,7 +8440,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "maple-sandbox",
       title: "A5: Maple-Style Command Sandbox",
       promptMarkdown:
-        "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+        "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,

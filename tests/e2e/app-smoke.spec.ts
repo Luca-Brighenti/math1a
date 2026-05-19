@@ -3,9 +3,16 @@ import type { Locator, Page } from "@playwright/test";
 
 async function scrollUntilVisible(page: Page, locator: Locator) {
   for (let attempt = 0; attempt < 12; attempt += 1) {
-    if ((await locator.count()) > 0 && (await locator.first().isVisible())) {
-      await locator.first().scrollIntoViewIfNeeded();
-      return;
+    try {
+      const firstMatch = locator.first();
+      if ((await locator.count()) > 0 && (await firstMatch.isVisible())) {
+        await firstMatch.scrollIntoViewIfNeeded();
+        if (await firstMatch.isVisible()) {
+          return;
+        }
+      }
+    } catch {
+      // The page can re-render while lazy chapter panels mount; retry with a fresh locator.
     }
 
     await page.evaluate(() => {

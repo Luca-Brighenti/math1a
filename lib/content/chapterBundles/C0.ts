@@ -76,7 +76,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001473"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Core method: Use source references, selected answers, and notation conventions as a study workflow. Formal anchor: calculus notation and answer conventions. Common trap: Treating answer tables as a substitute for worked reasoning. Exam move: Use selected answers to check the final form after completing the method. This lesson is tied to C0.1 Preface, syllabus, and problem guidance and is included as an exam-ready study unit for C0. Calculus Source Logistics and Back Matter."
+        "What this means:\nAn application starts by translating words, diagrams, or graphs into mathematical objects before using a rule. The focus here is calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. The formal anchor is calculus notation and answer conventions.\n\nWhy this matters:\nThis reference chapter sets notation and study workflow for calculus so limits, derivatives, and integrals use consistent symbols from the beginning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use source references, selected answers, and notation conventions as a study workflow.\n\nSmall example to anchor it:\nIf a problem writes $f'(a)$, read it as the derivative evaluated at the input $a$, not as a new unrelated function.\n\nCommon trap:\nTreating answer tables as a substitute for worked reasoning.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor calculus notation and answer conventions, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000149",
@@ -104,7 +104,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001483"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Core method: Use source references, selected answers, and notation conventions as a study workflow. Formal anchor: calculus notation and answer conventions. Common trap: Treating answer tables as a substitute for worked reasoning. Exam move: Use selected answers to check the final form after completing the method. This lesson is tied to C0.1 Preface, syllabus, and problem guidance and is included as an exam-ready study unit for C0. Calculus Source Logistics and Back Matter."
+        "What this means:\nAn application starts by translating words, diagrams, or graphs into mathematical objects before using a rule. The focus here is calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. The formal anchor is calculus notation and answer conventions.\n\nWhy this matters:\nThis reference chapter sets notation and study workflow for calculus so limits, derivatives, and integrals use consistent symbols from the beginning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use source references, selected answers, and notation conventions as a study workflow.\n\nSmall example to anchor it:\nIf a problem writes $f'(a)$, read it as the derivative evaluated at the input $a$, not as a new unrelated function.\n\nCommon trap:\nTreating answer tables as a substitute for worked reasoning.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor calculus notation and answer conventions, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000150",
@@ -132,7 +132,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001493"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Core method: Use source references, selected answers, and notation conventions as a study workflow. Formal anchor: calculus notation and answer conventions. Common trap: Treating answer tables as a substitute for worked reasoning. Exam move: Use selected answers to check the final form after completing the method. This lesson is tied to C0.2 Calculus selected answers and index and is included as an exam-ready study unit for C0. Calculus Source Logistics and Back Matter."
+        "What this means:\nA computation is a repeatable method. Set up the notation first, then carry out the algebra one small step at a time. The focus here is selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. The formal anchor is calculus notation and answer conventions.\n\nWhy this matters:\nThis reference chapter sets notation and study workflow for calculus so limits, derivatives, and integrals use consistent symbols from the beginning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use source references, selected answers, and notation conventions as a study workflow.\n\nSmall example to anchor it:\nIf a problem writes $f'(a)$, read it as the derivative evaluated at the input $a$, not as a new unrelated function.\n\nCommon trap:\nTreating answer tables as a substitute for worked reasoning.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor calculus notation and answer conventions, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000151",
@@ -160,7 +160,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001503"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Core method: Use source references, selected answers, and notation conventions as a study workflow. Formal anchor: calculus notation and answer conventions. Common trap: Treating answer tables as a substitute for worked reasoning. Exam move: Use selected answers to check the final form after completing the method. This lesson is tied to C0.2 Calculus selected answers and index and is included as an exam-ready study unit for C0. Calculus Source Logistics and Back Matter."
+        "What this means:\nAn application starts by translating words, diagrams, or graphs into mathematical objects before using a rule. The focus here is calculus index terms as search metadata and coverage cross-check anchors for the app's content library. The formal anchor is calculus notation and answer conventions.\n\nWhy this matters:\nThis reference chapter sets notation and study workflow for calculus so limits, derivatives, and integrals use consistent symbols from the beginning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use source references, selected answers, and notation conventions as a study workflow.\n\nSmall example to anchor it:\nIf a problem writes $f'(a)$, read it as the derivative evaluated at the input $a$, not as a new unrelated function.\n\nCommon trap:\nTreating answer tables as a substitute for worked reasoning.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor calculus notation and answer conventions, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -175,7 +175,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C0.1-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Core method: Use source references, selected answers, and notation conventions as a study workflow. Formal anchor: calculus notation and answer conventions. Common trap: Treating answer tables as a substitute for worked reasoning. Exam move: Use selected answers to check the final form after completing the method. This lesson is tied to C0.1 Preface, syllabus, and problem guidance and is included as an exam-ready study unit for C0. Calculus Source Logistics and Back Matter.",
+        "What this means:\nAn application starts by translating words, diagrams, or graphs into mathematical objects before using a rule. The focus here is calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. The formal anchor is calculus notation and answer conventions.\n\nWhy this matters:\nThis reference chapter sets notation and study workflow for calculus so limits, derivatives, and integrals use consistent symbols from the beginning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use source references, selected answers, and notation conventions as a study workflow.\n\nSmall example to anchor it:\nIf a problem writes $f'(a)$, read it as the derivative evaluated at the input $a$, not as a new unrelated function.\n\nCommon trap:\nTreating answer tables as a substitute for worked reasoning.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor calculus notation and answer conventions, then try the worked example without looking at the solution steps.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -204,7 +204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C0.1-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Core method: Use source references, selected answers, and notation conventions as a study workflow. Formal anchor: calculus notation and answer conventions. Common trap: Treating answer tables as a substitute for worked reasoning. Exam move: Use selected answers to check the final form after completing the method. This lesson is tied to C0.1 Preface, syllabus, and problem guidance and is included as an exam-ready study unit for C0. Calculus Source Logistics and Back Matter.",
+        "What this means:\nAn application starts by translating words, diagrams, or graphs into mathematical objects before using a rule. The focus here is calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. The formal anchor is calculus notation and answer conventions.\n\nWhy this matters:\nThis reference chapter sets notation and study workflow for calculus so limits, derivatives, and integrals use consistent symbols from the beginning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use source references, selected answers, and notation conventions as a study workflow.\n\nSmall example to anchor it:\nIf a problem writes $f'(a)$, read it as the derivative evaluated at the input $a$, not as a new unrelated function.\n\nCommon trap:\nTreating answer tables as a substitute for worked reasoning.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor calculus notation and answer conventions, then try the worked example without looking at the solution steps.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -233,7 +233,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C0.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Core method: Use source references, selected answers, and notation conventions as a study workflow. Formal anchor: calculus notation and answer conventions. Common trap: Treating answer tables as a substitute for worked reasoning. Exam move: Use selected answers to check the final form after completing the method. This lesson is tied to C0.2 Calculus selected answers and index and is included as an exam-ready study unit for C0. Calculus Source Logistics and Back Matter.",
+        "What this means:\nA computation is a repeatable method. Set up the notation first, then carry out the algebra one small step at a time. The focus here is selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. The formal anchor is calculus notation and answer conventions.\n\nWhy this matters:\nThis reference chapter sets notation and study workflow for calculus so limits, derivatives, and integrals use consistent symbols from the beginning.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Use source references, selected answers, and notation conventions as a study workflow.\n\nSmall example to anchor it:\nIf a problem writes $f'(a)$, read it as the derivative evaluated at the input $a$, not as a new unrelated function.\n\nCommon trap:\nTreating answer tables as a substitute for worked reasoning.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor calculus notation and answer conventions, then try the worked example without looking at the solution steps.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -262,7 +262,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C0.2-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Core method: Use source references, selected answers, and notation conventions as a study workflow. Formal anchor: calculus notation and answer conventions. Common trap: Treating answer tables as a substitute for worked reasoning. Exam move: Use selected answers to check the final form after completing the method. This lesson is tied to C0.2 Calculus selected answers and index and is included as an exam-ready study unit for C0. Calculus Source Logistics and Back Matter.",
+        "What this means:\nAn application starts by translating words, diagrams, or graphs into mathematical objects before using a rule. The focus here is calculus index terms as search metadata and coverage cross-check anchors for the app's content library. The formal anchor is calculus notation and answer conventions.\n\nWhy this matters:\nThis reference chapter sets notation and study workflow for calculus so limits, derivatives, and integrals use consistent symbols from the beginning.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Use source references, selected answers, and notation conventions as a study workflow.\n\nSmall example to anchor it:\nIf a problem writes $f'(a)$, read it as the derivative evaluated at the input $a$, not as a new unrelated function.\n\nCommon trap:\nTreating answer tables as a substitute for worked reasoning.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor calculus notation and answer conventions, then try the worked example without looking at the solution steps.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -292,16 +292,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C0.1-A",
       title: "Worked example for C0.1-A",
       promptMarkdown:
-        "Use the notes' application material to handle: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations.",
+        "Goal: Handle this application task: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
-        "Identify the item as a application task from C0.1 Preface, syllabus, and problem guidance.",
+        "Read the problem and identify the chapter idea: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations.",
+        "Write the formal anchor before calculating: calculus notation and answer conventions.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
+        "Identify the target as a application task and write the quantity or statement you need to find.",
         "Write the formal anchor first: calculus notation and answer conventions.",
         "Use source references, selected answers, and notation conventions as a study workflow.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Use selected answers to check the final form after completing the method."
+        "Carry out the algebra or reasoning one line at a time, checking every condition from the lesson.",
+        "Exam check: Use selected answers to check the final form after completing the method.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Treating answer tables as a substitute for worked reasoning."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The exam move is to use selected answers to check the final form after completing the method. You should now be able to explain why the method applies, not just copy the final answer.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -321,16 +326,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C0.1-A",
       title: "Worked example for C0.1-A",
       promptMarkdown:
-        "Use the notes' application material to handle: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers.",
+        "Goal: Handle this application task: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
-        "Identify the item as a application task from C0.1 Preface, syllabus, and problem guidance.",
+        "Read the problem and identify the chapter idea: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers.",
+        "Write the formal anchor before calculating: calculus notation and answer conventions.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
+        "Identify the target as a application task and write the quantity or statement you need to find.",
         "Write the formal anchor first: calculus notation and answer conventions.",
         "Use source references, selected answers, and notation conventions as a study workflow.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Use selected answers to check the final form after completing the method."
+        "Carry out the algebra or reasoning one line at a time, checking every condition from the lesson.",
+        "Exam check: Use selected answers to check the final form after completing the method.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Treating answer tables as a substitute for worked reasoning."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The exam move is to use selected answers to check the final form after completing the method. You should now be able to explain why the method applies, not just copy the final answer.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -350,16 +360,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C0.2-C",
       title: "Worked example for C0.2-C",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking.",
+        "Goal: Handle this worked examples task: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C0.2 Calculus selected answers and index.",
+        "Read the problem and identify the chapter idea: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking.",
+        "Write the formal anchor before calculating: calculus notation and answer conventions.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
+        "Identify the target as a computation task and write the quantity or statement you need to find.",
         "Write the formal anchor first: calculus notation and answer conventions.",
         "Use source references, selected answers, and notation conventions as a study workflow.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Use selected answers to check the final form after completing the method."
+        "Carry out the algebra or reasoning one line at a time, checking every condition from the lesson.",
+        "Exam check: Use selected answers to check the final form after completing the method.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Treating answer tables as a substitute for worked reasoning."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The exam move is to use selected answers to check the final form after completing the method. You should now be able to explain why the method applies, not just copy the final answer.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -379,16 +394,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C0.2-A",
       title: "Worked example for C0.2-A",
       promptMarkdown:
-        "Use the notes' application material to handle: calculus index terms as search metadata and coverage cross-check anchors for the app's content library.",
+        "Goal: Handle this application task: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
-        "Identify the item as a application task from C0.2 Calculus selected answers and index.",
+        "Read the problem and identify the chapter idea: calculus index terms as search metadata and coverage cross-check anchors for the app's content library.",
+        "Write the formal anchor before calculating: calculus notation and answer conventions.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
+        "Identify the target as a application task and write the quantity or statement you need to find.",
         "Write the formal anchor first: calculus notation and answer conventions.",
         "Use source references, selected answers, and notation conventions as a study workflow.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Use selected answers to check the final form after completing the method."
+        "Carry out the algebra or reasoning one line at a time, checking every condition from the lesson.",
+        "Exam check: Use selected answers to check the final form after completing the method.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Treating answer tables as a substitute for worked reasoning."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The exam move is to use selected answers to check the final form after completing the method. You should now be able to explain why the method applies, not just copy the final answer.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -519,7 +539,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -553,7 +573,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(2,2,7)",
       sourceRefs: [
         {
@@ -582,7 +602,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           id: "00000007-0000-4000-8000-000000001473-3",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use source references, selected answers, and notation conventions as a study workflow."
+            "Apply the course technique: Use source references, selected answers, and notation conventions as a study workflow."
         },
         {
           id: "00000007-0000-4000-8000-000000001473-4",
@@ -606,7 +626,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -640,7 +660,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -674,7 +694,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -703,7 +723,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           id: "00000007-0000-4000-8000-000000001483-3",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use source references, selected answers, and notation conventions as a study workflow."
+            "Apply the course technique: Use source references, selected answers, and notation conventions as a study workflow."
         },
         {
           id: "00000007-0000-4000-8000-000000001483-4",
@@ -727,7 +747,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -761,7 +781,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -795,7 +815,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -824,7 +844,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           id: "00000007-0000-4000-8000-000000001493-3",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use source references, selected answers, and notation conventions as a study workflow."
+            "Apply the course technique: Use source references, selected answers, and notation conventions as a study workflow."
         },
         {
           id: "00000007-0000-4000-8000-000000001493-4",
@@ -848,7 +868,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -882,7 +902,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -916,7 +936,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -945,7 +965,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           id: "00000007-0000-4000-8000-000000001503-3",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use source references, selected answers, and notation conventions as a study workflow."
+            "Apply the course technique: Use source references, selected answers, and notation conventions as a study workflow."
         },
         {
           id: "00000007-0000-4000-8000-000000001503-4",
@@ -969,7 +989,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {

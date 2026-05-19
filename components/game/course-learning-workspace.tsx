@@ -616,6 +616,14 @@ function LearnPanel({
         <Metric label="Reviewed reference" value={statusCounts["reviewed-reference"]} />
         <Metric label="Generated leaves" value={statusCounts.generated} />
       </dl>
+      <div className="rounded-md border border-primary/20 bg-primary/5 p-3 text-sm leading-6">
+        <p className="font-semibold text-primary">Start from scratch path</p>
+        <p className="mt-1 text-muted-foreground">
+          Read each lesson in order: meaning, purpose, method, small example, trap, then
+          the ready check. Every formula below is rendered for reading; only answers you
+          type in Practice use LaTeX input.
+        </p>
+      </div>
       {lessons.map((lesson) => {
         const linkedQuality = qualityEntries.find((entry) =>
           entry.leafKey.startsWith(`${lesson.inventoryCode}#`)
@@ -644,11 +652,7 @@ function LearnPanel({
             <h3 className="mt-2 text-base font-semibold">
               <MathText text={lesson.title} />
             </h3>
-            <MathText
-              as="div"
-              className="mt-2 text-sm leading-6 text-muted-foreground"
-              text={lesson.bodyMarkdown}
-            />
+            <LessonBodyText text={lesson.bodyMarkdown} />
             {lesson.bodyLatex ? (
               <div className="mt-3 rounded border border-border bg-white px-3 py-2 text-sm">
                 Formal anchor: <InlineMath latex={lesson.bodyLatex} />
@@ -659,6 +663,80 @@ function LearnPanel({
       })}
     </div>
   );
+}
+
+const TEACHING_SECTION_HEADINGS = [
+  "What this means",
+  "Why this matters",
+  "How to use it",
+  "Small example to anchor it",
+  "Common trap",
+  "Before you practise"
+] as const;
+
+type TeachingSectionHeading = (typeof TEACHING_SECTION_HEADINGS)[number];
+
+interface TeachingSection {
+  body: string;
+  heading: TeachingSectionHeading | "";
+}
+
+function LessonBodyText({ text }: { text: string }) {
+  const sections = React.useMemo(() => splitTeachingSections(text), [text]);
+
+  if (sections.length === 1 && sections[0]?.heading === "") {
+    return (
+      <MathText
+        as="div"
+        className="mt-2 text-sm leading-6 text-muted-foreground"
+        text={text}
+      />
+    );
+  }
+
+  return (
+    <div className="mt-3 grid gap-3">
+      {sections.map((section) => (
+        <section
+          className="rounded border border-border bg-white px-3 py-2"
+          key={section.heading}
+        >
+          <h4 className="text-xs font-semibold uppercase tracking-wide text-primary">
+            {section.heading}
+          </h4>
+          <MathText
+            as="div"
+            className="mt-1 text-sm leading-6 text-muted-foreground"
+            text={section.body}
+          />
+        </section>
+      ))}
+    </div>
+  );
+}
+
+function splitTeachingSections(text: string): TeachingSection[] {
+  const headingPattern = new RegExp(
+    `(?:^|\\n\\n)(${TEACHING_SECTION_HEADINGS.join("|")}):\\n?`,
+    "g"
+  );
+  const matches = [...text.matchAll(headingPattern)];
+
+  if (matches.length === 0) {
+    return [{ body: text.trim(), heading: "" }];
+  }
+
+  return matches
+    .map((match, index): TeachingSection => {
+      const heading = match[1] as TeachingSectionHeading;
+      const start = (match.index ?? 0) + match[0].length;
+      const end = matches[index + 1]?.index ?? text.length;
+      return {
+        body: text.slice(start, end).trim(),
+        heading
+      };
+    })
+    .filter((section) => section.body.length > 0);
 }
 
 function ExamplesPanel({ examples }: { examples: WorkedExample[] }) {

@@ -102,7 +102,7 @@
         "00000007-0000-4000-8000-000000000034",
         "00000007-0000-4000-8000-000000000035"
       ],
-      "lessonMarkdown": "A scalar quantity is described by size only, such as mass, temperature, or distance. A vector quantity needs both size and direction, such as displacement, velocity, force, or an electric field. In MATH1A the notation $\\mathbf{a}$ represents the vector and $\\|\\mathbf{a}\\|$ represents its magnitude.\n\nThe exam habit is to separate the object from its size: $\\mathbf{a}$ is not the same thing as $\\|\\mathbf{a}\\|$. A displacement of 5 metres east and a displacement of 5 metres north have the same magnitude but are different vectors."
+      "lessonMarkdown": "What this means:\nA scalar quantity is described by size only, such as mass, temperature, or distance. A vector quantity needs both size and direction, such as displacement, velocity, force, or an electric field. In MATH1A the notation $\\mathbf{a}$ represents the vector and $\\|\\mathbf{a}\\|$ represents its magnitude.\n\nThe exam habit is to separate the object from its size: $\\mathbf{a}$ is not the same thing as $\\|\\mathbf{a}\\|$. A displacement of 5 metres east and a displacement of 5 metres north have the same magnitude but are different vectors.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000005",
@@ -130,7 +130,7 @@
         "00000007-0000-4000-8000-000000000044",
         "00000007-0000-4000-8000-000000000045"
       ],
-      "lessonMarkdown": "The first model of a vector in the notes is geometric: a directed line segment with length and direction. It is a free vector, so moving the arrow without rotating or stretching it does not change the vector. Two geometric vectors are equal exactly when they have the same magnitude and direction.\n\nThis viewpoint is the bridge to proofs. If $\\overrightarrow{AB}=\\overrightarrow{CD}$, then the arrows are parallel, have the same length, and point in the same direction."
+      "lessonMarkdown": "What this means:\nThe first model of a vector in the notes is geometric: a directed line segment with length and direction. It is a free vector, so moving the arrow without rotating or stretching it does not change the vector. Two geometric vectors are equal exactly when they have the same magnitude and direction.\n\nThis viewpoint is the bridge to proofs. If $\\overrightarrow{AB}=\\overrightarrow{CD}$, then the arrows are parallel, have the same length, and point in the same direction.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000006",
@@ -158,7 +158,7 @@
         "00000007-0000-4000-8000-000000000054",
         "00000007-0000-4000-8000-000000000055"
       ],
-      "lessonMarkdown": "Two-dimensional vector problems often start from a distance and a bearing. With $\\mathbf{i}$ east and $\\mathbf{j}$ north, a distance $d$ on bearing $\\theta$ has components\n\n$$d(\\sin\\theta\\,\\mathbf{i}+\\cos\\theta\\,\\mathbf{j})$$\n\nbecause bearings are measured clockwise from north. If the angle is measured from the positive east axis instead, swap the sine/cosine convention to the standard Cartesian form."
+      "lessonMarkdown": "What this means:\nTwo-dimensional vector problems often start from a distance and a bearing. With $\\mathbf{i}$ east and $\\mathbf{j}$ north, a distance $d$ on bearing $\\theta$ has components\n\n$$d(\\sin\\theta\\,\\mathbf{i}+\\cos\\theta\\,\\mathbf{j})$$\n\nbecause bearings are measured clockwise from north. If the angle is measured from the positive east axis instead, swap the sine/cosine convention to the standard Cartesian form.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000007",
@@ -186,7 +186,7 @@
         "00000007-0000-4000-8000-000000000064",
         "00000007-0000-4000-8000-000000000065"
       ],
-      "lessonMarkdown": "The zero vector $\\mathbf{0}$ has magnitude 0 and no preferred direction. Vector addition is the head-to-tail rule, and the parallelogram rule is the same addition drawn with a common tail. The negative vector $-\\mathbf{a}$ has the same magnitude as $\\mathbf{a}$ but the opposite direction. Subtraction means adding the negative:\n\n$$\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})$$\n\nScalar multiplication changes length by $|\\lambda|$ and reverses direction when $\\lambda<0$."
+      "lessonMarkdown": "What this means:\nThe zero vector $\\mathbf{0}$ has magnitude 0 and no preferred direction. Vector addition is the head-to-tail rule, and the parallelogram rule is the same addition drawn with a common tail. The negative vector $-\\mathbf{a}$ has the same magnitude as $\\mathbf{a}$ but the opposite direction. Subtraction means adding the negative:\n\n$$\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})$$\n\nScalar multiplication changes length by $|\\lambda|$ and reverses direction when $\\lambda<0$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000008",
@@ -214,7 +214,7 @@
         "00000007-0000-4000-8000-000000000074",
         "00000007-0000-4000-8000-000000000075"
       ],
-      "lessonMarkdown": "The worked examples in this section train a repeatable proof pattern: name the relevant points, rewrite arrows using head-to-tail addition, and compare scalar multiples when proving parallelism or segment ratios. The essential identity is\n\n$$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$$\n\nFor medians and fixed-ratio division, introduce midpoint or ratio points with vector equations rather than relying on a diagram."
+      "lessonMarkdown": "What this means:\nThe worked examples in this section train a repeatable proof pattern: name the relevant points, rewrite arrows using head-to-tail addition, and compare scalar multiples when proving parallelism or segment ratios. The essential identity is\n\n$$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$$\n\nFor medians and fixed-ratio division, introduce midpoint or ratio points with vector equations rather than relying on a diagram.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000009",
@@ -242,7 +242,7 @@
         "00000007-0000-4000-8000-000000000084",
         "00000007-0000-4000-8000-000000000085"
       ],
-      "lessonMarkdown": "A coordinate vector records a vector by its components. In $\\mathbb{R}^n$, write $\\mathbf{u}=(u_1,u_2,\\ldots,u_n)$, usually as a column when doing linear algebra. Algebraic operations happen component by component:\n\n$$\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)$$\n\nand\n\n$$\\lambda\\mathbf{u}=(\\lambda u_1,\\ldots,\\lambda u_n).$$"
+      "lessonMarkdown": "What this means:\nA coordinate vector records a vector by its components. In $\\mathbb{R}^n$, write $\\mathbf{u}=(u_1,u_2,\\ldots,u_n)$, usually as a column when doing linear algebra. Algebraic operations happen component by component:\n\n$$\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)$$\n\nand\n\n$$\\lambda\\mathbf{u}=(\\lambda u_1,\\ldots,\\lambda u_n).$$\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000010",
@@ -270,7 +270,7 @@
         "00000007-0000-4000-8000-000000000094",
         "00000007-0000-4000-8000-000000000095"
       ],
-      "lessonMarkdown": "In $\\mathbb{R}^2$, coordinate vectors and geometric vectors describe the same operations in different languages. Adding components matches the head-to-tail geometric rule, and scalar multiplication matches stretching or reversing the arrow.\n\nIf $\\mathbf{u}=(a,b)$ and $\\mathbf{v}=(\\alpha,\\beta)$, then\n\n$$\\mathbf{u}+\\mathbf{v}=(a+\\alpha,b+\\beta).$$"
+      "lessonMarkdown": "What this means:\nIn $\\mathbb{R}^2$, coordinate vectors and geometric vectors describe the same operations in different languages. Adding components matches the head-to-tail geometric rule, and scalar multiplication matches stretching or reversing the arrow.\n\nIf $\\mathbf{u}=(a,b)$ and $\\mathbf{v}=(\\alpha,\\beta)$, then\n\n$$\\mathbf{u}+\\mathbf{v}=(a+\\alpha,b+\\beta).$$\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000011",
@@ -298,7 +298,7 @@
         "00000007-0000-4000-8000-000000000104",
         "00000007-0000-4000-8000-000000000105"
       ],
-      "lessonMarkdown": "$\\mathbb{R}^n$ is the set of ordered $n$-tuples of real numbers:\n\n$$\\mathbb{R}^n=\\{(x_1,\\ldots,x_n):x_i\\in\\mathbb{R}\\}.$$\n\nFor $n>3$ the vector may not have a physical picture, but all component operations still work. The dimension is part of the object: $(1,2,3)$ is in $\\mathbb{R}^3$, not $\\mathbb{R}^2$ or $\\mathbb{R}^4$."
+      "lessonMarkdown": "What this means:\n$\\mathbb{R}^n$ is the set of ordered $n$-tuples of real numbers:\n\n$$\\mathbb{R}^n=\\{(x_1,\\ldots,x_n):x_i\\in\\mathbb{R}\\}.$$\n\nFor $n>3$ the vector may not have a physical picture, but all component operations still work. The dimension is part of the object: $(1,2,3)$ is in $\\mathbb{R}^3$, not $\\mathbb{R}^2$ or $\\mathbb{R}^4$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000012",
@@ -326,7 +326,7 @@
         "00000007-0000-4000-8000-000000000114",
         "00000007-0000-4000-8000-000000000115"
       ],
-      "lessonMarkdown": "The zero vector in $\\mathbb{R}^n$ is $\\mathbf{0}=(0,\\ldots,0)$. Vector equality is component equality:\n\n$$\\mathbf{u}=\\mathbf{v}\\iff u_i=v_i\\text{ for all }i.$$\n\nAddition, subtraction, and scalar multiplication are defined componentwise. This is why vector equations in $\\mathbb{R}^n$ often become several simultaneous scalar equations."
+      "lessonMarkdown": "What this means:\nThe zero vector in $\\mathbb{R}^n$ is $\\mathbf{0}=(0,\\ldots,0)$. Vector equality is component equality:\n\n$$\\mathbf{u}=\\mathbf{v}\\iff u_i=v_i\\text{ for all }i.$$\n\nAddition, subtraction, and scalar multiplication are defined componentwise. This is why vector equations in $\\mathbb{R}^n$ often become several simultaneous scalar equations.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000013",
@@ -352,7 +352,7 @@
         "00000007-0000-4000-8000-000000000122",
         "00000007-0000-4000-8000-000000000123"
       ],
-      "lessonMarkdown": "The usual addition and scalar multiplication laws hold in $\\mathbb{R}^n$ because each component is a real number. Examples include commutativity, associativity, distributivity, and compatibility with scalar products:\n\n$$\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}.$$\n\nA proof normally says: compare the $i$th components on both sides."
+      "lessonMarkdown": "What this means:\nThe usual addition and scalar multiplication laws hold in $\\mathbb{R}^n$ because each component is a real number. Examples include commutativity, associativity, distributivity, and compatibility with scalar products:\n\n$$\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}.$$\n\nA proof normally says: compare the $i$th components on both sides.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000014",
@@ -380,7 +380,7 @@
         "00000007-0000-4000-8000-000000000134",
         "00000007-0000-4000-8000-000000000135"
       ],
-      "lessonMarkdown": "The worked examples in this section are about fluency: identify dimensions, line up matching components, and simplify one component at a time. Keep columns or ordered tuples aligned so the first component of one vector is never accidentally combined with the second component of another."
+      "lessonMarkdown": "What this means:\nThe worked examples in this section are about fluency: identify dimensions, line up matching components, and simplify one component at a time. Keep columns or ordered tuples aligned so the first component of one vector is never accidentally combined with the second component of another.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000015",
@@ -408,7 +408,7 @@
         "00000007-0000-4000-8000-000000000144",
         "00000007-0000-4000-8000-000000000145"
       ],
-      "lessonMarkdown": "Analytic geometry represents points by coordinates and uses vectors to describe displacement between points. If point $P$ has position vector $\\mathbf{p}$ and point $Q$ has position vector $\\mathbf{q}$, then\n\n$$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}.$$\n\nThe order matters: $\\overrightarrow{PQ}$ starts at $P$ and ends at $Q$."
+      "lessonMarkdown": "What this means:\nAnalytic geometry represents points by coordinates and uses vectors to describe displacement between points. If point $P$ has position vector $\\mathbf{p}$ and point $Q$ has position vector $\\mathbf{q}$, then\n\n$$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}.$$\n\nThe order matters: $\\overrightarrow{PQ}$ starts at $P$ and ends at $Q$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000016",
@@ -436,7 +436,7 @@
         "00000007-0000-4000-8000-000000000154",
         "00000007-0000-4000-8000-000000000155"
       ],
-      "lessonMarkdown": "In two dimensions, analytic geometry replaces ruler-and-compass reasoning with coordinate arithmetic. For $A=(x_A,y_A)$ and $B=(x_B,y_B)$,\n\n$$\\overrightarrow{AB}=(x_B-x_A,y_B-y_A).$$\n\nThis gives the direction and displacement of a segment and is the starting point for midpoint, parallelism, and line questions."
+      "lessonMarkdown": "What this means:\nIn two dimensions, analytic geometry replaces ruler-and-compass reasoning with coordinate arithmetic. For $A=(x_A,y_A)$ and $B=(x_B,y_B)$,\n\n$$\\overrightarrow{AB}=(x_B-x_A,y_B-y_A).$$\n\nThis gives the direction and displacement of a segment and is the starting point for midpoint, parallelism, and line questions.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000017",
@@ -464,7 +464,7 @@
         "00000007-0000-4000-8000-000000000164",
         "00000007-0000-4000-8000-000000000165"
       ],
-      "lessonMarkdown": "In three dimensions, a point $P=(x,y,z)$ has position vector $\\mathbf{p}=(x,y,z)$ from the origin. Displacement is still endpoint minus start point, but it now has three components. This is the setup for 3D lines and planes later in the chapter."
+      "lessonMarkdown": "What this means:\nIn three dimensions, a point $P=(x,y,z)$ has position vector $\\mathbf{p}=(x,y,z)$ from the origin. Displacement is still endpoint minus start point, but it now has three components. This is the setup for 3D lines and planes later in the chapter.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000018",
@@ -492,7 +492,7 @@
         "00000007-0000-4000-8000-000000000174",
         "00000007-0000-4000-8000-000000000175"
       ],
-      "lessonMarkdown": "In $\\mathbb{R}^n$, the standard basis vectors $\\mathbf{e}_1,\\ldots,\\mathbf{e}_n$ have one component equal to 1 and the rest 0. Any vector can be written as $x_1\\mathbf{e}_1+\\cdots+x_n\\mathbf{e}_n$. The length formula is\n\n$$\\|\\mathbf{x}\\|=\\sqrt{x_1^2+\\cdots+x_n^2}$$\n\nand the distance between points $P$ and $Q$ is $\\|\\mathbf{q}-\\mathbf{p}\\|$."
+      "lessonMarkdown": "What this means:\nIn $\\mathbb{R}^n$, the standard basis vectors $\\mathbf{e}_1,\\ldots,\\mathbf{e}_n$ have one component equal to 1 and the rest 0. Any vector can be written as $x_1\\mathbf{e}_1+\\cdots+x_n\\mathbf{e}_n$. The length formula is\n\n$$\\|\\mathbf{x}\\|=\\sqrt{x_1^2+\\cdots+x_n^2}$$\n\nand the distance between points $P$ and $Q$ is $\\|\\mathbf{q}-\\mathbf{p}\\|$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000019",
@@ -520,7 +520,7 @@
         "00000007-0000-4000-8000-000000000184",
         "00000007-0000-4000-8000-000000000185"
       ],
-      "lessonMarkdown": "Two non-zero vectors are parallel when one is a scalar multiple of the other:\n\n$$\\mathbf{u}=\\lambda\\mathbf{v}$$\n\nfor some non-zero scalar $\\lambda$. The norm $\\|\\mathbf{u}\\|$ is the vector's length, and distance is the norm of a displacement vector. Standard basis vectors let you write components as a linear combination of coordinate directions."
+      "lessonMarkdown": "What this means:\nTwo non-zero vectors are parallel when one is a scalar multiple of the other:\n\n$$\\mathbf{u}=\\lambda\\mathbf{v}$$\n\nfor some non-zero scalar $\\lambda$. The norm $\\|\\mathbf{u}\\|$ is the vector's length, and distance is the norm of a displacement vector. Standard basis vectors let you write components as a linear combination of coordinate directions.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000020",
@@ -548,7 +548,7 @@
         "00000007-0000-4000-8000-000000000194",
         "00000007-0000-4000-8000-000000000195"
       ],
-      "lessonMarkdown": "The computation pattern is: form the displacement vector, then apply the relevant test. For distance, use\n\n$$d(P,Q)=\\sqrt{(q_1-p_1)^2+\\cdots+(q_n-p_n)^2}.$$\n\nFor parallelism, compare scalar multiples. For standard basis expansion, attach each component to the matching basis vector."
+      "lessonMarkdown": "What this means:\nThe computation pattern is: form the displacement vector, then apply the relevant test. For distance, use\n\n$$d(P,Q)=\\sqrt{(q_1-p_1)^2+\\cdots+(q_n-p_n)^2}.$$\n\nFor parallelism, compare scalar multiples. For standard basis expansion, attach each component to the matching basis vector.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000021",
@@ -576,7 +576,7 @@
         "00000007-0000-4000-8000-000000000204",
         "00000007-0000-4000-8000-000000000205"
       ],
-      "lessonMarkdown": "A line through the origin in direction $\\mathbf{d}\\ne\\mathbf{0}$ is the set of all scalar multiples of $\\mathbf{d}$. A translated line uses a point $\\mathbf{a}$ on the line:\n\n$$\\mathbf{x}=\\mathbf{a}+t\\mathbf{d},\\quad t\\in\\mathbb{R}.$$\n\nHere $\\mathbf{d}$ is a direction vector, not a normal vector."
+      "lessonMarkdown": "What this means:\nA line through the origin in direction $\\mathbf{d}\\ne\\mathbf{0}$ is the set of all scalar multiples of $\\mathbf{d}$. A translated line uses a point $\\mathbf{a}$ on the line:\n\n$$\\mathbf{x}=\\mathbf{a}+t\\mathbf{d},\\quad t\\in\\mathbb{R}.$$\n\nHere $\\mathbf{d}$ is a direction vector, not a normal vector.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000022",
@@ -604,7 +604,7 @@
         "00000007-0000-4000-8000-000000000214",
         "00000007-0000-4000-8000-000000000215"
       ],
-      "lessonMarkdown": "In $\\mathbb{R}^2$, the parametric vector form\n\n$$(x,y)=\\mathbf{a}+t(d_1,d_2)$$\n\ncan often be converted to a Cartesian equation by eliminating $t$. If $d_1\\ne0$ and $d_2\\ne0$, solve $t$ from each component and equate. If a direction component is zero, the line may be vertical or horizontal."
+      "lessonMarkdown": "What this means:\nIn $\\mathbb{R}^2$, the parametric vector form\n\n$$(x,y)=\\mathbf{a}+t(d_1,d_2)$$\n\ncan often be converted to a Cartesian equation by eliminating $t$. If $d_1\\ne0$ and $d_2\\ne0$, solve $t$ from each component and equate. If a direction component is zero, the line may be vertical or horizontal.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000023",
@@ -632,7 +632,7 @@
         "00000007-0000-4000-8000-000000000224",
         "00000007-0000-4000-8000-000000000225"
       ],
-      "lessonMarkdown": "A 3D line still has the form $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$. When all direction components are non-zero, it may be written in symmetric form:\n\n$$\\frac{x-a_1}{d_1}=\\frac{y-a_2}{d_2}=\\frac{z-a_3}{d_3}.$$\n\nIf a component of $\\mathbf{d}$ is zero, keep the corresponding coordinate equation separate instead of dividing by zero."
+      "lessonMarkdown": "What this means:\nA 3D line still has the form $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$. When all direction components are non-zero, it may be written in symmetric form:\n\n$$\\frac{x-a_1}{d_1}=\\frac{y-a_2}{d_2}=\\frac{z-a_3}{d_3}.$$\n\nIf a component of $\\mathbf{d}$ is zero, keep the corresponding coordinate equation separate instead of dividing by zero.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000024",
@@ -660,7 +660,7 @@
         "00000007-0000-4000-8000-000000000234",
         "00000007-0000-4000-8000-000000000235"
       ],
-      "lessonMarkdown": "The line through distinct points $P$ and $Q$ uses one point and the displacement between them as direction:\n\n$$\\mathbf{x}=\\mathbf{p}+t(\\mathbf{q}-\\mathbf{p}),\\quad t\\in\\mathbb{R}.$$\n\nThis works in $\\mathbb{R}^2$, $\\mathbb{R}^3$, and $\\mathbb{R}^n$."
+      "lessonMarkdown": "What this means:\nThe line through distinct points $P$ and $Q$ uses one point and the displacement between them as direction:\n\n$$\\mathbf{x}=\\mathbf{p}+t(\\mathbf{q}-\\mathbf{p}),\\quad t\\in\\mathbb{R}.$$\n\nThis works in $\\mathbb{R}^2$, $\\mathbb{R}^3$, and $\\mathbb{R}^n$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000025",
@@ -688,7 +688,7 @@
         "00000007-0000-4000-8000-000000000244",
         "00000007-0000-4000-8000-000000000245"
       ],
-      "lessonMarkdown": "For a non-zero vector $\\mathbf{d}$,\n\n$$\\operatorname{span}\\{\\mathbf{d}\\}=\\{t\\mathbf{d}:t\\in\\mathbb{R}\\}$$\n\nis the line through the origin in direction $\\mathbf{d}$. A general line is a translate of that span: $\\mathbf{a}+\\operatorname{span}\\{\\mathbf{d}\\}$."
+      "lessonMarkdown": "What this means:\nFor a non-zero vector $\\mathbf{d}$,\n\n$$\\operatorname{span}\\{\\mathbf{d}\\}=\\{t\\mathbf{d}:t\\in\\mathbb{R}\\}$$\n\nis the line through the origin in direction $\\mathbf{d}$. A general line is a translate of that span: $\\mathbf{a}+\\operatorname{span}\\{\\mathbf{d}\\}$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000026",
@@ -716,7 +716,7 @@
         "00000007-0000-4000-8000-000000000254",
         "00000007-0000-4000-8000-000000000255"
       ],
-      "lessonMarkdown": "Line examples usually ask you to draw, convert, build from two points, test parallelism, or test intersection. For two parametric lines, set them equal with different parameters:\n\n$$\\mathbf{a}+s\\mathbf{d}_1=\\mathbf{b}+t\\mathbf{d}_2.$$\n\nThen solve the resulting scalar equations. Same direction up to a scalar means parallel; a common solution means intersection."
+      "lessonMarkdown": "What this means:\nLine examples usually ask you to draw, convert, build from two points, test parallelism, or test intersection. For two parametric lines, set them equal with different parameters:\n\n$$\\mathbf{a}+s\\mathbf{d}_1=\\mathbf{b}+t\\mathbf{d}_2.$$\n\nThen solve the resulting scalar equations. Same direction up to a scalar means parallel; a common solution means intersection.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000027",
@@ -744,7 +744,7 @@
         "00000007-0000-4000-8000-000000000264",
         "00000007-0000-4000-8000-000000000265"
       ],
-      "lessonMarkdown": "A plane is built from two non-zero, non-parallel direction vectors. Through the origin it is all combinations $s\\mathbf{u}+t\\mathbf{v}$. Through a point $\\mathbf{a}$ it is\n\n$$\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v},\\quad s,t\\in\\mathbb{R}.$$\n\nThe two spanning vectors must not be parallel, otherwise the set is only a line."
+      "lessonMarkdown": "What this means:\nA plane is built from two non-zero, non-parallel direction vectors. Through the origin it is all combinations $s\\mathbf{u}+t\\mathbf{v}$. Through a point $\\mathbf{a}$ it is\n\n$$\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v},\\quad s,t\\in\\mathbb{R}.$$\n\nThe two spanning vectors must not be parallel, otherwise the set is only a line.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000028",
@@ -772,7 +772,7 @@
         "00000007-0000-4000-8000-000000000274",
         "00000007-0000-4000-8000-000000000275"
       ],
-      "lessonMarkdown": "A linear combination of $\\mathbf{u}$ and $\\mathbf{v}$ is any vector $s\\mathbf{u}+t\\mathbf{v}$. Their span is the set of all such combinations:\n\n$$\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}=\\{s\\mathbf{u}+t\\mathbf{v}:s,t\\in\\mathbb{R}\\}.$$\n\nSpan language is how the notes construct planes before introducing normal vectors."
+      "lessonMarkdown": "What this means:\nA linear combination of $\\mathbf{u}$ and $\\mathbf{v}$ is any vector $s\\mathbf{u}+t\\mathbf{v}$. Their span is the set of all such combinations:\n\n$$\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}=\\{s\\mathbf{u}+t\\mathbf{v}:s,t\\in\\mathbb{R}\\}.$$\n\nSpan language is how the notes construct planes before introducing normal vectors.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000029",
@@ -800,7 +800,7 @@
         "00000007-0000-4000-8000-000000000284",
         "00000007-0000-4000-8000-000000000285"
       ],
-      "lessonMarkdown": "The parametric vector form of a plane in $\\mathbb{R}^3$ is\n\n$$(x,y,z)=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}.$$\n\nThe point $\\mathbf{a}$ anchors the plane. The vectors $\\mathbf{u}$ and $\\mathbf{v}$ give two independent directions within it. Parameters $s$ and $t$ move around the plane."
+      "lessonMarkdown": "What this means:\nThe parametric vector form of a plane in $\\mathbb{R}^3$ is\n\n$$(x,y,z)=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}.$$\n\nThe point $\\mathbf{a}$ anchors the plane. The vectors $\\mathbf{u}$ and $\\mathbf{v}$ give two independent directions within it. Parameters $s$ and $t$ move around the plane.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000030",
@@ -828,7 +828,7 @@
         "00000007-0000-4000-8000-000000000294",
         "00000007-0000-4000-8000-000000000295"
       ],
-      "lessonMarkdown": "A Cartesian plane in $\\mathbb{R}^3$ has the form\n\n$$ax+by+cz=d.$$\n\nThe vector $(a,b,c)$ is normal to the plane, which means it is perpendicular to every direction vector in the plane. In A1, you often find this form by eliminating parameters from a parametric equation."
+      "lessonMarkdown": "What this means:\nA Cartesian plane in $\\mathbb{R}^3$ has the form\n\n$$ax+by+cz=d.$$\n\nThe vector $(a,b,c)$ is normal to the plane, which means it is perpendicular to every direction vector in the plane. In A1, you often find this form by eliminating parameters from a parametric equation.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000031",
@@ -856,7 +856,7 @@
         "00000007-0000-4000-8000-000000000304",
         "00000007-0000-4000-8000-000000000305"
       ],
-      "lessonMarkdown": "A linear combination has the form $s\\mathbf{u}+t\\mathbf{v}$. The span of two vectors is the set of all such combinations. If the two vectors are non-zero and non-parallel, their span is a plane through the origin; adding a fixed point translates that plane."
+      "lessonMarkdown": "What this means:\nA linear combination has the form $s\\mathbf{u}+t\\mathbf{v}$. The span of two vectors is the set of all such combinations. If the two vectors are non-zero and non-parallel, their span is a plane through the origin; adding a fixed point translates that plane.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000032",
@@ -882,7 +882,7 @@
         "00000007-0000-4000-8000-000000000312",
         "00000007-0000-4000-8000-000000000313"
       ],
-      "lessonMarkdown": "In $\\mathbb{R}^3$, the span of two non-zero non-parallel vectors is a plane through the origin. Non-parallel means the two vectors provide genuinely different directions, so $s\\mathbf{u}+t\\mathbf{v}$ sweeps out a two-dimensional surface rather than a line."
+      "lessonMarkdown": "What this means:\nIn $\\mathbb{R}^3$, the span of two non-zero non-parallel vectors is a plane through the origin. Non-parallel means the two vectors provide genuinely different directions, so $s\\mathbf{u}+t\\mathbf{v}$ sweeps out a two-dimensional surface rather than a line.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000033",
@@ -910,7 +910,7 @@
         "00000007-0000-4000-8000-000000000324",
         "00000007-0000-4000-8000-000000000325"
       ],
-      "lessonMarkdown": "Plane examples ask you to express vectors as linear combinations, test membership in a span, build parametric planes, and convert to Cartesian equations. The exam workflow is: identify the point, identify two independent directions, write $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$, then eliminate parameters only if a Cartesian form is requested."
+      "lessonMarkdown": "What this means:\nPlane examples ask you to express vectors as linear combinations, test membership in a span, build parametric planes, and convert to Cartesian equations. The exam workflow is: identify the point, identify two independent directions, write $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$, then eliminate parameters only if a Cartesian form is requested.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000034",
@@ -936,7 +936,7 @@
         "00000007-0000-4000-8000-000000000332",
         "00000007-0000-4000-8000-000000000333"
       ],
-      "lessonMarkdown": "The notes use Maple to support vector calculations. In this local app, Maple-style practice means translating the mathematical operation into a structured command and checking the result against the rendered mathematics. For example, create vectors, add them, multiply by scalars, and use line or plane data as point-plus-direction objects.\n\nThe mathematics remains the same: compute $\\mathbf{u}+\\mathbf{v}$ componentwise, and use software only to reduce arithmetic errors."
+      "lessonMarkdown": "What this means:\nThe notes use Maple to support vector calculations. In this local app, Maple-style practice means translating the mathematical operation into a structured command and checking the result against the rendered mathematics. For example, create vectors, add them, multiply by scalars, and use line or plane data as point-plus-direction objects.\n\nThe mathematics remains the same: compute $\\mathbf{u}+\\mathbf{v}$ componentwise, and use software only to reduce arithmetic errors.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000035",
@@ -962,7 +962,7 @@
         "00000007-0000-4000-8000-000000000342",
         "00000007-0000-4000-8000-000000000343"
       ],
-      "lessonMarkdown": "Maple-assisted examples in A1 are best read as calculation checks for vector arithmetic, line equations, and plane equations. You still need to identify the mathematical object first: a line uses $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$ and a plane uses $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$."
+      "lessonMarkdown": "What this means:\nMaple-assisted examples in A1 are best read as calculation checks for vector arithmetic, line equations, and plane equations. You still need to identify the mathematical object first: a line uses $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$ and a plane uses $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     },
     {
       "id": "00000003-0000-4000-8000-000000000036",
@@ -988,7 +988,7 @@
         "00000007-0000-4000-8000-000000000352",
         "00000007-0000-4000-8000-000000000353"
       ],
-      "lessonMarkdown": "Chapter 1 practice mixes vector arithmetic, geometric proofs, $\\mathbb{R}^n$ operations, line equations, plane equations, and Maple-assisted checks. Treat each problem by first naming its type. Arithmetic problems need component alignment; proof problems need vector identities; line problems need one point and one direction; plane problems need one point and two independent directions.\n\nA strong A1 solution shows setup, not just a final vector."
+      "lessonMarkdown": "What this means:\nChapter 1 practice mixes vector arithmetic, geometric proofs, $\\mathbb{R}^n$ operations, line equations, plane equations, and Maple-assisted checks. Treat each problem by first naming its type. Arithmetic problems need component alignment; proof problems need vector identities; line problems need one point and one direction; plane problems need one point and two independent directions.\n\nA strong A1 solution shows setup, not just a final vector.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps."
     }
   ],
   "lessonBlocks": [
@@ -1002,7 +1002,7 @@
       "inventoryCode": "A1.1-T",
       "kind": "definition",
       "title": "A1.1 Scalar and Vector Quantities",
-      "bodyMarkdown": "A scalar quantity is described by size only, such as mass, temperature, or distance. A vector quantity needs both size and direction, such as displacement, velocity, force, or an electric field. In MATH1A the notation $\\mathbf{a}$ represents the vector and $\\|\\mathbf{a}\\|$ represents its magnitude.\n\nThe exam habit is to separate the object from its size: $\\mathbf{a}$ is not the same thing as $\\|\\mathbf{a}\\|$. A displacement of 5 metres east and a displacement of 5 metres north have the same magnitude but are different vectors.",
+      "bodyMarkdown": "What this means:\nA scalar quantity is described by size only, such as mass, temperature, or distance. A vector quantity needs both size and direction, such as displacement, velocity, force, or an electric field. In MATH1A the notation $\\mathbf{a}$ represents the vector and $\\|\\mathbf{a}\\|$ represents its magnitude.\n\nThe exam habit is to separate the object from its size: $\\mathbf{a}$ is not the same thing as $\\|\\mathbf{a}\\|$. A displacement of 5 metres east and a displacement of 5 metres north have the same magnitude but are different vectors.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\|\\mathbf{a}\\|",
       "sourceRefs": [
         {
@@ -1032,7 +1032,7 @@
       "inventoryCode": "A1.1-T",
       "kind": "definition",
       "title": "A1.1 Geometric Vectors",
-      "bodyMarkdown": "The first model of a vector in the notes is geometric: a directed line segment with length and direction. It is a free vector, so moving the arrow without rotating or stretching it does not change the vector. Two geometric vectors are equal exactly when they have the same magnitude and direction.\n\nThis viewpoint is the bridge to proofs. If $\\overrightarrow{AB}=\\overrightarrow{CD}$, then the arrows are parallel, have the same length, and point in the same direction.",
+      "bodyMarkdown": "What this means:\nThe first model of a vector in the notes is geometric: a directed line segment with length and direction. It is a free vector, so moving the arrow without rotating or stretching it does not change the vector. Two geometric vectors are equal exactly when they have the same magnitude and direction.\n\nThis viewpoint is the bridge to proofs. If $\\overrightarrow{AB}=\\overrightarrow{CD}$, then the arrows are parallel, have the same length, and point in the same direction.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\overrightarrow{AB}=\\overrightarrow{CD}",
       "sourceRefs": [
         {
@@ -1062,7 +1062,7 @@
       "inventoryCode": "A1.1-T",
       "kind": "application",
       "title": "A1.1 Two-Dimensional Displacement and Bearings",
-      "bodyMarkdown": "Two-dimensional vector problems often start from a distance and a bearing. With $\\mathbf{i}$ east and $\\mathbf{j}$ north, a distance $d$ on bearing $\\theta$ has components\n\n$$d(\\sin\\theta\\,\\mathbf{i}+\\cos\\theta\\,\\mathbf{j})$$\n\nbecause bearings are measured clockwise from north. If the angle is measured from the positive east axis instead, swap the sine/cosine convention to the standard Cartesian form.",
+      "bodyMarkdown": "What this means:\nTwo-dimensional vector problems often start from a distance and a bearing. With $\\mathbf{i}$ east and $\\mathbf{j}$ north, a distance $d$ on bearing $\\theta$ has components\n\n$$d(\\sin\\theta\\,\\mathbf{i}+\\cos\\theta\\,\\mathbf{j})$$\n\nbecause bearings are measured clockwise from north. If the angle is measured from the positive east axis instead, swap the sine/cosine convention to the standard Cartesian form.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "d(\\sin\\theta\\,\\mathbf{i}+\\cos\\theta\\,\\mathbf{j})",
       "sourceRefs": [
         {
@@ -1092,7 +1092,7 @@
       "inventoryCode": "A1.1-D",
       "kind": "definition",
       "title": "A1.1 Basic Vector Operations",
-      "bodyMarkdown": "The zero vector $\\mathbf{0}$ has magnitude 0 and no preferred direction. Vector addition is the head-to-tail rule, and the parallelogram rule is the same addition drawn with a common tail. The negative vector $-\\mathbf{a}$ has the same magnitude as $\\mathbf{a}$ but the opposite direction. Subtraction means adding the negative:\n\n$$\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})$$\n\nScalar multiplication changes length by $|\\lambda|$ and reverses direction when $\\lambda<0$.",
+      "bodyMarkdown": "What this means:\nThe zero vector $\\mathbf{0}$ has magnitude 0 and no preferred direction. Vector addition is the head-to-tail rule, and the parallelogram rule is the same addition drawn with a common tail. The negative vector $-\\mathbf{a}$ has the same magnitude as $\\mathbf{a}$ but the opposite direction. Subtraction means adding the negative:\n\n$$\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})$$\n\nScalar multiplication changes length by $|\\lambda|$ and reverses direction when $\\lambda<0$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})",
       "sourceRefs": [
         {
@@ -1122,7 +1122,7 @@
       "inventoryCode": "A1.1-C",
       "kind": "computation",
       "title": "A1.1 Geometric Vector Proof Patterns",
-      "bodyMarkdown": "The worked examples in this section train a repeatable proof pattern: name the relevant points, rewrite arrows using head-to-tail addition, and compare scalar multiples when proving parallelism or segment ratios. The essential identity is\n\n$$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$$\n\nFor medians and fixed-ratio division, introduce midpoint or ratio points with vector equations rather than relying on a diagram.",
+      "bodyMarkdown": "What this means:\nThe worked examples in this section train a repeatable proof pattern: name the relevant points, rewrite arrows using head-to-tail addition, and compare scalar multiples when proving parallelism or segment ratios. The essential identity is\n\n$$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$$\n\nFor medians and fixed-ratio division, introduce midpoint or ratio points with vector equations rather than relying on a diagram.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}",
       "sourceRefs": [
         {
@@ -1152,7 +1152,7 @@
       "inventoryCode": "A1.2-T",
       "kind": "definition",
       "title": "A1.2 Coordinate Vectors in $\\mathbb{R}^2$ and $\\mathbb{R}^n$",
-      "bodyMarkdown": "A coordinate vector records a vector by its components. In $\\mathbb{R}^n$, write $\\mathbf{u}=(u_1,u_2,\\ldots,u_n)$, usually as a column when doing linear algebra. Algebraic operations happen component by component:\n\n$$\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)$$\n\nand\n\n$$\\lambda\\mathbf{u}=(\\lambda u_1,\\ldots,\\lambda u_n).$$",
+      "bodyMarkdown": "What this means:\nA coordinate vector records a vector by its components. In $\\mathbb{R}^n$, write $\\mathbf{u}=(u_1,u_2,\\ldots,u_n)$, usually as a column when doing linear algebra. Algebraic operations happen component by component:\n\n$$\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)$$\n\nand\n\n$$\\lambda\\mathbf{u}=(\\lambda u_1,\\ldots,\\lambda u_n).$$\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       "sourceRefs": [
         {
@@ -1182,7 +1182,7 @@
       "inventoryCode": "A1.2-T",
       "kind": "definition",
       "title": "A1.2 Agreement Between Geometry and Coordinates",
-      "bodyMarkdown": "In $\\mathbb{R}^2$, coordinate vectors and geometric vectors describe the same operations in different languages. Adding components matches the head-to-tail geometric rule, and scalar multiplication matches stretching or reversing the arrow.\n\nIf $\\mathbf{u}=(a,b)$ and $\\mathbf{v}=(\\alpha,\\beta)$, then\n\n$$\\mathbf{u}+\\mathbf{v}=(a+\\alpha,b+\\beta).$$",
+      "bodyMarkdown": "What this means:\nIn $\\mathbb{R}^2$, coordinate vectors and geometric vectors describe the same operations in different languages. Adding components matches the head-to-tail geometric rule, and scalar multiplication matches stretching or reversing the arrow.\n\nIf $\\mathbf{u}=(a,b)$ and $\\mathbf{v}=(\\alpha,\\beta)$, then\n\n$$\\mathbf{u}+\\mathbf{v}=(a+\\alpha,b+\\beta).$$\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "(a,b)+(\\alpha,\\beta)=(a+\\alpha,b+\\beta)",
       "sourceRefs": [
         {
@@ -1212,7 +1212,7 @@
       "inventoryCode": "A1.2-T",
       "kind": "definition",
       "title": "A1.2 Vectors in $\\mathbb{R}^n$",
-      "bodyMarkdown": "$\\mathbb{R}^n$ is the set of ordered $n$-tuples of real numbers:\n\n$$\\mathbb{R}^n=\\{(x_1,\\ldots,x_n):x_i\\in\\mathbb{R}\\}.$$\n\nFor $n>3$ the vector may not have a physical picture, but all component operations still work. The dimension is part of the object: $(1,2,3)$ is in $\\mathbb{R}^3$, not $\\mathbb{R}^2$ or $\\mathbb{R}^4$.",
+      "bodyMarkdown": "What this means:\n$\\mathbb{R}^n$ is the set of ordered $n$-tuples of real numbers:\n\n$$\\mathbb{R}^n=\\{(x_1,\\ldots,x_n):x_i\\in\\mathbb{R}\\}.$$\n\nFor $n>3$ the vector may not have a physical picture, but all component operations still work. The dimension is part of the object: $(1,2,3)$ is in $\\mathbb{R}^3$, not $\\mathbb{R}^2$ or $\\mathbb{R}^4$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbb{R}^n=\\{(x_1,\\ldots,x_n):x_i\\in\\mathbb{R}\\}",
       "sourceRefs": [
         {
@@ -1242,7 +1242,7 @@
       "inventoryCode": "A1.2-D",
       "kind": "definition",
       "title": "A1.2 Definitions in $\\mathbb{R}^n$",
-      "bodyMarkdown": "The zero vector in $\\mathbb{R}^n$ is $\\mathbf{0}=(0,\\ldots,0)$. Vector equality is component equality:\n\n$$\\mathbf{u}=\\mathbf{v}\\iff u_i=v_i\\text{ for all }i.$$\n\nAddition, subtraction, and scalar multiplication are defined componentwise. This is why vector equations in $\\mathbb{R}^n$ often become several simultaneous scalar equations.",
+      "bodyMarkdown": "What this means:\nThe zero vector in $\\mathbb{R}^n$ is $\\mathbf{0}=(0,\\ldots,0)$. Vector equality is component equality:\n\n$$\\mathbf{u}=\\mathbf{v}\\iff u_i=v_i\\text{ for all }i.$$\n\nAddition, subtraction, and scalar multiplication are defined componentwise. This is why vector equations in $\\mathbb{R}^n$ often become several simultaneous scalar equations.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{u}=\\mathbf{v}\\iff u_i=v_i\\text{ for all }i",
       "sourceRefs": [
         {
@@ -1272,7 +1272,7 @@
       "inventoryCode": "A1.2-H",
       "kind": "theorem",
       "title": "A1.2 Algebraic Laws for Vector Operations",
-      "bodyMarkdown": "The usual addition and scalar multiplication laws hold in $\\mathbb{R}^n$ because each component is a real number. Examples include commutativity, associativity, distributivity, and compatibility with scalar products:\n\n$$\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}.$$\n\nA proof normally says: compare the $i$th components on both sides.",
+      "bodyMarkdown": "What this means:\nThe usual addition and scalar multiplication laws hold in $\\mathbb{R}^n$ because each component is a real number. Examples include commutativity, associativity, distributivity, and compatibility with scalar products:\n\n$$\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}.$$\n\nA proof normally says: compare the $i$th components on both sides.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1300,7 +1300,7 @@
       "inventoryCode": "A1.2-C",
       "kind": "computation",
       "title": "A1.2 Component Arithmetic Examples",
-      "bodyMarkdown": "The worked examples in this section are about fluency: identify dimensions, line up matching components, and simplify one component at a time. Keep columns or ordered tuples aligned so the first component of one vector is never accidentally combined with the second component of another.",
+      "bodyMarkdown": "What this means:\nThe worked examples in this section are about fluency: identify dimensions, line up matching components, and simplify one component at a time. Keep columns or ordered tuples aligned so the first component of one vector is never accidentally combined with the second component of another.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "3\\mathbf{u}-2\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1330,7 +1330,7 @@
       "inventoryCode": "A1.3-T",
       "kind": "definition",
       "title": "A1.3 Position Vectors and Displacement",
-      "bodyMarkdown": "Analytic geometry represents points by coordinates and uses vectors to describe displacement between points. If point $P$ has position vector $\\mathbf{p}$ and point $Q$ has position vector $\\mathbf{q}$, then\n\n$$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}.$$\n\nThe order matters: $\\overrightarrow{PQ}$ starts at $P$ and ends at $Q$.",
+      "bodyMarkdown": "What this means:\nAnalytic geometry represents points by coordinates and uses vectors to describe displacement between points. If point $P$ has position vector $\\mathbf{p}$ and point $Q$ has position vector $\\mathbf{q}$, then\n\n$$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}.$$\n\nThe order matters: $\\overrightarrow{PQ}$ starts at $P$ and ends at $Q$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       "sourceRefs": [
         {
@@ -1360,7 +1360,7 @@
       "inventoryCode": "A1.3-T",
       "kind": "definition",
       "title": "A1.3 Analytic Geometry in Two Dimensions",
-      "bodyMarkdown": "In two dimensions, analytic geometry replaces ruler-and-compass reasoning with coordinate arithmetic. For $A=(x_A,y_A)$ and $B=(x_B,y_B)$,\n\n$$\\overrightarrow{AB}=(x_B-x_A,y_B-y_A).$$\n\nThis gives the direction and displacement of a segment and is the starting point for midpoint, parallelism, and line questions.",
+      "bodyMarkdown": "What this means:\nIn two dimensions, analytic geometry replaces ruler-and-compass reasoning with coordinate arithmetic. For $A=(x_A,y_A)$ and $B=(x_B,y_B)$,\n\n$$\\overrightarrow{AB}=(x_B-x_A,y_B-y_A).$$\n\nThis gives the direction and displacement of a segment and is the starting point for midpoint, parallelism, and line questions.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\overrightarrow{AB}=(x_B-x_A,y_B-y_A)",
       "sourceRefs": [
         {
@@ -1390,7 +1390,7 @@
       "inventoryCode": "A1.3-T",
       "kind": "definition",
       "title": "A1.3 Analytic Geometry in Three Dimensions",
-      "bodyMarkdown": "In three dimensions, a point $P=(x,y,z)$ has position vector $\\mathbf{p}=(x,y,z)$ from the origin. Displacement is still endpoint minus start point, but it now has three components. This is the setup for 3D lines and planes later in the chapter.",
+      "bodyMarkdown": "What this means:\nIn three dimensions, a point $P=(x,y,z)$ has position vector $\\mathbf{p}=(x,y,z)$ from the origin. Displacement is still endpoint minus start point, but it now has three components. This is the setup for 3D lines and planes later in the chapter.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{p}=(x,y,z)",
       "sourceRefs": [
         {
@@ -1420,7 +1420,7 @@
       "inventoryCode": "A1.3-T",
       "kind": "definition",
       "title": "A1.3 $\\mathbb{R}^n$, Basis Vectors, Length, and Distance",
-      "bodyMarkdown": "In $\\mathbb{R}^n$, the standard basis vectors $\\mathbf{e}_1,\\ldots,\\mathbf{e}_n$ have one component equal to 1 and the rest 0. Any vector can be written as $x_1\\mathbf{e}_1+\\cdots+x_n\\mathbf{e}_n$. The length formula is\n\n$$\\|\\mathbf{x}\\|=\\sqrt{x_1^2+\\cdots+x_n^2}$$\n\nand the distance between points $P$ and $Q$ is $\\|\\mathbf{q}-\\mathbf{p}\\|$.",
+      "bodyMarkdown": "What this means:\nIn $\\mathbb{R}^n$, the standard basis vectors $\\mathbf{e}_1,\\ldots,\\mathbf{e}_n$ have one component equal to 1 and the rest 0. Any vector can be written as $x_1\\mathbf{e}_1+\\cdots+x_n\\mathbf{e}_n$. The length formula is\n\n$$\\|\\mathbf{x}\\|=\\sqrt{x_1^2+\\cdots+x_n^2}$$\n\nand the distance between points $P$ and $Q$ is $\\|\\mathbf{q}-\\mathbf{p}\\|$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\|\\mathbf{x}\\|=\\sqrt{x_1^2+\\cdots+x_n^2}",
       "sourceRefs": [
         {
@@ -1450,7 +1450,7 @@
       "inventoryCode": "A1.3-D",
       "kind": "definition",
       "title": "A1.3 Parallelism, Basis, Norm, and Distance Definitions",
-      "bodyMarkdown": "Two non-zero vectors are parallel when one is a scalar multiple of the other:\n\n$$\\mathbf{u}=\\lambda\\mathbf{v}$$\n\nfor some non-zero scalar $\\lambda$. The norm $\\|\\mathbf{u}\\|$ is the vector's length, and distance is the norm of a displacement vector. Standard basis vectors let you write components as a linear combination of coordinate directions.",
+      "bodyMarkdown": "What this means:\nTwo non-zero vectors are parallel when one is a scalar multiple of the other:\n\n$$\\mathbf{u}=\\lambda\\mathbf{v}$$\n\nfor some non-zero scalar $\\lambda$. The norm $\\|\\mathbf{u}\\|$ is the vector's length, and distance is the norm of a displacement vector. Standard basis vectors let you write components as a linear combination of coordinate directions.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{u}=\\lambda\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1480,7 +1480,7 @@
       "inventoryCode": "A1.3-C",
       "kind": "computation",
       "title": "A1.3 Analytic Geometry Computations",
-      "bodyMarkdown": "The computation pattern is: form the displacement vector, then apply the relevant test. For distance, use\n\n$$d(P,Q)=\\sqrt{(q_1-p_1)^2+\\cdots+(q_n-p_n)^2}.$$\n\nFor parallelism, compare scalar multiples. For standard basis expansion, attach each component to the matching basis vector.",
+      "bodyMarkdown": "What this means:\nThe computation pattern is: form the displacement vector, then apply the relevant test. For distance, use\n\n$$d(P,Q)=\\sqrt{(q_1-p_1)^2+\\cdots+(q_n-p_n)^2}.$$\n\nFor parallelism, compare scalar multiples. For standard basis expansion, attach each component to the matching basis vector.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "d(P,Q)=\\sqrt{(q_1-p_1)^2+\\cdots+(q_n-p_n)^2}",
       "sourceRefs": [
         {
@@ -1510,7 +1510,7 @@
       "inventoryCode": "A1.4-T",
       "kind": "definition",
       "title": "A1.4 Lines Through the Origin and Translated Lines",
-      "bodyMarkdown": "A line through the origin in direction $\\mathbf{d}\\ne\\mathbf{0}$ is the set of all scalar multiples of $\\mathbf{d}$. A translated line uses a point $\\mathbf{a}$ on the line:\n\n$$\\mathbf{x}=\\mathbf{a}+t\\mathbf{d},\\quad t\\in\\mathbb{R}.$$\n\nHere $\\mathbf{d}$ is a direction vector, not a normal vector.",
+      "bodyMarkdown": "What this means:\nA line through the origin in direction $\\mathbf{d}\\ne\\mathbf{0}$ is the set of all scalar multiples of $\\mathbf{d}$. A translated line uses a point $\\mathbf{a}$ on the line:\n\n$$\\mathbf{x}=\\mathbf{a}+t\\mathbf{d},\\quad t\\in\\mathbb{R}.$$\n\nHere $\\mathbf{d}$ is a direction vector, not a normal vector.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       "sourceRefs": [
         {
@@ -1540,7 +1540,7 @@
       "inventoryCode": "A1.4-T",
       "kind": "definition",
       "title": "A1.4 Lines in $\\mathbb{R}^2$",
-      "bodyMarkdown": "In $\\mathbb{R}^2$, the parametric vector form\n\n$$(x,y)=\\mathbf{a}+t(d_1,d_2)$$\n\ncan often be converted to a Cartesian equation by eliminating $t$. If $d_1\\ne0$ and $d_2\\ne0$, solve $t$ from each component and equate. If a direction component is zero, the line may be vertical or horizontal.",
+      "bodyMarkdown": "What this means:\nIn $\\mathbb{R}^2$, the parametric vector form\n\n$$(x,y)=\\mathbf{a}+t(d_1,d_2)$$\n\ncan often be converted to a Cartesian equation by eliminating $t$. If $d_1\\ne0$ and $d_2\\ne0$, solve $t$ from each component and equate. If a direction component is zero, the line may be vertical or horizontal.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "(x,y)=\\mathbf{a}+t(d_1,d_2)",
       "sourceRefs": [
         {
@@ -1570,7 +1570,7 @@
       "inventoryCode": "A1.4-T",
       "kind": "definition",
       "title": "A1.4 Lines in $\\mathbb{R}^3$",
-      "bodyMarkdown": "A 3D line still has the form $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$. When all direction components are non-zero, it may be written in symmetric form:\n\n$$\\frac{x-a_1}{d_1}=\\frac{y-a_2}{d_2}=\\frac{z-a_3}{d_3}.$$\n\nIf a component of $\\mathbf{d}$ is zero, keep the corresponding coordinate equation separate instead of dividing by zero.",
+      "bodyMarkdown": "What this means:\nA 3D line still has the form $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$. When all direction components are non-zero, it may be written in symmetric form:\n\n$$\\frac{x-a_1}{d_1}=\\frac{y-a_2}{d_2}=\\frac{z-a_3}{d_3}.$$\n\nIf a component of $\\mathbf{d}$ is zero, keep the corresponding coordinate equation separate instead of dividing by zero.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\frac{x-a_1}{d_1}=\\frac{y-a_2}{d_2}=\\frac{z-a_3}{d_3}",
       "sourceRefs": [
         {
@@ -1600,7 +1600,7 @@
       "inventoryCode": "A1.4-T",
       "kind": "definition",
       "title": "A1.4 Lines Through Two Points in $\\mathbb{R}^n$",
-      "bodyMarkdown": "The line through distinct points $P$ and $Q$ uses one point and the displacement between them as direction:\n\n$$\\mathbf{x}=\\mathbf{p}+t(\\mathbf{q}-\\mathbf{p}),\\quad t\\in\\mathbb{R}.$$\n\nThis works in $\\mathbb{R}^2$, $\\mathbb{R}^3$, and $\\mathbb{R}^n$.",
+      "bodyMarkdown": "What this means:\nThe line through distinct points $P$ and $Q$ uses one point and the displacement between them as direction:\n\n$$\\mathbf{x}=\\mathbf{p}+t(\\mathbf{q}-\\mathbf{p}),\\quad t\\in\\mathbb{R}.$$\n\nThis works in $\\mathbb{R}^2$, $\\mathbb{R}^3$, and $\\mathbb{R}^n$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{x}=\\mathbf{p}+t(\\mathbf{q}-\\mathbf{p})",
       "sourceRefs": [
         {
@@ -1630,7 +1630,7 @@
       "inventoryCode": "A1.4-D",
       "kind": "definition",
       "title": "A1.4 Span and the Definition of a Line",
-      "bodyMarkdown": "For a non-zero vector $\\mathbf{d}$,\n\n$$\\operatorname{span}\\{\\mathbf{d}\\}=\\{t\\mathbf{d}:t\\in\\mathbb{R}\\}$$\n\nis the line through the origin in direction $\\mathbf{d}$. A general line is a translate of that span: $\\mathbf{a}+\\operatorname{span}\\{\\mathbf{d}\\}$.",
+      "bodyMarkdown": "What this means:\nFor a non-zero vector $\\mathbf{d}$,\n\n$$\\operatorname{span}\\{\\mathbf{d}\\}=\\{t\\mathbf{d}:t\\in\\mathbb{R}\\}$$\n\nis the line through the origin in direction $\\mathbf{d}$. A general line is a translate of that span: $\\mathbf{a}+\\operatorname{span}\\{\\mathbf{d}\\}$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\operatorname{span}\\{\\mathbf{d}\\}=\\{t\\mathbf{d}:t\\in\\mathbb{R}\\}",
       "sourceRefs": [
         {
@@ -1660,7 +1660,7 @@
       "inventoryCode": "A1.4-C",
       "kind": "computation",
       "title": "A1.4 Line Computation Examples",
-      "bodyMarkdown": "Line examples usually ask you to draw, convert, build from two points, test parallelism, or test intersection. For two parametric lines, set them equal with different parameters:\n\n$$\\mathbf{a}+s\\mathbf{d}_1=\\mathbf{b}+t\\mathbf{d}_2.$$\n\nThen solve the resulting scalar equations. Same direction up to a scalar means parallel; a common solution means intersection.",
+      "bodyMarkdown": "What this means:\nLine examples usually ask you to draw, convert, build from two points, test parallelism, or test intersection. For two parametric lines, set them equal with different parameters:\n\n$$\\mathbf{a}+s\\mathbf{d}_1=\\mathbf{b}+t\\mathbf{d}_2.$$\n\nThen solve the resulting scalar equations. Same direction up to a scalar means parallel; a common solution means intersection.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{a}+s\\mathbf{d}_1=\\mathbf{b}+t\\mathbf{d}_2",
       "sourceRefs": [
         {
@@ -1690,7 +1690,7 @@
       "inventoryCode": "A1.5-T",
       "kind": "definition",
       "title": "A1.5 Planes Through the Origin and Translated Planes",
-      "bodyMarkdown": "A plane is built from two non-zero, non-parallel direction vectors. Through the origin it is all combinations $s\\mathbf{u}+t\\mathbf{v}$. Through a point $\\mathbf{a}$ it is\n\n$$\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v},\\quad s,t\\in\\mathbb{R}.$$\n\nThe two spanning vectors must not be parallel, otherwise the set is only a line.",
+      "bodyMarkdown": "What this means:\nA plane is built from two non-zero, non-parallel direction vectors. Through the origin it is all combinations $s\\mathbf{u}+t\\mathbf{v}$. Through a point $\\mathbf{a}$ it is\n\n$$\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v},\\quad s,t\\in\\mathbb{R}.$$\n\nThe two spanning vectors must not be parallel, otherwise the set is only a line.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1720,7 +1720,7 @@
       "inventoryCode": "A1.5-T",
       "kind": "definition",
       "title": "A1.5 Linear Combinations and Span",
-      "bodyMarkdown": "A linear combination of $\\mathbf{u}$ and $\\mathbf{v}$ is any vector $s\\mathbf{u}+t\\mathbf{v}$. Their span is the set of all such combinations:\n\n$$\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}=\\{s\\mathbf{u}+t\\mathbf{v}:s,t\\in\\mathbb{R}\\}.$$\n\nSpan language is how the notes construct planes before introducing normal vectors.",
+      "bodyMarkdown": "What this means:\nA linear combination of $\\mathbf{u}$ and $\\mathbf{v}$ is any vector $s\\mathbf{u}+t\\mathbf{v}$. Their span is the set of all such combinations:\n\n$$\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}=\\{s\\mathbf{u}+t\\mathbf{v}:s,t\\in\\mathbb{R}\\}.$$\n\nSpan language is how the notes construct planes before introducing normal vectors.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}=\\{s\\mathbf{u}+t\\mathbf{v}:s,t\\in\\mathbb{R}\\}",
       "sourceRefs": [
         {
@@ -1750,7 +1750,7 @@
       "inventoryCode": "A1.5-T",
       "kind": "definition",
       "title": "A1.5 Parametric Vector Form of a Plane",
-      "bodyMarkdown": "The parametric vector form of a plane in $\\mathbb{R}^3$ is\n\n$$(x,y,z)=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}.$$\n\nThe point $\\mathbf{a}$ anchors the plane. The vectors $\\mathbf{u}$ and $\\mathbf{v}$ give two independent directions within it. Parameters $s$ and $t$ move around the plane.",
+      "bodyMarkdown": "What this means:\nThe parametric vector form of a plane in $\\mathbb{R}^3$ is\n\n$$(x,y,z)=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}.$$\n\nThe point $\\mathbf{a}$ anchors the plane. The vectors $\\mathbf{u}$ and $\\mathbf{v}$ give two independent directions within it. Parameters $s$ and $t$ move around the plane.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "(x,y,z)=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1780,7 +1780,7 @@
       "inventoryCode": "A1.5-T",
       "kind": "definition",
       "title": "A1.5 Cartesian Plane Form in $\\mathbb{R}^3$",
-      "bodyMarkdown": "A Cartesian plane in $\\mathbb{R}^3$ has the form\n\n$$ax+by+cz=d.$$\n\nThe vector $(a,b,c)$ is normal to the plane, which means it is perpendicular to every direction vector in the plane. In A1, you often find this form by eliminating parameters from a parametric equation.",
+      "bodyMarkdown": "What this means:\nA Cartesian plane in $\\mathbb{R}^3$ has the form\n\n$$ax+by+cz=d.$$\n\nThe vector $(a,b,c)$ is normal to the plane, which means it is perpendicular to every direction vector in the plane. In A1, you often find this form by eliminating parameters from a parametric equation.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "ax+by+cz=d",
       "sourceRefs": [
         {
@@ -1810,7 +1810,7 @@
       "inventoryCode": "A1.5-D",
       "kind": "definition",
       "title": "A1.5 Plane Definitions",
-      "bodyMarkdown": "A linear combination has the form $s\\mathbf{u}+t\\mathbf{v}$. The span of two vectors is the set of all such combinations. If the two vectors are non-zero and non-parallel, their span is a plane through the origin; adding a fixed point translates that plane.",
+      "bodyMarkdown": "What this means:\nA linear combination has the form $s\\mathbf{u}+t\\mathbf{v}$. The span of two vectors is the set of all such combinations. If the two vectors are non-zero and non-parallel, their span is a plane through the origin; adding a fixed point translates that plane.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "s\\mathbf{u}+t\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1840,7 +1840,7 @@
       "inventoryCode": "A1.5-H",
       "kind": "theorem",
       "title": "A1.5 Span of Two Non-Parallel Vectors",
-      "bodyMarkdown": "In $\\mathbb{R}^3$, the span of two non-zero non-parallel vectors is a plane through the origin. Non-parallel means the two vectors provide genuinely different directions, so $s\\mathbf{u}+t\\mathbf{v}$ sweeps out a two-dimensional surface rather than a line.",
+      "bodyMarkdown": "What this means:\nIn $\\mathbb{R}^3$, the span of two non-zero non-parallel vectors is a plane through the origin. Non-parallel means the two vectors provide genuinely different directions, so $s\\mathbf{u}+t\\mathbf{v}$ sweeps out a two-dimensional surface rather than a line.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       "sourceRefs": [
         {
@@ -1868,7 +1868,7 @@
       "inventoryCode": "A1.5-C",
       "kind": "computation",
       "title": "A1.5 Plane Computation Examples",
-      "bodyMarkdown": "Plane examples ask you to express vectors as linear combinations, test membership in a span, build parametric planes, and convert to Cartesian equations. The exam workflow is: identify the point, identify two independent directions, write $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$, then eliminate parameters only if a Cartesian form is requested.",
+      "bodyMarkdown": "What this means:\nPlane examples ask you to express vectors as linear combinations, test membership in a span, build parametric planes, and convert to Cartesian equations. The exam workflow is: identify the point, identify two independent directions, write $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$, then eliminate parameters only if a Cartesian form is requested.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1898,7 +1898,7 @@
       "inventoryCode": "A1.6-A",
       "kind": "application",
       "title": "A1.6 Maple-Style Vector Workflow",
-      "bodyMarkdown": "The notes use Maple to support vector calculations. In this local app, Maple-style practice means translating the mathematical operation into a structured command and checking the result against the rendered mathematics. For example, create vectors, add them, multiply by scalars, and use line or plane data as point-plus-direction objects.\n\nThe mathematics remains the same: compute $\\mathbf{u}+\\mathbf{v}$ componentwise, and use software only to reduce arithmetic errors.",
+      "bodyMarkdown": "What this means:\nThe notes use Maple to support vector calculations. In this local app, Maple-style practice means translating the mathematical operation into a structured command and checking the result against the rendered mathematics. For example, create vectors, add them, multiply by scalars, and use line or plane data as point-plus-direction objects.\n\nThe mathematics remains the same: compute $\\mathbf{u}+\\mathbf{v}$ componentwise, and use software only to reduce arithmetic errors.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{u}+\\mathbf{v}",
       "sourceRefs": [
         {
@@ -1926,7 +1926,7 @@
       "inventoryCode": "A1.6-C",
       "kind": "computation",
       "title": "A1.6 Maple-Assisted Geometry Examples",
-      "bodyMarkdown": "Maple-assisted examples in A1 are best read as calculation checks for vector arithmetic, line equations, and plane equations. You still need to identify the mathematical object first: a line uses $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$ and a plane uses $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$.",
+      "bodyMarkdown": "What this means:\nMaple-assisted examples in A1 are best read as calculation checks for vector arithmetic, line equations, and plane equations. You still need to identify the mathematical object first: a line uses $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$ and a plane uses $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       "sourceRefs": [
         {
@@ -1954,7 +1954,7 @@
       "inventoryCode": "A1.P-Q",
       "kind": "computation",
       "title": "A1 Practice Strategy",
-      "bodyMarkdown": "Chapter 1 practice mixes vector arithmetic, geometric proofs, $\\mathbb{R}^n$ operations, line equations, plane equations, and Maple-assisted checks. Treat each problem by first naming its type. Arithmetic problems need component alignment; proof problems need vector identities; line problems need one point and one direction; plane problems need one point and two independent directions.\n\nA strong A1 solution shows setup, not just a final vector.",
+      "bodyMarkdown": "What this means:\nChapter 1 practice mixes vector arithmetic, geometric proofs, $\\mathbb{R}^n$ operations, line equations, plane equations, and Maple-assisted checks. Treat each problem by first naming its type. Arithmetic problems need component alignment; proof problems need vector identities; line problems need one point and one direction; plane problems need one point and two independent directions.\n\nA strong A1 solution shows setup, not just a final vector.\n\nWhy this matters:\nVectors are the language for quantities with direction. Later algebra, geometry, planes, projections, and physics-style problems all assume you can move between pictures and components.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.\n\nSmall example to anchor it:\nIf $\\mathbf{v}=(3,4)$, the vector is the ordered pair and its magnitude is $\\|\\mathbf{v}\\|=5$.\n\nCommon trap:\nConfusing a vector with its magnitude.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\mathbf{u}+\\mathbf{v}$, then try the worked example without looking at the solution steps.",
       "bodyLatex": "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       "sourceRefs": [
         {
@@ -1983,12 +1983,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000004",
       "inventoryCode": "A1.1-T",
       "title": "Classify and compute a displacement vector",
-      "promptMarkdown": "A student walks 3 metres east and then 4 metres north. Identify the vector quantity and its magnitude.",
+      "promptMarkdown": "Goal: A student walks 3 metres east and then 4 metres north. Identify the vector quantity and its magnitude. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: scalar versus vector quantities; magnitude and direction; geometric vector notation.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Choose axes with $\\mathbf{i}$ east and $\\mathbf{j}$ north.",
         "The displacement vector is $\\mathbf{d}=3\\mathbf{i}+4\\mathbf{j}$.",
         "Its magnitude is $\\|\\mathbf{d}\\|=\\sqrt{3^2+4^2}=5$.",
-        "The distance walked is 7 metres, but the displacement magnitude is 5 metres."
+        "The distance walked is 7 metres, but the displacement magnitude is 5 metres.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The exam move is to write the vector first, then compute its magnitude. Do not replace the vector by its magnitude too early.",
       "sourceRefs": [
@@ -2009,12 +2014,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000005",
       "inventoryCode": "A1.1-T",
       "title": "Use the free-vector model",
-      "promptMarkdown": "In a parallelogram $ABCD$, explain why $\\overrightarrow{AB}=\\overrightarrow{DC}$ and $\\overrightarrow{AD}=\\overrightarrow{BC}$.",
+      "promptMarkdown": "Goal: In a parallelogram $ABCD$, explain why $\\overrightarrow{AB}=\\overrightarrow{DC}$ and $\\overrightarrow{AD}=\\overrightarrow{BC}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: geometric vectors as the notes' first model of vectors before the algebraic R^n definition.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Opposite sides of a parallelogram are parallel and equal in length.",
         "The arrows $\\overrightarrow{AB}$ and $\\overrightarrow{DC}$ point in the same direction along opposite sides.",
         "The arrows $\\overrightarrow{AD}$ and $\\overrightarrow{BC}$ also point in the same direction.",
-        "Equal length plus same direction gives equality of geometric vectors."
+        "Equal length plus same direction gives equality of geometric vectors.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "For geometric vector proofs, cite direction and magnitude, not where the arrow happens to be drawn.",
       "sourceRefs": [
@@ -2035,12 +2045,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000006",
       "inventoryCode": "A1.1-T",
       "title": "Resolve a bearing into components",
-      "promptMarkdown": "A displacement is 10 km on a bearing of $060^\\circ$. Resolve it into east and north components.",
+      "promptMarkdown": "Goal: A displacement is 10 km on a bearing of $060^\\circ$. Resolve it into east and north components. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: two-dimensional vector quantities, bearings, component resolution, and displacement applications.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Bearing is measured from north, so the east component uses $\\sin 60^\\circ$.",
         "The north component uses $\\cos 60^\\circ$.",
         "$\\mathbf{d}=10\\sin60^\\circ\\,\\mathbf{i}+10\\cos60^\\circ\\,\\mathbf{j}$.",
-        "Thus $\\mathbf{d}=5\\sqrt{3}\\,\\mathbf{i}+5\\mathbf{j}$ km."
+        "Thus $\\mathbf{d}=5\\sqrt{3}\\,\\mathbf{i}+5\\mathbf{j}$ km.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The common trap is using the usual $x$-axis angle formula when the problem gives a bearing.",
       "sourceRefs": [
@@ -2061,12 +2076,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000007",
       "inventoryCode": "A1.1-D",
       "title": "Simplify a vector expression",
-      "promptMarkdown": "Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$.",
+      "promptMarkdown": "Goal: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Expand scalar multiples: $2\\mathbf{a}-2\\mathbf{b}+3\\mathbf{b}-\\mathbf{a}$.",
         "Collect $\\mathbf{a}$ terms: $2\\mathbf{a}-\\mathbf{a}=\\mathbf{a}$.",
         "Collect $\\mathbf{b}$ terms: $-2\\mathbf{b}+3\\mathbf{b}=\\mathbf{b}$.",
-        "The expression simplifies to $\\mathbf{a}+\\mathbf{b}$."
+        "The expression simplifies to $\\mathbf{a}+\\mathbf{b}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Treat vector symbols algebraically, but keep the geometric meaning of signs and scalar multiples in mind.",
       "sourceRefs": [
@@ -2087,12 +2107,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000008",
       "inventoryCode": "A1.1-C",
       "title": "Prove triangle medians are concurrent",
-      "promptMarkdown": "Let triangle vertices have position vectors $\\mathbf{a}$, $\\mathbf{b}$, and $\\mathbf{c}$. Show that the medians meet at one point.",
+      "promptMarkdown": "Goal: Let triangle vertices have position vectors $\\mathbf{a}$, $\\mathbf{b}$, and $\\mathbf{c}$. Show that the medians meet at one point. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The midpoint of the side from $\\mathbf{b}$ to $\\mathbf{c}$ has position vector $\\frac{1}{2}(\\mathbf{b}+\\mathbf{c})$.",
         "A point on the median from $\\mathbf{a}$ is $\\mathbf{a}+t\\left(\\frac{\\mathbf{b}+\\mathbf{c}}{2}-\\mathbf{a}\\right)$.",
         "Set $t=\\frac{2}{3}$ to get $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$.",
-        "The same calculation from each vertex gives the same point."
+        "The same calculation from each vertex gives the same point.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The centroid has position vector $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$, and the vector calculation proves concurrence.",
       "sourceRefs": [
@@ -2113,11 +2138,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000009",
       "inventoryCode": "A1.2-T",
       "title": "Add coordinate vectors",
-      "promptMarkdown": "Let $\\mathbf{u}=(2,-1,4)$ and $\\mathbf{v}=(-3,5,0)$. Find $\\mathbf{u}+\\mathbf{v}$ and $2\\mathbf{u}$.",
+      "promptMarkdown": "Goal: Let $\\mathbf{u}=(2,-1,4)$ and $\\mathbf{v}=(-3,5,0)$. Find $\\mathbf{u}+\\mathbf{v}$ and $2\\mathbf{u}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Add matching components: $\\mathbf{u}+\\mathbf{v}=(2-3,-1+5,4+0)$.",
         "So $\\mathbf{u}+\\mathbf{v}=(-1,4,4)$.",
-        "Multiply each component by 2: $2\\mathbf{u}=(4,-2,8)$."
+        "Multiply each component by 2: $2\\mathbf{u}=(4,-2,8)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Coordinate vector arithmetic is valid only between vectors of the same dimension.",
       "sourceRefs": [
@@ -2138,12 +2168,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000010",
       "inventoryCode": "A1.2-T",
       "title": "Connect a diagram to components",
-      "promptMarkdown": "A vector moves 2 units right and 1 unit up, then 3 units left and 4 units up. Find the resultant coordinate vector.",
+      "promptMarkdown": "Goal: A vector moves 2 units right and 1 unit up, then 3 units left and 4 units up. Find the resultant coordinate vector. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: vectors in R^2 and agreement between coordinate vectors and geometric vectors.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The first vector is $(2,1)$.",
         "The second vector is $(-3,4)$.",
         "Add components: $(2,1)+(-3,4)=(-1,5)$.",
-        "The same result is obtained by drawing the arrows head-to-tail."
+        "The same result is obtained by drawing the arrows head-to-tail.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The coordinate calculation is the algebraic version of the geometric head-to-tail rule.",
       "sourceRefs": [
@@ -2164,12 +2199,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000011",
       "inventoryCode": "A1.2-T",
       "title": "Identify dimensions",
-      "promptMarkdown": "State the dimension of $(1,0,-2,4)$ and decide whether it can be added to $(3,1,-1)$.",
+      "promptMarkdown": "Goal: State the dimension of $(1,0,-2,4)$ and decide whether it can be added to $(3,1,-1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: vectors in R^n, including higher-dimensional coordinates and component notation.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The vector $(1,0,-2,4)$ has four components, so it is in $\\mathbb{R}^4$.",
         "The vector $(3,1,-1)$ has three components, so it is in $\\mathbb{R}^3$.",
         "Vectors can be added only when their dimensions match.",
-        "Therefore the sum is not defined."
+        "Therefore the sum is not defined.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Always check the dimension before performing component arithmetic.",
       "sourceRefs": [
@@ -2190,12 +2230,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000012",
       "inventoryCode": "A1.2-D",
       "title": "Use component equality",
-      "promptMarkdown": "If $(x,2,z)=(3,y,-1)$, find $x$, $y$, and $z$.",
+      "promptMarkdown": "Goal: If $(x,2,z)=(3,y,-1)$, find $x$, $y$, and $z$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Equal vectors have equal corresponding components.",
         "First components: $x=3$.",
         "Second components: $2=y$, so $y=2$.",
-        "Third components: $z=-1$."
+        "Third components: $z=-1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Component equality is one of the fastest ways to turn vector notation into solvable equations.",
       "sourceRefs": [
@@ -2216,12 +2261,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000013",
       "inventoryCode": "A1.2-H",
       "title": "Prove distributivity componentwise",
-      "promptMarkdown": "Show that $\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}$ in $\\mathbb{R}^n$.",
+      "promptMarkdown": "Goal: Show that $\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}$ in $\\mathbb{R}^n$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: algebraic component operations agree with geometric vector operations in R^2; vector addition and scalar multiplication laws in R^n.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Write $\\mathbf{u}=(u_1,\\ldots,u_n)$ and $\\mathbf{v}=(v_1,\\ldots,v_n)$.",
         "The $i$th component of $\\lambda(\\mathbf{u}+\\mathbf{v})$ is $\\lambda(u_i+v_i)$.",
         "By real-number distributivity, $\\lambda(u_i+v_i)=\\lambda u_i+\\lambda v_i$.",
-        "That is the $i$th component of $\\lambda\\mathbf{u}+\\lambda\\mathbf{v}$."
+        "That is the $i$th component of $\\lambda\\mathbf{u}+\\lambda\\mathbf{v}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Since all corresponding components match, the two vectors are equal.",
       "sourceRefs": [
@@ -2242,12 +2292,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000014",
       "inventoryCode": "A1.2-C",
       "title": "Compute a linear combination",
-      "promptMarkdown": "For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, calculate $3\\mathbf{u}-2\\mathbf{v}$.",
+      "promptMarkdown": "Goal: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, calculate $3\\mathbf{u}-2\\mathbf{v}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $3\\mathbf{u}=(3,-6,9)$.",
         "Compute $2\\mathbf{v}=(8,0,-2)$.",
         "Subtract componentwise: $(3,-6,9)-(8,0,-2)$.",
-        "The result is $(-5,-6,11)$."
+        "The result is $(-5,-6,11)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Most mistakes in these examples are alignment mistakes, so write intermediate vectors explicitly.",
       "sourceRefs": [
@@ -2268,12 +2323,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000015",
       "inventoryCode": "A1.3-T",
       "title": "Find a coordinate displacement",
-      "promptMarkdown": "Let $P=(1,-2,3)$ and $Q=(4,0,-1)$. Find $\\overrightarrow{PQ}$.",
+      "promptMarkdown": "Goal: Let $P=(1,-2,3)$ and $Q=(4,0,-1)$. Find $\\overrightarrow{PQ}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Write the endpoint vector minus the start-point vector.",
         "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$.",
         "$\\overrightarrow{PQ}=(4,0,-1)-(1,-2,3)$.",
-        "Therefore $\\overrightarrow{PQ}=(3,2,-4)$."
+        "Therefore $\\overrightarrow{PQ}=(3,2,-4)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Endpoint minus start point is the key convention for displacement.",
       "sourceRefs": [
@@ -2294,11 +2354,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000016",
       "inventoryCode": "A1.3-T",
       "title": "Compute a 2D displacement",
-      "promptMarkdown": "Find $\\overrightarrow{AB}$ for $A=(-2,5)$ and $B=(3,1)$.",
+      "promptMarkdown": "Goal: Find $\\overrightarrow{AB}$ for $A=(-2,5)$ and $B=(3,1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: two-dimensional analytic geometry with coordinates and displacement vectors.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Subtract the coordinates of $A$ from the coordinates of $B$.",
         "$\\overrightarrow{AB}=(3-(-2),1-5)$.",
-        "So $\\overrightarrow{AB}=(5,-4)$."
+        "So $\\overrightarrow{AB}=(5,-4)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The vector points 5 units in the positive $x$ direction and 4 units down.",
       "sourceRefs": [
@@ -2319,12 +2384,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000017",
       "inventoryCode": "A1.3-T",
       "title": "Use a 3D position vector",
-      "promptMarkdown": "Point $P$ has position vector $(2,-1,4)$ and $\\overrightarrow{PQ}=(-3,5,1)$. Find $Q$.",
+      "promptMarkdown": "Goal: Point $P$ has position vector $(2,-1,4)$ and $\\overrightarrow{PQ}=(-3,5,1)$. Find $Q$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: three-dimensional analytic geometry with position vectors and coordinate displacement.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$.",
         "Rearrange to $\\mathbf{q}=\\mathbf{p}+\\overrightarrow{PQ}$.",
         "$\\mathbf{q}=(2,-1,4)+(-3,5,1)$.",
-        "Thus $Q=(-1,4,5)$."
+        "Thus $Q=(-1,4,5)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Adding a displacement vector to a start point gives the endpoint.",
       "sourceRefs": [
@@ -2345,12 +2415,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000018",
       "inventoryCode": "A1.3-T",
       "title": "Compute length in $\\mathbb{R}^4$",
-      "promptMarkdown": "Find the length of $\\mathbf{x}=(1,-2,2,4)$.",
+      "promptMarkdown": "Goal: Find the length of $\\mathbf{x}=(1,-2,2,4)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Square the components and add them.",
         "$\\|\\mathbf{x}\\|=\\sqrt{1^2+(-2)^2+2^2+4^2}$.",
         "$\\|\\mathbf{x}\\|=\\sqrt{1+4+4+16}=\\sqrt{25}$.",
-        "So $\\|\\mathbf{x}\\|=5$."
+        "So $\\|\\mathbf{x}\\|=5$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The same length formula works in every dimension.",
       "sourceRefs": [
@@ -2371,12 +2446,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000019",
       "inventoryCode": "A1.3-D",
       "title": "Test parallelism",
-      "promptMarkdown": "Decide whether $(2,-4,6)$ and $(-1,2,-3)$ are parallel.",
+      "promptMarkdown": "Goal: Decide whether $(2,-4,6)$ and $(-1,2,-3)$ are parallel. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Check whether one vector is a scalar multiple of the other.",
         "$(2,-4,6)=-2(-1,2,-3)$.",
         "The same scalar $-2$ works for every component.",
-        "Therefore the vectors are parallel."
+        "Therefore the vectors are parallel.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "A single scalar must explain every component; matching only one component is not enough.",
       "sourceRefs": [
@@ -2397,12 +2477,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000020",
       "inventoryCode": "A1.3-C",
       "title": "Compute distance between points",
-      "promptMarkdown": "Find the distance between $P=(1,2,-2)$ and $Q=(5,-1,4)$.",
+      "promptMarkdown": "Goal: Find the distance between $P=(1,2,-2)$ and $Q=(5,-1,4)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute the displacement $\\overrightarrow{PQ}=Q-P=(4,-3,6)$.",
         "Use the norm of the displacement.",
         "$d(P,Q)=\\sqrt{4^2+(-3)^2+6^2}$.",
-        "So $d(P,Q)=\\sqrt{61}$."
+        "So $d(P,Q)=\\sqrt{61}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Distance is a scalar; the displacement vector keeps the direction information.",
       "sourceRefs": [
@@ -2423,12 +2508,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000021",
       "inventoryCode": "A1.4-T",
       "title": "Write a translated line",
-      "promptMarkdown": "Write the line through $(1,2,0)$ with direction $(3,-1,4)$.",
+      "promptMarkdown": "Goal: Write the line through $(1,2,0)$ with direction $(3,-1,4)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use point plus scalar multiple of direction.",
         "$\\mathbf{x}=(1,2,0)+t(3,-1,4)$.",
         "In components: $x=1+3t$, $y=2-t$, $z=4t$.",
-        "The parameter $t$ ranges over all real numbers."
+        "The parameter $t$ ranges over all real numbers.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "A valid vector equation for a line always includes one point and one non-zero direction vector.",
       "sourceRefs": [
@@ -2449,12 +2539,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000022",
       "inventoryCode": "A1.4-T",
       "title": "Convert a 2D parametric line",
-      "promptMarkdown": "Convert $(x,y)=(1,2)+t(3,-6)$ to Cartesian form.",
+      "promptMarkdown": "Goal: Convert $(x,y)=(1,2)+t(3,-6)$ to Cartesian form. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: lines in R^2, including parametric vector form and Cartesian form conversion.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "From $x=1+3t$, get $t=\\frac{x-1}{3}$.",
         "From $y=2-6t$, get $t=\\frac{2-y}{6}$.",
         "Equate parameters: $\\frac{x-1}{3}=\\frac{2-y}{6}$.",
-        "Simplify to $2x+y=4$."
+        "Simplify to $2x+y=4$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Eliminating the parameter turns the vector description into a Cartesian equation.",
       "sourceRefs": [
@@ -2475,11 +2570,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000023",
       "inventoryCode": "A1.4-T",
       "title": "Write symmetric equations safely",
-      "promptMarkdown": "Write symmetric information for $\\mathbf{x}=(2,-1,5)+t(4,0,-2)$.",
+      "promptMarkdown": "Goal: Write symmetric information for $\\mathbf{x}=(2,-1,5)+t(4,0,-2)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Component equations are $x=2+4t$, $y=-1$, and $z=5-2t$.",
         "Because the second direction component is 0, do not divide by it.",
-        "Use $\\frac{x-2}{4}=\\frac{z-5}{-2}$ together with $y=-1$."
+        "Use $\\frac{x-2}{4}=\\frac{z-5}{-2}$ together with $y=-1$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The common trap is writing a symmetric denominator of 0.",
       "sourceRefs": [
@@ -2500,12 +2600,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000024",
       "inventoryCode": "A1.4-T",
       "title": "Find a line through two points",
-      "promptMarkdown": "Write the line through $P=(1,0,2,3)$ and $Q=(4,-2,2,5)$.",
+      "promptMarkdown": "Goal: Write the line through $P=(1,0,2,3)$ and $Q=(4,-2,2,5)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: lines through two given points in R^n, using point-difference direction vectors.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute the direction $\\mathbf{q}-\\mathbf{p}=(3,-2,0,2)$.",
         "Use the point $P$ as the base point.",
         "$\\mathbf{x}=(1,0,2,3)+t(3,-2,0,2)$.",
-        "Any non-zero scalar multiple of the direction would describe the same line."
+        "Any non-zero scalar multiple of the direction would describe the same line.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The formula point plus parameter times point-difference is the safest line-through-two-points method.",
       "sourceRefs": [
@@ -2526,12 +2631,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000025",
       "inventoryCode": "A1.4-D",
       "title": "Describe a span",
-      "promptMarkdown": "Describe $\\operatorname{span}\\{(2,-1)\\}$ geometrically and as a Cartesian equation.",
+      "promptMarkdown": "Goal: Describe $\\operatorname{span}\\{(2,-1)\\}$ geometrically and as a Cartesian equation. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The span is all vectors $(x,y)=t(2,-1)$.",
         "So $x=2t$ and $y=-t$.",
         "Eliminate $t$ using $t=\\frac{x}{2}$.",
-        "Then $y=-\\frac{x}{2}$, or $x+2y=0$."
+        "Then $y=-\\frac{x}{2}$, or $x+2y=0$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "A one-vector span is a line through the origin when the vector is non-zero.",
       "sourceRefs": [
@@ -2552,12 +2662,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000026",
       "inventoryCode": "A1.4-C",
       "title": "Test whether two lines intersect",
-      "promptMarkdown": "Test intersection for $L_1:(x,y)=(1,2)+s(2,1)$ and $L_2:(x,y)=(5,0)+t(-1,2)$.",
+      "promptMarkdown": "Goal: Test intersection for $L_1:(x,y)=(1,2)+s(2,1)$ and $L_2:(x,y)=(5,0)+t(-1,2)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Set components equal: $1+2s=5-t$ and $2+s=2t$.",
         "From the second equation, $s=2t-2$.",
         "Substitute into the first: $1+2(2t-2)=5-t$.",
-        "This gives $5t=8$, so $t=\\frac{8}{5}$ and $s=\\frac{6}{5}$."
+        "This gives $5t=8$, so $t=\\frac{8}{5}$ and $s=\\frac{6}{5}$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The lines intersect because the same parameter values satisfy both component equations.",
       "sourceRefs": [
@@ -2578,11 +2693,16 @@
       "subTopicId": "00000003-0000-4000-8000-000000000027",
       "inventoryCode": "A1.5-T",
       "title": "Write a parametric plane",
-      "promptMarkdown": "Write a plane through $(1,0,2)$ with spanning directions $(1,1,0)$ and $(0,2,-1)$.",
+      "promptMarkdown": "Goal: Write a plane through $(1,0,2)$ with spanning directions $(1,1,0)$ and $(0,2,-1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use point plus two independent direction vectors.",
         "$\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)$.",
-        "The component equations are $x=1+s$, $y=s+2t$, and $z=2-t$."
+        "The component equations are $x=1+s$, $y=s+2t$, and $z=2-t$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "A plane's parametric vector form needs two parameters, not one.",
       "sourceRefs": [
@@ -2603,12 +2723,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000028",
       "inventoryCode": "A1.5-T",
       "title": "Test membership in a span",
-      "promptMarkdown": "Decide whether $(5,1,0)$ lies in $\\operatorname{span}\\{(1,1,0),(2,-1,0)\\}$.",
+      "promptMarkdown": "Goal: Decide whether $(5,1,0)$ lies in $\\operatorname{span}\\{(1,1,0),(2,-1,0)\\}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: linear combination and span as the language for constructing planes.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Solve $s(1,1,0)+t(2,-1,0)=(5,1,0)$.",
         "Component equations are $s+2t=5$ and $s-t=1$.",
         "Subtract equations to get $3t=4$, so $t=\\frac{4}{3}$.",
-        "Then $s=1+t=\\frac{7}{3}$, so the vector is in the span."
+        "Then $s=1+t=\\frac{7}{3}$, so the vector is in the span.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Span membership is a system of scalar equations for the combination coefficients.",
       "sourceRefs": [
@@ -2629,12 +2754,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000029",
       "inventoryCode": "A1.5-T",
       "title": "Check a point on a parametric plane",
-      "promptMarkdown": "Check whether $(3,5,1)$ lies on $(x,y,z)=(1,1,2)+s(1,0,-1)+t(0,2,1)$.",
+      "promptMarkdown": "Goal: Check whether $(3,5,1)$ lies on $(x,y,z)=(1,1,2)+s(1,0,-1)+t(0,2,1)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: parametric vector form of a plane.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Set $(3,5,1)=(1+s,1+2t,2-s+t)$.",
         "From $1+s=3$, get $s=2$.",
         "From $1+2t=5$, get $t=2$.",
-        "Check the third component: $2-2+2=2$, not 1."
+        "Check the third component: $2-2+2=2$, not 1.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The point is not on the plane because all component equations must hold at the same parameter values.",
       "sourceRefs": [
@@ -2655,12 +2785,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000030",
       "inventoryCode": "A1.5-T",
       "title": "Eliminate parameters for a plane",
-      "promptMarkdown": "Convert $(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)$ to Cartesian form.",
+      "promptMarkdown": "Goal: Convert $(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)$ to Cartesian form. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: Cartesian form of a plane in R^3.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Component equations are $x=1+s$, $y=s+2t$, and $z=2+t$.",
         "From $x=1+s$, get $s=x-1$.",
         "From $z=2+t$, get $t=z-2$.",
-        "Substitute into $y=s+2t$ to get $y=x-1+2z-4$, so $x-y+2z=5$."
+        "Substitute into $y=s+2t$ to get $y=x-1+2z-4$, so $x-y+2z=5$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Parameter elimination is a reliable A1 method for Cartesian plane equations.",
       "sourceRefs": [
@@ -2681,12 +2816,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000031",
       "inventoryCode": "A1.5-D",
       "title": "Identify a plane or a line",
-      "promptMarkdown": "Does $\\operatorname{span}\\{(1,2,3),(2,4,6)\\}$ form a plane?",
+      "promptMarkdown": "Goal: Does $\\operatorname{span}\\{(1,2,3),(2,4,6)\\}$ form a plane? Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Check whether the two vectors are parallel.",
         "$(2,4,6)=2(1,2,3)$.",
         "The vectors are parallel, so they do not give two independent directions.",
-        "Their span is a line through the origin, not a plane."
+        "Their span is a line through the origin, not a plane.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "To form a plane from two vectors, they must be non-zero and non-parallel.",
       "sourceRefs": [
@@ -2707,12 +2847,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000032",
       "inventoryCode": "A1.5-H",
       "title": "Use the theorem to classify a span",
-      "promptMarkdown": "Classify $\\operatorname{span}\\{(1,0,2),(0,1,3)\\}$.",
+      "promptMarkdown": "Goal: Classify $\\operatorname{span}\\{(1,0,2),(0,1,3)\\}$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: in R^3, the span of two non-zero non-parallel vectors is a plane through the origin.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Both vectors are non-zero.",
         "They are not scalar multiples, so they are not parallel.",
         "By the theorem, their span is a plane through the origin.",
-        "A parametric description is $(x,y,z)=s(1,0,2)+t(0,1,3)$."
+        "A parametric description is $(x,y,z)=s(1,0,2)+t(0,1,3)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "State the non-zero and non-parallel hypotheses before applying the plane theorem.",
       "sourceRefs": [
@@ -2733,12 +2878,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000033",
       "inventoryCode": "A1.5-C",
       "title": "Build and convert a plane",
-      "promptMarkdown": "Find a parametric plane through $A=(1,1,0)$, $B=(3,2,1)$, and $C=(0,4,2)$.",
+      "promptMarkdown": "Goal: Find a parametric plane through $A=(1,1,0)$, $B=(3,2,1)$, and $C=(0,4,2)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $A$ as the base point.",
         "Direction vectors are $\\overrightarrow{AB}=(2,1,1)$ and $\\overrightarrow{AC}=(-1,3,2)$.",
         "The parametric plane is $\\mathbf{x}=(1,1,0)+s(2,1,1)+t(-1,3,2)$.",
-        "The two directions are not scalar multiples, so they define a plane."
+        "The two directions are not scalar multiples, so they define a plane.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Three non-collinear points define a plane by supplying one point and two independent directions.",
       "sourceRefs": [
@@ -2759,12 +2909,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000034",
       "inventoryCode": "A1.6-A",
       "title": "Check vector arithmetic with a Maple-style command",
-      "promptMarkdown": "Use a Maple-style workflow to verify $(1,2,3)+2(0,-1,4)$.",
+      "promptMarkdown": "Goal: Use a Maple-style workflow to verify $(1,2,3)+2(0,-1,4)$. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: Maple vector syntax for creating vectors, vector operations, lines, and planes.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "First compute mathematically: $2(0,-1,4)=(0,-2,8)$.",
         "Add components: $(1,2,3)+(0,-2,8)=(1,0,11)$.",
         "A Maple-style command should create the two vectors and apply the same scalar and addition operations.",
-        "Use the software output as a check, not as a replacement for the setup."
+        "Use the software output as a check, not as a replacement for the setup.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The expected result is $(1,0,11)$, and the command workflow should match the component calculation.",
       "sourceRefs": [
@@ -2785,12 +2940,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000035",
       "inventoryCode": "A1.6-C",
       "title": "Use software to check a line-through-points problem",
-      "promptMarkdown": "Find the line through $P=(2,1,0)$ and $Q=(5,-1,4)$, then describe what a Maple-style check should verify.",
+      "promptMarkdown": "Goal: Find the line through $P=(2,1,0)$ and $Q=(5,-1,4)$, then describe what a Maple-style check should verify. Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: use Maple-style commands to calculate vector arithmetic and geometry outputs.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute the direction $\\mathbf{q}-\\mathbf{p}=(3,-2,4)$.",
         "Write the line $\\mathbf{x}=(2,1,0)+t(3,-2,4)$.",
         "A Maple-style check should confirm the direction subtraction and the component equations.",
-        "Substituting $t=1$ should return $Q$, which checks the setup."
+        "Substituting $t=1$ should return $Q$, which checks the setup.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "Software checks arithmetic; the exam marks come from choosing the correct point and direction.",
       "sourceRefs": [
@@ -2811,12 +2971,17 @@
       "subTopicId": "00000003-0000-4000-8000-000000000036",
       "inventoryCode": "A1.P-Q",
       "title": "Choose the correct A1 method",
-      "promptMarkdown": "A problem asks for the plane through three points. What is the first method choice?",
+      "promptMarkdown": "Goal: A problem asks for the plane through three points. What is the first method choice? Read the question for the target object first, then use the steps to see how the method is built.",
       "stepsMarkdown": [
+        "Read the problem and identify the chapter idea: vector arithmetic, geometry proofs, R^n operations, line equations, plane equations, Maple-assisted vector questions.",
+        "Write the formal anchor before calculating: $\\mathbf{u}+\\mathbf{v}$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "A plane through three points needs one base point and two directions.",
         "Choose one point, say $A$, as the base point.",
         "Compute $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$.",
-        "Write $\\mathbf{x}=\\mathbf{a}+s\\overrightarrow{AB}+t\\overrightarrow{AC}$, then check the two directions are not parallel."
+        "Write $\\mathbf{x}=\\mathbf{a}+s\\overrightarrow{AB}+t\\overrightarrow{AC}$, then check the two directions are not parallel.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Confusing a vector with its magnitude."
       ],
       "conclusionMarkdown": "The first decision is the object type: three non-collinear points define a parametric plane.",
       "sourceRefs": [
@@ -10423,7 +10588,7 @@
       "topicId": "00000002-0000-4000-8000-000000000002",
       "widgetKey": "line-plane-explorer",
       "title": "A1: Line and Plane Explorer",
-      "promptMarkdown": "Use the line and plane explorer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the line and plane explorer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -10443,7 +10608,7 @@
       "topicId": "00000002-0000-4000-8000-000000000002",
       "widgetKey": "scalar-triple-volume",
       "title": "A1: Scalar Triple Product and Volume Lab",
-      "promptMarkdown": "Use the scalar triple product and volume lab to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the scalar triple product and volume lab to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -10463,7 +10628,7 @@
       "topicId": "00000002-0000-4000-8000-000000000002",
       "widgetKey": "proof-step-fill",
       "title": "A1: Proof Step-Fill Trainer",
-      "promptMarkdown": "Use the proof step-fill trainer to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the proof step-fill trainer to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -10483,7 +10648,7 @@
       "topicId": "00000002-0000-4000-8000-000000000002",
       "widgetKey": "function-inequality-refresher",
       "title": "A1: Functions and Inequality Refresher",
-      "promptMarkdown": "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [
@@ -10503,7 +10668,7 @@
       "topicId": "00000002-0000-4000-8000-000000000002",
       "widgetKey": "maple-sandbox",
       "title": "A1: Maple-Style Command Sandbox",
-      "promptMarkdown": "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+      "promptMarkdown": "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       "successConditionMarkdown": "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       "xp": 15,
       "sourceRefs": [

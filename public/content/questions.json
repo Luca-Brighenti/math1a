@@ -18,7 +18,7 @@
       "Use the application role and the section A0.1 Preface, syllabus, and problem schedule.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "model\\to result",
     "sourceRefs": [
       {
@@ -50,7 +50,7 @@
       "Use the application role and the section A0.1 Preface, syllabus, and problem schedule.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "4",
     "sourceRefs": [
       {
@@ -77,7 +77,7 @@
       {
         "id": "00000007-0000-4000-8000-000000000003-3",
         "label": "A",
-        "bodyMarkdown": "Apply the chapter method: Use the problem markers, Maple expectations, and selected answers as study logistics."
+        "bodyMarkdown": "Apply the course technique: Use the problem markers, Maple expectations, and selected answers as study logistics."
       },
       {
         "id": "00000007-0000-4000-8000-000000000003-4",
@@ -98,7 +98,7 @@
       "Use the application role and the section A0.1 Preface, syllabus, and problem schedule.",
       "Reject any option that skips hypotheses or notation."
     ],
-    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "model\\to result",
     "sourceRefs": [
       {
@@ -130,7 +130,7 @@
       "Use the application role and the section A0.1 Preface, syllabus, and problem schedule.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "model\\to result",
     "sourceRefs": [
       {
@@ -162,7 +162,7 @@
       "Use the application role and the section A0.1 Preface, syllabus, and problem schedule.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "4",
     "sourceRefs": [
       {
@@ -189,7 +189,7 @@
       {
         "id": "00000007-0000-4000-8000-000000000013-3",
         "label": "A",
-        "bodyMarkdown": "Apply the chapter method: Use the problem markers, Maple expectations, and selected answers as study logistics."
+        "bodyMarkdown": "Apply the course technique: Use the problem markers, Maple expectations, and selected answers as study logistics."
       },
       {
         "id": "00000007-0000-4000-8000-000000000013-4",
@@ -210,7 +210,7 @@
       "Use the application role and the section A0.1 Preface, syllabus, and problem schedule.",
       "Reject any option that skips hypotheses or notation."
     ],
-    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use A0.1-A as a application study unit: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "model\\to result",
     "sourceRefs": [
       {
@@ -242,7 +242,7 @@
       "Use the computation role and the section A0.2 Algebra selected answers.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "answer",
     "sourceRefs": [
       {
@@ -274,7 +274,7 @@
       "Use the computation role and the section A0.2 Algebra selected answers.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "4",
     "sourceRefs": [
       {
@@ -301,7 +301,7 @@
       {
         "id": "00000007-0000-4000-8000-000000000023-3",
         "label": "A",
-        "bodyMarkdown": "Apply the chapter method: Use the problem markers, Maple expectations, and selected answers as study logistics."
+        "bodyMarkdown": "Apply the course technique: Use the problem markers, Maple expectations, and selected answers as study logistics."
       },
       {
         "id": "00000007-0000-4000-8000-000000000023-4",
@@ -322,7 +322,7 @@
       "Use the computation role and the section A0.2 Algebra selected answers.",
       "Reject any option that skips hypotheses or notation."
     ],
-    "solutionMarkdown": "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the chapter method (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use A0.2-C as a computation study unit: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. Start from course structure and notation, apply the course technique (Use the problem markers, Maple expectations, and selected answers as study logistics.), and avoid the common trap: Treating source logistics as examinable theory instead of workflow guidance.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "answer",
     "sourceRefs": [
       {
@@ -28971,7 +28971,7 @@
       "Use the application role and the section C0.1 Preface, syllabus, and problem guidance.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "model\\to result",
     "sourceRefs": [
       {
@@ -29003,7 +29003,7 @@
       "Use the application role and the section C0.1 Preface, syllabus, and problem guidance.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "(2,2,7)",
     "sourceRefs": [
       {
@@ -29030,7 +29030,7 @@
       {
         "id": "00000007-0000-4000-8000-000000001473-3",
         "label": "A",
-        "bodyMarkdown": "Apply the chapter method: Use source references, selected answers, and notation conventions as a study workflow."
+        "bodyMarkdown": "Apply the course technique: Use source references, selected answers, and notation conventions as a study workflow."
       },
       {
         "id": "00000007-0000-4000-8000-000000001473-4",
@@ -29051,7 +29051,7 @@
       "Use the application role and the section C0.1 Preface, syllabus, and problem guidance.",
       "Reject any option that skips hypotheses or notation."
     ],
-    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "model\\to result",
     "sourceRefs": [
       {
@@ -29083,7 +29083,7 @@
       "Use the application role and the section C0.1 Preface, syllabus, and problem guidance.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "model\\to result",
     "sourceRefs": [
       {
@@ -29115,7 +29115,7 @@
       "Use the application role and the section C0.1 Preface, syllabus, and problem guidance.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "10",
     "sourceRefs": [
       {
@@ -29142,7 +29142,7 @@
       {
         "id": "00000007-0000-4000-8000-000000001483-3",
         "label": "A",
-        "bodyMarkdown": "Apply the chapter method: Use source references, selected answers, and notation conventions as a study workflow."
+        "bodyMarkdown": "Apply the course technique: Use source references, selected answers, and notation conventions as a study workflow."
       },
       {
         "id": "00000007-0000-4000-8000-000000001483-4",
@@ -29163,7 +29163,7 @@
       "Use the application role and the section C0.1 Preface, syllabus, and problem guidance.",
       "Reject any option that skips hypotheses or notation."
     ],
-    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.1-A as a application study unit: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "model\\to result",
     "sourceRefs": [
       {
@@ -29195,7 +29195,7 @@
       "Use the computation role and the section C0.2 Calculus selected answers and index.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "answer",
     "sourceRefs": [
       {
@@ -29227,7 +29227,7 @@
       "Use the computation role and the section C0.2 Calculus selected answers and index.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "10",
     "sourceRefs": [
       {
@@ -29254,7 +29254,7 @@
       {
         "id": "00000007-0000-4000-8000-000000001493-3",
         "label": "A",
-        "bodyMarkdown": "Apply the chapter method: Use source references, selected answers, and notation conventions as a study workflow."
+        "bodyMarkdown": "Apply the course technique: Use source references, selected answers, and notation conventions as a study workflow."
       },
       {
         "id": "00000007-0000-4000-8000-000000001493-4",
@@ -29275,7 +29275,7 @@
       "Use the computation role and the section C0.2 Calculus selected answers and index.",
       "Reject any option that skips hypotheses or notation."
     ],
-    "solutionMarkdown": "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.2-C as a computation study unit: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "answer",
     "sourceRefs": [
       {
@@ -29307,7 +29307,7 @@
       "Use the application role and the section C0.2 Calculus selected answers and index.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "model\\to result",
     "sourceRefs": [
       {
@@ -29339,7 +29339,7 @@
       "Use the application role and the section C0.2 Calculus selected answers and index.",
       "Write the formal object first, then simplify or compute."
     ],
-    "solutionMarkdown": "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "10",
     "sourceRefs": [
       {
@@ -29366,7 +29366,7 @@
       {
         "id": "00000007-0000-4000-8000-000000001503-3",
         "label": "A",
-        "bodyMarkdown": "Apply the chapter method: Use source references, selected answers, and notation conventions as a study workflow."
+        "bodyMarkdown": "Apply the course technique: Use source references, selected answers, and notation conventions as a study workflow."
       },
       {
         "id": "00000007-0000-4000-8000-000000001503-4",
@@ -29387,7 +29387,7 @@
       "Use the application role and the section C0.2 Calculus selected answers and index.",
       "Reject any option that skips hypotheses or notation."
     ],
-    "solutionMarkdown": "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the chapter method (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    "solutionMarkdown": "Use C0.2-A as a application study unit: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. Start from calculus notation and answer conventions, apply the course technique (Use source references, selected answers, and notation conventions as a study workflow.), and avoid the common trap: Treating answer tables as a substitute for worked reasoning.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
     "solutionLatex": "model\\to result",
     "sourceRefs": [
       {

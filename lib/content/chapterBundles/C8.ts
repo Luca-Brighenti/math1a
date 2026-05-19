@@ -105,7 +105,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002785"
       ],
       lessonMarkdown:
-        "A partition $P=\\{a_0,a_1,\\ldots,a_n\\}$ cuts $[a,b]$ into subintervals. On each subinterval, the lower sum uses the smallest function value and the upper sum uses the largest function value. A bounded function is Riemann integrable when there is a unique number $I$ trapped between every lower and upper sum:\n\n$$s_P(f)\\le I\\le S_P(f).$$\n\nThat number is written as the definite integral $\\int_a^b f(x)\\,dx$."
+        "What this means:\nA partition $P=\\{a_0,a_1,\\ldots,a_n\\}$ cuts $[a,b]$ into subintervals. On each subinterval, the lower sum uses the smallest function value and the upper sum uses the largest function value. A bounded function is Riemann integrable when there is a unique number $I$ trapped between every lower and upper sum:\n\n$$s_P(f)\\le I\\le S_P(f).$$\n\nThat number is written as the definite integral $\\int_a^b f(x)\\,dx$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000280",
@@ -134,7 +134,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002795"
       ],
       lessonMarkdown:
-        "For a non-negative function on $[a,b]$, the definite integral is the area under the graph. The notes build this by approximating the curved region with rectangles, then tightening the approximation until the lower and upper estimates force a single area. In exam work, identify the interval, the height function, and whether the question wants geometric area or signed area."
+        "What this means:\nFor a non-negative function on $[a,b]$, the definite integral is the area under the graph. The notes build this by approximating the curved region with rectangles, then tightening the approximation until the lower and upper estimates force a single area. In exam work, identify the interval, the height function, and whether the question wants geometric area or signed area.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000281",
@@ -163,7 +163,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002805"
       ],
       lessonMarkdown:
-        "A Riemann sum approximates area by rectangles. For equal-width rectangles on $[a,b]$, the width is $\\Delta x=(b-a)/n$. The sample point $x_k^*$ can be left, right, midpoint, or any point in the subinterval. Increasing $n$ usually improves the approximation, but the formal integral is defined by what happens as all subinterval widths shrink."
+        "What this means:\nA Riemann sum approximates area by rectangles. For equal-width rectangles on $[a,b]$, the width is $\\Delta x=(b-a)/n$. The sample point $x_k^*$ can be left, right, midpoint, or any point in the subinterval. Increasing $n$ usually improves the approximation, but the formal integral is defined by what happens as all subinterval widths shrink.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000282",
@@ -193,7 +193,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002815"
       ],
       lessonMarkdown:
-        "The upper sum is\n\n$$S_P(f)=\\sum_{k=1}^n (a_k-a_{k-1})\\overline f_k,$$\n\nwhere $\\overline f_k$ is the supremum of $f$ on the $k$th subinterval. The lower sum uses $\\underline f_k$ instead. Integrability means all possible partitions agree on one trapped value. This definition is more robust than a picture because it works for functions that are not simply increasing or decreasing."
+        "What this means:\nThe upper sum is\n\n$$S_P(f)=\\sum_{k=1}^n (a_k-a_{k-1})\\overline f_k,$$\n\nwhere $\\overline f_k$ is the supremum of $f$ on the $k$th subinterval. The lower sum uses $\\underline f_k$ instead. Integrability means all possible partitions agree on one trapped value. This definition is more robust than a picture because it works for functions that are not simply increasing or decreasing.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000283",
@@ -222,7 +222,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002825"
       ],
       lessonMarkdown:
-        "For $f(x)=x^2$ on $[0,1]$, the notes compute lower and upper sums using the partition $\\{0,1/n,2/n,\\ldots,1\\}$. The lower sum is\n\n$$\\frac13-\\frac{1}{2n}+\\frac{1}{6n^2},$$\n\nand the upper sum is\n\n$$\\frac13+\\frac{1}{2n}+\\frac{1}{6n^2}.$$\n\nBoth tend to $1/3$, so the integral equals $1/3$."
+        "What this means:\nFor $f(x)=x^2$ on $[0,1]$, the notes compute lower and upper sums using the partition $\\{0,1/n,2/n,\\ldots,1\\}$. The lower sum is\n\n$$\\frac13-\\frac{1}{2n}+\\frac{1}{6n^2},$$\n\nand the upper sum is\n\n$$\\frac13+\\frac{1}{2n}+\\frac{1}{6n^2}.$$\n\nBoth tend to $1/3$, so the integral equals $1/3$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000284",
@@ -250,7 +250,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002833"
       ],
       lessonMarkdown:
-        "The main theorem in this section says that every bounded piecewise continuous function on a closed interval is Riemann integrable. This is the practical permission to integrate most functions in MATH1A: polynomials, trig functions, exponentials, and functions with finitely many jumps or corners, provided they remain bounded on the interval."
+        "What this means:\nThe main theorem in this section says that every bounded piecewise continuous function on a closed interval is Riemann integrable. This is the practical permission to integrate most functions in MATH1A: polynomials, trig functions, exponentials, and functions with finitely many jumps or corners, provided they remain bounded on the interval.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000285",
@@ -279,7 +279,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002845"
       ],
       lessonMarkdown:
-        "A definite integral can be evaluated as a limit of Riemann sums. The exam move is to identify $\\Delta x$, express the sample point in terms of $k$, substitute into $f$, and use known summation formulae. For $x^2$ on $[0,1]$, the limit recovers $1/3$."
+        "What this means:\nA definite integral can be evaluated as a limit of Riemann sums. The exam move is to identify $\\Delta x$, express the sample point in terms of $k$, substitute into $f$, and use known summation formulae. For $x^2$ on $[0,1]$, the limit recovers $1/3$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000286",
@@ -308,7 +308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002855"
       ],
       lessonMarkdown:
-        "A definite integral records signed area. Regions above the $x$-axis contribute positively; regions below the $x$-axis contribute negatively. Total geometric area is different: it is found by integrating $|f(x)|$ or by splitting at zeros and adding positive areas."
+        "What this means:\nA definite integral records signed area. Regions above the $x$-axis contribute positively; regions below the $x$-axis contribute negatively. Total geometric area is different: it is found by integrating $|f(x)|$ or by splitting at zeros and adding positive areas.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000287",
@@ -338,7 +338,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002865"
       ],
       lessonMarkdown:
-        "When a graph crosses the $x$-axis, compute total area by splitting at the intercepts. The signed integral can be positive, negative, or zero even when the total area is large. The notes' quadratic example $f(x)=(x-2)(x-4)$ shows this distinction clearly: signed area keeps the below-axis part negative, while total area flips it positive."
+        "What this means:\nWhen a graph crosses the $x$-axis, compute total area by splitting at the intercepts. The signed integral can be positive, negative, or zero even when the total area is large. The notes' quadratic example $f(x)=(x-2)(x-4)$ shows this distinction clearly: signed area keeps the below-axis part negative, while total area flips it positive.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000288",
@@ -367,7 +367,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002875"
       ],
       lessonMarkdown:
-        "The basic properties let you simplify integrals before calculating. Linearity separates sums and constants. Interval additivity says\n\n$$\\int_a^b f=\\int_a^c f+\\int_c^b f.$$\n\nComparison says $f\\le g$ implies $\\int_a^b f\\le\\int_a^b g$. If $m\\le f\\le M$, then\n\n$$m(b-a)\\le\\int_a^b f\\le M(b-a).$$"
+        "What this means:\nThe basic properties let you simplify integrals before calculating. Linearity separates sums and constants. Interval additivity says\n\n$$\\int_a^b f=\\int_a^c f+\\int_c^b f.$$\n\nComparison says $f\\le g$ implies $\\int_a^b f\\le\\int_a^b g$. If $m\\le f\\le M$, then\n\n$$m(b-a)\\le\\int_a^b f\\le M(b-a).$$\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000289",
@@ -396,7 +396,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002885"
       ],
       lessonMarkdown:
-        "Reversed limits change the sign of a definite integral, and equal limits give zero. These conventions make interval additivity work even when the splitting point lies outside or the limits are written in the reverse order. A common exam trap is losing the minus sign when swapping limits."
+        "What this means:\nReversed limits change the sign of a definite integral, and equal limits give zero. These conventions make interval additivity work even when the splitting point lies outside or the limits are written in the reverse order. A common exam trap is losing the minus sign when swapping limits.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000290",
@@ -426,7 +426,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002895"
       ],
       lessonMarkdown:
-        "The first fundamental theorem says that if $f$ is continuous and\n\n$$F(x)=\\int_a^x f(t)\\,dt,$$\n\nthen $F$ is differentiable and $F'(x)=f(x)$. It turns an accumulation function into an antiderivative. The variable inside the integral is a dummy variable; the upper limit $x$ is what drives the derivative."
+        "What this means:\nThe first fundamental theorem says that if $f$ is continuous and\n\n$$F(x)=\\int_a^x f(t)\\,dt,$$\n\nthen $F$ is differentiable and $F'(x)=f(x)$. It turns an accumulation function into an antiderivative. The variable inside the integral is a dummy variable; the upper limit $x$ is what drives the derivative.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000291",
@@ -455,7 +455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002905"
       ],
       lessonMarkdown:
-        "When the upper limit is $g(x)$ rather than $x$, combine the first fundamental theorem with the chain rule. First view the integral as an accumulation function $F(g(x))$, where $F'(u)=f(u)$. Then differentiate to get $f(g(x))g'(x)$."
+        "What this means:\nWhen the upper limit is $g(x)$ rather than $x$, combine the first fundamental theorem with the chain rule. First view the integral as an accumulation function $F(g(x))$, where $F'(u)=f(u)$. Then differentiate to get $f(g(x))g'(x)$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000292",
@@ -484,7 +484,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002915"
       ],
       lessonMarkdown:
-        "The second fundamental theorem, also called the evaluation theorem, says that a definite integral of a continuous function can be evaluated using any antiderivative $F$:\n\n$$\\int_a^b f(t)\\,dt=F(b)-F(a).$$\n\nThis is why definite integrals become endpoint computations once an antiderivative is known."
+        "What this means:\nThe second fundamental theorem, also called the evaluation theorem, says that a definite integral of a continuous function can be evaluated using any antiderivative $F$:\n\n$$\\int_a^b f(t)\\,dt=F(b)-F(a).$$\n\nThis is why definite integrals become endpoint computations once an antiderivative is known.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000293",
@@ -514,7 +514,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002925"
       ],
       lessonMarkdown:
-        "A direct corollary of the second fundamental theorem is\n\n$$\\int_a^x f'(t)\\,dt=f(x)-f(a).$$\n\nIt says integration recovers net change. The constant $f(a)$ matters; antiderivatives are only determined up to a constant, while a definite integral fixes the constant through the lower limit."
+        "What this means:\nA direct corollary of the second fundamental theorem is\n\n$$\\int_a^x f'(t)\\,dt=f(x)-f(a).$$\n\nIt says integration recovers net change. The constant $f(a)$ matters; antiderivatives are only determined up to a constant, while a definite integral fixes the constant through the lower limit.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000294",
@@ -543,7 +543,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002935"
       ],
       lessonMarkdown:
-        "When evaluating a definite integral, write an antiderivative, substitute the upper limit, then subtract the lower-limit value. For signed area problems, do not automatically take absolute values. In the notes' quadratic example, $\\int_0^4(x-2)(x-4)\\,dx=16/3$, while total area requires splitting at $x=2$ and $x=4$."
+        "What this means:\nWhen evaluating a definite integral, write an antiderivative, substitute the upper limit, then subtract the lower-limit value. For signed area problems, do not automatically take absolute values. In the notes' quadratic example, $\\int_0^4(x-2)(x-4)\\,dx=16/3$, while total area requires splitting at $x=2$ and $x=4$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000295",
@@ -572,7 +572,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002945"
       ],
       lessonMarkdown:
-        "An indefinite integral is the family of all antiderivatives. If $F'(x)=f(x)$, then\n\n$$\\int f(x)\\,dx=F(x)+C.$$\n\nThe constant $C$ is not optional in an indefinite integral because any two antiderivatives of the same function differ by a constant."
+        "What this means:\nAn indefinite integral is the family of all antiderivatives. If $F'(x)=f(x)$, then\n\n$$\\int f(x)\\,dx=F(x)+C.$$\n\nThe constant $C$ is not optional in an indefinite integral because any two antiderivatives of the same function differ by a constant.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000296",
@@ -601,7 +601,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002955"
       ],
       lessonMarkdown:
-        "Indefinite integrals are linear: constants can be pulled out and sums can be integrated term by term. After using linearity, apply the basic antiderivative table. The course table includes powers $x^r$ for $r\\ne-1$, $\\sin x$, $\\cos x$, exponentials, and the logarithmic form $\\int f'(x)/f(x)\\,dx=\\ln|f(x)|+C$."
+        "What this means:\nIndefinite integrals are linear: constants can be pulled out and sums can be integrated term by term. After using linearity, apply the basic antiderivative table. The course table includes powers $x^r$ for $r\\ne-1$, $\\sin x$, $\\cos x$, exponentials, and the logarithmic form $\\int f'(x)/f(x)\\,dx=\\ln|f(x)|+C$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000297",
@@ -630,7 +630,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002965"
       ],
       lessonMarkdown:
-        "The notes' model computation is\n\n$$\\int(10x^4+8\\sin x-9e^x)\\,dx=2x^5-8\\cos x-9e^x+C.$$\n\nDifferentiate your answer to check it. This is especially useful for signs: the antiderivative of $\\sin x$ is $-\\cos x$, while the antiderivative of $\\cos x$ is $\\sin x$."
+        "What this means:\nThe notes' model computation is\n\n$$\\int(10x^4+8\\sin x-9e^x)\\,dx=2x^5-8\\cos x-9e^x+C.$$\n\nDifferentiate your answer to check it. This is especially useful for signs: the antiderivative of $\\sin x$ is $-\\cos x$, while the antiderivative of $\\cos x$ is $\\sin x$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000298",
@@ -659,7 +659,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002975"
       ],
       lessonMarkdown:
-        "Substitution is the reverse chain rule. If $u=g(x)$ and $du=g'(x)\\,dx$, then the integrand should simplify to a function of $u$. For definite integrals, change the limits as well:\n\n$$\\int_a^b f(g(x))g'(x)\\,dx=\\int_{g(a)}^{g(b)}f(u)\\,du.$$\n\nThe notes also use symmetry identities for even, odd, and periodic functions."
+        "What this means:\nSubstitution is the reverse chain rule. If $u=g(x)$ and $du=g'(x)\\,dx$, then the integrand should simplify to a function of $u$. For definite integrals, change the limits as well:\n\n$$\\int_a^b f(g(x))g'(x)\\,dx=\\int_{g(a)}^{g(b)}f(u)\\,du.$$\n\nThe notes also use symmetry identities for even, odd, and periodic functions.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000299",
@@ -688,7 +688,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002985"
       ],
       lessonMarkdown:
-        "For a definite substitution, change limits immediately. In the notes' example\n\n$$\\int_0^2 3x^2\\sqrt{1+x^3}\\,dx,$$\n\nuse $u=1+x^3$. The limits become $u=1$ and $u=9$, so the integral is $\\int_1^9u^{1/2}\\,du=52/3$."
+        "What this means:\nFor a definite substitution, change limits immediately. In the notes' example\n\n$$\\int_0^2 3x^2\\sqrt{1+x^3}\\,dx,$$\n\nuse $u=1+x^3$. The limits become $u=1$ and $u=9$, so the integral is $\\int_1^9u^{1/2}\\,du=52/3$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000300",
@@ -715,7 +715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002993"
       ],
       lessonMarkdown:
-        "Integration by parts comes from the product rule. In differential notation,\n\n$$\\int u\\,dv=uv-\\int v\\,du.$$\n\nFor definite integrals, use\n\n$$\\int_a^b u(x)v'(x)\\,dx=[u(x)v(x)]_a^b-\\int_a^b v(x)u'(x)\\,dx.$$\n\nChoose $u$ so that differentiating it simplifies the problem, and choose $dv$ so it can be integrated."
+        "What this means:\nIntegration by parts comes from the product rule. In differential notation,\n\n$$\\int u\\,dv=uv-\\int v\\,du.$$\n\nFor definite integrals, use\n\n$$\\int_a^b u(x)v'(x)\\,dx=[u(x)v(x)]_a^b-\\int_a^b v(x)u'(x)\\,dx.$$\n\nChoose $u$ so that differentiating it simplifies the problem, and choose $dv$ so it can be integrated.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000301",
@@ -744,7 +744,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003005"
       ],
       lessonMarkdown:
-        "The notes' first by-parts example is\n\n$$\\int xe^{2x}\\,dx=\\frac12xe^{2x}-\\frac14e^{2x}+C.$$\n\nThe check is quick: differentiate the answer. The derivative of the first term creates both $e^{2x}/2$ and $xe^{2x}$; the derivative of the second term cancels the extra $e^{2x}/2$."
+        "What this means:\nThe notes' first by-parts example is\n\n$$\\int xe^{2x}\\,dx=\\frac12xe^{2x}-\\frac14e^{2x}+C.$$\n\nThe check is quick: differentiate the answer. The derivative of the first term creates both $e^{2x}/2$ and $xe^{2x}$; the derivative of the second term cancels the extra $e^{2x}/2$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000302",
@@ -774,7 +774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003015"
       ],
       lessonMarkdown:
-        "Improper integrals are defined by limits. For an infinite interval,\n\n$$\\int_a^\\infty f(x)\\,dx=\\lim_{R\\to\\infty}\\int_a^R f(x)\\,dx.$$\n\nFor an infinite discontinuity, replace the bad endpoint or internal point with a one-sided limit. The integral converges only if the defining limit exists as a finite real number."
+        "What this means:\nImproper integrals are defined by limits. For an infinite interval,\n\n$$\\int_a^\\infty f(x)\\,dx=\\lim_{R\\to\\infty}\\int_a^R f(x)\\,dx.$$\n\nFor an infinite discontinuity, replace the bad endpoint or internal point with a one-sided limit. The integral converges only if the defining limit exists as a finite real number.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000303",
@@ -803,7 +803,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003025"
       ],
       lessonMarkdown:
-        "The standard comparison family is\n\n$$\\int_1^\\infty \\frac{1}{x^p}\\,dx.$$\n\nIt converges exactly when $p>1$ and diverges when $p\\le1$. This is a high-use result for comparison tests: match the long-run behaviour of the integrand to a power of $x$."
+        "What this means:\nThe standard comparison family is\n\n$$\\int_1^\\infty \\frac{1}{x^p}\\,dx.$$\n\nIt converges exactly when $p>1$ and diverges when $p\\le1$. This is a high-use result for comparison tests: match the long-run behaviour of the integrand to a power of $x$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000304",
@@ -832,7 +832,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003035"
       ],
       lessonMarkdown:
-        "To compute an improper integral directly, first integrate on a finite interval, then take the limiting endpoint. The notes use\n\n$$\\int_0^\\infty \\frac{1}{1+x^2}\\,dx=\\lim_{R\\to\\infty}\\tan^{-1}R=\\frac{\\pi}{2}.$$\n\nIf the limit is infinite or does not exist, the improper integral diverges."
+        "What this means:\nTo compute an improper integral directly, first integrate on a finite interval, then take the limiting endpoint. The notes use\n\n$$\\int_0^\\infty \\frac{1}{1+x^2}\\,dx=\\lim_{R\\to\\infty}\\tan^{-1}R=\\frac{\\pi}{2}.$$\n\nIf the limit is infinite or does not exist, the improper integral diverges.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000305",
@@ -859,7 +859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003043"
       ],
       lessonMarkdown:
-        "The comparison test uses inequalities between non-negative functions. If $0\\le f(x)\\le g(x)$ and $\\int_a^\\infty g(x)\\,dx$ converges, then $\\int_a^\\infty f(x)\\,dx$ also converges. If $0\\le f(x)\\le g(x)$ and $\\int_a^\\infty f(x)\\,dx$ diverges, then $\\int_a^\\infty g(x)\\,dx$ diverges. The limit-comparison test says that if $f/g\\to L$ with $0<L<\\infty$, then the two improper integrals share the same convergence behaviour."
+        "What this means:\nThe comparison test uses inequalities between non-negative functions. If $0\\le f(x)\\le g(x)$ and $\\int_a^\\infty g(x)\\,dx$ converges, then $\\int_a^\\infty f(x)\\,dx$ also converges. If $0\\le f(x)\\le g(x)$ and $\\int_a^\\infty f(x)\\,dx$ diverges, then $\\int_a^\\infty g(x)\\,dx$ diverges. The limit-comparison test says that if $f/g\\to L$ with $0<L<\\infty$, then the two improper integrals share the same convergence behaviour.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000306",
@@ -888,7 +888,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003055"
       ],
       lessonMarkdown:
-        "For rational functions or roots of polynomials, limit comparison often avoids awkward inequality work. Choose $g$ from the dominant term. If\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=L$$\n\nwith $0<L<\\infty$, then $f$ and $g$ have the same convergence behaviour. This is why $1/\\sqrt{1+x+x^2}$ behaves like $1/x$ and diverges."
+        "What this means:\nFor rational functions or roots of polynomials, limit comparison often avoids awkward inequality work. Choose $g$ from the dominant term. If\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=L$$\n\nwith $0<L<\\infty$, then $f$ and $g$ have the same convergence behaviour. This is why $1/\\sqrt{1+x+x^2}$ behaves like $1/x$ and diverges.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000307",
@@ -916,7 +916,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003063"
       ],
       lessonMarkdown:
-        "Many important functions are defined by integrals. If $f$ is continuous, then $F(x)=\\int_a^x f(t)\\,dt$ can be differentiated by FTC I, approximated by Riemann sums, analysed with symmetry, and studied at infinity using improper integrals. The sine integral example uses $f(t)=\\sin t/t$ for $t\\ne0$ and $f(0)=1$."
+        "What this means:\nMany important functions are defined by integrals. If $f$ is continuous, then $F(x)=\\int_a^x f(t)\\,dt$ can be differentiated by FTC I, approximated by Riemann sums, analysed with symmetry, and studied at infinity using improper integrals. The sine integral example uses $f(t)=\\sin t/t$ for $t\\ne0$ and $f(0)=1$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000308",
@@ -945,7 +945,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003075"
       ],
       lessonMarkdown:
-        "For an integral-defined function with a non-linear upper limit, use FTC I and the chain rule. In the notes, if $G(x)=\\int_0^{x^2}f(t)\\,dt$, then\n\n$$G'(x)=2xf(x^2).$$\n\nFor the sine-integral integrand, this becomes $2\\sin(x^2)/x$ when $x\\ne0$."
+        "What this means:\nFor an integral-defined function with a non-linear upper limit, use FTC I and the chain rule. In the notes, if $G(x)=\\int_0^{x^2}f(t)\\,dt$, then\n\n$$G'(x)=2xf(x^2).$$\n\nFor the sine-integral integrand, this becomes $2\\sin(x^2)/x$ when $x\\ne0$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000309",
@@ -973,7 +973,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003083"
       ],
       lessonMarkdown:
-        "The Maple command for an indefinite integral is shown as $\\texttt{int}(f(x),x)$. For a definite integral, include the range: $\\texttt{int}(f(x),x=a..b)$. If Maple leaves an integral unevaluated, the notes use $\\texttt{evalf}$ to request a decimal approximation. In this app, the Maple-style sandbox is local and math.js-backed, so Maple syntax is taught as course notation rather than as an external dependency."
+        "What this means:\nThe Maple command for an indefinite integral is shown as $\\texttt{int}(f(x),x)$. For a definite integral, include the range: $\\texttt{int}(f(x),x=a..b)$. If Maple leaves an integral unevaluated, the notes use $\\texttt{evalf}$ to request a decimal approximation. In this app, the Maple-style sandbox is local and math.js-backed, so Maple syntax is taught as course notation rather than as an external dependency.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     },
     {
       id: "00000003-0000-4000-8000-000000000310",
@@ -1001,7 +1001,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003093"
       ],
       lessonMarkdown:
-        "The Chapter 8 problem set mixes all integration skills: Riemann sums, signed area, integral properties, FTC I and II, indefinite integrals, substitution, integration by parts, improper integrals, comparison tests, integral-defined functions, and Maple notation. The exam habit is to classify the integral before calculating: definition, property, FTC, technique, or convergence test."
+        "What this means:\nThe Chapter 8 problem set mixes all integration skills: Riemann sums, signed area, integral properties, FTC I and II, indefinite integrals, substitution, integration by parts, improper integrals, comparison tests, integral-defined functions, and Maple notation. The exam habit is to classify the integral before calculating: definition, property, FTC, technique, or convergence test.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps."
     }
   ],
   lessonBlocks: [
@@ -1016,7 +1016,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C8.1 Riemann Integral Definitions",
       bodyMarkdown:
-        "A partition $P=\\{a_0,a_1,\\ldots,a_n\\}$ cuts $[a,b]$ into subintervals. On each subinterval, the lower sum uses the smallest function value and the upper sum uses the largest function value. A bounded function is Riemann integrable when there is a unique number $I$ trapped between every lower and upper sum:\n\n$$s_P(f)\\le I\\le S_P(f).$$\n\nThat number is written as the definite integral $\\int_a^b f(x)\\,dx$.",
+        "What this means:\nA partition $P=\\{a_0,a_1,\\ldots,a_n\\}$ cuts $[a,b]$ into subintervals. On each subinterval, the lower sum uses the smallest function value and the upper sum uses the largest function value. A bounded function is Riemann integrable when there is a unique number $I$ trapped between every lower and upper sum:\n\n$$s_P(f)\\le I\\le S_P(f).$$\n\nThat number is written as the definite integral $\\int_a^b f(x)\\,dx$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "s_P(f)\\le I\\le S_P(f),\\qquad \\int_a^b f(x)\\,dx=I",
       sourceRefs: [
         {
@@ -1047,7 +1047,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C8.1 Area With Curved Boundaries",
       bodyMarkdown:
-        "For a non-negative function on $[a,b]$, the definite integral is the area under the graph. The notes build this by approximating the curved region with rectangles, then tightening the approximation until the lower and upper estimates force a single area. In exam work, identify the interval, the height function, and whether the question wants geometric area or signed area.",
+        "What this means:\nFor a non-negative function on $[a,b]$, the definite integral is the area under the graph. The notes build this by approximating the curved region with rectangles, then tightening the approximation until the lower and upper estimates force a single area. In exam work, identify the interval, the height function, and whether the question wants geometric area or signed area.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "A=\\int_a^b f(x)\\,dx",
       sourceRefs: [
         {
@@ -1078,7 +1078,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.1 Riemann Sum Approximation",
       bodyMarkdown:
-        "A Riemann sum approximates area by rectangles. For equal-width rectangles on $[a,b]$, the width is $\\Delta x=(b-a)/n$. The sample point $x_k^*$ can be left, right, midpoint, or any point in the subinterval. Increasing $n$ usually improves the approximation, but the formal integral is defined by what happens as all subinterval widths shrink.",
+        "What this means:\nA Riemann sum approximates area by rectangles. For equal-width rectangles on $[a,b]$, the width is $\\Delta x=(b-a)/n$. The sample point $x_k^*$ can be left, right, midpoint, or any point in the subinterval. Increasing $n$ usually improves the approximation, but the formal integral is defined by what happens as all subinterval widths shrink.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\Delta x=\\frac{b-a}{n},\\qquad \\sum_{k=1}^n f(x_k^*)\\Delta x",
       sourceRefs: [
         {
@@ -1109,7 +1109,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C8.1 Integral Definition From Upper and Lower Sums",
       bodyMarkdown:
-        "The upper sum is\n\n$$S_P(f)=\\sum_{k=1}^n (a_k-a_{k-1})\\overline f_k,$$\n\nwhere $\\overline f_k$ is the supremum of $f$ on the $k$th subinterval. The lower sum uses $\\underline f_k$ instead. Integrability means all possible partitions agree on one trapped value. This definition is more robust than a picture because it works for functions that are not simply increasing or decreasing.",
+        "What this means:\nThe upper sum is\n\n$$S_P(f)=\\sum_{k=1}^n (a_k-a_{k-1})\\overline f_k,$$\n\nwhere $\\overline f_k$ is the supremum of $f$ on the $k$th subinterval. The lower sum uses $\\underline f_k$ instead. Integrability means all possible partitions agree on one trapped value. This definition is more robust than a picture because it works for functions that are not simply increasing or decreasing.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "S_P(f)=\\sum_{k=1}^n (a_k-a_{k-1})\\overline f_k",
       sourceRefs: [
         {
@@ -1140,7 +1140,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.1 Worked Rectangle Estimates",
       bodyMarkdown:
-        "For $f(x)=x^2$ on $[0,1]$, the notes compute lower and upper sums using the partition $\\{0,1/n,2/n,\\ldots,1\\}$. The lower sum is\n\n$$\\frac13-\\frac{1}{2n}+\\frac{1}{6n^2},$$\n\nand the upper sum is\n\n$$\\frac13+\\frac{1}{2n}+\\frac{1}{6n^2}.$$\n\nBoth tend to $1/3$, so the integral equals $1/3$.",
+        "What this means:\nFor $f(x)=x^2$ on $[0,1]$, the notes compute lower and upper sums using the partition $\\{0,1/n,2/n,\\ldots,1\\}$. The lower sum is\n\n$$\\frac13-\\frac{1}{2n}+\\frac{1}{6n^2},$$\n\nand the upper sum is\n\n$$\\frac13+\\frac{1}{2n}+\\frac{1}{6n^2}.$$\n\nBoth tend to $1/3$, so the integral equals $1/3$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\frac13-\\frac{1}{2n}+\\frac{1}{6n^2}\\le A\\le \\frac13+\\frac{1}{2n}+\\frac{1}{6n^2}",
       sourceRefs: [
@@ -1172,7 +1172,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.2 Piecewise Continuous Functions Are Integrable",
       bodyMarkdown:
-        "The main theorem in this section says that every bounded piecewise continuous function on a closed interval is Riemann integrable. This is the practical permission to integrate most functions in MATH1A: polynomials, trig functions, exponentials, and functions with finitely many jumps or corners, provided they remain bounded on the interval.",
+        "What this means:\nThe main theorem in this section says that every bounded piecewise continuous function on a closed interval is Riemann integrable. This is the practical permission to integrate most functions in MATH1A: polynomials, trig functions, exponentials, and functions with finitely many jumps or corners, provided they remain bounded on the interval.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "f\\text{ bounded and piecewise continuous on }[a,b]\\Rightarrow f\\text{ is integrable}",
       sourceRefs: [
@@ -1202,7 +1202,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.2 Integrals From Riemann Sum Limits",
       bodyMarkdown:
-        "A definite integral can be evaluated as a limit of Riemann sums. The exam move is to identify $\\Delta x$, express the sample point in terms of $k$, substitute into $f$, and use known summation formulae. For $x^2$ on $[0,1]$, the limit recovers $1/3$.",
+        "What this means:\nA definite integral can be evaluated as a limit of Riemann sums. The exam move is to identify $\\Delta x$, express the sample point in terms of $k$, substitute into $f$, and use known summation formulae. For $x^2$ on $[0,1]$, the limit recovers $1/3$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\int_a^b f(x)\\,dx=\\lim_{n\\to\\infty}\\sum_{k=1}^n f(x_k^*)\\Delta x",
       sourceRefs: [
@@ -1234,7 +1234,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C8.3 Signed Area",
       bodyMarkdown:
-        "A definite integral records signed area. Regions above the $x$-axis contribute positively; regions below the $x$-axis contribute negatively. Total geometric area is different: it is found by integrating $|f(x)|$ or by splitting at zeros and adding positive areas.",
+        "What this means:\nA definite integral records signed area. Regions above the $x$-axis contribute positively; regions below the $x$-axis contribute negatively. Total geometric area is different: it is found by integrating $|f(x)|$ or by splitting at zeros and adding positive areas.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\int_a^b f(x)\\,dx=\\text{area above the axis}-\\text{area below the axis}",
       sourceRefs: [
@@ -1266,7 +1266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.3 Net Versus Total Area",
       bodyMarkdown:
-        "When a graph crosses the $x$-axis, compute total area by splitting at the intercepts. The signed integral can be positive, negative, or zero even when the total area is large. The notes' quadratic example $f(x)=(x-2)(x-4)$ shows this distinction clearly: signed area keeps the below-axis part negative, while total area flips it positive.",
+        "What this means:\nWhen a graph crosses the $x$-axis, compute total area by splitting at the intercepts. The signed integral can be positive, negative, or zero even when the total area is large. The notes' quadratic example $f(x)=(x-2)(x-4)$ shows this distinction clearly: signed area keeps the below-axis part negative, while total area flips it positive.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\text{total area}=\\int_a^b |f(x)|\\,dx",
       sourceRefs: [
         {
@@ -1297,7 +1297,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.4 Basic Properties Of The Definite Integral",
       bodyMarkdown:
-        "The basic properties let you simplify integrals before calculating. Linearity separates sums and constants. Interval additivity says\n\n$$\\int_a^b f=\\int_a^c f+\\int_c^b f.$$\n\nComparison says $f\\le g$ implies $\\int_a^b f\\le\\int_a^b g$. If $m\\le f\\le M$, then\n\n$$m(b-a)\\le\\int_a^b f\\le M(b-a).$$",
+        "What this means:\nThe basic properties let you simplify integrals before calculating. Linearity separates sums and constants. Interval additivity says\n\n$$\\int_a^b f=\\int_a^c f+\\int_c^b f.$$\n\nComparison says $f\\le g$ implies $\\int_a^b f\\le\\int_a^b g$. If $m\\le f\\le M$, then\n\n$$m(b-a)\\le\\int_a^b f\\le M(b-a).$$\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int_a^b(\\alpha f+\\beta g)=\\alpha\\int_a^b f+\\beta\\int_a^b g",
       sourceRefs: [
         {
@@ -1328,7 +1328,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.4 Simplifying With Integral Properties",
       bodyMarkdown:
-        "Reversed limits change the sign of a definite integral, and equal limits give zero. These conventions make interval additivity work even when the splitting point lies outside or the limits are written in the reverse order. A common exam trap is losing the minus sign when swapping limits.",
+        "What this means:\nReversed limits change the sign of a definite integral, and equal limits give zero. These conventions make interval additivity work even when the splitting point lies outside or the limits are written in the reverse order. A common exam trap is losing the minus sign when swapping limits.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int_b^a f(x)\\,dx=-\\int_a^b f(x)\\,dx",
       sourceRefs: [
         {
@@ -1359,7 +1359,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.5 First Fundamental Theorem Of Calculus",
       bodyMarkdown:
-        "The first fundamental theorem says that if $f$ is continuous and\n\n$$F(x)=\\int_a^x f(t)\\,dt,$$\n\nthen $F$ is differentiable and $F'(x)=f(x)$. It turns an accumulation function into an antiderivative. The variable inside the integral is a dummy variable; the upper limit $x$ is what drives the derivative.",
+        "What this means:\nThe first fundamental theorem says that if $f$ is continuous and\n\n$$F(x)=\\int_a^x f(t)\\,dt,$$\n\nthen $F$ is differentiable and $F'(x)=f(x)$. It turns an accumulation function into an antiderivative. The variable inside the integral is a dummy variable; the upper limit $x$ is what drives the derivative.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "F(x)=\\int_a^x f(t)\\,dt\\quad\\Rightarrow\\quad F'(x)=f(x)",
       sourceRefs: [
         {
@@ -1390,7 +1390,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.5 Differentiating Integral Functions",
       bodyMarkdown:
-        "When the upper limit is $g(x)$ rather than $x$, combine the first fundamental theorem with the chain rule. First view the integral as an accumulation function $F(g(x))$, where $F'(u)=f(u)$. Then differentiate to get $f(g(x))g'(x)$.",
+        "What this means:\nWhen the upper limit is $g(x)$ rather than $x$, combine the first fundamental theorem with the chain rule. First view the integral as an accumulation function $F(g(x))$, where $F'(u)=f(u)$. Then differentiate to get $f(g(x))g'(x)$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\frac{d}{dx}\\int_a^{g(x)} f(t)\\,dt=f(g(x))g'(x)",
       sourceRefs: [
         {
@@ -1421,7 +1421,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.6 Second Fundamental Theorem Of Calculus",
       bodyMarkdown:
-        "The second fundamental theorem, also called the evaluation theorem, says that a definite integral of a continuous function can be evaluated using any antiderivative $F$:\n\n$$\\int_a^b f(t)\\,dt=F(b)-F(a).$$\n\nThis is why definite integrals become endpoint computations once an antiderivative is known.",
+        "What this means:\nThe second fundamental theorem, also called the evaluation theorem, says that a definite integral of a continuous function can be evaluated using any antiderivative $F$:\n\n$$\\int_a^b f(t)\\,dt=F(b)-F(a).$$\n\nThis is why definite integrals become endpoint computations once an antiderivative is known.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int_a^b f(t)\\,dt=F(b)-F(a)\\quad\\text{where }F'=f",
       sourceRefs: [
         {
@@ -1452,7 +1452,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.6 Integrating A Derivative",
       bodyMarkdown:
-        "A direct corollary of the second fundamental theorem is\n\n$$\\int_a^x f'(t)\\,dt=f(x)-f(a).$$\n\nIt says integration recovers net change. The constant $f(a)$ matters; antiderivatives are only determined up to a constant, while a definite integral fixes the constant through the lower limit.",
+        "What this means:\nA direct corollary of the second fundamental theorem is\n\n$$\\int_a^x f'(t)\\,dt=f(x)-f(a).$$\n\nIt says integration recovers net change. The constant $f(a)$ matters; antiderivatives are only determined up to a constant, while a definite integral fixes the constant through the lower limit.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int_a^x f'(t)\\,dt=f(x)-f(a)",
       sourceRefs: [
         {
@@ -1483,7 +1483,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.6 Definite Integral Worked Examples",
       bodyMarkdown:
-        "When evaluating a definite integral, write an antiderivative, substitute the upper limit, then subtract the lower-limit value. For signed area problems, do not automatically take absolute values. In the notes' quadratic example, $\\int_0^4(x-2)(x-4)\\,dx=16/3$, while total area requires splitting at $x=2$ and $x=4$.",
+        "What this means:\nWhen evaluating a definite integral, write an antiderivative, substitute the upper limit, then subtract the lower-limit value. For signed area problems, do not automatically take absolute values. In the notes' quadratic example, $\\int_0^4(x-2)(x-4)\\,dx=16/3$, while total area requires splitting at $x=2$ and $x=4$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int_0^4 (x-2)(x-4)\\,dx=\\frac{16}{3}",
       sourceRefs: [
         {
@@ -1514,7 +1514,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C8.7 Indefinite Integrals",
       bodyMarkdown:
-        "An indefinite integral is the family of all antiderivatives. If $F'(x)=f(x)$, then\n\n$$\\int f(x)\\,dx=F(x)+C.$$\n\nThe constant $C$ is not optional in an indefinite integral because any two antiderivatives of the same function differ by a constant.",
+        "What this means:\nAn indefinite integral is the family of all antiderivatives. If $F'(x)=f(x)$, then\n\n$$\\int f(x)\\,dx=F(x)+C.$$\n\nThe constant $C$ is not optional in an indefinite integral because any two antiderivatives of the same function differ by a constant.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int f(x)\\,dx=F(x)+C",
       sourceRefs: [
         {
@@ -1545,7 +1545,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.7 Linearity Of Indefinite Integrals",
       bodyMarkdown:
-        "Indefinite integrals are linear: constants can be pulled out and sums can be integrated term by term. After using linearity, apply the basic antiderivative table. The course table includes powers $x^r$ for $r\\ne-1$, $\\sin x$, $\\cos x$, exponentials, and the logarithmic form $\\int f'(x)/f(x)\\,dx=\\ln|f(x)|+C$.",
+        "What this means:\nIndefinite integrals are linear: constants can be pulled out and sums can be integrated term by term. After using linearity, apply the basic antiderivative table. The course table includes powers $x^r$ for $r\\ne-1$, $\\sin x$, $\\cos x$, exponentials, and the logarithmic form $\\int f'(x)/f(x)\\,dx=\\ln|f(x)|+C$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\int(\\alpha f+\\beta g)\\,dx=\\alpha\\int f\\,dx+\\beta\\int g\\,dx",
       sourceRefs: [
@@ -1577,7 +1577,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.7 Basic Antiderivative Rules",
       bodyMarkdown:
-        "The notes' model computation is\n\n$$\\int(10x^4+8\\sin x-9e^x)\\,dx=2x^5-8\\cos x-9e^x+C.$$\n\nDifferentiate your answer to check it. This is especially useful for signs: the antiderivative of $\\sin x$ is $-\\cos x$, while the antiderivative of $\\cos x$ is $\\sin x$.",
+        "What this means:\nThe notes' model computation is\n\n$$\\int(10x^4+8\\sin x-9e^x)\\,dx=2x^5-8\\cos x-9e^x+C.$$\n\nDifferentiate your answer to check it. This is especially useful for signs: the antiderivative of $\\sin x$ is $-\\cos x$, while the antiderivative of $\\cos x$ is $\\sin x$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int(10x^4+8\\sin x-9e^x)\\,dx=2x^5-8\\cos x-9e^x+C",
       sourceRefs: [
         {
@@ -1608,7 +1608,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.8 Substitution And Change Of Variables",
       bodyMarkdown:
-        "Substitution is the reverse chain rule. If $u=g(x)$ and $du=g'(x)\\,dx$, then the integrand should simplify to a function of $u$. For definite integrals, change the limits as well:\n\n$$\\int_a^b f(g(x))g'(x)\\,dx=\\int_{g(a)}^{g(b)}f(u)\\,du.$$\n\nThe notes also use symmetry identities for even, odd, and periodic functions.",
+        "What this means:\nSubstitution is the reverse chain rule. If $u=g(x)$ and $du=g'(x)\\,dx$, then the integrand should simplify to a function of $u$. For definite integrals, change the limits as well:\n\n$$\\int_a^b f(g(x))g'(x)\\,dx=\\int_{g(a)}^{g(b)}f(u)\\,du.$$\n\nThe notes also use symmetry identities for even, odd, and periodic functions.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int f(g(x))g'(x)\\,dx=F(g(x))+C",
       sourceRefs: [
         {
@@ -1639,7 +1639,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.8 Substitution Worked Examples",
       bodyMarkdown:
-        "For a definite substitution, change limits immediately. In the notes' example\n\n$$\\int_0^2 3x^2\\sqrt{1+x^3}\\,dx,$$\n\nuse $u=1+x^3$. The limits become $u=1$ and $u=9$, so the integral is $\\int_1^9u^{1/2}\\,du=52/3$.",
+        "What this means:\nFor a definite substitution, change limits immediately. In the notes' example\n\n$$\\int_0^2 3x^2\\sqrt{1+x^3}\\,dx,$$\n\nuse $u=1+x^3$. The limits become $u=1$ and $u=9$, so the integral is $\\int_1^9u^{1/2}\\,du=52/3$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int_0^2 3x^2\\sqrt{1+x^3}\\,dx=\\frac{52}{3}",
       sourceRefs: [
         {
@@ -1670,7 +1670,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.9 Integration By Parts Formula",
       bodyMarkdown:
-        "Integration by parts comes from the product rule. In differential notation,\n\n$$\\int u\\,dv=uv-\\int v\\,du.$$\n\nFor definite integrals, use\n\n$$\\int_a^b u(x)v'(x)\\,dx=[u(x)v(x)]_a^b-\\int_a^b v(x)u'(x)\\,dx.$$\n\nChoose $u$ so that differentiating it simplifies the problem, and choose $dv$ so it can be integrated.",
+        "What this means:\nIntegration by parts comes from the product rule. In differential notation,\n\n$$\\int u\\,dv=uv-\\int v\\,du.$$\n\nFor definite integrals, use\n\n$$\\int_a^b u(x)v'(x)\\,dx=[u(x)v(x)]_a^b-\\int_a^b v(x)u'(x)\\,dx.$$\n\nChoose $u$ so that differentiating it simplifies the problem, and choose $dv$ so it can be integrated.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int u\\,dv=uv-\\int v\\,du",
       sourceRefs: [
         {
@@ -1699,7 +1699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.9 Parts Worked Examples",
       bodyMarkdown:
-        "The notes' first by-parts example is\n\n$$\\int xe^{2x}\\,dx=\\frac12xe^{2x}-\\frac14e^{2x}+C.$$\n\nThe check is quick: differentiate the answer. The derivative of the first term creates both $e^{2x}/2$ and $xe^{2x}$; the derivative of the second term cancels the extra $e^{2x}/2$.",
+        "What this means:\nThe notes' first by-parts example is\n\n$$\\int xe^{2x}\\,dx=\\frac12xe^{2x}-\\frac14e^{2x}+C.$$\n\nThe check is quick: differentiate the answer. The derivative of the first term creates both $e^{2x}/2$ and $xe^{2x}$; the derivative of the second term cancels the extra $e^{2x}/2$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int xe^{2x}\\,dx=\\frac12xe^{2x}-\\frac14e^{2x}+C",
       sourceRefs: [
         {
@@ -1730,7 +1730,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C8.10 Improper Integral Definitions",
       bodyMarkdown:
-        "Improper integrals are defined by limits. For an infinite interval,\n\n$$\\int_a^\\infty f(x)\\,dx=\\lim_{R\\to\\infty}\\int_a^R f(x)\\,dx.$$\n\nFor an infinite discontinuity, replace the bad endpoint or internal point with a one-sided limit. The integral converges only if the defining limit exists as a finite real number.",
+        "What this means:\nImproper integrals are defined by limits. For an infinite interval,\n\n$$\\int_a^\\infty f(x)\\,dx=\\lim_{R\\to\\infty}\\int_a^R f(x)\\,dx.$$\n\nFor an infinite discontinuity, replace the bad endpoint or internal point with a one-sided limit. The integral converges only if the defining limit exists as a finite real number.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int_a^\\infty f(x)\\,dx=\\lim_{R\\to\\infty}\\int_a^R f(x)\\,dx",
       sourceRefs: [
         {
@@ -1761,7 +1761,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.10 p-Integrals",
       bodyMarkdown:
-        "The standard comparison family is\n\n$$\\int_1^\\infty \\frac{1}{x^p}\\,dx.$$\n\nIt converges exactly when $p>1$ and diverges when $p\\le1$. This is a high-use result for comparison tests: match the long-run behaviour of the integrand to a power of $x$.",
+        "What this means:\nThe standard comparison family is\n\n$$\\int_1^\\infty \\frac{1}{x^p}\\,dx.$$\n\nIt converges exactly when $p>1$ and diverges when $p\\le1$. This is a high-use result for comparison tests: match the long-run behaviour of the integrand to a power of $x$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int_1^\\infty \\frac{1}{x^p}\\,dx\\text{ converges iff }p>1",
       sourceRefs: [
         {
@@ -1792,7 +1792,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.10 Improper Integral Limit Calculations",
       bodyMarkdown:
-        "To compute an improper integral directly, first integrate on a finite interval, then take the limiting endpoint. The notes use\n\n$$\\int_0^\\infty \\frac{1}{1+x^2}\\,dx=\\lim_{R\\to\\infty}\\tan^{-1}R=\\frac{\\pi}{2}.$$\n\nIf the limit is infinite or does not exist, the improper integral diverges.",
+        "What this means:\nTo compute an improper integral directly, first integrate on a finite interval, then take the limiting endpoint. The notes use\n\n$$\\int_0^\\infty \\frac{1}{1+x^2}\\,dx=\\lim_{R\\to\\infty}\\tan^{-1}R=\\frac{\\pi}{2}.$$\n\nIf the limit is infinite or does not exist, the improper integral diverges.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\int_0^\\infty \\frac{1}{1+x^2}\\,dx=\\frac{\\pi}{2}",
       sourceRefs: [
         {
@@ -1823,7 +1823,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.11 Comparison Tests",
       bodyMarkdown:
-        "The comparison test uses inequalities between non-negative functions. If $0\\le f(x)\\le g(x)$ and $\\int_a^\\infty g(x)\\,dx$ converges, then $\\int_a^\\infty f(x)\\,dx$ also converges. If $0\\le f(x)\\le g(x)$ and $\\int_a^\\infty f(x)\\,dx$ diverges, then $\\int_a^\\infty g(x)\\,dx$ diverges. The limit-comparison test says that if $f/g\\to L$ with $0<L<\\infty$, then the two improper integrals share the same convergence behaviour.",
+        "What this means:\nThe comparison test uses inequalities between non-negative functions. If $0\\le f(x)\\le g(x)$ and $\\int_a^\\infty g(x)\\,dx$ converges, then $\\int_a^\\infty f(x)\\,dx$ also converges. If $0\\le f(x)\\le g(x)$ and $\\int_a^\\infty f(x)\\,dx$ diverges, then $\\int_a^\\infty g(x)\\,dx$ diverges. The limit-comparison test says that if $f/g\\to L$ with $0<L<\\infty$, then the two improper integrals share the same convergence behaviour.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "0\\le f\\le g,\\ \\int_a^\\infty g\\text{ converges}\\Rightarrow\\int_a^\\infty f\\text{ converges}",
       sourceRefs: [
@@ -1853,7 +1853,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.11 Comparison Worked Examples",
       bodyMarkdown:
-        "For rational functions or roots of polynomials, limit comparison often avoids awkward inequality work. Choose $g$ from the dominant term. If\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=L$$\n\nwith $0<L<\\infty$, then $f$ and $g$ have the same convergence behaviour. This is why $1/\\sqrt{1+x+x^2}$ behaves like $1/x$ and diverges.",
+        "What this means:\nFor rational functions or roots of polynomials, limit comparison often avoids awkward inequality work. Choose $g$ from the dominant term. If\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=L$$\n\nwith $0<L<\\infty$, then $f$ and $g$ have the same convergence behaviour. This is why $1/\\sqrt{1+x+x^2}$ behaves like $1/x$ and diverges.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=L,\\quad 0<L<\\infty",
       sourceRefs: [
         {
@@ -1884,7 +1884,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C8.12 Functions Defined By Integrals",
       bodyMarkdown:
-        "Many important functions are defined by integrals. If $f$ is continuous, then $F(x)=\\int_a^x f(t)\\,dt$ can be differentiated by FTC I, approximated by Riemann sums, analysed with symmetry, and studied at infinity using improper integrals. The sine integral example uses $f(t)=\\sin t/t$ for $t\\ne0$ and $f(0)=1$.",
+        "What this means:\nMany important functions are defined by integrals. If $f$ is continuous, then $F(x)=\\int_a^x f(t)\\,dt$ can be differentiated by FTC I, approximated by Riemann sums, analysed with symmetry, and studied at infinity using improper integrals. The sine integral example uses $f(t)=\\sin t/t$ for $t\\ne0$ and $f(0)=1$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "F(x)=\\int_a^x f(t)\\,dt",
       sourceRefs: [
         {
@@ -1913,7 +1913,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.12 Accumulation Function Analysis",
       bodyMarkdown:
-        "For an integral-defined function with a non-linear upper limit, use FTC I and the chain rule. In the notes, if $G(x)=\\int_0^{x^2}f(t)\\,dt$, then\n\n$$G'(x)=2xf(x^2).$$\n\nFor the sine-integral integrand, this becomes $2\\sin(x^2)/x$ when $x\\ne0$.",
+        "What this means:\nFor an integral-defined function with a non-linear upper limit, use FTC I and the chain rule. In the notes, if $G(x)=\\int_0^{x^2}f(t)\\,dt$, then\n\n$$G'(x)=2xf(x^2).$$\n\nFor the sine-integral integrand, this becomes $2\\sin(x^2)/x$ when $x\\ne0$.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "G(x)=\\int_0^{x^2} f(t)\\,dt\\quad\\Rightarrow\\quad G'(x)=2x f(x^2)",
       sourceRefs: [
         {
@@ -1944,7 +1944,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C8.13 Maple Integration Commands",
       bodyMarkdown:
-        "The Maple command for an indefinite integral is shown as $\\texttt{int}(f(x),x)$. For a definite integral, include the range: $\\texttt{int}(f(x),x=a..b)$. If Maple leaves an integral unevaluated, the notes use $\\texttt{evalf}$ to request a decimal approximation. In this app, the Maple-style sandbox is local and math.js-backed, so Maple syntax is taught as course notation rather than as an external dependency.",
+        "What this means:\nThe Maple command for an indefinite integral is shown as $\\texttt{int}(f(x),x)$. For a definite integral, include the range: $\\texttt{int}(f(x),x=a..b)$. If Maple leaves an integral unevaluated, the notes use $\\texttt{evalf}$ to request a decimal approximation. In this app, the Maple-style sandbox is local and math.js-backed, so Maple syntax is taught as course notation rather than as an external dependency.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex: "\\texttt{int}(f(x),x),\\qquad \\texttt{int}(f(x),x=a..b)",
       sourceRefs: [
         {
@@ -1973,7 +1973,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8 Problems Integration Review",
       bodyMarkdown:
-        "The Chapter 8 problem set mixes all integration skills: Riemann sums, signed area, integral properties, FTC I and II, indefinite integrals, substitution, integration by parts, improper integrals, comparison tests, integral-defined functions, and Maple notation. The exam habit is to classify the integral before calculating: definition, property, FTC, technique, or convergence test.",
+        "What this means:\nThe Chapter 8 problem set mixes all integration skills: Riemann sums, signed area, integral properties, FTC I and II, indefinite integrals, substitution, integration by parts, improper integrals, comparison tests, integral-defined functions, and Maple notation. The exam habit is to classify the integral before calculating: definition, property, FTC, technique, or convergence test.\n\nWhy this matters:\nIntegration accumulates quantities. The chapter connects area, antiderivatives, substitution, parts, improper integrals, and functions defined by integrals.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Choose FTC, substitution, parts, or comparison before integrating.\n\nSmall example to anchor it:\nThe definite integral $\\int_a^b f(x)\\,dx$ is signed accumulation; split at zeros if the question asks for total geometric area.\n\nCommon trap:\nForgetting constants, limits, or convergence checks.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $\\int_a^b f(x)\\,dx$, then try the worked example without looking at the solution steps.",
       bodyLatex:
         "\\text{Riemann sums}\\to\\text{FTC}\\to\\text{technique}\\to\\text{improper/comparison}",
       sourceRefs: [
@@ -2004,11 +2004,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C8.1-D",
       title: "Recognise the Riemann integral",
       promptMarkdown:
-        "Explain what it means for $I$ to be the Riemann integral of $f$ on $[a,b]$.",
+        "Goal: Explain what it means for $I$ to be the Riemann integral of $f$ on $[a,b]$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: area under a curve; partition; Riemann sum; Riemann integral; integrability.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Choose any partition $P$ of $[a,b]$.",
         "Compute or estimate the lower sum $s_P(f)$ and upper sum $S_P(f)$.",
-        "The same number $I$ must lie between those sums for every partition."
+        "The same number $I$ must lie between those sums for every partition.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown:
         "The integral is the unique value forced by all possible lower and upper sums.",
@@ -2031,11 +2036,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C8.1-T",
       title: "Area under $x^2$ on $[0,1]$",
       promptMarkdown:
-        "Use the course result for $f(x)=x^2$ on $[0,1]$ to state the area.",
+        "Goal: Use the course result for $f(x)=x^2$ on $[0,1]$ to state the area. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: area of regions with curved boundaries.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The lower sums tend to $1/3$.",
         "The upper sums also tend to $1/3$.",
-        "The area is the only number trapped between them."
+        "The area is the only number trapped between them.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "The area is $\\int_0^1 x^2\\,dx=1/3$.",
       sourceRefs: [
@@ -2057,11 +2067,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C8.1-T",
       title: "Right-endpoint sum for $x^2$",
       promptMarkdown:
-        "For $f(x)=x^2$ on $[0,1]$ with $n$ equal subintervals, write the right-endpoint sum.",
+        "Goal: For $f(x)=x^2$ on $[0,1]$ with $n$ equal subintervals, write the right-endpoint sum. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: approximations of area using Riemann sums.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The width is $\\Delta x=1/n$.",
         "The right endpoint in the $k$th subinterval is $k/n$.",
-        "Sum height times width over $k=1,\\ldots,n$."
+        "Sum height times width over $k=1,\\ldots,n$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "The right sum is $\\sum_{k=1}^n (k/n)^2(1/n)$.",
       sourceRefs: [
@@ -2082,11 +2097,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000282",
       inventoryCode: "C8.1-T",
       title: "Write an upper sum",
-      promptMarkdown: "State the upper sum for a partition $P=\\{a_0,\\ldots,a_n\\}$.",
+      promptMarkdown:
+        "Goal: State the upper sum for a partition $P=\\{a_0,\\ldots,a_n\\}$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: definition of area under the graph of a function and the Riemann integral.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use each subinterval width $a_k-a_{k-1}$.",
         "Multiply by the largest value $\\overline f_k$ on that subinterval.",
-        "Add the products over all subintervals."
+        "Add the products over all subintervals.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$S_P(f)=\\sum_{k=1}^n (a_k-a_{k-1})\\overline f_k$.",
       sourceRefs: [
@@ -2108,11 +2129,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C8.1-C",
       title: "Squeeze the area of $x^2$",
       promptMarkdown:
-        "Use the lower and upper sums for $x^2$ on $[0,1]$ to find the integral.",
+        "Goal: Use the lower and upper sums for $x^2$ on $[0,1]$ to find the integral. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Record the lower sum $1/3-1/(2n)+1/(6n^2)$.",
         "Record the upper sum $1/3+1/(2n)+1/(6n^2)$.",
-        "Let $n\\to\\infty$."
+        "Let $n\\to\\infty$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "Both estimates tend to $1/3$, so $\\int_0^1x^2\\,dx=1/3$.",
       sourceRefs: [
@@ -2134,11 +2160,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C8.2-H",
       title: "Apply the integrability theorem",
       promptMarkdown:
-        "Decide whether a bounded function with one jump discontinuity on $[0,1]$ is Riemann integrable.",
+        "Goal: Decide whether a bounded function with one jump discontinuity on $[0,1]$ is Riemann integrable. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: bounded piecewise continuous functions on a closed interval are Riemann integrable.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "It is bounded on the closed interval.",
         "It is continuous except at finitely many points.",
-        "Therefore it is piecewise continuous."
+        "Therefore it is piecewise continuous.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "The theorem applies, so the function is Riemann integrable.",
       sourceRefs: [
@@ -2159,11 +2190,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000285",
       inventoryCode: "C8.2-C",
       title: "Evaluate a Riemann sum limit",
-      promptMarkdown: "Evaluate $\\lim_{n\\to\\infty}\\sum_{k=1}^n (k/n)^2(1/n)$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\lim_{n\\to\\infty}\\sum_{k=1}^n (k/n)^2(1/n)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: evaluate definite integrals as limits of Riemann sums.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Rewrite the sum as $n^{-3}\\sum_{k=1}^n k^2$.",
         "Use $\\sum k^2=n(n+1)(2n+1)/6$.",
-        "Take the limit as $n\\to\\infty$."
+        "Take the limit as $n\\to\\infty$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "The limit is $1/3$.",
       sourceRefs: [
@@ -2184,11 +2221,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000286",
       inventoryCode: "C8.3-D",
       title: "Net area for an odd function",
-      promptMarkdown: "Find the signed area $\\int_{-1}^1 x\\,dx$.",
+      promptMarkdown:
+        "Goal: Find the signed area $\\int_{-1}^1 x\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: signed area and orientation relative to the x-axis.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$x$ is positive on $(0,1)$ and negative on $(-1,0)$.",
         "The two triangular regions have equal geometric area.",
-        "Signed contributions cancel."
+        "Signed contributions cancel.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$\\int_{-1}^1x\\,dx=0$.",
       sourceRefs: [
@@ -2210,11 +2253,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C8.3-C",
       title: "Split at a zero",
       promptMarkdown:
-        "Describe how to compute total area if $f$ changes sign at $c$ in $[a,b]$.",
+        "Goal: Describe how to compute total area if $f$ changes sign at $c$ in $[a,b]$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: compute net signed area and separate positive/negative contributions.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Integrate on $[a,c]$ and $[c,b]$ separately.",
         "Decide the sign of $f$ on each interval.",
-        "Add geometric areas, not signed contributions."
+        "Add geometric areas, not signed contributions.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown:
         "Use $\\int_a^b |f(x)|\\,dx$, or split and make each region positive.",
@@ -2236,11 +2284,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000288",
       inventoryCode: "C8.4-H",
       title: "Use interval additivity",
-      promptMarkdown: "Rewrite $\\int_0^4 f(x)\\,dx$ by splitting at $2$.",
+      promptMarkdown:
+        "Goal: Rewrite $\\int_0^4 f(x)\\,dx$ by splitting at $2$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the additivity property with $a=0$, $c=2$, $b=4$.",
         "Keep the same integrand on both intervals.",
-        "Add the two definite integrals."
+        "Add the two definite integrals.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown:
         "$\\int_0^4 f(x)\\,dx=\\int_0^2 f(x)\\,dx+\\int_2^4 f(x)\\,dx$.",
@@ -2262,11 +2316,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000289",
       inventoryCode: "C8.4-C",
       title: "Reverse limits",
-      promptMarkdown: "Evaluate $\\int_2^0 3\\,dx$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\int_2^0 3\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: simplify integrals using properties.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Reverse the limits to compare with $\\int_0^2 3\\,dx$.",
         "Insert a minus sign.",
-        "Compute the rectangle area $3\\cdot2$."
+        "Compute the rectangle area $3\\cdot2$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$\\int_2^0 3\\,dx=-6$.",
       sourceRefs: [
@@ -2287,11 +2347,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000290",
       inventoryCode: "C8.5-H",
       title: "Differentiate an accumulation function",
-      promptMarkdown: "Find $\\frac{d}{dx}\\int_0^x (t^2+1)\\,dt$.",
+      promptMarkdown:
+        "Goal: Find $\\frac{d}{dx}\\int_0^x (t^2+1)\\,dt$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: first fundamental theorem of calculus for accumulation functions.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The integrand is continuous.",
         "The upper limit is exactly $x$.",
-        "Apply the first fundamental theorem."
+        "Apply the first fundamental theorem.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$\\frac{d}{dx}\\int_0^x(t^2+1)\\,dt=x^2+1$.",
       sourceRefs: [
@@ -2312,11 +2378,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000291",
       inventoryCode: "C8.5-C",
       title: "Use FTC I with the chain rule",
-      promptMarkdown: "Differentiate $G(x)=\\int_1^{x^2}\\cos t\\,dt$.",
+      promptMarkdown:
+        "Goal: Differentiate $G(x)=\\int_1^{x^2}\\cos t\\,dt$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: differentiate functions defined by integrals.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $F(u)=\\int_1^u\\cos t\\,dt$.",
         "Then $F'(u)=\\cos u$.",
-        "Apply the chain rule to $F(x^2)$."
+        "Apply the chain rule to $F(x^2)$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$G'(x)=2x\\cos(x^2)$.",
       sourceRefs: [
@@ -2337,11 +2409,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000292",
       inventoryCode: "C8.6-H",
       title: "Evaluate with an antiderivative",
-      promptMarkdown: "Evaluate $\\int_0^1 t^2\\,dt$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\int_0^1 t^2\\,dt$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: second fundamental theorem of calculus/evaluation theorem.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Choose the antiderivative $F(t)=t^3/3$.",
         "Compute $F(1)-F(0)$.",
-        "Simplify."
+        "Simplify.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$\\int_0^1t^2\\,dt=1/3$.",
       sourceRefs: [
@@ -2362,11 +2440,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000293",
       inventoryCode: "C8.6-H",
       title: "Recover net change",
-      promptMarkdown: "Simplify $\\int_2^x f'(t)\\,dt$ using the FTC corollary.",
+      promptMarkdown:
+        "Goal: Simplify $\\int_2^x f'(t)\\,dt$ using the FTC corollary. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The integrand is a derivative.",
         "The lower limit is $2$ and the upper limit is $x$.",
-        "Use net change."
+        "Use net change.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$\\int_2^x f'(t)\\,dt=f(x)-f(2)$.",
       sourceRefs: [
@@ -2387,11 +2471,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000294",
       inventoryCode: "C8.6-C",
       title: "Evaluate a signed quadratic integral",
-      promptMarkdown: "Evaluate the signed integral $\\int_0^4 (x-2)(x-4)\\,dx$.",
+      promptMarkdown:
+        "Goal: Evaluate the signed integral $\\int_0^4 (x-2)(x-4)\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: evaluate definite integrals using antiderivatives.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Expand to $x^2-6x+8$.",
         "Use antiderivative $x^3/3-3x^2+8x$.",
-        "Compute upper minus lower."
+        "Compute upper minus lower.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "The signed integral is $16/3$.",
       sourceRefs: [
@@ -2412,11 +2502,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000295",
       inventoryCode: "C8.7-D",
       title: "State an antiderivative family",
-      promptMarkdown: "Find $\\int x^2\\,dx$.",
+      promptMarkdown:
+        "Goal: Find $\\int x^2\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: indefinite integral and constant of integration.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Increase the power by $1$.",
         "Divide by the new power.",
-        "Add the constant of integration."
+        "Add the constant of integration.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$\\int x^2\\,dx=x^3/3+C$.",
       sourceRefs: [
@@ -2437,11 +2533,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000296",
       inventoryCode: "C8.7-H",
       title: "Separate an indefinite integral",
-      promptMarkdown: "Explain how to begin $\\int(10x^4+8\\sin x-9e^x)\\,dx$.",
+      promptMarkdown:
+        "Goal: Explain how to begin $\\int(10x^4+8\\sin x-9e^x)\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: linearity rules for indefinite integrals.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Split the sum into three integrals.",
         "Pull out the constants $10$, $8$, and $-9$.",
-        "Apply the basic antiderivative table."
+        "Apply the basic antiderivative table.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown:
         "Linearity reduces the expression to three standard antiderivatives.",
@@ -2463,11 +2565,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000297",
       inventoryCode: "C8.7-C",
       title: "Integrate term by term",
-      promptMarkdown: "Find $\\int(10x^4+8\\sin x-9e^x)\\,dx$.",
+      promptMarkdown:
+        "Goal: Find $\\int(10x^4+8\\sin x-9e^x)\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: use basic antiderivative rules.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$\\int10x^4\\,dx=2x^5$.",
         "$\\int8\\sin x\\,dx=-8\\cos x$.",
-        "$\\int-9e^x\\,dx=-9e^x$."
+        "$\\int-9e^x\\,dx=-9e^x$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$\\int(10x^4+8\\sin x-9e^x)\\,dx=2x^5-8\\cos x-9e^x+C$.",
       sourceRefs: [
@@ -2488,11 +2596,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000298",
       inventoryCode: "C8.8-H",
       title: "Use a direct substitution",
-      promptMarkdown: "Evaluate $\\int(2x-3)\\cos(x^2-3x+4)\\,dx$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\int(2x-3)\\cos(x^2-3x+4)\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $u=x^2-3x+4$.",
         "Then $du=(2x-3)\\,dx$.",
-        "Integrate $\\cos u$."
+        "Integrate $\\cos u$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$\\int(2x-3)\\cos(x^2-3x+4)\\,dx=\\sin(x^2-3x+4)+C$.",
       sourceRefs: [
@@ -2513,11 +2627,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000299",
       inventoryCode: "C8.8-C",
       title: "Change the limits",
-      promptMarkdown: "Evaluate $\\int_0^2 3x^2\\sqrt{1+x^3}\\,dx$ using $u=1+x^3$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\int_0^2 3x^2\\sqrt{1+x^3}\\,dx$ using $u=1+x^3$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: choose substitutions; change limits; evaluate substituted integrals.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compute $du=3x^2\\,dx$.",
         "Change limits: $x=0$ gives $u=1$, and $x=2$ gives $u=9$.",
-        "Integrate $u^{1/2}$ from $1$ to $9$."
+        "Integrate $u^{1/2}$ from $1$ to $9$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "The value is $52/3$.",
       sourceRefs: [
@@ -2538,11 +2658,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000300",
       inventoryCode: "C8.9-H",
       title: "Set up integration by parts",
-      promptMarkdown: "For $\\int xe^{2x}\\,dx$, choose $u$ and $dv$.",
+      promptMarkdown:
+        "Goal: For $\\int xe^{2x}\\,dx$, choose $u$ and $dv$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: integration by parts formula.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Choose $u=x$ so $du=dx$.",
         "Choose $dv=e^{2x}\\,dx$ so $v=e^{2x}/2$.",
-        "Substitute into $\\int u\\,dv=uv-\\int v\\,du$."
+        "Substitute into $\\int u\\,dv=uv-\\int v\\,du$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown:
         "This gives $\\int xe^{2x}\\,dx=\\frac12xe^{2x}-\\frac12\\int e^{2x}\\,dx$.",
@@ -2564,11 +2690,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000301",
       inventoryCode: "C8.9-C",
       title: "Complete a by-parts integral",
-      promptMarkdown: "Evaluate $\\int xe^{2x}\\,dx$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\int xe^{2x}\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: choose u and dv; repeated parts.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Let $u=x$ and $dv=e^{2x}\\,dx$.",
         "Then $du=dx$ and $v=e^{2x}/2$.",
-        "Apply $uv-\\int v\\,du$."
+        "Apply $uv-\\int v\\,du$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$\\int xe^{2x}\\,dx=\\frac12xe^{2x}-\\frac14e^{2x}+C$.",
       sourceRefs: [
@@ -2590,11 +2722,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C8.10-D",
       title: "Write the defining limit",
       promptMarkdown:
-        "Rewrite $\\int_1^\\infty f(x)\\,dx$ as a limit over finite intervals.",
+        "Goal: Rewrite $\\int_1^\\infty f(x)\\,dx$ as a limit over finite intervals. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: improper integral over infinite intervals and with infinite discontinuities.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Replace the upper infinite endpoint by $R$.",
         "Integrate from $1$ to $R$.",
-        "Let $R\\to\\infty$."
+        "Let $R\\to\\infty$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown:
         "$\\int_1^\\infty f(x)\\,dx=\\lim_{R\\to\\infty}\\int_1^R f(x)\\,dx$.",
@@ -2616,11 +2753,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000303",
       inventoryCode: "C8.10-H",
       title: "Classify a p-integral",
-      promptMarkdown: "Decide whether $\\int_1^\\infty x^{-3/2}\\,dx$ converges.",
+      promptMarkdown:
+        "Goal: Decide whether $\\int_1^\\infty x^{-3/2}\\,dx$ converges. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: convergence and divergence of p-integrals.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Rewrite the integrand as $1/x^{3/2}$.",
         "Here $p=3/2$.",
-        "Since $p>1$, the p-integral converges."
+        "Since $p>1$, the p-integral converges.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$\\int_1^\\infty x^{-3/2}\\,dx$ converges.",
       sourceRefs: [
@@ -2641,11 +2784,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000304",
       inventoryCode: "C8.10-C",
       title: "Compute an arctangent improper integral",
-      promptMarkdown: "Evaluate $\\int_0^\\infty \\frac{1}{1+x^2}\\,dx$.",
+      promptMarkdown:
+        "Goal: Evaluate $\\int_0^\\infty \\frac{1}{1+x^2}\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: determine convergence/divergence by limits.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use antiderivative $\\tan^{-1}x$.",
         "Evaluate $\\tan^{-1}R-\\tan^{-1}0$.",
-        "Let $R\\to\\infty$."
+        "Let $R\\to\\infty$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "The integral equals $\\pi/2$.",
       sourceRefs: [
@@ -2666,11 +2815,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000305",
       inventoryCode: "C8.11-H",
       title: "Compare to a p-integral",
-      promptMarkdown: "Show why $\\int_1^\\infty\\frac{1}{x^3+1}\\,dx$ converges.",
+      promptMarkdown:
+        "Goal: Show why $\\int_1^\\infty\\frac{1}{x^3+1}\\,dx$ converges. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: comparison and limit-comparison tests for improper integrals.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For $x>1$, $x^3+1>x^3$.",
         "Therefore $0<1/(x^3+1)<1/x^3$.",
-        "$\\int_1^\\infty1/x^3\\,dx$ converges."
+        "$\\int_1^\\infty1/x^3\\,dx$ converges.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown:
         "The comparison test proves $\\int_1^\\infty1/(x^3+1)\\,dx$ converges.",
@@ -2692,11 +2847,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000306",
       inventoryCode: "C8.11-C",
       title: "Use limit comparison",
-      promptMarkdown: "Classify $\\int_1^\\infty\\frac{1}{\\sqrt{1+x+x^2}}\\,dx$.",
+      promptMarkdown:
+        "Goal: Classify $\\int_1^\\infty\\frac{1}{\\sqrt{1+x+x^2}}\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: prove convergence/divergence using comparison.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Compare with $g(x)=1/x$.",
         "The ratio tends to $1$.",
-        "$\\int_1^\\infty1/x\\,dx$ diverges."
+        "$\\int_1^\\infty1/x\\,dx$ diverges.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "By limit comparison, the given integral diverges.",
       sourceRefs: [
@@ -2717,11 +2878,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000307",
       inventoryCode: "C8.12-A",
       title: "Find an initial value",
-      promptMarkdown: "For $F(x)=\\int_0^x f(t)\\,dt$, find $F(0)$.",
+      promptMarkdown:
+        "Goal: For $F(x)=\\int_0^x f(t)\\,dt$, find $F(0)$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: functions defined by variable-limit integrals and their derivatives/properties.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The lower and upper limits are both $0$.",
         "A definite integral over a zero-width interval is $0$.",
-        "No formula for $f$ is needed."
+        "No formula for $f$ is needed.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$F(0)=0$.",
       sourceRefs: [
@@ -2742,11 +2909,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000308",
       inventoryCode: "C8.12-C",
       title: "Differentiate a squared upper limit",
-      promptMarkdown: "Differentiate $G(x)=\\int_0^{x^2}\\cos t\\,dt$.",
+      promptMarkdown:
+        "Goal: Differentiate $G(x)=\\int_0^{x^2}\\cos t\\,dt$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: analyze accumulation functions.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The outer accumulation derivative is $\\cos u$.",
         "The upper limit is $u=x^2$.",
-        "Multiply by $du/dx=2x$."
+        "Multiply by $du/dx=2x$.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown: "$G'(x)=2x\\cos(x^2)$.",
       sourceRefs: [
@@ -2768,11 +2941,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C8.13-A",
       title: "Write a Maple definite integral command",
       promptMarkdown:
-        "Write the Maple-style command for $\\int_2^\\infty \\frac{1}{x(\\ln x)^2}\\,dx$.",
+        "Goal: Write the Maple-style command for $\\int_2^\\infty \\frac{1}{x(\\ln x)^2}\\,dx$. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Maple definite/indefinite integration and plotting integral functions.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the command name $\\texttt{int}$.",
         "Put the integrand first.",
-        "Use the range $x=2..infinity$ as the second argument."
+        "Use the range $x=2..infinity$ as the second argument.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown:
         "$\\texttt{int}(1/(x*log(x)^2),x=2..infinity)$ is the Maple-style command.",
@@ -2795,11 +2973,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       inventoryCode: "C8.P-Q",
       title: "Choose an integration strategy",
       promptMarkdown:
-        "Give a decision order for a mixed Chapter 8 integration problem.",
+        "Goal: Give a decision order for a mixed Chapter 8 integration problem. Read the question for the target object first, then use the steps to see how the method is built.",
       stepsMarkdown: [
+        "Read the problem and identify the chapter idea: Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple.",
+        "Write the formal anchor before calculating: $\\int_a^b f(x)\\,dx$.",
+        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "First decide whether the problem asks for area, value, derivative, antiderivative, or convergence.",
         "Use FTC or basic properties before heavier techniques.",
-        "For infinite intervals or singularities, set up the improper limit or comparison test."
+        "For infinite intervals or singularities, set up the improper limit or comparison test.",
+        "Explain the result in one sentence so the calculation is tied back to the original question.",
+        "Check the final line against the common trap: Forgetting constants, limits, or convergence checks."
       ],
       conclusionMarkdown:
         "Correct classification is the fastest path through the C8 problem set.",
@@ -10260,7 +10443,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "integration-technique",
       title: "C8: Integration Technique Trainer",
       promptMarkdown:
-        "Use the integration technique trainer to connect the visual model to the formal chapter method.",
+        "Use the integration technique trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -10282,7 +10465,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "riemann-sum",
       title: "C8: Riemann Sum Lab",
       promptMarkdown:
-        "Use the riemann sum lab to connect the visual model to the formal chapter method.",
+        "Use the riemann sum lab to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -10304,7 +10487,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "curve-sketching",
       title: "C8: Curve Sketching Lab",
       promptMarkdown:
-        "Use the curve sketching lab to connect the visual model to the formal chapter method.",
+        "Use the curve sketching lab to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -10326,7 +10509,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "function-inequality-refresher",
       title: "C8: Functions and Inequality Refresher",
       promptMarkdown:
-        "Use the functions and inequality refresher to connect the visual model to the formal chapter method.",
+        "Use the functions and inequality refresher to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -10348,7 +10531,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "limit-explorer",
       title: "C8: Limit Explorer",
       promptMarkdown:
-        "Use the limit explorer to connect the visual model to the formal chapter method.",
+        "Use the limit explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -10370,7 +10553,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "line-plane-explorer",
       title: "C8: Line and Plane Explorer",
       promptMarkdown:
-        "Use the line and plane explorer to connect the visual model to the formal chapter method.",
+        "Use the line and plane explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -10392,7 +10575,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "proof-step-fill",
       title: "C8: Proof Step-Fill Trainer",
       promptMarkdown:
-        "Use the proof step-fill trainer to connect the visual model to the formal chapter method.",
+        "Use the proof step-fill trainer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -10414,7 +10597,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "secant-tangent",
       title: "C8: Secant to Tangent Explorer",
       promptMarkdown:
-        "Use the secant to tangent explorer to connect the visual model to the formal chapter method.",
+        "Use the secant to tangent explorer to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
@@ -10436,7 +10619,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       widgetKey: "maple-sandbox",
       title: "C8: Maple-Style Command Sandbox",
       promptMarkdown:
-        "Use the maple-style command sandbox to connect the visual model to the formal chapter method.",
+        "Use the maple-style command sandbox to connect the visual model to the formal course technique.",
       successConditionMarkdown:
         "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
       xp: 15,
