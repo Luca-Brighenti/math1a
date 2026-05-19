@@ -9,6 +9,7 @@ import { A5_AUTHORED_OVERLAYS } from "./content_overlays/a5.mjs";
 import { C1_AUTHORED_OVERLAYS } from "./content_overlays/c1.mjs";
 import { C2_AUTHORED_OVERLAYS } from "./content_overlays/c2.mjs";
 import { C3_AUTHORED_OVERLAYS } from "./content_overlays/c3.mjs";
+import { C4_AUTHORED_OVERLAYS } from "./content_overlays/c4.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -4084,6 +4085,615 @@ const C3_QUESTION_SCENARIOS = {
   ]
 };
 
+const C4_QUESTION_SCENARIOS = {
+  "C4.1": [
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}"],
+        promptLatex: "f'(x)",
+        promptMarkdown: "Type the first-principles definition of $f'(x)$.",
+        solutionLatex: "\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
+        solutionMarkdown:
+          "The derivative is the limit of the difference quotient when that limit exists."
+      }),
+    (entry) =>
+      c4Numeric({
+        entry,
+        expected: 12,
+        promptLatex: "f(x)=x^3,\\quad x=2",
+        promptMarkdown: "For $f(x)=x^3$, enter the tangent gradient at $x=2$.",
+        solutionLatex: "12",
+        solutionMarkdown: "From first principles, $f'(x)=3x^2$, so $f'(2)=12$."
+      }),
+    (entry, id) =>
+      c4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "The difference quotient is the gradient of a secant; its limit is the tangent gradient.",
+        distractors: [
+          "The difference quotient is the equation of the tangent line.",
+          "The derivative exists whenever the function value exists."
+        ],
+        promptLatex: "\\frac{f(x+h)-f(x)}{h}",
+        promptMarkdown: "Choose the correct geometric interpretation.",
+        solutionLatex: "\\text{secant gradient}\\to\\text{tangent gradient}",
+        solutionMarkdown: "As $h\\to0$, the secant point approaches the tangent point."
+      }),
+    (entry) =>
+      c4Step({
+        entry,
+        promptLatex: "f(x)=x^2",
+        promptMarkdown: "Fill the first-principles derivative of $x^2$.",
+        steps: [
+          {
+            acceptedLatex: ["\\frac{(x+h)^2-x^2}{h}"],
+            hintMarkdown:
+              "Substitute $f(x+h)$ and $f(x)$ into the difference quotient.",
+            promptMarkdown: "Difference quotient."
+          },
+          {
+            acceptedLatex: ["2x+h"],
+            hintMarkdown: "Expand and cancel before taking the limit.",
+            promptMarkdown: "Simplified quotient for $h\\ne0$."
+          },
+          {
+            acceptedLatex: ["2x"],
+            hintMarkdown: "Now let $h\\to0$.",
+            promptMarkdown: "Derivative."
+          }
+        ],
+        solutionLatex: "2x",
+        solutionMarkdown: "$\\frac{(x+h)^2-x^2}{h}=2x+h$, so the limit is $2x$."
+      }),
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["y-4=\\frac{1}{8}(x-16)", "y=\\frac{1}{8}(x-16)+4"],
+        promptLatex: "f(x)=\\sqrt{x},\\quad x=16",
+        promptMarkdown: "Type the tangent line to $f(x)=\\sqrt{x}$ at $x=16$.",
+        solutionLatex: "y-4=\\frac18(x-16)",
+        solutionMarkdown:
+          "Rationalising the difference quotient gives gradient $1/8$ at the point $(16,4)$."
+      })
+  ],
+  "C4.2": [
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["7(\\sin x+1)^6\\cos x"],
+        promptLatex: "y=(\\sin x+1)^7",
+        promptMarkdown: "Differentiate $y=(\\sin x+1)^7$.",
+        solutionLatex: "7(\\sin x+1)^6\\cos x",
+        solutionMarkdown:
+          "Use the chain rule with outside derivative $7u^6$ and inside derivative $\\cos x$."
+      }),
+    (entry) =>
+      c4Numeric({
+        entry,
+        expected: 75,
+        promptLatex: "f(x)=x^3,\\quad x=5",
+        promptMarkdown: "For $f(x)=x^3$, enter the tangent gradient at $x=5$.",
+        solutionLatex: "75",
+        solutionMarkdown: "$f'(x)=3x^2$, so $f'(5)=75$."
+      }),
+    (entry, id) =>
+      c4Mcq({
+        entry,
+        id,
+        correctMarkdown: "The product rule is $(fg)'=f'g+fg'$.",
+        distractors: [
+          "The product rule is $(fg)'=f'g'$.",
+          "The product rule is $(fg)'=f'+g'$."
+        ],
+        promptLatex: "(fg)'",
+        promptMarkdown: "Choose the correct product rule.",
+        solutionLatex: "f'g+fg'",
+        solutionMarkdown: "Differentiate one factor at a time and add the two terms."
+      }),
+    (entry) =>
+      c4Step({
+        entry,
+        promptLatex: "f(x)=x(x^2-4)^{1/2}",
+        promptMarkdown:
+          "Fill the product and chain rule pieces for $f(x)=x(x^2-4)^{1/2}$.",
+        steps: [
+          {
+            acceptedLatex: ["(x^2-4)^{1/2}"],
+            hintMarkdown: "Differentiate the first factor $x$ and leave the second.",
+            promptMarkdown: "First product-rule term."
+          },
+          {
+            acceptedLatex: ["x(x^2-4)^{-1/2}"],
+            hintMarkdown:
+              "Differentiate $(x^2-4)^{1/2}$ using the chain rule, then multiply by $x$.",
+            promptMarkdown: "Second product-rule term."
+          }
+        ],
+        solutionLatex: "(x^2-4)^{1/2}+x^2(x^2-4)^{-1/2}",
+        solutionMarkdown:
+          "The product rule supplies one term from each factor, and the second term includes the chain-rule factor $2x$."
+      }),
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["\\sec^2x", "\\sec^2 x"],
+        promptLatex: "\\frac{d}{dx}\\tan x",
+        promptMarkdown: "Type $\\frac{d}{dx}\\tan x$.",
+        solutionLatex: "\\sec^2x",
+        solutionMarkdown:
+          "Differentiate $\\tan x=\\sin x/\\cos x$ with the quotient rule."
+      })
+  ],
+  "C4.3": [
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["\\lim_{h\\to0}\\frac{\\sin h}{h}=1"],
+        promptLatex: "\\frac{d}{dx}\\sin x",
+        promptMarkdown:
+          "Type the standard limit used in the proof that $\\frac{d}{dx}\\sin x=\\cos x$.",
+        solutionLatex: "\\lim_{h\\to0}\\frac{\\sin h}{h}=1",
+        solutionMarkdown:
+          "The sine derivative proof combines this limit with the angle-sum formula."
+      }),
+    (entry) =>
+      c4Numeric({
+        entry,
+        expected: 5,
+        promptLatex: "\\frac{d}{dx}x^5",
+        promptMarkdown: "Enter the coefficient in $\\frac{d}{dx}x^5=5x^4$.",
+        solutionLatex: "5",
+        solutionMarkdown: "The power rule gives $\\frac{d}{dx}x^n=nx^{n-1}$."
+      }),
+    (entry, id) =>
+      c4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Add and subtract $f(x)g(x+h)$ so the product difference splits into two derivative quotients.",
+        distractors: [
+          "Cancel $f(x+h)$ with $f(x)$ before splitting.",
+          "Assume $g(x+h)=g(x)$ before taking the limit."
+        ],
+        promptLatex: "\\frac{(fg)(x+h)-(fg)(x)}{h}",
+        promptMarkdown: "Choose the product-rule proof move.",
+        solutionLatex: "+f(x)g(x+h)-f(x)g(x+h)",
+        solutionMarkdown:
+          "The inserted middle term separates the change in $f$ from the change in $g$."
+      })
+  ],
+  "C4.4": [
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["-\\frac{x}{y}"],
+        promptLatex: "x^2+y^2=1",
+        promptMarkdown: "Find $\\frac{dy}{dx}$ from $x^2+y^2=1$.",
+        solutionLatex: "-\\frac{x}{y}",
+        solutionMarkdown: "Implicit differentiation gives $2x+2y\\frac{dy}{dx}=0$."
+      }),
+    (entry) =>
+      c4Numeric({
+        entry,
+        expected: -0.75,
+        promptLatex: "\\frac{dy}{dx}=-\\frac{x}{y},\\quad (x,y)=(3,4)",
+        promptMarkdown:
+          "For $x^2+y^2=25$, enter $\\frac{dy}{dx}$ at $(3,4)$ as a decimal.",
+        solutionLatex: "-\\frac34",
+        solutionMarkdown: "The derivative is $-x/y$, so at $(3,4)$ the slope is $-3/4$."
+      }),
+    (entry, id) =>
+      c4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Every time a $y$ expression is differentiated with respect to $x$, the chain rule contributes $dy/dx$.",
+        distractors: [
+          "Treat $y$ as a constant when differentiating with respect to $x$.",
+          "Differentiate $y^2$ as $2y$ with no chain-rule factor."
+        ],
+        promptLatex: "\\frac{d}{dx}g(y)",
+        promptMarkdown: "Choose the key implicit-differentiation rule.",
+        solutionLatex: "g'(y)\\frac{dy}{dx}",
+        solutionMarkdown: "Implicit differentiation treats $y$ as a function of $x$."
+      }),
+    (entry) =>
+      c4Step({
+        entry,
+        promptLatex: "x^2-xy+y^2=6",
+        promptMarkdown: "Fill the implicit differentiation steps for $x^2-xy+y^2=6$.",
+        steps: [
+          {
+            acceptedLatex: ["2x-y-x\\frac{dy}{dx}+2y\\frac{dy}{dx}=0"],
+            hintMarkdown: "Use the product rule on $xy$ and the chain rule on $y^2$.",
+            promptMarkdown: "Differentiated equation."
+          },
+          {
+            acceptedLatex: ["\\frac{y-2x}{2y-x}"],
+            hintMarkdown: "Collect the $dy/dx$ terms and solve.",
+            promptMarkdown: "Expression for $dy/dx$."
+          }
+        ],
+        solutionLatex: "\\frac{dy}{dx}=\\frac{y-2x}{2y-x}",
+        solutionMarkdown:
+          "The $dy/dx$ terms have coefficient $-x+2y$, and the remaining term is $2x-y$."
+      }),
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["y=2"],
+        promptLatex: "x^3+y^3=3(x+y),\\quad (1,2)",
+        promptMarkdown: "Type the tangent line to $x^3+y^3=3(x+y)$ at $(1,2)$.",
+        solutionLatex: "y=2",
+        solutionMarkdown:
+          "Implicit differentiation gives slope $0$ at $(1,2)$, so the tangent is horizontal."
+      })
+  ],
+  "C4.5": [
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: [
+          "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a"
+        ],
+        promptLatex: "\\text{differentiability and continuity}",
+        promptMarkdown:
+          "Type the theorem relating differentiability and continuity at $a$.",
+        solutionLatex:
+          "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a",
+        solutionMarkdown: "Differentiability is stronger than continuity."
+      }),
+    (entry) =>
+      c4Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "f(x)=|x|,\\quad x=0",
+        promptMarkdown:
+          "Enter 1 if $f(x)=|x|$ is differentiable at $0$, and 0 otherwise.",
+        solutionLatex: "0",
+        solutionMarkdown:
+          "The left and right difference-quotient limits are $-1$ and $1$."
+      }),
+    (entry, id) =>
+      c4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Continuity at a point does not guarantee differentiability there.",
+        distractors: [
+          "Every continuous function is differentiable.",
+          "Every non-differentiable function is discontinuous."
+        ],
+        promptLatex: "|x|\\text{ at }0",
+        promptMarkdown: "Choose the correct continuity/differentiability statement.",
+        solutionLatex: "\\text{continuous need not mean differentiable}",
+        solutionMarkdown:
+          "$|x|$ is the standard continuous-but-not-differentiable example."
+      }),
+    (entry) =>
+      c4Step({
+        entry,
+        promptLatex: "f(x)=\\sin x\\ (x\\ge0),\\quad f(x)=x^2+bx+c\\ (x<0)",
+        promptMarkdown:
+          "Fill the split-function conditions for differentiability at $0$.",
+        steps: [
+          {
+            acceptedLatex: ["c=0"],
+            hintMarkdown: "First match the function values at the split point.",
+            promptMarkdown: "Continuity condition."
+          },
+          {
+            acceptedLatex: ["b=1"],
+            hintMarkdown:
+              "Match the left derivative to the right derivative $\\cos0=1$.",
+            promptMarkdown: "Derivative matching condition."
+          }
+        ],
+        solutionLatex: "b=1,\\quad c=0",
+        solutionMarkdown:
+          "A differentiable split function must first be continuous, then have matching one-sided derivatives."
+      }),
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["p'(a)=q'(a)"],
+        promptLatex: "f(x)=p(x)\\ (x\\ge a),\\quad f(x)=q(x)\\ (x<a)",
+        promptMarkdown:
+          "After continuity at $a$ is checked, type the derivative-matching condition for a split function.",
+        solutionLatex: "p'(a)=q'(a)",
+        solutionMarkdown:
+          "For differentiable pieces, matching one-sided derivatives at the join gives differentiability."
+      })
+  ],
+  "C4.6": [
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["f(a)+f'(a)(x-a)"],
+        promptLatex: "f(x)\\approx",
+        promptMarkdown: "Type the linear approximation to $f(x)$ near $x=a$.",
+        solutionLatex: "f(a)+f'(a)(x-a)",
+        solutionMarkdown:
+          "This is the tangent-line approximation to the graph near $a$."
+      }),
+    (entry) =>
+      c4Numeric({
+        entry,
+        expected: 3.0001666667,
+        promptLatex: "\\sqrt{9.001}\\approx3+\\frac{1}{6000}",
+        promptMarkdown:
+          "Enter the tangent-line approximation $3+\\frac{1}{6000}$ as a decimal.",
+        solutionLatex: "3.0001666667",
+        solutionMarkdown: "Using $f(x)=\\sqrt{x}$ at $a=9$ gives $3+(9.001-9)/6$."
+      }),
+    (entry, id) =>
+      c4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Choose a nearby input where $f(a)$ and $f'(a)$ are easy to compute, then use the tangent line.",
+        distractors: [
+          "Always approximate by rounding the input and ignoring the derivative.",
+          "Use a tangent line at the target input before knowing the exact value."
+        ],
+        promptLatex: "f(x)\\approx f(a)+f'(a)(x-a)",
+        promptMarkdown: "Choose the reliable linear-approximation workflow.",
+        solutionLatex: "\\text{nearby clean input plus tangent line}",
+        solutionMarkdown:
+          "The derivative adds first-order correction to the rough nearby value."
+      }),
+    (entry) =>
+      c4Step({
+        entry,
+        promptLatex: "\\sqrt[3]{8.01}",
+        promptMarkdown: "Fill the tangent approximation for $\\sqrt[3]{8.01}$ at $8$.",
+        steps: [
+          {
+            acceptedLatex: ["\\frac{1}{12}"],
+            hintMarkdown: "For $f(x)=x^{1/3}$, evaluate $f'(8)$.",
+            promptMarkdown: "Derivative value at $8$."
+          },
+          {
+            acceptedLatex: ["2+\\frac{0.01}{12}"],
+            hintMarkdown: "Use $f(8)+f'(8)(8.01-8)$.",
+            promptMarkdown: "Linear approximation."
+          }
+        ],
+        solutionLatex: "2+\\frac{0.01}{12}",
+        solutionMarkdown: "$f(8)=2$ and $f'(8)=1/12$, so the correction is $0.01/12$."
+      }),
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["y-f(a)=f'(a)(x-a)"],
+        promptLatex: "\\text{tangent at }a",
+        promptMarkdown: "Type the point-gradient tangent-line equation at $x=a$.",
+        solutionLatex: "y-f(a)=f'(a)(x-a)",
+        solutionMarkdown:
+          "The tangent line is the linear model used for local approximation."
+      })
+  ],
+  "C4.7": [
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}"],
+        promptLatex: "V=V(r),\\quad r=r(t)",
+        promptMarkdown:
+          "Type the chain-rule relation connecting $dV/dt$, $dV/dr$, and $dr/dt$.",
+        solutionLatex: "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
+        solutionMarkdown: "Volume changes with time through the changing radius."
+      }),
+    (entry) =>
+      c4Numeric({
+        entry,
+        expected: 9600,
+        promptLatex: "V=\\frac43\\pi r^3,\\quad \\frac{dr}{dt}=6,\\quad r=20",
+        promptMarkdown:
+          "For the balloon example, enter the coefficient of $\\pi$ in $\\frac{dV}{dt}$.",
+        solutionLatex: "9600\\pi",
+        solutionMarkdown:
+          "$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}=4\\pi(20)^2(6)=9600\\pi$."
+      }),
+    (entry, id) =>
+      c4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Define variables, write known rates, write the relation, differentiate with respect to time, then substitute.",
+        distractors: [
+          "Substitute all numbers first, then differentiate constants.",
+          "Differentiate with respect to the wrong variable and ignore units."
+        ],
+        promptLatex: "\\text{related rates}",
+        promptMarkdown: "Choose the correct related-rates workflow.",
+        solutionLatex: "\\text{variables}\\to\\text{relation}\\to\\frac{d}{dt}",
+        solutionMarkdown: "Substitution comes after differentiating the relation."
+      }),
+    (entry) =>
+      c4Step({
+        entry,
+        promptLatex: "s^2=x^2+y^2",
+        promptMarkdown:
+          "Fill the moving-points related-rate calculation for $x=30$, $y=40$, $dx/dt=5$, $dy/dt=10$.",
+        steps: [
+          {
+            acceptedLatex: ["50"],
+            hintMarkdown: "Use the $30$-$40$-$50$ triangle.",
+            promptMarkdown: "Distance $s$ at the instant."
+          },
+          {
+            acceptedLatex: ["11"],
+            hintMarkdown: "Use $s\\frac{ds}{dt}=x\\frac{dx}{dt}+y\\frac{dy}{dt}$.",
+            promptMarkdown: "Value of $ds/dt$."
+          }
+        ],
+        solutionLatex: "\\frac{ds}{dt}=11",
+        solutionMarkdown: "$50\\frac{ds}{dt}=30(5)+40(10)$, so $ds/dt=11$."
+      }),
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["\\frac{\\sqrt3}{2}ar"],
+        promptLatex: "A=\\frac{\\sqrt3}{4}a^2,\\quad \\frac{da}{dt}=r",
+        promptMarkdown:
+          "For an equilateral triangle with side $a$ increasing at rate $r$, type $dA/dt$.",
+        solutionLatex: "\\frac{\\sqrt3}{2}ar",
+        solutionMarkdown:
+          "Differentiate $A=\\frac{\\sqrt3}{4}a^2$ with respect to time."
+      })
+  ],
+  "C4.8": [
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["f'(c)=0"],
+        promptLatex: "\\text{interior differentiable local extremum}",
+        promptMarkdown:
+          "Type the derivative conclusion at an interior differentiable local extremum $c$.",
+        solutionLatex: "f'(c)=0",
+        solutionMarkdown:
+          "The tangent is horizontal at an interior differentiable local maximum or minimum."
+      }),
+    (entry) =>
+      c4Numeric({
+        entry,
+        expected: 3,
+        promptLatex: "f'(x)=20x^2(x+2)(x-3)",
+        promptMarkdown:
+          "Enter the number of stationary points from $f'(x)=20x^2(x+2)(x-3)$.",
+        solutionLatex: "3",
+        solutionMarkdown: "The zeros are $x=-2$, $x=0$, and $x=3$."
+      }),
+    (entry, id) =>
+      c4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "$f'(c)=0$ is necessary for an interior differentiable local extremum, but it is not sufficient.",
+        distractors: [
+          "Every stationary point is a local maximum or minimum.",
+          "Local extrema can never occur where the derivative is zero."
+        ],
+        promptLatex: "f'(c)=0",
+        promptMarkdown: "Choose the correct stationary-point warning.",
+        solutionLatex: "\\text{necessary, not sufficient}",
+        solutionMarkdown:
+          "C4 finds candidates; later chapters classify them systematically."
+      }),
+    (entry) =>
+      c4Step({
+        entry,
+        promptLatex: "f(x)=4x^5-5x^4-40x^3-2",
+        promptMarkdown: "Fill the stationary-point calculation.",
+        steps: [
+          {
+            acceptedLatex: ["20x^2(x+2)(x-3)"],
+            hintMarkdown: "Differentiate and factor.",
+            promptMarkdown: "Factored derivative."
+          },
+          {
+            acceptedLatex: ["-2,0,3", "0,-2,3", "-2,3,0"],
+            hintMarkdown: "Set each factor equal to zero.",
+            promptMarkdown: "Stationary $x$-values."
+          }
+        ],
+        solutionLatex: "x=-2,0,3",
+        solutionMarkdown:
+          "Stationary points are where the derivative exists and equals zero."
+      }),
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["f(c)\\le f(x)"],
+        promptLatex: "\\text{local minimum at }c",
+        promptMarkdown: "Type the local-minimum inequality near $c$.",
+        solutionLatex: "f(c)\\le f(x)",
+        solutionMarkdown: "A local minimum is no larger than nearby function values."
+      })
+  ],
+  "C4.9": [
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: ["\\texttt{diff}(x^3*exp(5*x),x)"],
+        promptLatex: "\\frac{d}{dx}(x^3e^{5x})",
+        promptMarkdown: "Type a Maple-style command for $\\frac{d}{dx}(x^3e^{5x})$.",
+        solutionLatex: "\\texttt{diff}(x^3*exp(5*x),x)",
+        solutionMarkdown: "Use `diff(expression,x)` for a first derivative."
+      }),
+    (entry) =>
+      c4Numeric({
+        entry,
+        expected: 2,
+        promptLatex: "\\texttt{diff}(f(x),x\\$2)",
+        promptMarkdown:
+          "In Maple-style syntax, what derivative order does `x$2` request?",
+        solutionLatex: "2",
+        solutionMarkdown: "`x$2` requests the second derivative with respect to $x$."
+      }),
+    (entry, id) =>
+      c4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Use Maple output as a computational check, then still identify the derivative rule and simplify.",
+        distractors: [
+          "Maple output replaces the need to understand the chain rule.",
+          "Maple cannot compute higher derivatives."
+        ],
+        promptLatex: "\\texttt{diff}",
+        promptMarkdown: "Choose the correct Maple habit for C4.",
+        solutionLatex: "\\text{check and interpret}",
+        solutionMarkdown:
+          "The app remains local-first; symbolic commands support, but do not replace, reasoning."
+      })
+  ],
+  "C4.P": [
+    (entry) =>
+      c4Latex({
+        entry,
+        acceptedLatex: [
+          "\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}"
+        ],
+        promptLatex: "C4\\text{ checklist}",
+        promptMarkdown: "Type the C4 practice checklist.",
+        solutionLatex:
+          "\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}",
+        solutionMarkdown:
+          "C4 mixes first principles, derivative rules, and interpretation."
+      }),
+    (entry) =>
+      c4Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "f\\text{ differentiable at }a",
+        promptMarkdown:
+          "Enter 1 if differentiability at $a$ implies continuity at $a$, and 0 otherwise.",
+        solutionLatex: "1",
+        solutionMarkdown: "Differentiability implies continuity."
+      }),
+    (entry, id) =>
+      c4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Use first principles only when requested; otherwise choose the relevant rule or interpretation workflow.",
+        distractors: [
+          "Use first principles for every derivative even when a rule is available.",
+          "Ignore units and domain once a derivative has been computed."
+        ],
+        promptLatex: "\\text{C4 method choice}",
+        promptMarkdown: "Choose the safest C4 exam habit.",
+        solutionLatex: "\\text{choose method before computing}",
+        solutionMarkdown:
+          "The required method depends on whether the question asks for proof, computation, tangent, rate, or approximation."
+      })
+  ]
+};
+
 const entries = parseInventory(readFileSync(inventoryPath, "utf8"));
 const chapters = buildChapters(entries);
 const records = buildRecords(entries, chapters);
@@ -4508,6 +5118,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildC3Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "C4") {
+    return buildC4Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -4698,6 +5312,19 @@ function buildC3Question(entry, id, entryIndex, questionIndex) {
   });
 }
 
+function buildC4Question(entry, id, entryIndex, questionIndex) {
+  const scenario = c4QuestionScenario(entry, id, questionIndex);
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-c4-practice",
+    titleSuffix: "C4 answer help"
+  });
+}
+
 function buildAuthoredChapterQuestion({
   entry,
   entryIndex,
@@ -4794,6 +5421,12 @@ function c2QuestionScenario(entry, id, questionIndex) {
 function c3QuestionScenario(entry, id, questionIndex) {
   const sectionScenarios =
     C3_QUESTION_SCENARIOS[entry.sectionCode] ?? C3_QUESTION_SCENARIOS["C3.P"];
+  return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
+}
+
+function c4QuestionScenario(entry, id, questionIndex) {
+  const sectionScenarios =
+    C4_QUESTION_SCENARIOS[entry.sectionCode] ?? C4_QUESTION_SCENARIOS["C4.P"];
   return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
 }
 
@@ -5841,6 +6474,125 @@ function c3Step({
   };
 }
 
+function c4Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: c4Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c4Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: c4Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c4Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: c4Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c4Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: c4Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -5898,6 +6650,13 @@ function c3Hints(entry) {
   return [
     `Use the C3 method from ${entry.section}: check continuity and interval hypotheses before naming the theorem.`,
     "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+  ];
+}
+
+function c4Hints(entry) {
+  return [
+    `Use the C4 method from ${entry.section}: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.`,
+    "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
   ];
 }
 
@@ -6429,6 +7188,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "C3" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    c4AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "C4" && entry.authoredOverlay
+    ).length,
+    c4AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "C4" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -6605,7 +7372,8 @@ function authoredOverlayFor(entry) {
     A5_AUTHORED_OVERLAYS[entry.leafKey] ??
     C1_AUTHORED_OVERLAYS[entry.leafKey] ??
     C2_AUTHORED_OVERLAYS[entry.leafKey] ??
-    C3_AUTHORED_OVERLAYS[entry.leafKey]
+    C3_AUTHORED_OVERLAYS[entry.leafKey] ??
+    C4_AUTHORED_OVERLAYS[entry.leafKey]
   );
 }
 

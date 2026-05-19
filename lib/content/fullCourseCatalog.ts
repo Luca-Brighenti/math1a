@@ -7100,7 +7100,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002035"
     ],
     lessonMarkdown:
-      "Know the precise meaning and the conditions under which it applies. gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "The derivative is the limiting gradient of secants through a point. If $f$ is defined on an open interval containing $x$, then $f$ is differentiable at $x$ when\n\n$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\nexists. The fraction is the difference quotient. Geometrically, $f'(x)$ is the gradient of the tangent line at $x$."
   },
   {
     id: "00000003-0000-4000-8000-000000000205",
@@ -7129,7 +7129,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002045"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. compute derivatives from first principles; interpret tangent slopes. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "A first-principles tangent problem has two targets: the derivative value and the tangent equation. Once the derivative at $a$ is known, use\n\n$$y-f(a)=f'(a)(x-a).$$\n\nRoot expressions often need rationalisation before the limit can be evaluated."
   },
   {
     id: "00000003-0000-4000-8000-000000000206",
@@ -7159,7 +7159,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002055"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. constant, power, sum, product, quotient, and chain rules. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "C4.2 replaces repeated first-principles work with rules. The core table includes constants, powers, $\\sin x$, and $e^x$. The main rules are\n\n$$(f+g)'=f'+g',\\qquad (Cf)'=Cf',$$\n\n$$(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},$$\n\nand the chain rule\n\n$$(f\\circ g)'(x)=f'(g(x))g'(x).$$"
   },
   {
     id: "00000003-0000-4000-8000-000000000207",
@@ -7189,7 +7189,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002065"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trig, composite, product, and quotient expressions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "Mixed derivative computations usually require choosing the outer structure first. Products need the product rule, quotients need the quotient rule, and powers of composite expressions need the chain rule. Write the rule before simplifying so signs and factors are visible."
   },
   {
     id: "00000003-0000-4000-8000-000000000208",
@@ -7216,7 +7216,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002073"
     ],
     lessonMarkdown:
-      "Track the logical structure: assumption, transformation, and conclusion. proofs of results in Section 4.2; derivations of rules from the derivative definition. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "Proofs of differentiation rules return to the difference quotient. The product-rule proof adds and subtracts the same middle term:\n\n$$f(x+h)g(x+h)-f(x)g(x+h)+f(x)g(x+h)-f(x)g(x).$$\n\nThis separates the quotient into one derivative for $f$ and one derivative for $g$."
   },
   {
     id: "00000003-0000-4000-8000-000000000209",
@@ -7244,7 +7244,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002083"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of sin x from first principles and rational-power derivative rules where proved. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "The notes prove $\\frac{d}{dx}\\sin x=\\cos x$ using the angle-sum identity and the standard limit\n\n$$\\lim_{h\\to0}\\frac{\\sin h}{h}=1.$$\n\nThey also extend the power rule to rational exponents by implicit differentiation: if $y=x^q$, raise both sides to an integer power and differentiate."
   },
   {
     id: "00000003-0000-4000-8000-000000000210",
@@ -7273,7 +7273,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002095"
     ],
     lessonMarkdown:
-      "Know the precise meaning and the conditions under which it applies. differentiating implicitly defined relations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "Implicit differentiation treats $y$ as a function of $x$. When differentiating a term involving $y$, the chain rule contributes a factor of $\\frac{dy}{dx}$:\n\n$$\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}.$$\n\nAfter differentiating both sides, collect the $\\frac{dy}{dx}$ terms and solve for $\\frac{dy}{dx}$."
   },
   {
     id: "00000003-0000-4000-8000-000000000211",
@@ -7302,7 +7302,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002105"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. find dy/dx from implicit equations; tangent lines to implicit curves. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "For a tangent to an implicit curve, first differentiate the relation, then substitute the point to find the gradient. The point must lie on the curve. Once the gradient is known, use the point-gradient line equation."
   },
   {
     id: "00000003-0000-4000-8000-000000000212",
@@ -7331,7 +7331,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002115"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "Differentiability is stronger than continuity. The theorem is\n\n$$f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a.$$\n\nThe contrapositive is also exam-useful: if $f$ is not continuous at $a$, then $f$ is not differentiable at $a$. The converse is false: $|x|$ is continuous at $0$ but not differentiable there."
   },
   {
     id: "00000003-0000-4000-8000-000000000213",
@@ -7361,7 +7361,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002125"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. test differentiability and continuity of piecewise/split functions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "At a split point, first force continuity, then compare left and right difference quotients. If the pieces are differentiable around the join and the function is continuous there, it is enough to match the one-sided derivatives."
   },
   {
     id: "00000003-0000-4000-8000-000000000214",
@@ -7390,7 +7390,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002135"
     ],
     lessonMarkdown:
-      "Know the precise meaning and the conditions under which it applies. derivatives and function approximation; linear approximation and local tangent-line approximation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "A differentiable function is locally close to its tangent line. Near $x=a$,\n\n$$f(x)\\approx f(a)+f'(a)(x-a).$$\n\nThis approximation is useful when $x$ is close to a value where $f(a)$ and $f'(a)$ are easy to compute."
   },
   {
     id: "00000003-0000-4000-8000-000000000215",
@@ -7419,7 +7419,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002145"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate function values using derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "For approximation questions, choose the nearby clean input first. Then compute the tangent line once and substitute the nearby target value. The method is more accurate than using the function value alone because it includes the first-order rate of change."
   },
   {
     id: "00000003-0000-4000-8000-000000000216",
@@ -7449,7 +7449,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002155"
     ],
     lessonMarkdown:
-      "Translate the situation into mathematical objects before applying the rule. derivatives and rates of change, including related-rate style interpretations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "A derivative with respect to time is a rate of change. Related-rates questions use the chain rule to connect rates of related variables:\n\n$$\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}.$$\n\nThe reliable setup is variables, known rates, target rate, relation equation, then differentiate."
   },
   {
     id: "00000003-0000-4000-8000-000000000217",
@@ -7479,7 +7479,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002165"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. translate physical/geometric rate statements into derivative equations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "A related-rates solution translates the geometry or physics into an equation before differentiating. For moving points on axes, the distance relation is usually\n\n$$x^2+y^2=s^2.$$\n\nDifferentiate with respect to time and only then substitute the instant values."
   },
   {
     id: "00000003-0000-4000-8000-000000000218",
@@ -7508,7 +7508,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002175"
     ],
     lessonMarkdown:
-      "Know the precise meaning and the conditions under which it applies. local maximum, local minimum and stationary points; critical point where introduced. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "A local minimum point is lower than nearby values; a local maximum point is higher than nearby values. If $f$ is differentiable at an interior local maximum or minimum point $c$, then\n\n$$f'(c)=0.$$\n\nA point where $f'(c)=0$ is called a stationary point, but a stationary point need not be a local maximum or minimum."
   },
   {
     id: "00000003-0000-4000-8000-000000000219",
@@ -7536,7 +7536,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002183"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative-zero necessary condition for interior extrema. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "The derivative-zero condition is necessary, not sufficient. It only applies to interior points where the derivative exists. It gives candidates for local extrema, but later tools are needed to classify them."
   },
   {
     id: "00000003-0000-4000-8000-000000000220",
@@ -7566,7 +7566,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002195"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. find and classify stationary points at an introductory level. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "To find stationary points, differentiate and solve $f'(x)=0$. In C4, classification is introductory: you can identify the stationary values, but the systematic max/min tests are developed in the next chapter."
   },
   {
     id: "00000003-0000-4000-8000-000000000221",
@@ -7594,7 +7594,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002203"
     ],
     lessonMarkdown:
-      "Translate the situation into mathematical objects before applying the rule. Maple derivative syntax, implicit differentiation, and plotting derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.9 Maple notes and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "Maple-style derivative syntax uses `diff`. A first derivative is entered as\n\n$$\\texttt{diff}(f(x),x)$$\n\nand an $n$th derivative as\n\n$$\\texttt{diff}(f(x),x\\$n).$$\n\nUse software output as a check, then still interpret the derivative rule and simplify the result for exam work."
   },
   {
     id: "00000003-0000-4000-8000-000000000222",
@@ -7622,7 +7622,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002213"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.P Problems for Chapter 4 and is included as an exam-ready study unit for C4. Differentiable Functions."
+      "C4 practice mixes derivative definitions, rules, implicit differentiation, split functions, approximation, rates, stationary points, and Maple. The reliable workflow is\n\n$$\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}.$$\n\nUse first principles when requested, otherwise choose the derivative rule, interpret the result in context, and check continuity, domain, or units."
   },
   {
     id: "00000003-0000-4000-8000-000000000223",
@@ -17787,10 +17787,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000204",
     inventoryCode: "C4.1-D",
     kind: "definition",
-    title: "C4.1-D Definitions",
+    title: "C4.1 Tangents, Difference Quotients, and Derivatives",
     bodyMarkdown:
-      "Know the precise meaning and the conditions under which it applies. gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "x\\in\\mathbb{R}",
+      "The derivative is the limiting gradient of secants through a point. If $f$ is defined on an open interval containing $x$, then $f$ is differentiable at $x$ when\n\n$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\nexists. The fraction is the difference quotient. Geometrically, $f'(x)$ is the gradient of the tangent line at $x$.",
+    bodyLatex: "f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17818,10 +17818,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000205",
     inventoryCode: "C4.1-C",
     kind: "computation",
-    title: "C4.1-C Worked examples",
+    title: "C4.1 First-Principles and Tangent-Line Examples",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. compute derivatives from first principles; interpret tangent slopes. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "answer",
+      "A first-principles tangent problem has two targets: the derivative value and the tangent equation. Once the derivative at $a$ is known, use\n\n$$y-f(a)=f'(a)(x-a).$$\n\nRoot expressions often need rationalisation before the limit can be evaluated.",
+    bodyLatex: "y-f(a)=f'(a)(x-a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17849,10 +17849,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000206",
     inventoryCode: "C4.2-H",
     kind: "theorem",
-    title: "C4.2-H Theorems/formula family",
+    title: "C4.2 Differentiation Rules",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. constant, power, sum, product, quotient, and chain rules. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "C4.2 replaces repeated first-principles work with rules. The core table includes constants, powers, $\\sin x$, and $e^x$. The main rules are\n\n$$(f+g)'=f'+g',\\qquad (Cf)'=Cf',$$\n\n$$(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},$$\n\nand the chain rule\n\n$$(f\\circ g)'(x)=f'(g(x))g'(x).$$",
+    bodyLatex:
+      "(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},\\qquad (f\\circ g)'=f'(g)g'",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17880,10 +17881,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000207",
     inventoryCode: "C4.2-C",
     kind: "computation",
-    title: "C4.2-C Worked examples",
+    title: "C4.2 Differentiating Mixed Expressions",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trig, composite, product, and quotient expressions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "answer",
+      "Mixed derivative computations usually require choosing the outer structure first. Products need the product rule, quotients need the quotient rule, and powers of composite expressions need the chain rule. Write the rule before simplifying so signs and factors are visible.",
+    bodyLatex: "\\frac{d}{dx}\\left[x(x^2-4)^{1/2}\\right]",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17911,10 +17912,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000208",
     inventoryCode: "C4.3-P",
     kind: "proof",
-    title: "C4.3-P Proof topic",
+    title: "C4.3 Proofs of Differentiation Rules",
     bodyMarkdown:
-      "Track the logical structure: assumption, transformation, and conclusion. proofs of results in Section 4.2; derivations of rules from the derivative definition. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "\\therefore Q",
+      "Proofs of differentiation rules return to the difference quotient. The product-rule proof adds and subtracts the same middle term:\n\n$$f(x+h)g(x+h)-f(x)g(x+h)+f(x)g(x+h)-f(x)g(x).$$\n\nThis separates the quotient into one derivative for $f$ and one derivative for $g$.",
+    bodyLatex: "\\frac{(fg)(x+h)-(fg)(x)}{h}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17940,10 +17941,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000209",
     inventoryCode: "C4.3-H",
     kind: "theorem",
-    title: "C4.3-H Theorem/proposition family",
+    title: "C4.3 Derivatives of Sine and Rational Powers",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of sin x from first principles and rational-power derivative rules where proved. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "The notes prove $\\frac{d}{dx}\\sin x=\\cos x$ using the angle-sum identity and the standard limit\n\n$$\\lim_{h\\to0}\\frac{\\sin h}{h}=1.$$\n\nThey also extend the power rule to rational exponents by implicit differentiation: if $y=x^q$, raise both sides to an integer power and differentiate.",
+    bodyLatex: "\\lim_{h\\to0}\\frac{\\sin h}{h}=1,\\qquad \\frac{d}{dx}x^q=qx^{q-1}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17969,10 +17970,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000210",
     inventoryCode: "C4.4-T",
     kind: "definition",
-    title: "C4.4-T Topic",
+    title: "C4.4 Implicit Differentiation",
     bodyMarkdown:
-      "Know the precise meaning and the conditions under which it applies. differentiating implicitly defined relations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "x\\in\\mathbb{R}",
+      "Implicit differentiation treats $y$ as a function of $x$. When differentiating a term involving $y$, the chain rule contributes a factor of $\\frac{dy}{dx}$:\n\n$$\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}.$$\n\nAfter differentiating both sides, collect the $\\frac{dy}{dx}$ terms and solve for $\\frac{dy}{dx}$.",
+    bodyLatex: "\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18000,10 +18001,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000211",
     inventoryCode: "C4.4-C",
     kind: "computation",
-    title: "C4.4-C Worked examples",
+    title: "C4.4 Tangents to Implicit Curves",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. find dy/dx from implicit equations; tangent lines to implicit curves. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "answer",
+      "For a tangent to an implicit curve, first differentiate the relation, then substitute the point to find the gradient. The point must lie on the curve. Once the gradient is known, use the point-gradient line equation.",
+    bodyLatex: "x^3+y^3=3(x+y)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18031,10 +18032,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000212",
     inventoryCode: "C4.5-H",
     kind: "theorem",
-    title: "C4.5-H Theorem/corollary family",
+    title: "C4.5 Differentiability, Continuity, and Split Functions",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "Differentiability is stronger than continuity. The theorem is\n\n$$f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a.$$\n\nThe contrapositive is also exam-useful: if $f$ is not continuous at $a$, then $f$ is not differentiable at $a$. The converse is false: $|x|$ is continuous at $0$ but not differentiable there.",
+    bodyLatex: "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18062,10 +18063,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000213",
     inventoryCode: "C4.5-C",
     kind: "computation",
-    title: "C4.5-C Worked examples",
+    title: "C4.5 Split-Function Differentiability Checks",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. test differentiability and continuity of piecewise/split functions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "answer",
+      "At a split point, first force continuity, then compare left and right difference quotients. If the pieces are differentiable around the join and the function is continuous there, it is enough to match the one-sided derivatives.",
+    bodyLatex:
+      "\\lim_{h\\to0^-}\\frac{f(a+h)-f(a)}{h}=\\lim_{h\\to0^+}\\frac{f(a+h)-f(a)}{h}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18093,10 +18095,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000214",
     inventoryCode: "C4.6-T",
     kind: "definition",
-    title: "C4.6-T Topic",
+    title: "C4.6 Linear Approximation",
     bodyMarkdown:
-      "Know the precise meaning and the conditions under which it applies. derivatives and function approximation; linear approximation and local tangent-line approximation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "x\\in\\mathbb{R}",
+      "A differentiable function is locally close to its tangent line. Near $x=a$,\n\n$$f(x)\\approx f(a)+f'(a)(x-a).$$\n\nThis approximation is useful when $x$ is close to a value where $f(a)$ and $f'(a)$ are easy to compute.",
+    bodyLatex: "f(x)\\approx f(a)+f'(a)(x-a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18124,10 +18126,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000215",
     inventoryCode: "C4.6-C",
     kind: "computation",
-    title: "C4.6-C Worked examples",
+    title: "C4.6 Approximation Computations",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate function values using derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "answer",
+      "For approximation questions, choose the nearby clean input first. Then compute the tangent line once and substitute the nearby target value. The method is more accurate than using the function value alone because it includes the first-order rate of change.",
+    bodyLatex: "\\sqrt[3]{8.01}\\approx 2+\\frac{0.01}{12}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18155,10 +18157,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000216",
     inventoryCode: "C4.7-A",
     kind: "application",
-    title: "C4.7-A Application",
+    title: "C4.7 Derivatives as Rates of Change",
     bodyMarkdown:
-      "Translate the situation into mathematical objects before applying the rule. derivatives and rates of change, including related-rate style interpretations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "model\\to result",
+      "A derivative with respect to time is a rate of change. Related-rates questions use the chain rule to connect rates of related variables:\n\n$$\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}.$$\n\nThe reliable setup is variables, known rates, target rate, relation equation, then differentiate.",
+    bodyLatex: "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18186,10 +18188,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000217",
     inventoryCode: "C4.7-C",
     kind: "computation",
-    title: "C4.7-C Worked examples",
+    title: "C4.7 Related-Rates Workflows",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. translate physical/geometric rate statements into derivative equations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "answer",
+      "A related-rates solution translates the geometry or physics into an equation before differentiating. For moving points on axes, the distance relation is usually\n\n$$x^2+y^2=s^2.$$\n\nDifferentiate with respect to time and only then substitute the instant values.",
+    bodyLatex: "x^2+y^2=s^2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18217,10 +18219,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000218",
     inventoryCode: "C4.8-D",
     kind: "definition",
-    title: "C4.8-D Definitions",
+    title: "C4.8 Local Extrema and Stationary Points",
     bodyMarkdown:
-      "Know the precise meaning and the conditions under which it applies. local maximum, local minimum and stationary points; critical point where introduced. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "x\\in\\mathbb{R}",
+      "A local minimum point is lower than nearby values; a local maximum point is higher than nearby values. If $f$ is differentiable at an interior local maximum or minimum point $c$, then\n\n$$f'(c)=0.$$\n\nA point where $f'(c)=0$ is called a stationary point, but a stationary point need not be a local maximum or minimum.",
+    bodyLatex: "f'(c)=0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18248,10 +18250,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000219",
     inventoryCode: "C4.8-H",
     kind: "theorem",
-    title: "C4.8-H Theorem/formula family",
+    title: "C4.8 Derivative-Zero Necessary Condition",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative-zero necessary condition for interior extrema. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "The derivative-zero condition is necessary, not sufficient. It only applies to interior points where the derivative exists. It gives candidates for local extrema, but later tools are needed to classify them.",
+    bodyLatex:
+      "c\\text{ interior local extremum and }f\\text{ differentiable at }c\\Rightarrow f'(c)=0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18277,10 +18280,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000220",
     inventoryCode: "C4.8-C",
     kind: "computation",
-    title: "C4.8-C Worked examples",
+    title: "C4.8 Finding Stationary Points",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. find and classify stationary points at an introductory level. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "answer",
+      "To find stationary points, differentiate and solve $f'(x)=0$. In C4, classification is introductory: you can identify the stationary values, but the systematic max/min tests are developed in the next chapter.",
+    bodyLatex: "f'(x)=20x^2(x+2)(x-3)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18308,10 +18311,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000221",
     inventoryCode: "C4.9-A",
     kind: "application",
-    title: "C4.9-A Application",
+    title: "C4.9 Maple Derivative Syntax",
     bodyMarkdown:
-      "Translate the situation into mathematical objects before applying the rule. Maple derivative syntax, implicit differentiation, and plotting derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.9 Maple notes and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "model\\to result",
+      "Maple-style derivative syntax uses `diff`. A first derivative is entered as\n\n$$\\texttt{diff}(f(x),x)$$\n\nand an $n$th derivative as\n\n$$\\texttt{diff}(f(x),x\\$n).$$\n\nUse software output as a check, then still interpret the derivative rule and simplify the result for exam work.",
+    bodyLatex: "\\texttt{diff}(f(x),x),\\qquad \\texttt{diff}(f(x),x\\$2)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -18337,10 +18340,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000222",
     inventoryCode: "C4.P-Q",
     kind: "computation",
-    title: "C4.P-Q Practice categories",
+    title: "C4.P Chapter 4 Exam Practice Checklist",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.P Problems for Chapter 4 and is included as an exam-ready study unit for C4. Differentiable Functions.",
-    bodyLatex: "answer",
+      "C4 practice mixes derivative definitions, rules, implicit differentiation, split functions, approximation, rates, stationary points, and Maple. The reliable workflow is\n\n$$\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}.$$\n\nUse first principles when requested, otherwise choose the derivative rule, interpret the result in context, and check continuity, domain, or units.",
+    bodyLatex: "\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27855,18 +27858,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000204",
     inventoryCode: "C4.1-D",
-    title: "Worked example for C4.1-D",
-    promptMarkdown:
-      "Use the notes' definitions material to handle: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability.",
+    title: "Compute a derivative from the definition",
+    promptMarkdown: "Use the definition to find the derivative of $f(x)=x^2$.",
     stepsMarkdown: [
-      "Identify the item as a definition task from C4.1 Tangents and derivatives.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Start with $\\frac{f(x+h)-f(x)}{h}$.",
+      "Substitute $f(x)=x^2$: $\\frac{(x+h)^2-x^2}{h}$.",
+      "Simplify to $2x+h$, then let $h\\to0$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The derivative is $f'(x)=2x$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27884,18 +27883,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000205",
     inventoryCode: "C4.1-C",
-    title: "Worked example for C4.1-C",
-    promptMarkdown:
-      "Use the notes' worked examples material to handle: compute derivatives from first principles; interpret tangent slopes.",
+    title: "Tangent to a square-root curve",
+    promptMarkdown: "Find the tangent to $f(x)=\\sqrt{x}$ at $x=16$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C4.1 Tangents and derivatives.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Rationalise the difference quotient $\\frac{\\sqrt{16+h}-4}{h}$.",
+      "It becomes $\\frac{1}{\\sqrt{16+h}+4}$, so the derivative value is $1/8$.",
+      "Use the point $(16,4)$ and gradient $1/8$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The tangent is $y-4=\\frac18(x-16)$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27913,18 +27908,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000206",
     inventoryCode: "C4.2-H",
-    title: "Worked example for C4.2-H",
-    promptMarkdown:
-      "Use the notes' theorems/formula family material to handle: constant, power, sum, product, quotient, and chain rules.",
+    title: "Identify the correct rule",
+    promptMarkdown: "Differentiate $y=(\\sin x+1)^7$.",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C4.2 Rules for differentiation.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Use the chain rule with outside function $u^7$ and inside function $u=\\sin x+1$.",
+      "Differentiate the outside to get $7u^6$.",
+      "Multiply by the inside derivative $\\cos x$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$y'=7(\\sin x+1)^6\\cos x$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27942,18 +27933,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000207",
     inventoryCode: "C4.2-C",
-    title: "Worked example for C4.2-C",
-    promptMarkdown:
-      "Use the notes' worked examples material to handle: differentiate algebraic, trig, composite, product, and quotient expressions.",
+    title: "Differentiate a product with a chain-rule factor",
+    promptMarkdown: "Differentiate $f(x)=x(x^2-4)^{1/2}$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C4.2 Rules for differentiation.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Use the product rule with $u=x$ and $v=(x^2-4)^{1/2}$.",
+      "The derivative of $v$ is $x(x^2-4)^{-1/2}$ by the chain rule.",
+      "Combine the two product-rule terms."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$f'(x)=(x^2-4)^{1/2}+x^2(x^2-4)^{-1/2}$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27971,18 +27958,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000208",
     inventoryCode: "C4.3-P",
-    title: "Worked example for C4.3-P",
-    promptMarkdown:
-      "Use the notes' proof topic material to handle: proofs of results in Section 4.2; derivations of rules from the derivative definition.",
+    title: "Product-rule proof split",
+    promptMarkdown: "What term is added and subtracted in the product-rule proof?",
     stepsMarkdown: [
-      "Identify the item as a proof task from C4.3 Proofs of differentiation rules.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Start from $f(x+h)g(x+h)-f(x)g(x)$.",
+      "Insert a term that contains $f(x)$ and $g(x+h)$.",
+      "This creates one difference in $f$ and one difference in $g$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant proof, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "Add and subtract $f(x)g(x+h)$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28000,18 +27983,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000209",
     inventoryCode: "C4.3-H",
-    title: "Worked example for C4.3-H",
-    promptMarkdown:
-      "Use the notes' theorem/proposition family material to handle: derivative of sin x from first principles and rational-power derivative rules where proved.",
+    title: "Use rational-power differentiation",
+    promptMarkdown: "Differentiate $x^{1/2}$.",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C4.3 Proofs of differentiation rules.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Use the rational-power rule with $q=1/2$.",
+      "Compute $q-1=-1/2$.",
+      "Write the derivative in radical form if useful."
     ],
     conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      "$\\frac{d}{dx}x^{1/2}=\\frac12x^{-1/2}=\\frac{1}{2\\sqrt{x}}$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28029,18 +28009,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000210",
     inventoryCode: "C4.4-T",
-    title: "Worked example for C4.4-T",
-    promptMarkdown:
-      "Use the notes' topic material to handle: differentiating implicitly defined relations.",
+    title: "Differentiate the unit circle implicitly",
+    promptMarkdown: "Find $\\frac{dy}{dx}$ from $x^2+y^2=1$.",
     stepsMarkdown: [
-      "Identify the item as a definition task from C4.4 Implicit differentiation.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Differentiate both sides with respect to $x$.",
+      "Use $\\frac{d}{dx}(y^2)=2y\\frac{dy}{dx}$.",
+      "Solve $2x+2y\\frac{dy}{dx}=0$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\frac{dy}{dx}=-\\frac{x}{y}$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28058,18 +28034,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000211",
     inventoryCode: "C4.4-C",
-    title: "Worked example for C4.4-C",
-    promptMarkdown:
-      "Use the notes' worked examples material to handle: find dy/dx from implicit equations; tangent lines to implicit curves.",
+    title: "Find an implicit tangent gradient",
+    promptMarkdown: "Find $\\frac{dy}{dx}$ for $x^2-xy+y^2=6$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C4.4 Implicit differentiation.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Differentiate term by term: $2x-(y+x\\frac{dy}{dx})+2y\\frac{dy}{dx}=0$.",
+      "Collect the $\\frac{dy}{dx}$ terms.",
+      "Solve for $\\frac{dy}{dx}$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\frac{dy}{dx}=\\frac{y-2x}{2y-x}$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28087,18 +28059,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000212",
     inventoryCode: "C4.5-H",
-    title: "Worked example for C4.5-H",
+    title: "Use the contrapositive",
     promptMarkdown:
-      "Use the notes' theorem/corollary family material to handle: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation.",
+      "If a function has a jump discontinuity at $a$, what can you conclude about differentiability at $a$?",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C4.5 Differentiation, continuity and split functions.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "A jump discontinuity means the function is not continuous at $a$.",
+      "Differentiability would imply continuity.",
+      "Use the contrapositive."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The function is not differentiable at $a$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28116,18 +28085,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000213",
     inventoryCode: "C4.5-C",
-    title: "Worked example for C4.5-C",
+    title: "Match a sine-polynomial split",
     promptMarkdown:
-      "Use the notes' worked examples material to handle: test differentiability and continuity of piecewise/split functions.",
+      "Let $f(x)=\\sin x$ for $x\\ge0$ and $f(x)=x^2+bx+c$ for $x<0$. Find $b,c$ for differentiability at $0$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C4.5 Differentiation, continuity and split functions.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Continuity gives $c=0$.",
+      "The right derivative is $\\cos0=1$.",
+      "The left derivative is $b$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "Differentiability requires $b=1$ and $c=0$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28145,18 +28111,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000214",
     inventoryCode: "C4.6-T",
-    title: "Worked example for C4.6-T",
-    promptMarkdown:
-      "Use the notes' topic material to handle: derivatives and function approximation; linear approximation and local tangent-line approximation.",
+    title: "Build a tangent approximation",
+    promptMarkdown: "Use a tangent line at $a=9$ to approximate $\\sqrt{9.001}$.",
     stepsMarkdown: [
-      "Identify the item as a definition task from C4.6 Function approximation.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "For $f(x)=\\sqrt{x}$, $f(9)=3$.",
+      "The derivative is $f'(x)=\\frac{1}{2\\sqrt{x}}$, so $f'(9)=\\frac16$.",
+      "Use $f(x)\\approx3+\\frac16(x-9)$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\sqrt{9.001}\\approx3+\\frac{1}{6000}$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28174,18 +28136,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000215",
     inventoryCode: "C4.6-C",
-    title: "Worked example for C4.6-C",
-    promptMarkdown:
-      "Use the notes' worked examples material to handle: approximate function values using derivatives.",
+    title: "Approximate a cube root",
+    promptMarkdown: "Approximate $\\sqrt[3]{8.01}$ using a tangent at $8$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C4.6 Function approximation.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Let $f(x)=x^{1/3}$ and choose $a=8$.",
+      "$f(8)=2$ and $f'(x)=\\frac13x^{-2/3}$, so $f'(8)=\\frac1{12}$.",
+      "Substitute $x=8.01$ into the tangent approximation."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\sqrt[3]{8.01}\\approx 2+\\frac{0.01}{12}$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28203,18 +28161,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000216",
     inventoryCode: "C4.7-A",
-    title: "Worked example for C4.7-A",
+    title: "Balloon volume rate",
     promptMarkdown:
-      "Use the notes' application material to handle: derivatives and rates of change, including related-rate style interpretations.",
+      "A sphere has $V=\\frac43\\pi r^3$ and $\\frac{dr}{dt}=6$. Find $\\frac{dV}{dt}$ when $r=20$.",
     stepsMarkdown: [
-      "Identify the item as a application task from C4.7 Rates of change.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Differentiate $V$ with respect to $r$: $\\frac{dV}{dr}=4\\pi r^2$.",
+      "Use $\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}$.",
+      "Substitute $r=20$ and $\\frac{dr}{dt}=6$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\frac{dV}{dt}=9600\\pi$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28232,18 +28187,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000217",
     inventoryCode: "C4.7-C",
-    title: "Worked example for C4.7-C",
+    title: "Distance between moving points",
     promptMarkdown:
-      "Use the notes' worked examples material to handle: translate physical/geometric rate statements into derivative equations.",
+      "If $x=30$, $y=40$, $\\frac{dx}{dt}=5$, and $\\frac{dy}{dt}=10$, find $\\frac{ds}{dt}$ for $s^2=x^2+y^2$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C4.7 Rates of change.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Differentiate: $2s\\frac{ds}{dt}=2x\\frac{dx}{dt}+2y\\frac{dy}{dt}$.",
+      "At the instant, $s=50$.",
+      "Substitute the rates and lengths."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\frac{ds}{dt}=\\frac{30(5)+40(10)}{50}=11$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28261,18 +28213,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000218",
     inventoryCode: "C4.8-D",
-    title: "Worked example for C4.8-D",
+    title: "Identify stationary point candidates",
     promptMarkdown:
-      "Use the notes' definitions material to handle: local maximum, local minimum and stationary points; critical point where introduced.",
+      "Why must an interior differentiable local extremum have horizontal tangent?",
     stepsMarkdown: [
-      "Identify the item as a definition task from C4.8 Stationary points.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "At a local maximum, nearby right-hand difference quotients are non-positive.",
+      "Nearby left-hand difference quotients are non-negative.",
+      "If the two-sided derivative exists, the only possible common value is $0$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "Thus $f'(c)=0$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28290,18 +28239,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000219",
     inventoryCode: "C4.8-H",
-    title: "Worked example for C4.8-H",
+    title: "Use the necessary condition carefully",
     promptMarkdown:
-      "Use the notes' theorem/formula family material to handle: derivative-zero necessary condition for interior extrema.",
+      "Does $f'(c)=0$ by itself prove that $c$ is a local maximum or minimum?",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C4.8 Stationary points.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "The theorem gives one implication: local extremum plus differentiability implies derivative zero.",
+      "It does not give the reverse implication.",
+      "A stationary point can be neither a maximum nor a minimum."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "No. $f'(c)=0$ identifies a candidate, not a classification.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28319,18 +28265,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000220",
     inventoryCode: "C4.8-C",
-    title: "Worked example for C4.8-C",
-    promptMarkdown:
-      "Use the notes' worked examples material to handle: find and classify stationary points at an introductory level.",
+    title: "Factor a derivative",
+    promptMarkdown: "Find the stationary points of $f(x)=4x^5-5x^4-40x^3-2$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C4.8 Stationary points.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Differentiate: $f'(x)=20x^4-20x^3-120x^2$.",
+      "Factor: $f'(x)=20x^2(x+2)(x-3)$.",
+      "Set each factor equal to zero."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The stationary points occur at $x=-2,0,3$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28348,18 +28290,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000221",
     inventoryCode: "C4.9-A",
-    title: "Worked example for C4.9-A",
+    title: "Write a Maple derivative command",
     promptMarkdown:
-      "Use the notes' application material to handle: Maple derivative syntax, implicit differentiation, and plotting derivatives.",
+      "Write a Maple-style command for the second derivative of $x^3e^{5x}$.",
     stepsMarkdown: [
-      "Identify the item as a application task from C4.9 Maple notes.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Use `diff` with the expression first.",
+      "Use `x$2` for the second derivative with respect to $x$.",
+      "Keep the command local and deterministic."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "A valid command is $\\texttt{diff}(x^3*exp(5*x),x\\$2)$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28377,18 +28316,16 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000222",
     inventoryCode: "C4.P-Q",
-    title: "Worked example for C4.P-Q",
+    title: "Choose the C4 method",
     promptMarkdown:
-      "Use the notes' practice categories material to handle: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple.",
+      "A problem asks for the rate at which a volume changes as a radius changes. What is the C4 method?",
     stepsMarkdown: [
-      "Identify the item as a computation task from C4.P Problems for Chapter 4.",
-      "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-      "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: State the rule and simplify before evaluating at a point."
+      "Define the variables and known rates.",
+      "Write the relation between volume and radius.",
+      "Differentiate with respect to time using the chain rule."
     ],
     conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      "This is a related-rates problem, so use the chain rule after setting up the relation.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77611,21 +77548,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000204",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.1-D: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.1-D: Type the first-principles definition of $f'(x)$.",
+    promptLatex: "f'(x)",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C4.1 Tangents and derivatives.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The derivative is the limit of the difference quotient when that limit exists.",
+    solutionLatex: "\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77634,7 +77570,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.1-D"
       }
     ],
-    tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style"],
+    tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -77645,21 +77581,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000204",
     kind: "numeric",
     difficulty: 1,
-    promptMarkdown:
-      "Exam-style computation. C4.1-D: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+    promptMarkdown: "C4.1-D: For $f(x)=x^3$, enter the tangent gradient at $x=2$.",
+    promptLatex: "f(x)=x^3,\\quad x=2",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: 12,
       tolerance: 0.001
     },
     hints: [
-      "Use the definition role and the section C4.1 Tangents and derivatives.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+    solutionMarkdown: "From first principles, $f'(x)=3x^2$, so $f'(2)=12$.",
+    solutionLatex: "12",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77668,7 +77602,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.1-D"
       }
     ],
-    tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style"],
+    tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -77679,40 +77613,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000204",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.1-D: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C4.1-D: Choose the correct geometric interpretation.",
+    promptLatex: "\\frac{f(x+h)-f(x)}{h}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002033-3",
+        id: "00000007-0000-4000-8000-000000002033-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "The difference quotient is the gradient of a secant; its limit is the tangent gradient."
       },
       {
-        id: "00000007-0000-4000-8000-000000002033-4",
+        id: "00000007-0000-4000-8000-000000002033-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "The difference quotient is the equation of the tangent line."
       },
       {
-        id: "00000007-0000-4000-8000-000000002033-5",
+        id: "00000007-0000-4000-8000-000000002033-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "The derivative exists whenever the function value exists."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002033-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002033-a"]
     },
     hints: [
-      "Use the definition role and the section C4.1 Tangents and derivatives.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "As $h\\to0$, the secant point approaches the tangent point.",
+    solutionLatex: "\\text{secant gradient}\\to\\text{tangent gradient}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77721,7 +77651,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.1-D"
       }
     ],
-    tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style"],
+    tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -77730,22 +77660,38 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000204",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.1-D: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.1-D: Fill the first-principles derivative of $x^2$.",
+    promptLatex: "f(x)=x^2",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000020491",
+          promptMarkdown: "Difference quotient.",
+          acceptedLatex: ["\\frac{(x+h)^2-x^2}{h}"],
+          hintMarkdown: "Substitute $f(x+h)$ and $f(x)$ into the difference quotient."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000020492",
+          promptMarkdown: "Simplified quotient for $h\\ne0$.",
+          acceptedLatex: ["2x+h"],
+          hintMarkdown: "Expand and cancel before taking the limit."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000020493",
+          promptMarkdown: "Derivative.",
+          acceptedLatex: ["2x"],
+          hintMarkdown: "Now let $h\\to0$."
+        }
+      ]
     },
     hints: [
-      "Use the definition role and the section C4.1 Tangents and derivatives.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    solutionMarkdown: "$\\frac{(x+h)^2-x^2}{h}=2x+h$, so the limit is $2x$.",
     solutionLatex: "2x",
     sourceRefs: [
       {
@@ -77755,7 +77701,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.1-D"
       }
     ],
-    tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style"],
+    tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -77766,21 +77712,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000204",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.1-D: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.1-D: Type the tangent line to $f(x)=\\sqrt{x}$ at $x=16$.",
+    promptLatex: "f(x)=\\sqrt{x},\\quad x=16",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["y-4=\\frac{1}{8}(x-16)", "y=\\frac{1}{8}(x-16)+4"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C4.1 Tangents and derivatives.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "Rationalising the difference quotient gives gradient $1/8$ at the point $(16,4)$.",
+    solutionLatex: "y-4=\\frac18(x-16)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77789,7 +77734,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.1-D"
       }
     ],
-    tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style"],
+    tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -77800,21 +77745,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000205",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.1-C: compute derivatives from first principles; interpret tangent slopes. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.1-C: Type the first-principles definition of $f'(x)$.",
+    promptLatex: "f'(x)",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.1 Tangents and derivatives.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The derivative is the limit of the difference quotient when that limit exists.",
+    solutionLatex: "\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77823,7 +77767,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.1-C"
       }
     ],
-    tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style"],
+    tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -77834,21 +77778,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000205",
     kind: "numeric",
     difficulty: 1,
-    promptMarkdown:
-      "Exam-style computation. C4.1-C: compute derivatives from first principles; interpret tangent slopes. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+    promptMarkdown: "C4.1-C: For $f(x)=x^3$, enter the tangent gradient at $x=2$.",
+    promptLatex: "f(x)=x^3,\\quad x=2",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: 12,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C4.1 Tangents and derivatives.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+    solutionMarkdown: "From first principles, $f'(x)=3x^2$, so $f'(2)=12$.",
+    solutionLatex: "12",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77857,7 +77799,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.1-C"
       }
     ],
-    tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style"],
+    tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -77868,40 +77810,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000205",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.1-C: compute derivatives from first principles; interpret tangent slopes. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C4.1-C: Choose the correct geometric interpretation.",
+    promptLatex: "\\frac{f(x+h)-f(x)}{h}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002043-3",
+        id: "00000007-0000-4000-8000-000000002043-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "The difference quotient is the gradient of a secant; its limit is the tangent gradient."
       },
       {
-        id: "00000007-0000-4000-8000-000000002043-4",
+        id: "00000007-0000-4000-8000-000000002043-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "The difference quotient is the equation of the tangent line."
       },
       {
-        id: "00000007-0000-4000-8000-000000002043-5",
+        id: "00000007-0000-4000-8000-000000002043-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "The derivative exists whenever the function value exists."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002043-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002043-a"]
     },
     hints: [
-      "Use the computation role and the section C4.1 Tangents and derivatives.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "As $h\\to0$, the secant point approaches the tangent point.",
+    solutionLatex: "\\text{secant gradient}\\to\\text{tangent gradient}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77910,7 +77848,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.1-C"
       }
     ],
-    tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style"],
+    tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -77919,22 +77857,38 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000205",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.1-C: compute derivatives from first principles; interpret tangent slopes. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.1-C: Fill the first-principles derivative of $x^2$.",
+    promptLatex: "f(x)=x^2",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000020591",
+          promptMarkdown: "Difference quotient.",
+          acceptedLatex: ["\\frac{(x+h)^2-x^2}{h}"],
+          hintMarkdown: "Substitute $f(x+h)$ and $f(x)$ into the difference quotient."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000020592",
+          promptMarkdown: "Simplified quotient for $h\\ne0$.",
+          acceptedLatex: ["2x+h"],
+          hintMarkdown: "Expand and cancel before taking the limit."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000020593",
+          promptMarkdown: "Derivative.",
+          acceptedLatex: ["2x"],
+          hintMarkdown: "Now let $h\\to0$."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C4.1 Tangents and derivatives.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+    solutionMarkdown: "$\\frac{(x+h)^2-x^2}{h}=2x+h$, so the limit is $2x$.",
     solutionLatex: "2x",
     sourceRefs: [
       {
@@ -77944,7 +77898,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.1-C"
       }
     ],
-    tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style"],
+    tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -77955,21 +77909,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000205",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.1-C: compute derivatives from first principles; interpret tangent slopes. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.1-C: Type the tangent line to $f(x)=\\sqrt{x}$ at $x=16$.",
+    promptLatex: "f(x)=\\sqrt{x},\\quad x=16",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["y-4=\\frac{1}{8}(x-16)", "y=\\frac{1}{8}(x-16)+4"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.1 Tangents and derivatives.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "Rationalising the difference quotient gives gradient $1/8$ at the point $(16,4)$.",
+    solutionLatex: "y-4=\\frac18(x-16)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77978,7 +77931,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.1-C"
       }
     ],
-    tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style"],
+    tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -77989,21 +77942,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000206",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.2-H: constant, power, sum, product, quotient, and chain rules. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.2-H: Differentiate $y=(\\sin x+1)^7$.",
+    promptLatex: "y=(\\sin x+1)^7",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["7(\\sin x+1)^6\\cos x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C4.2 Rules for differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "Use the chain rule with outside derivative $7u^6$ and inside derivative $\\cos x$.",
+    solutionLatex: "7(\\sin x+1)^6\\cos x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78012,7 +77964,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.2-H"
       }
     ],
-    tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style"],
+    tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78023,21 +77975,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000206",
     kind: "numeric",
     difficulty: 1,
-    promptMarkdown:
-      "Exam-style computation. C4.2-H: constant, power, sum, product, quotient, and chain rules. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+    promptMarkdown: "C4.2-H: For $f(x)=x^3$, enter the tangent gradient at $x=5$.",
+    promptLatex: "f(x)=x^3,\\quad x=5",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: 75,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C4.2 Rules for differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+    solutionMarkdown: "$f'(x)=3x^2$, so $f'(5)=75$.",
+    solutionLatex: "75",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78046,7 +77996,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.2-H"
       }
     ],
-    tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style"],
+    tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78057,40 +78007,35 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000206",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.2-H: constant, power, sum, product, quotient, and chain rules. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C4.2-H: Choose the correct product rule.",
+    promptLatex: "(fg)'",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002053-3",
+        id: "00000007-0000-4000-8000-000000002053-a",
         label: "A",
-        bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+        bodyMarkdown: "The product rule is $(fg)'=f'g+fg'$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002053-4",
+        id: "00000007-0000-4000-8000-000000002053-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "The product rule is $(fg)'=f'g'$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002053-5",
+        id: "00000007-0000-4000-8000-000000002053-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "The product rule is $(fg)'=f'+g'$."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002053-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002053-a"]
     },
     hints: [
-      "Use the theorem role and the section C4.2 Rules for differentiation.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Differentiate one factor at a time and add the two terms.",
+    solutionLatex: "f'g+fg'",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78099,7 +78044,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.2-H"
       }
     ],
-    tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style"],
+    tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78111,32 +78056,33 @@ export const fullCourseQuestions: Question[] = [
     kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C4.2-H: constant, power, sum, product, quotient, and chain rules. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C4.2-H: Fill the product and chain rule pieces for $f(x)=x(x^2-4)^{1/2}$.",
+    promptLatex: "f(x)=x(x^2-4)^{1/2}",
     validation: {
       kind: "step-derivation",
       steps: [
         {
-          id: "00000012-0000-4000-8000-000000011031",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
+          id: "00000012-0000-4000-8000-000000020691",
+          promptMarkdown: "First product-rule term.",
+          acceptedLatex: ["(x^2-4)^{1/2}"],
+          hintMarkdown: "Differentiate the first factor $x$ and leave the second."
         },
         {
-          id: "00000012-0000-4000-8000-000000011032",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
+          id: "00000012-0000-4000-8000-000000020692",
+          promptMarkdown: "Second product-rule term.",
+          acceptedLatex: ["x(x^2-4)^{-1/2}"],
+          hintMarkdown:
+            "Differentiate $(x^2-4)^{1/2}$ using the chain rule, then multiply by $x$."
         }
       ]
     },
     hints: [
-      "Use the theorem role and the section C4.2 Rules for differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+      "The product rule supplies one term from each factor, and the second term includes the chain-rule factor $2x$.",
+    solutionLatex: "(x^2-4)^{1/2}+x^2(x^2-4)^{-1/2}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78145,7 +78091,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.2-H"
       }
     ],
-    tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style"],
+    tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78154,35 +78100,21 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000206",
-    kind: "step-derivation",
+    kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Proof step-fill. C4.2-H: constant, power, sum, product, quotient, and chain rules. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C4.2-H: Type $\\frac{d}{dx}\\tan x$.",
+    promptLatex: "\\frac{d}{dx}\\tan x",
     validation: {
-      kind: "step-derivation",
-      steps: [
-        {
-          id: "00000012-0000-4000-8000-000000011041",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
-        },
-        {
-          id: "00000012-0000-4000-8000-000000011042",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
-        }
-      ]
+      kind: "latex",
+      acceptedLatex: ["\\sec^2x", "\\sec^2 x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C4.2 Rules for differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "Differentiate $\\tan x=\\sin x/\\cos x$ with the quotient rule.",
+    solutionLatex: "\\sec^2x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78191,7 +78123,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.2-H"
       }
     ],
-    tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style"],
+    tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78202,21 +78134,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000207",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.2-C: differentiate algebraic, trig, composite, product, and quotient expressions. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.2-C: Differentiate $y=(\\sin x+1)^7$.",
+    promptLatex: "y=(\\sin x+1)^7",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["7(\\sin x+1)^6\\cos x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.2 Rules for differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "Use the chain rule with outside derivative $7u^6$ and inside derivative $\\cos x$.",
+    solutionLatex: "7(\\sin x+1)^6\\cos x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78225,7 +78156,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.2-C"
       }
     ],
-    tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style"],
+    tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78236,21 +78167,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000207",
     kind: "numeric",
     difficulty: 1,
-    promptMarkdown:
-      "Exam-style computation. C4.2-C: differentiate algebraic, trig, composite, product, and quotient expressions. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+    promptMarkdown: "C4.2-C: For $f(x)=x^3$, enter the tangent gradient at $x=5$.",
+    promptLatex: "f(x)=x^3,\\quad x=5",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: 75,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C4.2 Rules for differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+    solutionMarkdown: "$f'(x)=3x^2$, so $f'(5)=75$.",
+    solutionLatex: "75",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78259,7 +78188,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.2-C"
       }
     ],
-    tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style"],
+    tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78270,40 +78199,35 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000207",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.2-C: differentiate algebraic, trig, composite, product, and quotient expressions. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C4.2-C: Choose the correct product rule.",
+    promptLatex: "(fg)'",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002063-3",
+        id: "00000007-0000-4000-8000-000000002063-a",
         label: "A",
-        bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+        bodyMarkdown: "The product rule is $(fg)'=f'g+fg'$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002063-4",
+        id: "00000007-0000-4000-8000-000000002063-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "The product rule is $(fg)'=f'g'$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002063-5",
+        id: "00000007-0000-4000-8000-000000002063-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "The product rule is $(fg)'=f'+g'$."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002063-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002063-a"]
     },
     hints: [
-      "Use the computation role and the section C4.2 Rules for differentiation.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Differentiate one factor at a time and add the two terms.",
+    solutionLatex: "f'g+fg'",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78312,7 +78236,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.2-C"
       }
     ],
-    tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style"],
+    tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78321,23 +78245,36 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000207",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.2-C: differentiate algebraic, trig, composite, product, and quotient expressions. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.2-C: Fill the product and chain rule pieces for $f(x)=x(x^2-4)^{1/2}$.",
+    promptLatex: "f(x)=x(x^2-4)^{1/2}",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000020791",
+          promptMarkdown: "First product-rule term.",
+          acceptedLatex: ["(x^2-4)^{1/2}"],
+          hintMarkdown: "Differentiate the first factor $x$ and leave the second."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000020792",
+          promptMarkdown: "Second product-rule term.",
+          acceptedLatex: ["x(x^2-4)^{-1/2}"],
+          hintMarkdown:
+            "Differentiate $(x^2-4)^{1/2}$ using the chain rule, then multiply by $x$."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C4.2 Rules for differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The product rule supplies one term from each factor, and the second term includes the chain-rule factor $2x$.",
+    solutionLatex: "(x^2-4)^{1/2}+x^2(x^2-4)^{-1/2}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78346,7 +78283,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.2-C"
       }
     ],
-    tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style"],
+    tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78357,21 +78294,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000207",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.2-C: differentiate algebraic, trig, composite, product, and quotient expressions. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.2-C: Type $\\frac{d}{dx}\\tan x$.",
+    promptLatex: "\\frac{d}{dx}\\tan x",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\sec^2x", "\\sec^2 x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.2 Rules for differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Differentiate $\\tan x=\\sin x/\\cos x$ with the quotient rule.",
+    solutionLatex: "\\sec^2x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78380,7 +78315,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.2-C"
       }
     ],
-    tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style"],
+    tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78392,20 +78327,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 2,
     promptMarkdown:
-      "Typed LaTeX answer. C4.3-P: proofs of results in Section 4.2; derivations of rules from the derivative definition. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.3-P: Type the standard limit used in the proof that $\\frac{d}{dx}\\sin x=\\cos x$.",
+    promptLatex: "\\frac{d}{dx}\\sin x",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\lim_{h\\to0}\\frac{\\sin h}{h}=1"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the proof role and the section C4.3 Proofs of differentiation rules.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The sine derivative proof combines this limit with the angle-sum formula.",
+    solutionLatex: "\\lim_{h\\to0}\\frac{\\sin h}{h}=1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78414,7 +78349,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.3-P"
       }
     ],
-    tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style"],
+    tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78425,21 +78360,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000208",
     kind: "numeric",
     difficulty: 2,
-    promptMarkdown:
-      "Exam-style computation. C4.3-P: proofs of results in Section 4.2; derivations of rules from the derivative definition. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "14",
+    promptMarkdown: "C4.3-P: Enter the coefficient in $\\frac{d}{dx}x^5=5x^4$.",
+    promptLatex: "\\frac{d}{dx}x^5",
     validation: {
       kind: "numeric",
-      expected: 14,
+      expected: 5,
       tolerance: 0.001
     },
     hints: [
-      "Use the proof role and the section C4.3 Proofs of differentiation rules.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "14",
+    solutionMarkdown: "The power rule gives $\\frac{d}{dx}x^n=nx^{n-1}$.",
+    solutionLatex: "5",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78448,7 +78381,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.3-P"
       }
     ],
-    tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style"],
+    tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78459,40 +78392,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000208",
     kind: "mcq",
     difficulty: 2,
-    promptMarkdown:
-      "Concept discrimination. C4.3-P: proofs of results in Section 4.2; derivations of rules from the derivative definition. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "\\therefore Q",
+    promptMarkdown: "C4.3-P: Choose the product-rule proof move.",
+    promptLatex: "\\frac{(fg)(x+h)-(fg)(x)}{h}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002073-3",
+        id: "00000007-0000-4000-8000-000000002073-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Add and subtract $f(x)g(x+h)$ so the product difference splits into two derivative quotients."
       },
       {
-        id: "00000007-0000-4000-8000-000000002073-4",
+        id: "00000007-0000-4000-8000-000000002073-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Cancel $f(x+h)$ with $f(x)$ before splitting."
       },
       {
-        id: "00000007-0000-4000-8000-000000002073-5",
+        id: "00000007-0000-4000-8000-000000002073-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Assume $g(x+h)=g(x)$ before taking the limit."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002073-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002073-a"]
     },
     hints: [
-      "Use the proof role and the section C4.3 Proofs of differentiation rules.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The inserted middle term separates the change in $f$ from the change in $g$.",
+    solutionLatex: "+f(x)g(x+h)-f(x)g(x+h)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78501,7 +78431,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.3-P"
       }
     ],
-    tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style"],
+    tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78513,20 +78443,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 2,
     promptMarkdown:
-      "Typed LaTeX answer. C4.3-H: derivative of sin x from first principles and rational-power derivative rules where proved. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.3-H: Type the standard limit used in the proof that $\\frac{d}{dx}\\sin x=\\cos x$.",
+    promptLatex: "\\frac{d}{dx}\\sin x",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\lim_{h\\to0}\\frac{\\sin h}{h}=1"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C4.3 Proofs of differentiation rules.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The sine derivative proof combines this limit with the angle-sum formula.",
+    solutionLatex: "\\lim_{h\\to0}\\frac{\\sin h}{h}=1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78535,7 +78465,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.3-H"
       }
     ],
-    tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style"],
+    tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78546,21 +78476,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000209",
     kind: "numeric",
     difficulty: 2,
-    promptMarkdown:
-      "Exam-style computation. C4.3-H: derivative of sin x from first principles and rational-power derivative rules where proved. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "14",
+    promptMarkdown: "C4.3-H: Enter the coefficient in $\\frac{d}{dx}x^5=5x^4$.",
+    promptLatex: "\\frac{d}{dx}x^5",
     validation: {
       kind: "numeric",
-      expected: 14,
+      expected: 5,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C4.3 Proofs of differentiation rules.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "14",
+    solutionMarkdown: "The power rule gives $\\frac{d}{dx}x^n=nx^{n-1}$.",
+    solutionLatex: "5",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78569,7 +78497,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.3-H"
       }
     ],
-    tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style"],
+    tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78580,40 +78508,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000209",
     kind: "mcq",
     difficulty: 2,
-    promptMarkdown:
-      "Concept discrimination. C4.3-H: derivative of sin x from first principles and rational-power derivative rules where proved. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C4.3-H: Choose the product-rule proof move.",
+    promptLatex: "\\frac{(fg)(x+h)-(fg)(x)}{h}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002083-3",
+        id: "00000007-0000-4000-8000-000000002083-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Add and subtract $f(x)g(x+h)$ so the product difference splits into two derivative quotients."
       },
       {
-        id: "00000007-0000-4000-8000-000000002083-4",
+        id: "00000007-0000-4000-8000-000000002083-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Cancel $f(x+h)$ with $f(x)$ before splitting."
       },
       {
-        id: "00000007-0000-4000-8000-000000002083-5",
+        id: "00000007-0000-4000-8000-000000002083-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Assume $g(x+h)=g(x)$ before taking the limit."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002083-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002083-a"]
     },
     hints: [
-      "Use the theorem role and the section C4.3 Proofs of differentiation rules.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The inserted middle term separates the change in $f$ from the change in $g$.",
+    solutionLatex: "+f(x)g(x+h)-f(x)g(x+h)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78622,7 +78547,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.3-H"
       }
     ],
-    tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style"],
+    tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78633,21 +78558,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000210",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.4-T: differentiating implicitly defined relations. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.4-T: Find $\\frac{dy}{dx}$ from $x^2+y^2=1$.",
+    promptLatex: "x^2+y^2=1",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["-\\frac{x}{y}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C4.4 Implicit differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Implicit differentiation gives $2x+2y\\frac{dy}{dx}=0$.",
+    solutionLatex: "-\\frac{x}{y}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78656,7 +78579,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.4-T"
       }
     ],
-    tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style"],
+    tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78668,20 +78591,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C4.4-T: differentiating implicitly defined relations. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+      "C4.4-T: For $x^2+y^2=25$, enter $\\frac{dy}{dx}$ at $(3,4)$ as a decimal.",
+    promptLatex: "\\frac{dy}{dx}=-\\frac{x}{y},\\quad (x,y)=(3,4)",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: -0.75,
       tolerance: 0.001
     },
     hints: [
-      "Use the definition role and the section C4.4 Implicit differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+    solutionMarkdown: "The derivative is $-x/y$, so at $(3,4)$ the slope is $-3/4$.",
+    solutionLatex: "-\\frac34",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78690,7 +78612,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.4-T"
       }
     ],
-    tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style"],
+    tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78701,40 +78623,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000210",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.4-T: differentiating implicitly defined relations. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C4.4-T: Choose the key implicit-differentiation rule.",
+    promptLatex: "\\frac{d}{dx}g(y)",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002093-3",
+        id: "00000007-0000-4000-8000-000000002093-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Every time a $y$ expression is differentiated with respect to $x$, the chain rule contributes $dy/dx$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002093-4",
+        id: "00000007-0000-4000-8000-000000002093-b",
         label: "B",
         bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+          "Treat $y$ as a constant when differentiating with respect to $x$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002093-5",
+        id: "00000007-0000-4000-8000-000000002093-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Differentiate $y^2$ as $2y$ with no chain-rule factor."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002093-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002093-a"]
     },
     hints: [
-      "Use the definition role and the section C4.4 Implicit differentiation.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Implicit differentiation treats $y$ as a function of $x$.",
+    solutionLatex: "g'(y)\\frac{dy}{dx}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78743,7 +78662,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.4-T"
       }
     ],
-    tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style"],
+    tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78752,23 +78671,35 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000210",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.4-T: differentiating implicitly defined relations. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.4-T: Fill the implicit differentiation steps for $x^2-xy+y^2=6$.",
+    promptLatex: "x^2-xy+y^2=6",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000021091",
+          promptMarkdown: "Differentiated equation.",
+          acceptedLatex: ["2x-y-x\\frac{dy}{dx}+2y\\frac{dy}{dx}=0"],
+          hintMarkdown: "Use the product rule on $xy$ and the chain rule on $y^2$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000021092",
+          promptMarkdown: "Expression for $dy/dx$.",
+          acceptedLatex: ["\\frac{y-2x}{2y-x}"],
+          hintMarkdown: "Collect the $dy/dx$ terms and solve."
+        }
+      ]
     },
     hints: [
-      "Use the definition role and the section C4.4 Implicit differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The $dy/dx$ terms have coefficient $-x+2y$, and the remaining term is $2x-y$.",
+    solutionLatex: "\\frac{dy}{dx}=\\frac{y-2x}{2y-x}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78777,7 +78708,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.4-T"
       }
     ],
-    tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style"],
+    tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78788,21 +78719,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000210",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.4-T: differentiating implicitly defined relations. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.4-T: Type the tangent line to $x^3+y^3=3(x+y)$ at $(1,2)$.",
+    promptLatex: "x^3+y^3=3(x+y),\\quad (1,2)",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["y=2"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C4.4 Implicit differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "Implicit differentiation gives slope $0$ at $(1,2)$, so the tangent is horizontal.",
+    solutionLatex: "y=2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78811,7 +78741,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.4-T"
       }
     ],
-    tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style"],
+    tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78822,21 +78752,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000211",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.4-C: find dy/dx from implicit equations; tangent lines to implicit curves. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.4-C: Find $\\frac{dy}{dx}$ from $x^2+y^2=1$.",
+    promptLatex: "x^2+y^2=1",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["-\\frac{x}{y}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.4 Implicit differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Implicit differentiation gives $2x+2y\\frac{dy}{dx}=0$.",
+    solutionLatex: "-\\frac{x}{y}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78845,7 +78773,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.4-C"
       }
     ],
-    tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style"],
+    tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78854,23 +78782,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000211",
-    kind: "vector",
+    kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Vector answer. C4.4-C: find dy/dx from implicit equations; tangent lines to implicit curves. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      "C4.4-C: For $x^2+y^2=25$, enter $\\frac{dy}{dx}$ at $(3,4)$ as a decimal.",
+    promptLatex: "\\frac{dy}{dx}=-\\frac{x}{y},\\quad (x,y)=(3,4)",
     validation: {
-      kind: "vector",
-      expected: [1, 2, 11],
+      kind: "numeric",
+      expected: -0.75,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C4.4 Implicit differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,2,11)",
+    solutionMarkdown: "The derivative is $-x/y$, so at $(3,4)$ the slope is $-3/4$.",
+    solutionLatex: "-\\frac34",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78879,7 +78806,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.4-C"
       }
     ],
-    tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style"],
+    tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78890,40 +78817,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000211",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.4-C: find dy/dx from implicit equations; tangent lines to implicit curves. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C4.4-C: Choose the key implicit-differentiation rule.",
+    promptLatex: "\\frac{d}{dx}g(y)",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002103-3",
+        id: "00000007-0000-4000-8000-000000002103-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Every time a $y$ expression is differentiated with respect to $x$, the chain rule contributes $dy/dx$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002103-4",
+        id: "00000007-0000-4000-8000-000000002103-b",
         label: "B",
         bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+          "Treat $y$ as a constant when differentiating with respect to $x$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002103-5",
+        id: "00000007-0000-4000-8000-000000002103-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Differentiate $y^2$ as $2y$ with no chain-rule factor."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002103-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002103-a"]
     },
     hints: [
-      "Use the computation role and the section C4.4 Implicit differentiation.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Implicit differentiation treats $y$ as a function of $x$.",
+    solutionLatex: "g'(y)\\frac{dy}{dx}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78932,7 +78856,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.4-C"
       }
     ],
-    tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style"],
+    tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78941,23 +78865,35 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000211",
-    kind: "vector",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Vector answer. C4.4-C: find dy/dx from implicit equations; tangent lines to implicit curves. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      "C4.4-C: Fill the implicit differentiation steps for $x^2-xy+y^2=6$.",
+    promptLatex: "x^2-xy+y^2=6",
     validation: {
-      kind: "vector",
-      expected: [1, 4, 11],
-      tolerance: 0.001
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000021191",
+          promptMarkdown: "Differentiated equation.",
+          acceptedLatex: ["2x-y-x\\frac{dy}{dx}+2y\\frac{dy}{dx}=0"],
+          hintMarkdown: "Use the product rule on $xy$ and the chain rule on $y^2$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000021192",
+          promptMarkdown: "Expression for $dy/dx$.",
+          acceptedLatex: ["\\frac{y-2x}{2y-x}"],
+          hintMarkdown: "Collect the $dy/dx$ terms and solve."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C4.4 Implicit differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,4,11)",
+      "The $dy/dx$ terms have coefficient $-x+2y$, and the remaining term is $2x-y$.",
+    solutionLatex: "\\frac{dy}{dx}=\\frac{y-2x}{2y-x}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -78966,7 +78902,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.4-C"
       }
     ],
-    tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style"],
+    tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -78975,23 +78911,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000211",
-    kind: "vector",
+    kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Vector answer. C4.4-C: find dy/dx from implicit equations; tangent lines to implicit curves. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+    promptMarkdown: "C4.4-C: Type the tangent line to $x^3+y^3=3(x+y)$ at $(1,2)$.",
+    promptLatex: "x^3+y^3=3(x+y),\\quad (1,2)",
     validation: {
-      kind: "vector",
-      expected: [1, 5, 11],
-      tolerance: 0.001
+      kind: "latex",
+      acceptedLatex: ["y=2"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.4 Implicit differentiation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,5,11)",
+      "Implicit differentiation gives slope $0$ at $(1,2)$, so the tangent is horizontal.",
+    solutionLatex: "y=2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79000,7 +78935,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.4-C"
       }
     ],
-    tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style"],
+    tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79012,20 +78947,22 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.5-H: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.5-H: Type the theorem relating differentiability and continuity at $a$.",
+    promptLatex: "\\text{differentiability and continuity}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: [
+        "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a"
+      ],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C4.5 Differentiation, continuity and split functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Differentiability is stronger than continuity.",
+    solutionLatex:
+      "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79034,7 +78971,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.5-H"
       }
     ],
-    tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style"],
+    tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79043,23 +78980,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000212",
-    kind: "vector",
+    kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Vector answer. C4.5-H: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      "C4.5-H: Enter 1 if $f(x)=|x|$ is differentiable at $0$, and 0 otherwise.",
+    promptLatex: "f(x)=|x|,\\quad x=0",
     validation: {
-      kind: "vector",
-      expected: [1, 2, 11],
+      kind: "numeric",
+      expected: 0,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C4.5 Differentiation, continuity and split functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,2,11)",
+    solutionMarkdown: "The left and right difference-quotient limits are $-1$ and $1$.",
+    solutionLatex: "0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79068,7 +79004,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.5-H"
       }
     ],
-    tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style"],
+    tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79080,39 +79016,37 @@ export const fullCourseQuestions: Question[] = [
     kind: "mcq",
     difficulty: 1,
     promptMarkdown:
-      "Concept discrimination. C4.5-H: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+      "C4.5-H: Choose the correct continuity/differentiability statement.",
+    promptLatex: "|x|\\text{ at }0",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002113-3",
+        id: "00000007-0000-4000-8000-000000002113-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Continuity at a point does not guarantee differentiability there."
       },
       {
-        id: "00000007-0000-4000-8000-000000002113-4",
+        id: "00000007-0000-4000-8000-000000002113-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Every continuous function is differentiable."
       },
       {
-        id: "00000007-0000-4000-8000-000000002113-5",
+        id: "00000007-0000-4000-8000-000000002113-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Every non-differentiable function is discontinuous."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002113-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002113-a"]
     },
     hints: [
-      "Use the theorem role and the section C4.5 Differentiation, continuity and split functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "$|x|$ is the standard continuous-but-not-differentiable example.",
+    solutionLatex: "\\text{continuous need not mean differentiable}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79121,7 +79055,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.5-H"
       }
     ],
-    tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style"],
+    tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79133,32 +79067,32 @@ export const fullCourseQuestions: Question[] = [
     kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C4.5-H: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C4.5-H: Fill the split-function conditions for differentiability at $0$.",
+    promptLatex: "f(x)=\\sin x\\ (x\\ge0),\\quad f(x)=x^2+bx+c\\ (x<0)",
     validation: {
       kind: "step-derivation",
       steps: [
         {
-          id: "00000012-0000-4000-8000-000000011031",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
+          id: "00000012-0000-4000-8000-000000021291",
+          promptMarkdown: "Continuity condition.",
+          acceptedLatex: ["c=0"],
+          hintMarkdown: "First match the function values at the split point."
         },
         {
-          id: "00000012-0000-4000-8000-000000011032",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
+          id: "00000012-0000-4000-8000-000000021292",
+          promptMarkdown: "Derivative matching condition.",
+          acceptedLatex: ["b=1"],
+          hintMarkdown: "Match the left derivative to the right derivative $\\cos0=1$."
         }
       ]
     },
     hints: [
-      "Use the theorem role and the section C4.5 Differentiation, continuity and split functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+      "A differentiable split function must first be continuous, then have matching one-sided derivatives.",
+    solutionLatex: "b=1,\\quad c=0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79167,7 +79101,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.5-H"
       }
     ],
-    tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style"],
+    tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79176,35 +79110,23 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000212",
-    kind: "step-derivation",
+    kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C4.5-H: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C4.5-H: After continuity at $a$ is checked, type the derivative-matching condition for a split function.",
+    promptLatex: "f(x)=p(x)\\ (x\\ge a),\\quad f(x)=q(x)\\ (x<a)",
     validation: {
-      kind: "step-derivation",
-      steps: [
-        {
-          id: "00000012-0000-4000-8000-000000011041",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
-        },
-        {
-          id: "00000012-0000-4000-8000-000000011042",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
-        }
-      ]
+      kind: "latex",
+      acceptedLatex: ["p'(a)=q'(a)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C4.5 Differentiation, continuity and split functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+      "For differentiable pieces, matching one-sided derivatives at the join gives differentiability.",
+    solutionLatex: "p'(a)=q'(a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79213,7 +79135,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.5-H"
       }
     ],
-    tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style"],
+    tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79225,20 +79147,22 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.5-C: test differentiability and continuity of piecewise/split functions. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.5-C: Type the theorem relating differentiability and continuity at $a$.",
+    promptLatex: "\\text{differentiability and continuity}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: [
+        "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a"
+      ],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.5 Differentiation, continuity and split functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Differentiability is stronger than continuity.",
+    solutionLatex:
+      "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79247,7 +79171,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.5-C"
       }
     ],
-    tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style"],
+    tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79259,20 +79183,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C4.5-C: test differentiability and continuity of piecewise/split functions. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+      "C4.5-C: Enter 1 if $f(x)=|x|$ is differentiable at $0$, and 0 otherwise.",
+    promptLatex: "f(x)=|x|,\\quad x=0",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: 0,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C4.5 Differentiation, continuity and split functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+    solutionMarkdown: "The left and right difference-quotient limits are $-1$ and $1$.",
+    solutionLatex: "0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79281,7 +79204,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.5-C"
       }
     ],
-    tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style"],
+    tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79293,39 +79216,37 @@ export const fullCourseQuestions: Question[] = [
     kind: "mcq",
     difficulty: 1,
     promptMarkdown:
-      "Concept discrimination. C4.5-C: test differentiability and continuity of piecewise/split functions. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+      "C4.5-C: Choose the correct continuity/differentiability statement.",
+    promptLatex: "|x|\\text{ at }0",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002123-3",
+        id: "00000007-0000-4000-8000-000000002123-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Continuity at a point does not guarantee differentiability there."
       },
       {
-        id: "00000007-0000-4000-8000-000000002123-4",
+        id: "00000007-0000-4000-8000-000000002123-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Every continuous function is differentiable."
       },
       {
-        id: "00000007-0000-4000-8000-000000002123-5",
+        id: "00000007-0000-4000-8000-000000002123-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Every non-differentiable function is discontinuous."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002123-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002123-a"]
     },
     hints: [
-      "Use the computation role and the section C4.5 Differentiation, continuity and split functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "$|x|$ is the standard continuous-but-not-differentiable example.",
+    solutionLatex: "\\text{continuous need not mean differentiable}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79334,7 +79255,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.5-C"
       }
     ],
-    tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style"],
+    tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79343,23 +79264,35 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000213",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.5-C: test differentiability and continuity of piecewise/split functions. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.5-C: Fill the split-function conditions for differentiability at $0$.",
+    promptLatex: "f(x)=\\sin x\\ (x\\ge0),\\quad f(x)=x^2+bx+c\\ (x<0)",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000021391",
+          promptMarkdown: "Continuity condition.",
+          acceptedLatex: ["c=0"],
+          hintMarkdown: "First match the function values at the split point."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000021392",
+          promptMarkdown: "Derivative matching condition.",
+          acceptedLatex: ["b=1"],
+          hintMarkdown: "Match the left derivative to the right derivative $\\cos0=1$."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C4.5 Differentiation, continuity and split functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "A differentiable split function must first be continuous, then have matching one-sided derivatives.",
+    solutionLatex: "b=1,\\quad c=0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79368,7 +79301,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.5-C"
       }
     ],
-    tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style"],
+    tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79380,20 +79313,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.5-C: test differentiability and continuity of piecewise/split functions. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.5-C: After continuity at $a$ is checked, type the derivative-matching condition for a split function.",
+    promptLatex: "f(x)=p(x)\\ (x\\ge a),\\quad f(x)=q(x)\\ (x<a)",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["p'(a)=q'(a)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.5 Differentiation, continuity and split functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "For differentiable pieces, matching one-sided derivatives at the join gives differentiability.",
+    solutionLatex: "p'(a)=q'(a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79402,7 +79335,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.5-C"
       }
     ],
-    tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style"],
+    tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79413,21 +79346,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000214",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.6-T: derivatives and function approximation; linear approximation and local tangent-line approximation. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.6-T: Type the linear approximation to $f(x)$ near $x=a$.",
+    promptLatex: "f(x)\\approx",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f(a)+f'(a)(x-a)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C4.6 Function approximation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "This is the tangent-line approximation to the graph near $a$.",
+    solutionLatex: "f(a)+f'(a)(x-a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79436,7 +79367,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.6-T"
       }
     ],
-    tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style"],
+    tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79445,23 +79376,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000214",
-    kind: "vector",
+    kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Vector answer. C4.6-T: derivatives and function approximation; linear approximation and local tangent-line approximation. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      "C4.6-T: Enter the tangent-line approximation $3+\\frac{1}{6000}$ as a decimal.",
+    promptLatex: "\\sqrt{9.001}\\approx3+\\frac{1}{6000}",
     validation: {
-      kind: "vector",
-      expected: [1, 2, 11],
+      kind: "numeric",
+      expected: 3.0001666667,
       tolerance: 0.001
     },
     hints: [
-      "Use the definition role and the section C4.6 Function approximation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,2,11)",
+    solutionMarkdown: "Using $f(x)=\\sqrt{x}$ at $a=9$ gives $3+(9.001-9)/6$.",
+    solutionLatex: "3.0001666667",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79470,7 +79400,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.6-T"
       }
     ],
-    tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style"],
+    tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79481,40 +79411,39 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000214",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.6-T: derivatives and function approximation; linear approximation and local tangent-line approximation. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C4.6-T: Choose the reliable linear-approximation workflow.",
+    promptLatex: "f(x)\\approx f(a)+f'(a)(x-a)",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002133-3",
+        id: "00000007-0000-4000-8000-000000002133-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Choose a nearby input where $f(a)$ and $f'(a)$ are easy to compute, then use the tangent line."
       },
       {
-        id: "00000007-0000-4000-8000-000000002133-4",
+        id: "00000007-0000-4000-8000-000000002133-b",
         label: "B",
         bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+          "Always approximate by rounding the input and ignoring the derivative."
       },
       {
-        id: "00000007-0000-4000-8000-000000002133-5",
+        id: "00000007-0000-4000-8000-000000002133-c",
         label: "C",
         bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+          "Use a tangent line at the target input before knowing the exact value."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002133-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002133-a"]
     },
     hints: [
-      "Use the definition role and the section C4.6 Function approximation.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The derivative adds first-order correction to the rough nearby value.",
+    solutionLatex: "\\text{nearby clean input plus tangent line}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79523,7 +79452,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.6-T"
       }
     ],
-    tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style"],
+    tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79532,23 +79461,34 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000214",
-    kind: "vector",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Vector answer. C4.6-T: derivatives and function approximation; linear approximation and local tangent-line approximation. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      "C4.6-T: Fill the tangent approximation for $\\sqrt[3]{8.01}$ at $8$.",
+    promptLatex: "\\sqrt[3]{8.01}",
     validation: {
-      kind: "vector",
-      expected: [1, 4, 11],
-      tolerance: 0.001
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000021491",
+          promptMarkdown: "Derivative value at $8$.",
+          acceptedLatex: ["\\frac{1}{12}"],
+          hintMarkdown: "For $f(x)=x^{1/3}$, evaluate $f'(8)$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000021492",
+          promptMarkdown: "Linear approximation.",
+          acceptedLatex: ["2+\\frac{0.01}{12}"],
+          hintMarkdown: "Use $f(8)+f'(8)(8.01-8)$."
+        }
+      ]
     },
     hints: [
-      "Use the definition role and the section C4.6 Function approximation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,4,11)",
+    solutionMarkdown: "$f(8)=2$ and $f'(8)=1/12$, so the correction is $0.01/12$.",
+    solutionLatex: "2+\\frac{0.01}{12}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79557,7 +79497,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.6-T"
       }
     ],
-    tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style"],
+    tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79566,23 +79506,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000214",
-    kind: "vector",
+    kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Vector answer. C4.6-T: derivatives and function approximation; linear approximation and local tangent-line approximation. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+    promptMarkdown: "C4.6-T: Type the point-gradient tangent-line equation at $x=a$.",
+    promptLatex: "\\text{tangent at }a",
     validation: {
-      kind: "vector",
-      expected: [1, 5, 11],
-      tolerance: 0.001
+      kind: "latex",
+      acceptedLatex: ["y-f(a)=f'(a)(x-a)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C4.6 Function approximation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,5,11)",
+      "The tangent line is the linear model used for local approximation.",
+    solutionLatex: "y-f(a)=f'(a)(x-a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79591,7 +79530,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.6-T"
       }
     ],
-    tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style"],
+    tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79602,21 +79541,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000215",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.6-C: approximate function values using derivatives. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.6-C: Type the linear approximation to $f(x)$ near $x=a$.",
+    promptLatex: "f(x)\\approx",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f(a)+f'(a)(x-a)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.6 Function approximation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "This is the tangent-line approximation to the graph near $a$.",
+    solutionLatex: "f(a)+f'(a)(x-a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79625,7 +79562,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.6-C"
       }
     ],
-    tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style"],
+    tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79637,20 +79574,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C4.6-C: approximate function values using derivatives. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+      "C4.6-C: Enter the tangent-line approximation $3+\\frac{1}{6000}$ as a decimal.",
+    promptLatex: "\\sqrt{9.001}\\approx3+\\frac{1}{6000}",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: 3.0001666667,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C4.6 Function approximation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+    solutionMarkdown: "Using $f(x)=\\sqrt{x}$ at $a=9$ gives $3+(9.001-9)/6$.",
+    solutionLatex: "3.0001666667",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79659,7 +79595,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.6-C"
       }
     ],
-    tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style"],
+    tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79670,40 +79606,39 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000215",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.6-C: approximate function values using derivatives. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C4.6-C: Choose the reliable linear-approximation workflow.",
+    promptLatex: "f(x)\\approx f(a)+f'(a)(x-a)",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002143-3",
+        id: "00000007-0000-4000-8000-000000002143-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Choose a nearby input where $f(a)$ and $f'(a)$ are easy to compute, then use the tangent line."
       },
       {
-        id: "00000007-0000-4000-8000-000000002143-4",
+        id: "00000007-0000-4000-8000-000000002143-b",
         label: "B",
         bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+          "Always approximate by rounding the input and ignoring the derivative."
       },
       {
-        id: "00000007-0000-4000-8000-000000002143-5",
+        id: "00000007-0000-4000-8000-000000002143-c",
         label: "C",
         bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+          "Use a tangent line at the target input before knowing the exact value."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002143-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002143-a"]
     },
     hints: [
-      "Use the computation role and the section C4.6 Function approximation.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The derivative adds first-order correction to the rough nearby value.",
+    solutionLatex: "\\text{nearby clean input plus tangent line}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79712,7 +79647,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.6-C"
       }
     ],
-    tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style"],
+    tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79721,23 +79656,34 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000215",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.6-C: approximate function values using derivatives. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.6-C: Fill the tangent approximation for $\\sqrt[3]{8.01}$ at $8$.",
+    promptLatex: "\\sqrt[3]{8.01}",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000021591",
+          promptMarkdown: "Derivative value at $8$.",
+          acceptedLatex: ["\\frac{1}{12}"],
+          hintMarkdown: "For $f(x)=x^{1/3}$, evaluate $f'(8)$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000021592",
+          promptMarkdown: "Linear approximation.",
+          acceptedLatex: ["2+\\frac{0.01}{12}"],
+          hintMarkdown: "Use $f(8)+f'(8)(8.01-8)$."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C4.6 Function approximation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "$f(8)=2$ and $f'(8)=1/12$, so the correction is $0.01/12$.",
+    solutionLatex: "2+\\frac{0.01}{12}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79746,7 +79692,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.6-C"
       }
     ],
-    tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style"],
+    tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79757,21 +79703,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000215",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.6-C: approximate function values using derivatives. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.6-C: Type the point-gradient tangent-line equation at $x=a$.",
+    promptLatex: "\\text{tangent at }a",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["y-f(a)=f'(a)(x-a)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.6 Function approximation.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The tangent line is the linear model used for local approximation.",
+    solutionLatex: "y-f(a)=f'(a)(x-a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79780,7 +79725,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.6-C"
       }
     ],
-    tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style"],
+    tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79792,20 +79737,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.7-A: derivatives and rates of change, including related-rate style interpretations. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.7-A: Type the chain-rule relation connecting $dV/dt$, $dV/dr$, and $dr/dt$.",
+    promptLatex: "V=V(r),\\quad r=r(t)",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the application role and the section C4.7 Rates of change.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Volume changes with time through the changing radius.",
+    solutionLatex: "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79814,7 +79758,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.7-A"
       }
     ],
-    tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style"],
+    tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79826,20 +79770,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C4.7-A: derivatives and rates of change, including related-rate style interpretations. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+      "C4.7-A: For the balloon example, enter the coefficient of $\\pi$ in $\\frac{dV}{dt}$.",
+    promptLatex: "V=\\frac43\\pi r^3,\\quad \\frac{dr}{dt}=6,\\quad r=20",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: 9600,
       tolerance: 0.001
     },
     hints: [
-      "Use the application role and the section C4.7 Rates of change.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+      "$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}=4\\pi(20)^2(6)=9600\\pi$.",
+    solutionLatex: "9600\\pi",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79848,7 +79792,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.7-A"
       }
     ],
-    tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style"],
+    tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79859,40 +79803,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000216",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.7-A: derivatives and rates of change, including related-rate style interpretations. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "model\\to result",
+    promptMarkdown: "C4.7-A: Choose the correct related-rates workflow.",
+    promptLatex: "\\text{related rates}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002153-3",
+        id: "00000007-0000-4000-8000-000000002153-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Define variables, write known rates, write the relation, differentiate with respect to time, then substitute."
       },
       {
-        id: "00000007-0000-4000-8000-000000002153-4",
+        id: "00000007-0000-4000-8000-000000002153-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Substitute all numbers first, then differentiate constants."
       },
       {
-        id: "00000007-0000-4000-8000-000000002153-5",
+        id: "00000007-0000-4000-8000-000000002153-c",
         label: "C",
         bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+          "Differentiate with respect to the wrong variable and ignore units."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002153-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002153-a"]
     },
     hints: [
-      "Use the application role and the section C4.7 Rates of change.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Substitution comes after differentiating the relation.",
+    solutionLatex: "\\text{variables}\\to\\text{relation}\\to\\frac{d}{dt}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79901,7 +79842,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.7-A"
       }
     ],
-    tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style"],
+    tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79910,23 +79851,34 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000216",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.7-A: derivatives and rates of change, including related-rate style interpretations. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.7-A: Fill the moving-points related-rate calculation for $x=30$, $y=40$, $dx/dt=5$, $dy/dt=10$.",
+    promptLatex: "s^2=x^2+y^2",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000021691",
+          promptMarkdown: "Distance $s$ at the instant.",
+          acceptedLatex: ["50"],
+          hintMarkdown: "Use the $30$-$40$-$50$ triangle."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000021692",
+          promptMarkdown: "Value of $ds/dt$.",
+          acceptedLatex: ["11"],
+          hintMarkdown: "Use $s\\frac{ds}{dt}=x\\frac{dx}{dt}+y\\frac{dy}{dt}$."
+        }
+      ]
     },
     hints: [
-      "Use the application role and the section C4.7 Rates of change.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "$50\\frac{ds}{dt}=30(5)+40(10)$, so $ds/dt=11$.",
+    solutionLatex: "\\frac{ds}{dt}=11",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79935,7 +79887,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.7-A"
       }
     ],
-    tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style"],
+    tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79947,20 +79899,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.7-A: derivatives and rates of change, including related-rate style interpretations. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.7-A: For an equilateral triangle with side $a$ increasing at rate $r$, type $dA/dt$.",
+    promptLatex: "A=\\frac{\\sqrt3}{4}a^2,\\quad \\frac{da}{dt}=r",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\frac{\\sqrt3}{2}ar"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the application role and the section C4.7 Rates of change.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Differentiate $A=\\frac{\\sqrt3}{4}a^2$ with respect to time.",
+    solutionLatex: "\\frac{\\sqrt3}{2}ar",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -79969,7 +79920,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.7-A"
       }
     ],
-    tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style"],
+    tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -79981,20 +79932,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.7-C: translate physical/geometric rate statements into derivative equations. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.7-C: Type the chain-rule relation connecting $dV/dt$, $dV/dr$, and $dr/dt$.",
+    promptLatex: "V=V(r),\\quad r=r(t)",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.7 Rates of change.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Volume changes with time through the changing radius.",
+    solutionLatex: "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80003,7 +79953,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.7-C"
       }
     ],
-    tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style"],
+    tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80015,20 +79965,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C4.7-C: translate physical/geometric rate statements into derivative equations. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+      "C4.7-C: For the balloon example, enter the coefficient of $\\pi$ in $\\frac{dV}{dt}$.",
+    promptLatex: "V=\\frac43\\pi r^3,\\quad \\frac{dr}{dt}=6,\\quad r=20",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: 9600,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C4.7 Rates of change.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+      "$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}=4\\pi(20)^2(6)=9600\\pi$.",
+    solutionLatex: "9600\\pi",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80037,7 +79987,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.7-C"
       }
     ],
-    tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style"],
+    tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80048,40 +79998,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000217",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.7-C: translate physical/geometric rate statements into derivative equations. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C4.7-C: Choose the correct related-rates workflow.",
+    promptLatex: "\\text{related rates}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002163-3",
+        id: "00000007-0000-4000-8000-000000002163-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Define variables, write known rates, write the relation, differentiate with respect to time, then substitute."
       },
       {
-        id: "00000007-0000-4000-8000-000000002163-4",
+        id: "00000007-0000-4000-8000-000000002163-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Substitute all numbers first, then differentiate constants."
       },
       {
-        id: "00000007-0000-4000-8000-000000002163-5",
+        id: "00000007-0000-4000-8000-000000002163-c",
         label: "C",
         bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+          "Differentiate with respect to the wrong variable and ignore units."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002163-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002163-a"]
     },
     hints: [
-      "Use the computation role and the section C4.7 Rates of change.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Substitution comes after differentiating the relation.",
+    solutionLatex: "\\text{variables}\\to\\text{relation}\\to\\frac{d}{dt}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80090,7 +80037,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.7-C"
       }
     ],
-    tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style"],
+    tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80099,23 +80046,34 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000217",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.7-C: translate physical/geometric rate statements into derivative equations. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.7-C: Fill the moving-points related-rate calculation for $x=30$, $y=40$, $dx/dt=5$, $dy/dt=10$.",
+    promptLatex: "s^2=x^2+y^2",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000021791",
+          promptMarkdown: "Distance $s$ at the instant.",
+          acceptedLatex: ["50"],
+          hintMarkdown: "Use the $30$-$40$-$50$ triangle."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000021792",
+          promptMarkdown: "Value of $ds/dt$.",
+          acceptedLatex: ["11"],
+          hintMarkdown: "Use $s\\frac{ds}{dt}=x\\frac{dx}{dt}+y\\frac{dy}{dt}$."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C4.7 Rates of change.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "$50\\frac{ds}{dt}=30(5)+40(10)$, so $ds/dt=11$.",
+    solutionLatex: "\\frac{ds}{dt}=11",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80124,7 +80082,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.7-C"
       }
     ],
-    tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style"],
+    tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80136,20 +80094,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.7-C: translate physical/geometric rate statements into derivative equations. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.7-C: For an equilateral triangle with side $a$ increasing at rate $r$, type $dA/dt$.",
+    promptLatex: "A=\\frac{\\sqrt3}{4}a^2,\\quad \\frac{da}{dt}=r",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\frac{\\sqrt3}{2}ar"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.7 Rates of change.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Differentiate $A=\\frac{\\sqrt3}{4}a^2$ with respect to time.",
+    solutionLatex: "\\frac{\\sqrt3}{2}ar",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80158,7 +80115,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.7-C"
       }
     ],
-    tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style"],
+    tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80170,20 +80127,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.8-D: local maximum, local minimum and stationary points; critical point where introduced. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.8-D: Type the derivative conclusion at an interior differentiable local extremum $c$.",
+    promptLatex: "\\text{interior differentiable local extremum}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f'(c)=0"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C4.8 Stationary points.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The tangent is horizontal at an interior differentiable local maximum or minimum.",
+    solutionLatex: "f'(c)=0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80192,7 +80149,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-D"
       }
     ],
-    tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style"],
+    tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80204,20 +80161,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C4.8-D: local maximum, local minimum and stationary points; critical point where introduced. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+      "C4.8-D: Enter the number of stationary points from $f'(x)=20x^2(x+2)(x-3)$.",
+    promptLatex: "f'(x)=20x^2(x+2)(x-3)",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: 3,
       tolerance: 0.001
     },
     hints: [
-      "Use the definition role and the section C4.8 Stationary points.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+    solutionMarkdown: "The zeros are $x=-2$, $x=0$, and $x=3$.",
+    solutionLatex: "3",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80226,7 +80182,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-D"
       }
     ],
-    tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style"],
+    tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80237,40 +80193,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000218",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.8-D: local maximum, local minimum and stationary points; critical point where introduced. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C4.8-D: Choose the correct stationary-point warning.",
+    promptLatex: "f'(c)=0",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002173-3",
+        id: "00000007-0000-4000-8000-000000002173-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "$f'(c)=0$ is necessary for an interior differentiable local extremum, but it is not sufficient."
       },
       {
-        id: "00000007-0000-4000-8000-000000002173-4",
+        id: "00000007-0000-4000-8000-000000002173-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Every stationary point is a local maximum or minimum."
       },
       {
-        id: "00000007-0000-4000-8000-000000002173-5",
+        id: "00000007-0000-4000-8000-000000002173-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Local extrema can never occur where the derivative is zero."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002173-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002173-a"]
     },
     hints: [
-      "Use the definition role and the section C4.8 Stationary points.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "C4 finds candidates; later chapters classify them systematically.",
+    solutionLatex: "\\text{necessary, not sufficient}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80279,7 +80232,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-D"
       }
     ],
-    tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style"],
+    tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80288,23 +80241,34 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000218",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.8-D: local maximum, local minimum and stationary points; critical point where introduced. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.8-D: Fill the stationary-point calculation.",
+    promptLatex: "f(x)=4x^5-5x^4-40x^3-2",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000021891",
+          promptMarkdown: "Factored derivative.",
+          acceptedLatex: ["20x^2(x+2)(x-3)"],
+          hintMarkdown: "Differentiate and factor."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000021892",
+          promptMarkdown: "Stationary $x$-values.",
+          acceptedLatex: ["-2,0,3", "0,-2,3", "-2,3,0"],
+          hintMarkdown: "Set each factor equal to zero."
+        }
+      ]
     },
     hints: [
-      "Use the definition role and the section C4.8 Stationary points.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "Stationary points are where the derivative exists and equals zero.",
+    solutionLatex: "x=-2,0,3",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80313,7 +80277,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-D"
       }
     ],
-    tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style"],
+    tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80324,21 +80288,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000218",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.8-D: local maximum, local minimum and stationary points; critical point where introduced. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.8-D: Type the local-minimum inequality near $c$.",
+    promptLatex: "\\text{local minimum at }c",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f(c)\\le f(x)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C4.8 Stationary points.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "A local minimum is no larger than nearby function values.",
+    solutionLatex: "f(c)\\le f(x)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80347,7 +80309,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-D"
       }
     ],
-    tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style"],
+    tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80359,20 +80321,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 2,
     promptMarkdown:
-      "Typed LaTeX answer. C4.8-H: derivative-zero necessary condition for interior extrema. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.8-H: Type the derivative conclusion at an interior differentiable local extremum $c$.",
+    promptLatex: "\\text{interior differentiable local extremum}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f'(c)=0"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C4.8 Stationary points.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The tangent is horizontal at an interior differentiable local maximum or minimum.",
+    solutionLatex: "f'(c)=0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80381,7 +80343,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-H"
       }
     ],
-    tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style"],
+    tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80393,20 +80355,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 2,
     promptMarkdown:
-      "Exam-style computation. C4.8-H: derivative-zero necessary condition for interior extrema. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "14",
+      "C4.8-H: Enter the number of stationary points from $f'(x)=20x^2(x+2)(x-3)$.",
+    promptLatex: "f'(x)=20x^2(x+2)(x-3)",
     validation: {
       kind: "numeric",
-      expected: 14,
+      expected: 3,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C4.8 Stationary points.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "14",
+    solutionMarkdown: "The zeros are $x=-2$, $x=0$, and $x=3$.",
+    solutionLatex: "3",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80415,7 +80376,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-H"
       }
     ],
-    tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style"],
+    tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80426,40 +80387,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000219",
     kind: "mcq",
     difficulty: 2,
-    promptMarkdown:
-      "Concept discrimination. C4.8-H: derivative-zero necessary condition for interior extrema. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C4.8-H: Choose the correct stationary-point warning.",
+    promptLatex: "f'(c)=0",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002183-3",
+        id: "00000007-0000-4000-8000-000000002183-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "$f'(c)=0$ is necessary for an interior differentiable local extremum, but it is not sufficient."
       },
       {
-        id: "00000007-0000-4000-8000-000000002183-4",
+        id: "00000007-0000-4000-8000-000000002183-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Every stationary point is a local maximum or minimum."
       },
       {
-        id: "00000007-0000-4000-8000-000000002183-5",
+        id: "00000007-0000-4000-8000-000000002183-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Local extrema can never occur where the derivative is zero."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002183-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002183-a"]
     },
     hints: [
-      "Use the theorem role and the section C4.8 Stationary points.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "C4 finds candidates; later chapters classify them systematically.",
+    solutionLatex: "\\text{necessary, not sufficient}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80468,7 +80426,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-H"
       }
     ],
-    tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style"],
+    tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80480,20 +80438,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C4.8-C: find and classify stationary points at an introductory level. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.8-C: Type the derivative conclusion at an interior differentiable local extremum $c$.",
+    promptLatex: "\\text{interior differentiable local extremum}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f'(c)=0"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.8 Stationary points.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The tangent is horizontal at an interior differentiable local maximum or minimum.",
+    solutionLatex: "f'(c)=0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80502,7 +80460,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-C"
       }
     ],
-    tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style"],
+    tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80514,20 +80472,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C4.8-C: find and classify stationary points at an introductory level. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "13",
+      "C4.8-C: Enter the number of stationary points from $f'(x)=20x^2(x+2)(x-3)$.",
+    promptLatex: "f'(x)=20x^2(x+2)(x-3)",
     validation: {
       kind: "numeric",
-      expected: 13,
+      expected: 3,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C4.8 Stationary points.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "13",
+    solutionMarkdown: "The zeros are $x=-2$, $x=0$, and $x=3$.",
+    solutionLatex: "3",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80536,7 +80493,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-C"
       }
     ],
-    tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style"],
+    tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80547,40 +80504,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000220",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C4.8-C: find and classify stationary points at an introductory level. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C4.8-C: Choose the correct stationary-point warning.",
+    promptLatex: "f'(c)=0",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002193-3",
+        id: "00000007-0000-4000-8000-000000002193-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "$f'(c)=0$ is necessary for an interior differentiable local extremum, but it is not sufficient."
       },
       {
-        id: "00000007-0000-4000-8000-000000002193-4",
+        id: "00000007-0000-4000-8000-000000002193-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Every stationary point is a local maximum or minimum."
       },
       {
-        id: "00000007-0000-4000-8000-000000002193-5",
+        id: "00000007-0000-4000-8000-000000002193-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Local extrema can never occur where the derivative is zero."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002193-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002193-a"]
     },
     hints: [
-      "Use the computation role and the section C4.8 Stationary points.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "C4 finds candidates; later chapters classify them systematically.",
+    solutionLatex: "\\text{necessary, not sufficient}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80589,7 +80543,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-C"
       }
     ],
-    tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style"],
+    tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80598,23 +80552,34 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000220",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.8-C: find and classify stationary points at an introductory level. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.8-C: Fill the stationary-point calculation.",
+    promptLatex: "f(x)=4x^5-5x^4-40x^3-2",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000022091",
+          promptMarkdown: "Factored derivative.",
+          acceptedLatex: ["20x^2(x+2)(x-3)"],
+          hintMarkdown: "Differentiate and factor."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000022092",
+          promptMarkdown: "Stationary $x$-values.",
+          acceptedLatex: ["-2,0,3", "0,-2,3", "-2,3,0"],
+          hintMarkdown: "Set each factor equal to zero."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C4.8 Stationary points.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "Stationary points are where the derivative exists and equals zero.",
+    solutionLatex: "x=-2,0,3",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80623,7 +80588,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-C"
       }
     ],
-    tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style"],
+    tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80634,21 +80599,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000220",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.8-C: find and classify stationary points at an introductory level. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.8-C: Type the local-minimum inequality near $c$.",
+    promptLatex: "\\text{local minimum at }c",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f(c)\\le f(x)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.8 Stationary points.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "A local minimum is no larger than nearby function values.",
+    solutionLatex: "f(c)\\le f(x)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80657,7 +80620,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.8-C"
       }
     ],
-    tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style"],
+    tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80669,20 +80632,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 2,
     promptMarkdown:
-      "Typed LaTeX answer. C4.9-A: Maple derivative syntax, implicit differentiation, and plotting derivatives. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+      "C4.9-A: Type a Maple-style command for $\\frac{d}{dx}(x^3e^{5x})$.",
+    promptLatex: "\\frac{d}{dx}(x^3e^{5x})",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\texttt{diff}(x^3*exp(5*x),x)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the application role and the section C4.9 Maple notes.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.9 Maple notes: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+    solutionMarkdown: "Use `diff(expression,x)` for a first derivative.",
+    solutionLatex: "\\texttt{diff}(x^3*exp(5*x),x)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80691,7 +80653,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.9-A"
       }
     ],
-    tags: ["C4", "C4.9", "application", "C4.9-A", "exam-style"],
+    tags: ["C4", "C4.9", "application", "C4.9-A", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80703,20 +80665,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 2,
     promptMarkdown:
-      "Exam-style computation. C4.9-A: Maple derivative syntax, implicit differentiation, and plotting derivatives. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "14",
+      "C4.9-A: In Maple-style syntax, what derivative order does `x$2` request?",
+    promptLatex: "\\texttt{diff}(f(x),x\\$2)",
     validation: {
       kind: "numeric",
-      expected: 14,
+      expected: 2,
       tolerance: 0.001
     },
     hints: [
-      "Use the application role and the section C4.9 Maple notes.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.9 Maple notes: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "14",
+    solutionMarkdown: "`x$2` requests the second derivative with respect to $x$.",
+    solutionLatex: "2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80725,7 +80686,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.9-A"
       }
     ],
-    tags: ["C4", "C4.9", "application", "C4.9-A", "exam-style"],
+    tags: ["C4", "C4.9", "application", "C4.9-A", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80736,40 +80697,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000221",
     kind: "mcq",
     difficulty: 2,
-    promptMarkdown:
-      "Concept discrimination. C4.9-A: Maple derivative syntax, implicit differentiation, and plotting derivatives. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "model\\to result",
+    promptMarkdown: "C4.9-A: Choose the correct Maple habit for C4.",
+    promptLatex: "\\texttt{diff}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002203-3",
+        id: "00000007-0000-4000-8000-000000002203-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Use Maple output as a computational check, then still identify the derivative rule and simplify."
       },
       {
-        id: "00000007-0000-4000-8000-000000002203-4",
+        id: "00000007-0000-4000-8000-000000002203-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Maple output replaces the need to understand the chain rule."
       },
       {
-        id: "00000007-0000-4000-8000-000000002203-5",
+        id: "00000007-0000-4000-8000-000000002203-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Maple cannot compute higher derivatives."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002203-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002203-a"]
     },
     hints: [
-      "Use the application role and the section C4.9 Maple notes.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.9 Maple notes: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The app remains local-first; symbolic commands support, but do not replace, reasoning.",
+    solutionLatex: "\\text{check and interpret}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80778,7 +80736,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.9-A"
       }
     ],
-    tags: ["C4", "C4.9", "application", "C4.9-A", "exam-style"],
+    tags: ["C4", "C4.9", "application", "C4.9-A", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80789,21 +80747,23 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000222",
     kind: "free-form-latex",
     difficulty: 2,
-    promptMarkdown:
-      "Typed LaTeX answer. C4.P-Q: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. State the rule and simplify before evaluating at a point.",
-    promptLatex: "\\frac{d}{dx}x^2",
+    promptMarkdown: "C4.P-Q: Type the C4 practice checklist.",
+    promptLatex: "C4\\text{ checklist}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-      requireEquivalentExpression: true
+      acceptedLatex: [
+        "\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}"
+      ],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C4.P Problems for Chapter 4.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.P Problems for Chapter 4: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "C4 mixes first principles, derivative rules, and interpretation.",
+    solutionLatex:
+      "\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80812,7 +80772,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.P-Q"
       }
     ],
-    tags: ["C4", "C4.P", "computation", "C4.P-Q", "exam-style"],
+    tags: ["C4", "C4.P", "computation", "C4.P-Q", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80824,20 +80784,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 2,
     promptMarkdown:
-      "Exam-style computation. C4.P-Q: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "14",
+      "C4.P-Q: Enter 1 if differentiability at $a$ implies continuity at $a$, and 0 otherwise.",
+    promptLatex: "f\\text{ differentiable at }a",
     validation: {
       kind: "numeric",
-      expected: 14,
+      expected: 1,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C4.P Problems for Chapter 4.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C4 method from C4.P Problems for Chapter 4: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
-    solutionMarkdown:
-      "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "14",
+    solutionMarkdown: "Differentiability implies continuity.",
+    solutionLatex: "1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80846,7 +80805,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.P-Q"
       }
     ],
-    tags: ["C4", "C4.P", "computation", "C4.P-Q", "exam-style"],
+    tags: ["C4", "C4.P", "computation", "C4.P-Q", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -80857,40 +80816,38 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000222",
     kind: "mcq",
     difficulty: 2,
-    promptMarkdown:
-      "Concept discrimination. C4.P-Q: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C4.P-Q: Choose the safest C4 exam habit.",
+    promptLatex: "\\text{C4 method choice}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002213-3",
+        id: "00000007-0000-4000-8000-000000002213-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+          "Use first principles only when requested; otherwise choose the relevant rule or interpretation workflow."
       },
       {
-        id: "00000007-0000-4000-8000-000000002213-4",
+        id: "00000007-0000-4000-8000-000000002213-b",
         label: "B",
         bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+          "Use first principles for every derivative even when a rule is available."
       },
       {
-        id: "00000007-0000-4000-8000-000000002213-5",
+        id: "00000007-0000-4000-8000-000000002213-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Ignore units and domain once a derivative has been computed."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002213-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002213-a"]
     },
     hints: [
-      "Use the computation role and the section C4.P Problems for Chapter 4.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C4 method from C4.P Problems for Chapter 4: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+      "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
     ],
     solutionMarkdown:
-      "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "2x",
+      "The required method depends on whether the question asks for proof, computation, tangent, rate, or approximation.",
+    solutionLatex: "\\text{choose method before computing}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -80899,7 +80856,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C4.P-Q"
       }
     ],
-    tags: ["C4", "C4.P", "computation", "C4.P-Q", "exam-style"],
+    tags: ["C4", "C4.P", "computation", "C4.P-Q", "exam-style", "authored-c4-practice"],
     isExtension: false
   },
   {
@@ -106114,13 +106071,13 @@ export const fullCourseBossFights: BossFight[] = [
       "00000007-0000-4000-8000-000000002031",
       "00000007-0000-4000-8000-000000002032",
       "00000007-0000-4000-8000-000000002033",
-      "00000007-0000-4000-8000-000000002034",
       "00000007-0000-4000-8000-000000002035",
       "00000007-0000-4000-8000-000000002041",
       "00000007-0000-4000-8000-000000002042",
       "00000007-0000-4000-8000-000000002043",
-      "00000007-0000-4000-8000-000000002044",
-      "00000007-0000-4000-8000-000000002045"
+      "00000007-0000-4000-8000-000000002045",
+      "00000007-0000-4000-8000-000000002051",
+      "00000007-0000-4000-8000-000000002052"
     ],
     timeLimitSeconds: 600,
     passingScorePercent: 70,
@@ -127569,7 +127526,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002031",
-    title: "C4.1-D answer help",
+    title: "C4.1-D C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127590,7 +127547,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002032",
-    title: "C4.1-D answer help",
+    title: "C4.1-D C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127610,7 +127567,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002033",
-    title: "C4.1-D answer help",
+    title: "C4.1-D C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127630,12 +127587,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002034",
-    title: "C4.1-D answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C4.1-D C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -127651,7 +127607,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002035",
-    title: "C4.1-D answer help",
+    title: "C4.1-D C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127672,7 +127628,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002041",
-    title: "C4.1-C answer help",
+    title: "C4.1-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127693,7 +127649,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002042",
-    title: "C4.1-C answer help",
+    title: "C4.1-C C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127713,7 +127669,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002043",
-    title: "C4.1-C answer help",
+    title: "C4.1-C C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127733,12 +127689,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002044",
-    title: "C4.1-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C4.1-C C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -127754,7 +127709,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002045",
-    title: "C4.1-C answer help",
+    title: "C4.1-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127775,7 +127730,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002051",
-    title: "C4.2-H answer help",
+    title: "C4.2-H C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127796,7 +127751,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002052",
-    title: "C4.2-H answer help",
+    title: "C4.2-H C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127816,7 +127771,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002053",
-    title: "C4.2-H answer help",
+    title: "C4.2-H C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127836,7 +127791,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002054",
-    title: "C4.2-H answer help",
+    title: "C4.2-H C4 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127856,11 +127811,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002055",
-    title: "C4.2-H answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "C4.2-H C4 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question."
+      "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required."
     ],
     sourceRefs: [
       {
@@ -127876,7 +127832,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002061",
-    title: "C4.2-C answer help",
+    title: "C4.2-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127897,7 +127853,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002062",
-    title: "C4.2-C answer help",
+    title: "C4.2-C C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127917,7 +127873,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002063",
-    title: "C4.2-C answer help",
+    title: "C4.2-C C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127937,12 +127893,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002064",
-    title: "C4.2-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C4.2-C C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -127958,7 +127913,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002065",
-    title: "C4.2-C answer help",
+    title: "C4.2-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127979,7 +127934,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002071",
-    title: "C4.3-P answer help",
+    title: "C4.3-P C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128000,7 +127955,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002072",
-    title: "C4.3-P answer help",
+    title: "C4.3-P C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128020,7 +127975,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002073",
-    title: "C4.3-P answer help",
+    title: "C4.3-P C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128040,7 +127995,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002081",
-    title: "C4.3-H answer help",
+    title: "C4.3-H C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128061,7 +128016,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002082",
-    title: "C4.3-H answer help",
+    title: "C4.3-H C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128081,7 +128036,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002083",
-    title: "C4.3-H answer help",
+    title: "C4.3-H C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128101,7 +128056,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002091",
-    title: "C4.4-T answer help",
+    title: "C4.4-T C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128122,7 +128077,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002092",
-    title: "C4.4-T answer help",
+    title: "C4.4-T C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128142,7 +128097,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002093",
-    title: "C4.4-T answer help",
+    title: "C4.4-T C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128162,12 +128117,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002094",
-    title: "C4.4-T answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C4.4-T C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -128183,7 +128137,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002095",
-    title: "C4.4-T answer help",
+    title: "C4.4-T C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128204,7 +128158,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002101",
-    title: "C4.4-C answer help",
+    title: "C4.4-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128226,8 +128180,8 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002102",
-    title: "C4.4-C answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C4.4-C C4 answer help",
+    examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
@@ -128247,7 +128201,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002103",
-    title: "C4.4-C answer help",
+    title: "C4.4-C C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128268,8 +128222,8 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002104",
-    title: "C4.4-C answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C4.4-C C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
@@ -128289,11 +128243,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002105",
-    title: "C4.4-C answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C4.4-C C4 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required.",
       "Mixing vector components with scalar magnitudes."
     ],
     sourceRefs: [
@@ -128310,7 +128265,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002111",
-    title: "C4.5-H answer help",
+    title: "C4.5-H C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128332,8 +128287,8 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002112",
-    title: "C4.5-H answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C4.5-H C4 answer help",
+    examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
@@ -128353,7 +128308,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002113",
-    title: "C4.5-H answer help",
+    title: "C4.5-H C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128374,7 +128329,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002114",
-    title: "C4.5-H answer help",
+    title: "C4.5-H C4 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128395,11 +128350,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002115",
-    title: "C4.5-H answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "C4.5-H C4 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required.",
       "Mixing vector components with scalar magnitudes."
     ],
     sourceRefs: [
@@ -128416,7 +128372,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002121",
-    title: "C4.5-C answer help",
+    title: "C4.5-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128437,7 +128393,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002122",
-    title: "C4.5-C answer help",
+    title: "C4.5-C C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128457,7 +128413,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002123",
-    title: "C4.5-C answer help",
+    title: "C4.5-C C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128477,12 +128433,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002124",
-    title: "C4.5-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C4.5-C C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -128498,7 +128453,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002125",
-    title: "C4.5-C answer help",
+    title: "C4.5-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128519,7 +128474,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002131",
-    title: "C4.6-T answer help",
+    title: "C4.6-T C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128541,8 +128496,8 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002132",
-    title: "C4.6-T answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C4.6-T C4 answer help",
+    examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
@@ -128562,7 +128517,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002133",
-    title: "C4.6-T answer help",
+    title: "C4.6-T C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128583,8 +128538,8 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002134",
-    title: "C4.6-T answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C4.6-T C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
@@ -128604,11 +128559,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002135",
-    title: "C4.6-T answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C4.6-T C4 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required.",
       "Mixing vector components with scalar magnitudes."
     ],
     sourceRefs: [
@@ -128625,7 +128581,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002141",
-    title: "C4.6-C answer help",
+    title: "C4.6-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128646,7 +128602,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002142",
-    title: "C4.6-C answer help",
+    title: "C4.6-C C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128666,7 +128622,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002143",
-    title: "C4.6-C answer help",
+    title: "C4.6-C C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128686,12 +128642,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002144",
-    title: "C4.6-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C4.6-C C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -128707,7 +128662,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002145",
-    title: "C4.6-C answer help",
+    title: "C4.6-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128728,7 +128683,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002151",
-    title: "C4.7-A answer help",
+    title: "C4.7-A C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128749,7 +128704,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002152",
-    title: "C4.7-A answer help",
+    title: "C4.7-A C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128769,7 +128724,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002153",
-    title: "C4.7-A answer help",
+    title: "C4.7-A C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128789,12 +128744,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002154",
-    title: "C4.7-A answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C4.7-A C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -128810,7 +128764,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002155",
-    title: "C4.7-A answer help",
+    title: "C4.7-A C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128831,7 +128785,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002161",
-    title: "C4.7-C answer help",
+    title: "C4.7-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128852,7 +128806,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002162",
-    title: "C4.7-C answer help",
+    title: "C4.7-C C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128872,7 +128826,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002163",
-    title: "C4.7-C answer help",
+    title: "C4.7-C C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128892,12 +128846,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002164",
-    title: "C4.7-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C4.7-C C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -128913,7 +128866,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002165",
-    title: "C4.7-C answer help",
+    title: "C4.7-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128934,7 +128887,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002171",
-    title: "C4.8-D answer help",
+    title: "C4.8-D C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128955,7 +128908,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002172",
-    title: "C4.8-D answer help",
+    title: "C4.8-D C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128975,7 +128928,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002173",
-    title: "C4.8-D answer help",
+    title: "C4.8-D C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -128995,12 +128948,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002174",
-    title: "C4.8-D answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C4.8-D C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -129016,7 +128968,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002175",
-    title: "C4.8-D answer help",
+    title: "C4.8-D C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129037,7 +128989,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002181",
-    title: "C4.8-H answer help",
+    title: "C4.8-H C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129058,7 +129010,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002182",
-    title: "C4.8-H answer help",
+    title: "C4.8-H C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129078,7 +129030,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002183",
-    title: "C4.8-H answer help",
+    title: "C4.8-H C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129098,7 +129050,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002191",
-    title: "C4.8-C answer help",
+    title: "C4.8-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129119,7 +129071,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002192",
-    title: "C4.8-C answer help",
+    title: "C4.8-C C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129139,7 +129091,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002193",
-    title: "C4.8-C answer help",
+    title: "C4.8-C C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129159,12 +129111,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002194",
-    title: "C4.8-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C4.8-C C4 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -129180,7 +129131,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002195",
-    title: "C4.8-C answer help",
+    title: "C4.8-C C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129201,7 +129152,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002201",
-    title: "C4.9-A answer help",
+    title: "C4.9-A C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129222,7 +129173,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002202",
-    title: "C4.9-A answer help",
+    title: "C4.9-A C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129242,7 +129193,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002203",
-    title: "C4.9-A answer help",
+    title: "C4.9-A C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129262,7 +129213,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002211",
-    title: "C4.P-Q answer help",
+    title: "C4.P-Q C4 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129283,7 +129234,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002212",
-    title: "C4.P-Q answer help",
+    title: "C4.P-Q C4 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -129303,7 +129254,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002213",
-    title: "C4.P-Q answer help",
+    title: "C4.P-Q C4 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -147765,7 +147716,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "limit-explorer",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000204",
     lessonBlockId: "00000004-0000-4000-8000-000000000204",
@@ -147793,7 +147744,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "secant-tangent",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000205",
     lessonBlockId: "00000004-0000-4000-8000-000000000205",
@@ -147821,7 +147772,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "proof-step-fill",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000206",
     lessonBlockId: "00000004-0000-4000-8000-000000000206",
@@ -147849,7 +147800,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000207",
     lessonBlockId: "00000004-0000-4000-8000-000000000207",
@@ -147877,7 +147828,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "secant-tangent",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000208",
     lessonBlockId: "00000004-0000-4000-8000-000000000208",
@@ -147903,7 +147854,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "secant-tangent",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000209",
     lessonBlockId: "00000004-0000-4000-8000-000000000209",
@@ -147928,7 +147879,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "implicit-differentiation",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000210",
     lessonBlockId: "00000004-0000-4000-8000-000000000210",
@@ -147956,7 +147907,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "line-plane-explorer",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000211",
     lessonBlockId: "00000004-0000-4000-8000-000000000211",
@@ -147984,7 +147935,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "line-plane-explorer",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000212",
     lessonBlockId: "00000004-0000-4000-8000-000000000212",
@@ -148012,7 +147963,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000213",
     lessonBlockId: "00000004-0000-4000-8000-000000000213",
@@ -148040,7 +147991,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "line-plane-explorer",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000214",
     lessonBlockId: "00000004-0000-4000-8000-000000000214",
@@ -148067,7 +148018,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000215",
     lessonBlockId: "00000004-0000-4000-8000-000000000215",
@@ -148095,7 +148046,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "secant-tangent",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000216",
     lessonBlockId: "00000004-0000-4000-8000-000000000216",
@@ -148123,7 +148074,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "secant-tangent",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000217",
     lessonBlockId: "00000004-0000-4000-8000-000000000217",
@@ -148151,7 +148102,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "mvt-optimization",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000218",
     lessonBlockId: "00000004-0000-4000-8000-000000000218",
@@ -148179,7 +148130,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "secant-tangent",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000219",
     lessonBlockId: "00000004-0000-4000-8000-000000000219",
@@ -148205,7 +148156,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "mvt-optimization",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000220",
     lessonBlockId: "00000004-0000-4000-8000-000000000220",
@@ -148233,7 +148184,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "maple-sandbox",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000221",
     lessonBlockId: "00000004-0000-4000-8000-000000000221",
@@ -148259,7 +148210,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "maple-sandbox",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000011",
     subTopicId: "00000003-0000-4000-8000-000000000222",
     lessonBlockId: "00000004-0000-4000-8000-000000000222",
@@ -245036,7 +244987,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002035"
         ],
         lessonMarkdown:
-          "Know the precise meaning and the conditions under which it applies. gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "The derivative is the limiting gradient of secants through a point. If $f$ is defined on an open interval containing $x$, then $f$ is differentiable at $x$ when\n\n$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\nexists. The fraction is the difference quotient. Geometrically, $f'(x)$ is the gradient of the tangent line at $x$."
       },
       {
         id: "00000003-0000-4000-8000-000000000205",
@@ -245065,7 +245016,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002045"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. compute derivatives from first principles; interpret tangent slopes. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "A first-principles tangent problem has two targets: the derivative value and the tangent equation. Once the derivative at $a$ is known, use\n\n$$y-f(a)=f'(a)(x-a).$$\n\nRoot expressions often need rationalisation before the limit can be evaluated."
       },
       {
         id: "00000003-0000-4000-8000-000000000206",
@@ -245095,7 +245046,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002055"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. constant, power, sum, product, quotient, and chain rules. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "C4.2 replaces repeated first-principles work with rules. The core table includes constants, powers, $\\sin x$, and $e^x$. The main rules are\n\n$$(f+g)'=f'+g',\\qquad (Cf)'=Cf',$$\n\n$$(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},$$\n\nand the chain rule\n\n$$(f\\circ g)'(x)=f'(g(x))g'(x).$$"
       },
       {
         id: "00000003-0000-4000-8000-000000000207",
@@ -245125,7 +245076,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002065"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trig, composite, product, and quotient expressions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "Mixed derivative computations usually require choosing the outer structure first. Products need the product rule, quotients need the quotient rule, and powers of composite expressions need the chain rule. Write the rule before simplifying so signs and factors are visible."
       },
       {
         id: "00000003-0000-4000-8000-000000000208",
@@ -245152,7 +245103,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002073"
         ],
         lessonMarkdown:
-          "Track the logical structure: assumption, transformation, and conclusion. proofs of results in Section 4.2; derivations of rules from the derivative definition. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "Proofs of differentiation rules return to the difference quotient. The product-rule proof adds and subtracts the same middle term:\n\n$$f(x+h)g(x+h)-f(x)g(x+h)+f(x)g(x+h)-f(x)g(x).$$\n\nThis separates the quotient into one derivative for $f$ and one derivative for $g$."
       },
       {
         id: "00000003-0000-4000-8000-000000000209",
@@ -245180,7 +245131,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002083"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of sin x from first principles and rational-power derivative rules where proved. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "The notes prove $\\frac{d}{dx}\\sin x=\\cos x$ using the angle-sum identity and the standard limit\n\n$$\\lim_{h\\to0}\\frac{\\sin h}{h}=1.$$\n\nThey also extend the power rule to rational exponents by implicit differentiation: if $y=x^q$, raise both sides to an integer power and differentiate."
       },
       {
         id: "00000003-0000-4000-8000-000000000210",
@@ -245209,7 +245160,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002095"
         ],
         lessonMarkdown:
-          "Know the precise meaning and the conditions under which it applies. differentiating implicitly defined relations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "Implicit differentiation treats $y$ as a function of $x$. When differentiating a term involving $y$, the chain rule contributes a factor of $\\frac{dy}{dx}$:\n\n$$\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}.$$\n\nAfter differentiating both sides, collect the $\\frac{dy}{dx}$ terms and solve for $\\frac{dy}{dx}$."
       },
       {
         id: "00000003-0000-4000-8000-000000000211",
@@ -245238,7 +245189,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002105"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. find dy/dx from implicit equations; tangent lines to implicit curves. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "For a tangent to an implicit curve, first differentiate the relation, then substitute the point to find the gradient. The point must lie on the curve. Once the gradient is known, use the point-gradient line equation."
       },
       {
         id: "00000003-0000-4000-8000-000000000212",
@@ -245267,7 +245218,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002115"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "Differentiability is stronger than continuity. The theorem is\n\n$$f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a.$$\n\nThe contrapositive is also exam-useful: if $f$ is not continuous at $a$, then $f$ is not differentiable at $a$. The converse is false: $|x|$ is continuous at $0$ but not differentiable there."
       },
       {
         id: "00000003-0000-4000-8000-000000000213",
@@ -245297,7 +245248,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002125"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. test differentiability and continuity of piecewise/split functions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "At a split point, first force continuity, then compare left and right difference quotients. If the pieces are differentiable around the join and the function is continuous there, it is enough to match the one-sided derivatives."
       },
       {
         id: "00000003-0000-4000-8000-000000000214",
@@ -245326,7 +245277,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002135"
         ],
         lessonMarkdown:
-          "Know the precise meaning and the conditions under which it applies. derivatives and function approximation; linear approximation and local tangent-line approximation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "A differentiable function is locally close to its tangent line. Near $x=a$,\n\n$$f(x)\\approx f(a)+f'(a)(x-a).$$\n\nThis approximation is useful when $x$ is close to a value where $f(a)$ and $f'(a)$ are easy to compute."
       },
       {
         id: "00000003-0000-4000-8000-000000000215",
@@ -245355,7 +245306,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002145"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate function values using derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "For approximation questions, choose the nearby clean input first. Then compute the tangent line once and substitute the nearby target value. The method is more accurate than using the function value alone because it includes the first-order rate of change."
       },
       {
         id: "00000003-0000-4000-8000-000000000216",
@@ -245385,7 +245336,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002155"
         ],
         lessonMarkdown:
-          "Translate the situation into mathematical objects before applying the rule. derivatives and rates of change, including related-rate style interpretations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "A derivative with respect to time is a rate of change. Related-rates questions use the chain rule to connect rates of related variables:\n\n$$\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}.$$\n\nThe reliable setup is variables, known rates, target rate, relation equation, then differentiate."
       },
       {
         id: "00000003-0000-4000-8000-000000000217",
@@ -245415,7 +245366,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002165"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. translate physical/geometric rate statements into derivative equations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "A related-rates solution translates the geometry or physics into an equation before differentiating. For moving points on axes, the distance relation is usually\n\n$$x^2+y^2=s^2.$$\n\nDifferentiate with respect to time and only then substitute the instant values."
       },
       {
         id: "00000003-0000-4000-8000-000000000218",
@@ -245444,7 +245395,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002175"
         ],
         lessonMarkdown:
-          "Know the precise meaning and the conditions under which it applies. local maximum, local minimum and stationary points; critical point where introduced. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "A local minimum point is lower than nearby values; a local maximum point is higher than nearby values. If $f$ is differentiable at an interior local maximum or minimum point $c$, then\n\n$$f'(c)=0.$$\n\nA point where $f'(c)=0$ is called a stationary point, but a stationary point need not be a local maximum or minimum."
       },
       {
         id: "00000003-0000-4000-8000-000000000219",
@@ -245472,7 +245423,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002183"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative-zero necessary condition for interior extrema. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "The derivative-zero condition is necessary, not sufficient. It only applies to interior points where the derivative exists. It gives candidates for local extrema, but later tools are needed to classify them."
       },
       {
         id: "00000003-0000-4000-8000-000000000220",
@@ -245502,7 +245453,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002195"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. find and classify stationary points at an introductory level. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "To find stationary points, differentiate and solve $f'(x)=0$. In C4, classification is introductory: you can identify the stationary values, but the systematic max/min tests are developed in the next chapter."
       },
       {
         id: "00000003-0000-4000-8000-000000000221",
@@ -245530,7 +245481,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002203"
         ],
         lessonMarkdown:
-          "Translate the situation into mathematical objects before applying the rule. Maple derivative syntax, implicit differentiation, and plotting derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.9 Maple notes and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "Maple-style derivative syntax uses `diff`. A first derivative is entered as\n\n$$\\texttt{diff}(f(x),x)$$\n\nand an $n$th derivative as\n\n$$\\texttt{diff}(f(x),x\\$n).$$\n\nUse software output as a check, then still interpret the derivative rule and simplify the result for exam work."
       },
       {
         id: "00000003-0000-4000-8000-000000000222",
@@ -245558,7 +245509,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002213"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.P Problems for Chapter 4 and is included as an exam-ready study unit for C4. Differentiable Functions."
+          "C4 practice mixes derivative definitions, rules, implicit differentiation, split functions, approximation, rates, stationary points, and Maple. The reliable workflow is\n\n$$\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}.$$\n\nUse first principles when requested, otherwise choose the derivative rule, interpret the result in context, and check continuity, domain, or units."
       }
     ],
     lessonBlocks: [
@@ -245571,10 +245522,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000204",
         inventoryCode: "C4.1-D",
         kind: "definition",
-        title: "C4.1-D Definitions",
+        title: "C4.1 Tangents, Difference Quotients, and Derivatives",
         bodyMarkdown:
-          "Know the precise meaning and the conditions under which it applies. gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "x\\in\\mathbb{R}",
+          "The derivative is the limiting gradient of secants through a point. If $f$ is defined on an open interval containing $x$, then $f$ is differentiable at $x$ when\n\n$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\nexists. The fraction is the difference quotient. Geometrically, $f'(x)$ is the gradient of the tangent line at $x$.",
+        bodyLatex: "f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245602,10 +245553,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000205",
         inventoryCode: "C4.1-C",
         kind: "computation",
-        title: "C4.1-C Worked examples",
+        title: "C4.1 First-Principles and Tangent-Line Examples",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. compute derivatives from first principles; interpret tangent slopes. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "answer",
+          "A first-principles tangent problem has two targets: the derivative value and the tangent equation. Once the derivative at $a$ is known, use\n\n$$y-f(a)=f'(a)(x-a).$$\n\nRoot expressions often need rationalisation before the limit can be evaluated.",
+        bodyLatex: "y-f(a)=f'(a)(x-a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245633,10 +245584,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000206",
         inventoryCode: "C4.2-H",
         kind: "theorem",
-        title: "C4.2-H Theorems/formula family",
+        title: "C4.2 Differentiation Rules",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. constant, power, sum, product, quotient, and chain rules. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "C4.2 replaces repeated first-principles work with rules. The core table includes constants, powers, $\\sin x$, and $e^x$. The main rules are\n\n$$(f+g)'=f'+g',\\qquad (Cf)'=Cf',$$\n\n$$(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},$$\n\nand the chain rule\n\n$$(f\\circ g)'(x)=f'(g(x))g'(x).$$",
+        bodyLatex:
+          "(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},\\qquad (f\\circ g)'=f'(g)g'",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245664,10 +245616,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000207",
         inventoryCode: "C4.2-C",
         kind: "computation",
-        title: "C4.2-C Worked examples",
+        title: "C4.2 Differentiating Mixed Expressions",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trig, composite, product, and quotient expressions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "answer",
+          "Mixed derivative computations usually require choosing the outer structure first. Products need the product rule, quotients need the quotient rule, and powers of composite expressions need the chain rule. Write the rule before simplifying so signs and factors are visible.",
+        bodyLatex: "\\frac{d}{dx}\\left[x(x^2-4)^{1/2}\\right]",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245695,10 +245647,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000208",
         inventoryCode: "C4.3-P",
         kind: "proof",
-        title: "C4.3-P Proof topic",
+        title: "C4.3 Proofs of Differentiation Rules",
         bodyMarkdown:
-          "Track the logical structure: assumption, transformation, and conclusion. proofs of results in Section 4.2; derivations of rules from the derivative definition. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "\\therefore Q",
+          "Proofs of differentiation rules return to the difference quotient. The product-rule proof adds and subtracts the same middle term:\n\n$$f(x+h)g(x+h)-f(x)g(x+h)+f(x)g(x+h)-f(x)g(x).$$\n\nThis separates the quotient into one derivative for $f$ and one derivative for $g$.",
+        bodyLatex: "\\frac{(fg)(x+h)-(fg)(x)}{h}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245724,10 +245676,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000209",
         inventoryCode: "C4.3-H",
         kind: "theorem",
-        title: "C4.3-H Theorem/proposition family",
+        title: "C4.3 Derivatives of Sine and Rational Powers",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of sin x from first principles and rational-power derivative rules where proved. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "The notes prove $\\frac{d}{dx}\\sin x=\\cos x$ using the angle-sum identity and the standard limit\n\n$$\\lim_{h\\to0}\\frac{\\sin h}{h}=1.$$\n\nThey also extend the power rule to rational exponents by implicit differentiation: if $y=x^q$, raise both sides to an integer power and differentiate.",
+        bodyLatex:
+          "\\lim_{h\\to0}\\frac{\\sin h}{h}=1,\\qquad \\frac{d}{dx}x^q=qx^{q-1}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245753,10 +245706,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000210",
         inventoryCode: "C4.4-T",
         kind: "definition",
-        title: "C4.4-T Topic",
+        title: "C4.4 Implicit Differentiation",
         bodyMarkdown:
-          "Know the precise meaning and the conditions under which it applies. differentiating implicitly defined relations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "x\\in\\mathbb{R}",
+          "Implicit differentiation treats $y$ as a function of $x$. When differentiating a term involving $y$, the chain rule contributes a factor of $\\frac{dy}{dx}$:\n\n$$\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}.$$\n\nAfter differentiating both sides, collect the $\\frac{dy}{dx}$ terms and solve for $\\frac{dy}{dx}$.",
+        bodyLatex: "\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245784,10 +245737,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000211",
         inventoryCode: "C4.4-C",
         kind: "computation",
-        title: "C4.4-C Worked examples",
+        title: "C4.4 Tangents to Implicit Curves",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. find dy/dx from implicit equations; tangent lines to implicit curves. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "answer",
+          "For a tangent to an implicit curve, first differentiate the relation, then substitute the point to find the gradient. The point must lie on the curve. Once the gradient is known, use the point-gradient line equation.",
+        bodyLatex: "x^3+y^3=3(x+y)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245815,10 +245768,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000212",
         inventoryCode: "C4.5-H",
         kind: "theorem",
-        title: "C4.5-H Theorem/corollary family",
+        title: "C4.5 Differentiability, Continuity, and Split Functions",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "Differentiability is stronger than continuity. The theorem is\n\n$$f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a.$$\n\nThe contrapositive is also exam-useful: if $f$ is not continuous at $a$, then $f$ is not differentiable at $a$. The converse is false: $|x|$ is continuous at $0$ but not differentiable there.",
+        bodyLatex:
+          "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245846,10 +245800,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000213",
         inventoryCode: "C4.5-C",
         kind: "computation",
-        title: "C4.5-C Worked examples",
+        title: "C4.5 Split-Function Differentiability Checks",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. test differentiability and continuity of piecewise/split functions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "answer",
+          "At a split point, first force continuity, then compare left and right difference quotients. If the pieces are differentiable around the join and the function is continuous there, it is enough to match the one-sided derivatives.",
+        bodyLatex:
+          "\\lim_{h\\to0^-}\\frac{f(a+h)-f(a)}{h}=\\lim_{h\\to0^+}\\frac{f(a+h)-f(a)}{h}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245877,10 +245832,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000214",
         inventoryCode: "C4.6-T",
         kind: "definition",
-        title: "C4.6-T Topic",
+        title: "C4.6 Linear Approximation",
         bodyMarkdown:
-          "Know the precise meaning and the conditions under which it applies. derivatives and function approximation; linear approximation and local tangent-line approximation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "x\\in\\mathbb{R}",
+          "A differentiable function is locally close to its tangent line. Near $x=a$,\n\n$$f(x)\\approx f(a)+f'(a)(x-a).$$\n\nThis approximation is useful when $x$ is close to a value where $f(a)$ and $f'(a)$ are easy to compute.",
+        bodyLatex: "f(x)\\approx f(a)+f'(a)(x-a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245908,10 +245863,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000215",
         inventoryCode: "C4.6-C",
         kind: "computation",
-        title: "C4.6-C Worked examples",
+        title: "C4.6 Approximation Computations",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate function values using derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "answer",
+          "For approximation questions, choose the nearby clean input first. Then compute the tangent line once and substitute the nearby target value. The method is more accurate than using the function value alone because it includes the first-order rate of change.",
+        bodyLatex: "\\sqrt[3]{8.01}\\approx 2+\\frac{0.01}{12}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245939,10 +245894,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000216",
         inventoryCode: "C4.7-A",
         kind: "application",
-        title: "C4.7-A Application",
+        title: "C4.7 Derivatives as Rates of Change",
         bodyMarkdown:
-          "Translate the situation into mathematical objects before applying the rule. derivatives and rates of change, including related-rate style interpretations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "model\\to result",
+          "A derivative with respect to time is a rate of change. Related-rates questions use the chain rule to connect rates of related variables:\n\n$$\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}.$$\n\nThe reliable setup is variables, known rates, target rate, relation equation, then differentiate.",
+        bodyLatex: "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -245970,10 +245925,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000217",
         inventoryCode: "C4.7-C",
         kind: "computation",
-        title: "C4.7-C Worked examples",
+        title: "C4.7 Related-Rates Workflows",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. translate physical/geometric rate statements into derivative equations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "answer",
+          "A related-rates solution translates the geometry or physics into an equation before differentiating. For moving points on axes, the distance relation is usually\n\n$$x^2+y^2=s^2.$$\n\nDifferentiate with respect to time and only then substitute the instant values.",
+        bodyLatex: "x^2+y^2=s^2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246001,10 +245956,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000218",
         inventoryCode: "C4.8-D",
         kind: "definition",
-        title: "C4.8-D Definitions",
+        title: "C4.8 Local Extrema and Stationary Points",
         bodyMarkdown:
-          "Know the precise meaning and the conditions under which it applies. local maximum, local minimum and stationary points; critical point where introduced. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "x\\in\\mathbb{R}",
+          "A local minimum point is lower than nearby values; a local maximum point is higher than nearby values. If $f$ is differentiable at an interior local maximum or minimum point $c$, then\n\n$$f'(c)=0.$$\n\nA point where $f'(c)=0$ is called a stationary point, but a stationary point need not be a local maximum or minimum.",
+        bodyLatex: "f'(c)=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246032,10 +245987,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000219",
         inventoryCode: "C4.8-H",
         kind: "theorem",
-        title: "C4.8-H Theorem/formula family",
+        title: "C4.8 Derivative-Zero Necessary Condition",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative-zero necessary condition for interior extrema. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "The derivative-zero condition is necessary, not sufficient. It only applies to interior points where the derivative exists. It gives candidates for local extrema, but later tools are needed to classify them.",
+        bodyLatex:
+          "c\\text{ interior local extremum and }f\\text{ differentiable at }c\\Rightarrow f'(c)=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246061,10 +246017,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000220",
         inventoryCode: "C4.8-C",
         kind: "computation",
-        title: "C4.8-C Worked examples",
+        title: "C4.8 Finding Stationary Points",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. find and classify stationary points at an introductory level. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "answer",
+          "To find stationary points, differentiate and solve $f'(x)=0$. In C4, classification is introductory: you can identify the stationary values, but the systematic max/min tests are developed in the next chapter.",
+        bodyLatex: "f'(x)=20x^2(x+2)(x-3)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246092,10 +246048,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000221",
         inventoryCode: "C4.9-A",
         kind: "application",
-        title: "C4.9-A Application",
+        title: "C4.9 Maple Derivative Syntax",
         bodyMarkdown:
-          "Translate the situation into mathematical objects before applying the rule. Maple derivative syntax, implicit differentiation, and plotting derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.9 Maple notes and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "model\\to result",
+          "Maple-style derivative syntax uses `diff`. A first derivative is entered as\n\n$$\\texttt{diff}(f(x),x)$$\n\nand an $n$th derivative as\n\n$$\\texttt{diff}(f(x),x\\$n).$$\n\nUse software output as a check, then still interpret the derivative rule and simplify the result for exam work.",
+        bodyLatex: "\\texttt{diff}(f(x),x),\\qquad \\texttt{diff}(f(x),x\\$2)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246121,10 +246077,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000222",
         inventoryCode: "C4.P-Q",
         kind: "computation",
-        title: "C4.P-Q Practice categories",
+        title: "C4.P Chapter 4 Exam Practice Checklist",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.P Problems for Chapter 4 and is included as an exam-ready study unit for C4. Differentiable Functions.",
-        bodyLatex: "answer",
+          "C4 practice mixes derivative definitions, rules, implicit differentiation, split functions, approximation, rates, stationary points, and Maple. The reliable workflow is\n\n$$\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}.$$\n\nUse first principles when requested, otherwise choose the derivative rule, interpret the result in context, and check continuity, domain, or units.",
+        bodyLatex:
+          "\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246151,18 +246108,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000204",
         inventoryCode: "C4.1-D",
-        title: "Worked example for C4.1-D",
-        promptMarkdown:
-          "Use the notes' definitions material to handle: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability.",
+        title: "Compute a derivative from the definition",
+        promptMarkdown: "Use the definition to find the derivative of $f(x)=x^2$.",
         stepsMarkdown: [
-          "Identify the item as a definition task from C4.1 Tangents and derivatives.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Start with $\\frac{f(x+h)-f(x)}{h}$.",
+          "Substitute $f(x)=x^2$: $\\frac{(x+h)^2-x^2}{h}$.",
+          "Simplify to $2x+h$, then let $h\\to0$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The derivative is $f'(x)=2x$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246180,18 +246133,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000205",
         inventoryCode: "C4.1-C",
-        title: "Worked example for C4.1-C",
-        promptMarkdown:
-          "Use the notes' worked examples material to handle: compute derivatives from first principles; interpret tangent slopes.",
+        title: "Tangent to a square-root curve",
+        promptMarkdown: "Find the tangent to $f(x)=\\sqrt{x}$ at $x=16$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C4.1 Tangents and derivatives.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Rationalise the difference quotient $\\frac{\\sqrt{16+h}-4}{h}$.",
+          "It becomes $\\frac{1}{\\sqrt{16+h}+4}$, so the derivative value is $1/8$.",
+          "Use the point $(16,4)$ and gradient $1/8$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The tangent is $y-4=\\frac18(x-16)$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246209,18 +246158,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000206",
         inventoryCode: "C4.2-H",
-        title: "Worked example for C4.2-H",
-        promptMarkdown:
-          "Use the notes' theorems/formula family material to handle: constant, power, sum, product, quotient, and chain rules.",
+        title: "Identify the correct rule",
+        promptMarkdown: "Differentiate $y=(\\sin x+1)^7$.",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C4.2 Rules for differentiation.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Use the chain rule with outside function $u^7$ and inside function $u=\\sin x+1$.",
+          "Differentiate the outside to get $7u^6$.",
+          "Multiply by the inside derivative $\\cos x$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$y'=7(\\sin x+1)^6\\cos x$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246238,18 +246183,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000207",
         inventoryCode: "C4.2-C",
-        title: "Worked example for C4.2-C",
-        promptMarkdown:
-          "Use the notes' worked examples material to handle: differentiate algebraic, trig, composite, product, and quotient expressions.",
+        title: "Differentiate a product with a chain-rule factor",
+        promptMarkdown: "Differentiate $f(x)=x(x^2-4)^{1/2}$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C4.2 Rules for differentiation.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Use the product rule with $u=x$ and $v=(x^2-4)^{1/2}$.",
+          "The derivative of $v$ is $x(x^2-4)^{-1/2}$ by the chain rule.",
+          "Combine the two product-rule terms."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$f'(x)=(x^2-4)^{1/2}+x^2(x^2-4)^{-1/2}$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246267,18 +246208,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000208",
         inventoryCode: "C4.3-P",
-        title: "Worked example for C4.3-P",
-        promptMarkdown:
-          "Use the notes' proof topic material to handle: proofs of results in Section 4.2; derivations of rules from the derivative definition.",
+        title: "Product-rule proof split",
+        promptMarkdown: "What term is added and subtracted in the product-rule proof?",
         stepsMarkdown: [
-          "Identify the item as a proof task from C4.3 Proofs of differentiation rules.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Start from $f(x+h)g(x+h)-f(x)g(x)$.",
+          "Insert a term that contains $f(x)$ and $g(x+h)$.",
+          "This creates one difference in $f$ and one difference in $g$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant proof, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "Add and subtract $f(x)g(x+h)$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246296,18 +246233,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000209",
         inventoryCode: "C4.3-H",
-        title: "Worked example for C4.3-H",
-        promptMarkdown:
-          "Use the notes' theorem/proposition family material to handle: derivative of sin x from first principles and rational-power derivative rules where proved.",
+        title: "Use rational-power differentiation",
+        promptMarkdown: "Differentiate $x^{1/2}$.",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C4.3 Proofs of differentiation rules.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Use the rational-power rule with $q=1/2$.",
+          "Compute $q-1=-1/2$.",
+          "Write the derivative in radical form if useful."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+          "$\\frac{d}{dx}x^{1/2}=\\frac12x^{-1/2}=\\frac{1}{2\\sqrt{x}}$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246325,18 +246259,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000210",
         inventoryCode: "C4.4-T",
-        title: "Worked example for C4.4-T",
-        promptMarkdown:
-          "Use the notes' topic material to handle: differentiating implicitly defined relations.",
+        title: "Differentiate the unit circle implicitly",
+        promptMarkdown: "Find $\\frac{dy}{dx}$ from $x^2+y^2=1$.",
         stepsMarkdown: [
-          "Identify the item as a definition task from C4.4 Implicit differentiation.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Differentiate both sides with respect to $x$.",
+          "Use $\\frac{d}{dx}(y^2)=2y\\frac{dy}{dx}$.",
+          "Solve $2x+2y\\frac{dy}{dx}=0$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\frac{dy}{dx}=-\\frac{x}{y}$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246354,18 +246284,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000211",
         inventoryCode: "C4.4-C",
-        title: "Worked example for C4.4-C",
-        promptMarkdown:
-          "Use the notes' worked examples material to handle: find dy/dx from implicit equations; tangent lines to implicit curves.",
+        title: "Find an implicit tangent gradient",
+        promptMarkdown: "Find $\\frac{dy}{dx}$ for $x^2-xy+y^2=6$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C4.4 Implicit differentiation.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Differentiate term by term: $2x-(y+x\\frac{dy}{dx})+2y\\frac{dy}{dx}=0$.",
+          "Collect the $\\frac{dy}{dx}$ terms.",
+          "Solve for $\\frac{dy}{dx}$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\frac{dy}{dx}=\\frac{y-2x}{2y-x}$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246383,18 +246309,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000212",
         inventoryCode: "C4.5-H",
-        title: "Worked example for C4.5-H",
+        title: "Use the contrapositive",
         promptMarkdown:
-          "Use the notes' theorem/corollary family material to handle: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation.",
+          "If a function has a jump discontinuity at $a$, what can you conclude about differentiability at $a$?",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C4.5 Differentiation, continuity and split functions.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "A jump discontinuity means the function is not continuous at $a$.",
+          "Differentiability would imply continuity.",
+          "Use the contrapositive."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The function is not differentiable at $a$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246412,18 +246335,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000213",
         inventoryCode: "C4.5-C",
-        title: "Worked example for C4.5-C",
+        title: "Match a sine-polynomial split",
         promptMarkdown:
-          "Use the notes' worked examples material to handle: test differentiability and continuity of piecewise/split functions.",
+          "Let $f(x)=\\sin x$ for $x\\ge0$ and $f(x)=x^2+bx+c$ for $x<0$. Find $b,c$ for differentiability at $0$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C4.5 Differentiation, continuity and split functions.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Continuity gives $c=0$.",
+          "The right derivative is $\\cos0=1$.",
+          "The left derivative is $b$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "Differentiability requires $b=1$ and $c=0$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246441,18 +246361,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000214",
         inventoryCode: "C4.6-T",
-        title: "Worked example for C4.6-T",
-        promptMarkdown:
-          "Use the notes' topic material to handle: derivatives and function approximation; linear approximation and local tangent-line approximation.",
+        title: "Build a tangent approximation",
+        promptMarkdown: "Use a tangent line at $a=9$ to approximate $\\sqrt{9.001}$.",
         stepsMarkdown: [
-          "Identify the item as a definition task from C4.6 Function approximation.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "For $f(x)=\\sqrt{x}$, $f(9)=3$.",
+          "The derivative is $f'(x)=\\frac{1}{2\\sqrt{x}}$, so $f'(9)=\\frac16$.",
+          "Use $f(x)\\approx3+\\frac16(x-9)$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\sqrt{9.001}\\approx3+\\frac{1}{6000}$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246470,18 +246386,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000215",
         inventoryCode: "C4.6-C",
-        title: "Worked example for C4.6-C",
-        promptMarkdown:
-          "Use the notes' worked examples material to handle: approximate function values using derivatives.",
+        title: "Approximate a cube root",
+        promptMarkdown: "Approximate $\\sqrt[3]{8.01}$ using a tangent at $8$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C4.6 Function approximation.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Let $f(x)=x^{1/3}$ and choose $a=8$.",
+          "$f(8)=2$ and $f'(x)=\\frac13x^{-2/3}$, so $f'(8)=\\frac1{12}$.",
+          "Substitute $x=8.01$ into the tangent approximation."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\sqrt[3]{8.01}\\approx 2+\\frac{0.01}{12}$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246499,18 +246411,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000216",
         inventoryCode: "C4.7-A",
-        title: "Worked example for C4.7-A",
+        title: "Balloon volume rate",
         promptMarkdown:
-          "Use the notes' application material to handle: derivatives and rates of change, including related-rate style interpretations.",
+          "A sphere has $V=\\frac43\\pi r^3$ and $\\frac{dr}{dt}=6$. Find $\\frac{dV}{dt}$ when $r=20$.",
         stepsMarkdown: [
-          "Identify the item as a application task from C4.7 Rates of change.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Differentiate $V$ with respect to $r$: $\\frac{dV}{dr}=4\\pi r^2$.",
+          "Use $\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}$.",
+          "Substitute $r=20$ and $\\frac{dr}{dt}=6$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\frac{dV}{dt}=9600\\pi$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246528,18 +246437,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000217",
         inventoryCode: "C4.7-C",
-        title: "Worked example for C4.7-C",
+        title: "Distance between moving points",
         promptMarkdown:
-          "Use the notes' worked examples material to handle: translate physical/geometric rate statements into derivative equations.",
+          "If $x=30$, $y=40$, $\\frac{dx}{dt}=5$, and $\\frac{dy}{dt}=10$, find $\\frac{ds}{dt}$ for $s^2=x^2+y^2$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C4.7 Rates of change.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Differentiate: $2s\\frac{ds}{dt}=2x\\frac{dx}{dt}+2y\\frac{dy}{dt}$.",
+          "At the instant, $s=50$.",
+          "Substitute the rates and lengths."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\frac{ds}{dt}=\\frac{30(5)+40(10)}{50}=11$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246557,18 +246463,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000218",
         inventoryCode: "C4.8-D",
-        title: "Worked example for C4.8-D",
+        title: "Identify stationary point candidates",
         promptMarkdown:
-          "Use the notes' definitions material to handle: local maximum, local minimum and stationary points; critical point where introduced.",
+          "Why must an interior differentiable local extremum have horizontal tangent?",
         stepsMarkdown: [
-          "Identify the item as a definition task from C4.8 Stationary points.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "At a local maximum, nearby right-hand difference quotients are non-positive.",
+          "Nearby left-hand difference quotients are non-negative.",
+          "If the two-sided derivative exists, the only possible common value is $0$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "Thus $f'(c)=0$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246586,18 +246489,16 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000219",
         inventoryCode: "C4.8-H",
-        title: "Worked example for C4.8-H",
+        title: "Use the necessary condition carefully",
         promptMarkdown:
-          "Use the notes' theorem/formula family material to handle: derivative-zero necessary condition for interior extrema.",
+          "Does $f'(c)=0$ by itself prove that $c$ is a local maximum or minimum?",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C4.8 Stationary points.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "The theorem gives one implication: local extremum plus differentiability implies derivative zero.",
+          "It does not give the reverse implication.",
+          "A stationary point can be neither a maximum nor a minimum."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+          "No. $f'(c)=0$ identifies a candidate, not a classification.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246615,18 +246516,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000220",
         inventoryCode: "C4.8-C",
-        title: "Worked example for C4.8-C",
-        promptMarkdown:
-          "Use the notes' worked examples material to handle: find and classify stationary points at an introductory level.",
+        title: "Factor a derivative",
+        promptMarkdown: "Find the stationary points of $f(x)=4x^5-5x^4-40x^3-2$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C4.8 Stationary points.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Differentiate: $f'(x)=20x^4-20x^3-120x^2$.",
+          "Factor: $f'(x)=20x^2(x+2)(x-3)$.",
+          "Set each factor equal to zero."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The stationary points occur at $x=-2,0,3$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246644,18 +246541,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000221",
         inventoryCode: "C4.9-A",
-        title: "Worked example for C4.9-A",
+        title: "Write a Maple derivative command",
         promptMarkdown:
-          "Use the notes' application material to handle: Maple derivative syntax, implicit differentiation, and plotting derivatives.",
+          "Write a Maple-style command for the second derivative of $x^3e^{5x}$.",
         stepsMarkdown: [
-          "Identify the item as a application task from C4.9 Maple notes.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Use `diff` with the expression first.",
+          "Use `x$2` for the second derivative with respect to $x$.",
+          "Keep the command local and deterministic."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "A valid command is $\\texttt{diff}(x^3*exp(5*x),x\\$2)$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -246673,18 +246567,16 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000222",
         inventoryCode: "C4.P-Q",
-        title: "Worked example for C4.P-Q",
+        title: "Choose the C4 method",
         promptMarkdown:
-          "Use the notes' practice categories material to handle: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple.",
+          "A problem asks for the rate at which a volume changes as a radius changes. What is the C4 method?",
         stepsMarkdown: [
-          "Identify the item as a computation task from C4.P Problems for Chapter 4.",
-          "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
-          "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: State the rule and simplify before evaluating at a point."
+          "Define the variables and known rates.",
+          "Write the relation between volume and radius.",
+          "Differentiate with respect to time using the chain rule."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+          "This is a related-rates problem, so use the chain rule after setting up the relation.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247190,21 +247082,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000204",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.1-D: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.1-D: Type the first-principles definition of $f'(x)$.",
+        promptLatex: "f'(x)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C4.1 Tangents and derivatives.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The derivative is the limit of the difference quotient when that limit exists.",
+        solutionLatex: "\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247213,7 +247104,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.1-D"
           }
         ],
-        tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style"],
+        tags: [
+          "C4",
+          "C4.1",
+          "definition",
+          "C4.1-D",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247224,21 +247122,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000204",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. C4.1-D: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+        promptMarkdown: "C4.1-D: For $f(x)=x^3$, enter the tangent gradient at $x=2$.",
+        promptLatex: "f(x)=x^3,\\quad x=2",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: 12,
           tolerance: 0.001
         },
         hints: [
-          "Use the definition role and the section C4.1 Tangents and derivatives.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+        solutionMarkdown: "From first principles, $f'(x)=3x^2$, so $f'(2)=12$.",
+        solutionLatex: "12",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247247,7 +247143,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.1-D"
           }
         ],
-        tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style"],
+        tags: [
+          "C4",
+          "C4.1",
+          "definition",
+          "C4.1-D",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247258,40 +247161,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000204",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.1-D: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C4.1-D: Choose the correct geometric interpretation.",
+        promptLatex: "\\frac{f(x+h)-f(x)}{h}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002033-3",
+            id: "00000007-0000-4000-8000-000000002033-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "The difference quotient is the gradient of a secant; its limit is the tangent gradient."
           },
           {
-            id: "00000007-0000-4000-8000-000000002033-4",
+            id: "00000007-0000-4000-8000-000000002033-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "The difference quotient is the equation of the tangent line."
           },
           {
-            id: "00000007-0000-4000-8000-000000002033-5",
+            id: "00000007-0000-4000-8000-000000002033-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The derivative exists whenever the function value exists."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002033-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002033-a"]
         },
         hints: [
-          "Use the definition role and the section C4.1 Tangents and derivatives.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "As $h\\to0$, the secant point approaches the tangent point.",
+        solutionLatex: "\\text{secant gradient}\\to\\text{tangent gradient}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247300,7 +247199,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.1-D"
           }
         ],
-        tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style"],
+        tags: [
+          "C4",
+          "C4.1",
+          "definition",
+          "C4.1-D",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247309,22 +247215,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000204",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.1-D: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.1-D: Fill the first-principles derivative of $x^2$.",
+        promptLatex: "f(x)=x^2",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000020491",
+              promptMarkdown: "Difference quotient.",
+              acceptedLatex: ["\\frac{(x+h)^2-x^2}{h}"],
+              hintMarkdown:
+                "Substitute $f(x+h)$ and $f(x)$ into the difference quotient."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000020492",
+              promptMarkdown: "Simplified quotient for $h\\ne0$.",
+              acceptedLatex: ["2x+h"],
+              hintMarkdown: "Expand and cancel before taking the limit."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000020493",
+              promptMarkdown: "Derivative.",
+              acceptedLatex: ["2x"],
+              hintMarkdown: "Now let $h\\to0$."
+            }
+          ]
         },
         hints: [
-          "Use the definition role and the section C4.1 Tangents and derivatives.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        solutionMarkdown: "$\\frac{(x+h)^2-x^2}{h}=2x+h$, so the limit is $2x$.",
         solutionLatex: "2x",
         sourceRefs: [
           {
@@ -247334,7 +247257,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.1-D"
           }
         ],
-        tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style"],
+        tags: [
+          "C4",
+          "C4.1",
+          "definition",
+          "C4.1-D",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247345,21 +247275,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000204",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.1-D: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.1-D: Type the tangent line to $f(x)=\\sqrt{x}$ at $x=16$.",
+        promptLatex: "f(x)=\\sqrt{x},\\quad x=16",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["y-4=\\frac{1}{8}(x-16)", "y=\\frac{1}{8}(x-16)+4"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C4.1 Tangents and derivatives.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "Rationalising the difference quotient gives gradient $1/8$ at the point $(16,4)$.",
+        solutionLatex: "y-4=\\frac18(x-16)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247368,7 +247297,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.1-D"
           }
         ],
-        tags: ["C4", "C4.1", "definition", "C4.1-D", "exam-style"],
+        tags: [
+          "C4",
+          "C4.1",
+          "definition",
+          "C4.1-D",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247379,21 +247315,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000205",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.1-C: compute derivatives from first principles; interpret tangent slopes. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.1-C: Type the first-principles definition of $f'(x)$.",
+        promptLatex: "f'(x)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.1 Tangents and derivatives.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The derivative is the limit of the difference quotient when that limit exists.",
+        solutionLatex: "\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247402,7 +247337,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.1-C"
           }
         ],
-        tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.1",
+          "computation",
+          "C4.1-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247413,21 +247355,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000205",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. C4.1-C: compute derivatives from first principles; interpret tangent slopes. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+        promptMarkdown: "C4.1-C: For $f(x)=x^3$, enter the tangent gradient at $x=2$.",
+        promptLatex: "f(x)=x^3,\\quad x=2",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: 12,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C4.1 Tangents and derivatives.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+        solutionMarkdown: "From first principles, $f'(x)=3x^2$, so $f'(2)=12$.",
+        solutionLatex: "12",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247436,7 +247376,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.1-C"
           }
         ],
-        tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.1",
+          "computation",
+          "C4.1-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247447,40 +247394,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000205",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.1-C: compute derivatives from first principles; interpret tangent slopes. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C4.1-C: Choose the correct geometric interpretation.",
+        promptLatex: "\\frac{f(x+h)-f(x)}{h}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002043-3",
+            id: "00000007-0000-4000-8000-000000002043-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "The difference quotient is the gradient of a secant; its limit is the tangent gradient."
           },
           {
-            id: "00000007-0000-4000-8000-000000002043-4",
+            id: "00000007-0000-4000-8000-000000002043-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "The difference quotient is the equation of the tangent line."
           },
           {
-            id: "00000007-0000-4000-8000-000000002043-5",
+            id: "00000007-0000-4000-8000-000000002043-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The derivative exists whenever the function value exists."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002043-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002043-a"]
         },
         hints: [
-          "Use the computation role and the section C4.1 Tangents and derivatives.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "As $h\\to0$, the secant point approaches the tangent point.",
+        solutionLatex: "\\text{secant gradient}\\to\\text{tangent gradient}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247489,7 +247432,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.1-C"
           }
         ],
-        tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.1",
+          "computation",
+          "C4.1-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247498,22 +247448,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000205",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.1-C: compute derivatives from first principles; interpret tangent slopes. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.1-C: Fill the first-principles derivative of $x^2$.",
+        promptLatex: "f(x)=x^2",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000020591",
+              promptMarkdown: "Difference quotient.",
+              acceptedLatex: ["\\frac{(x+h)^2-x^2}{h}"],
+              hintMarkdown:
+                "Substitute $f(x+h)$ and $f(x)$ into the difference quotient."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000020592",
+              promptMarkdown: "Simplified quotient for $h\\ne0$.",
+              acceptedLatex: ["2x+h"],
+              hintMarkdown: "Expand and cancel before taking the limit."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000020593",
+              promptMarkdown: "Derivative.",
+              acceptedLatex: ["2x"],
+              hintMarkdown: "Now let $h\\to0$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C4.1 Tangents and derivatives.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        solutionMarkdown: "$\\frac{(x+h)^2-x^2}{h}=2x+h$, so the limit is $2x$.",
         solutionLatex: "2x",
         sourceRefs: [
           {
@@ -247523,7 +247490,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.1-C"
           }
         ],
-        tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.1",
+          "computation",
+          "C4.1-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247534,21 +247508,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000205",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.1-C: compute derivatives from first principles; interpret tangent slopes. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.1-C: Type the tangent line to $f(x)=\\sqrt{x}$ at $x=16$.",
+        promptLatex: "f(x)=\\sqrt{x},\\quad x=16",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["y-4=\\frac{1}{8}(x-16)", "y=\\frac{1}{8}(x-16)+4"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.1 Tangents and derivatives.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "Rationalising the difference quotient gives gradient $1/8$ at the point $(16,4)$.",
+        solutionLatex: "y-4=\\frac18(x-16)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247557,7 +247530,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.1-C"
           }
         ],
-        tags: ["C4", "C4.1", "computation", "C4.1-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.1",
+          "computation",
+          "C4.1-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247568,21 +247548,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000206",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.2-H: constant, power, sum, product, quotient, and chain rules. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.2-H: Differentiate $y=(\\sin x+1)^7$.",
+        promptLatex: "y=(\\sin x+1)^7",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["7(\\sin x+1)^6\\cos x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C4.2 Rules for differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "Use the chain rule with outside derivative $7u^6$ and inside derivative $\\cos x$.",
+        solutionLatex: "7(\\sin x+1)^6\\cos x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247591,7 +247570,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.2-H"
           }
         ],
-        tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style"],
+        tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -247602,21 +247581,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000206",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. C4.2-H: constant, power, sum, product, quotient, and chain rules. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+        promptMarkdown: "C4.2-H: For $f(x)=x^3$, enter the tangent gradient at $x=5$.",
+        promptLatex: "f(x)=x^3,\\quad x=5",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: 75,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C4.2 Rules for differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+        solutionMarkdown: "$f'(x)=3x^2$, so $f'(5)=75$.",
+        solutionLatex: "75",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247625,7 +247602,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.2-H"
           }
         ],
-        tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style"],
+        tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -247636,40 +247613,35 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000206",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.2-H: constant, power, sum, product, quotient, and chain rules. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C4.2-H: Choose the correct product rule.",
+        promptLatex: "(fg)'",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002053-3",
+            id: "00000007-0000-4000-8000-000000002053-a",
             label: "A",
-            bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+            bodyMarkdown: "The product rule is $(fg)'=f'g+fg'$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002053-4",
+            id: "00000007-0000-4000-8000-000000002053-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "The product rule is $(fg)'=f'g'$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002053-5",
+            id: "00000007-0000-4000-8000-000000002053-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The product rule is $(fg)'=f'+g'$."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002053-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002053-a"]
         },
         hints: [
-          "Use the theorem role and the section C4.2 Rules for differentiation.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Differentiate one factor at a time and add the two terms.",
+        solutionLatex: "f'g+fg'",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247678,7 +247650,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.2-H"
           }
         ],
-        tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style"],
+        tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -247690,32 +247662,33 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C4.2-H: constant, power, sum, product, quotient, and chain rules. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C4.2-H: Fill the product and chain rule pieces for $f(x)=x(x^2-4)^{1/2}$.",
+        promptLatex: "f(x)=x(x^2-4)^{1/2}",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000011031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000020691",
+              promptMarkdown: "First product-rule term.",
+              acceptedLatex: ["(x^2-4)^{1/2}"],
+              hintMarkdown: "Differentiate the first factor $x$ and leave the second."
             },
             {
-              id: "00000012-0000-4000-8000-000000011032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000020692",
+              promptMarkdown: "Second product-rule term.",
+              acceptedLatex: ["x(x^2-4)^{-1/2}"],
+              hintMarkdown:
+                "Differentiate $(x^2-4)^{1/2}$ using the chain rule, then multiply by $x$."
             }
           ]
         },
         hints: [
-          "Use the theorem role and the section C4.2 Rules for differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+          "The product rule supplies one term from each factor, and the second term includes the chain-rule factor $2x$.",
+        solutionLatex: "(x^2-4)^{1/2}+x^2(x^2-4)^{-1/2}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247724,7 +247697,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.2-H"
           }
         ],
-        tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style"],
+        tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -247733,35 +247706,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000206",
-        kind: "step-derivation",
+        kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Proof step-fill. C4.2-H: constant, power, sum, product, quotient, and chain rules. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C4.2-H: Type $\\frac{d}{dx}\\tan x$.",
+        promptLatex: "\\frac{d}{dx}\\tan x",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000011041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000011042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "latex",
+          acceptedLatex: ["\\sec^2x", "\\sec^2 x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C4.2 Rules for differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+          "Differentiate $\\tan x=\\sin x/\\cos x$ with the quotient rule.",
+        solutionLatex: "\\sec^2x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247770,7 +247730,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.2-H"
           }
         ],
-        tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style"],
+        tags: ["C4", "C4.2", "theorem", "C4.2-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -247781,21 +247741,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000207",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.2-C: differentiate algebraic, trig, composite, product, and quotient expressions. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.2-C: Differentiate $y=(\\sin x+1)^7$.",
+        promptLatex: "y=(\\sin x+1)^7",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["7(\\sin x+1)^6\\cos x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.2 Rules for differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "Use the chain rule with outside derivative $7u^6$ and inside derivative $\\cos x$.",
+        solutionLatex: "7(\\sin x+1)^6\\cos x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247804,7 +247763,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.2-C"
           }
         ],
-        tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.2",
+          "computation",
+          "C4.2-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247815,21 +247781,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000207",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. C4.2-C: differentiate algebraic, trig, composite, product, and quotient expressions. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+        promptMarkdown: "C4.2-C: For $f(x)=x^3$, enter the tangent gradient at $x=5$.",
+        promptLatex: "f(x)=x^3,\\quad x=5",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: 75,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C4.2 Rules for differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+        solutionMarkdown: "$f'(x)=3x^2$, so $f'(5)=75$.",
+        solutionLatex: "75",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247838,7 +247802,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.2-C"
           }
         ],
-        tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.2",
+          "computation",
+          "C4.2-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247849,40 +247820,35 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000207",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.2-C: differentiate algebraic, trig, composite, product, and quotient expressions. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C4.2-C: Choose the correct product rule.",
+        promptLatex: "(fg)'",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002063-3",
+            id: "00000007-0000-4000-8000-000000002063-a",
             label: "A",
-            bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+            bodyMarkdown: "The product rule is $(fg)'=f'g+fg'$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002063-4",
+            id: "00000007-0000-4000-8000-000000002063-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "The product rule is $(fg)'=f'g'$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002063-5",
+            id: "00000007-0000-4000-8000-000000002063-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The product rule is $(fg)'=f'+g'$."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002063-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002063-a"]
         },
         hints: [
-          "Use the computation role and the section C4.2 Rules for differentiation.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Differentiate one factor at a time and add the two terms.",
+        solutionLatex: "f'g+fg'",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247891,7 +247857,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.2-C"
           }
         ],
-        tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.2",
+          "computation",
+          "C4.2-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247900,23 +247873,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000207",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.2-C: differentiate algebraic, trig, composite, product, and quotient expressions. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.2-C: Fill the product and chain rule pieces for $f(x)=x(x^2-4)^{1/2}$.",
+        promptLatex: "f(x)=x(x^2-4)^{1/2}",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000020791",
+              promptMarkdown: "First product-rule term.",
+              acceptedLatex: ["(x^2-4)^{1/2}"],
+              hintMarkdown: "Differentiate the first factor $x$ and leave the second."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000020792",
+              promptMarkdown: "Second product-rule term.",
+              acceptedLatex: ["x(x^2-4)^{-1/2}"],
+              hintMarkdown:
+                "Differentiate $(x^2-4)^{1/2}$ using the chain rule, then multiply by $x$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C4.2 Rules for differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The product rule supplies one term from each factor, and the second term includes the chain-rule factor $2x$.",
+        solutionLatex: "(x^2-4)^{1/2}+x^2(x^2-4)^{-1/2}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247925,7 +247911,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.2-C"
           }
         ],
-        tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.2",
+          "computation",
+          "C4.2-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247936,21 +247929,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000207",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.2-C: differentiate algebraic, trig, composite, product, and quotient expressions. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.2-C: Type $\\frac{d}{dx}\\tan x$.",
+        promptLatex: "\\frac{d}{dx}\\tan x",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\sec^2x", "\\sec^2 x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.2 Rules for differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "Differentiate $\\tan x=\\sin x/\\cos x$ with the quotient rule.",
+        solutionLatex: "\\sec^2x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247959,7 +247951,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.2-C"
           }
         ],
-        tags: ["C4", "C4.2", "computation", "C4.2-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.2",
+          "computation",
+          "C4.2-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -247971,20 +247970,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 2,
         promptMarkdown:
-          "Typed LaTeX answer. C4.3-P: proofs of results in Section 4.2; derivations of rules from the derivative definition. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.3-P: Type the standard limit used in the proof that $\\frac{d}{dx}\\sin x=\\cos x$.",
+        promptLatex: "\\frac{d}{dx}\\sin x",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\lim_{h\\to0}\\frac{\\sin h}{h}=1"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the proof role and the section C4.3 Proofs of differentiation rules.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The sine derivative proof combines this limit with the angle-sum formula.",
+        solutionLatex: "\\lim_{h\\to0}\\frac{\\sin h}{h}=1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -247993,7 +247992,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.3-P"
           }
         ],
-        tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style"],
+        tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248004,21 +248003,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000208",
         kind: "numeric",
         difficulty: 2,
-        promptMarkdown:
-          "Exam-style computation. C4.3-P: proofs of results in Section 4.2; derivations of rules from the derivative definition. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "14",
+        promptMarkdown: "C4.3-P: Enter the coefficient in $\\frac{d}{dx}x^5=5x^4$.",
+        promptLatex: "\\frac{d}{dx}x^5",
         validation: {
           kind: "numeric",
-          expected: 14,
+          expected: 5,
           tolerance: 0.001
         },
         hints: [
-          "Use the proof role and the section C4.3 Proofs of differentiation rules.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "14",
+        solutionMarkdown: "The power rule gives $\\frac{d}{dx}x^n=nx^{n-1}$.",
+        solutionLatex: "5",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248027,7 +248024,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.3-P"
           }
         ],
-        tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style"],
+        tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248038,40 +248035,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000208",
         kind: "mcq",
         difficulty: 2,
-        promptMarkdown:
-          "Concept discrimination. C4.3-P: proofs of results in Section 4.2; derivations of rules from the derivative definition. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "\\therefore Q",
+        promptMarkdown: "C4.3-P: Choose the product-rule proof move.",
+        promptLatex: "\\frac{(fg)(x+h)-(fg)(x)}{h}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002073-3",
+            id: "00000007-0000-4000-8000-000000002073-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Add and subtract $f(x)g(x+h)$ so the product difference splits into two derivative quotients."
           },
           {
-            id: "00000007-0000-4000-8000-000000002073-4",
+            id: "00000007-0000-4000-8000-000000002073-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Cancel $f(x+h)$ with $f(x)$ before splitting."
           },
           {
-            id: "00000007-0000-4000-8000-000000002073-5",
+            id: "00000007-0000-4000-8000-000000002073-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Assume $g(x+h)=g(x)$ before taking the limit."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002073-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002073-a"]
         },
         hints: [
-          "Use the proof role and the section C4.3 Proofs of differentiation rules.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The inserted middle term separates the change in $f$ from the change in $g$.",
+        solutionLatex: "+f(x)g(x+h)-f(x)g(x+h)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248080,7 +248074,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.3-P"
           }
         ],
-        tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style"],
+        tags: ["C4", "C4.3", "proof", "C4.3-P", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248092,20 +248086,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 2,
         promptMarkdown:
-          "Typed LaTeX answer. C4.3-H: derivative of sin x from first principles and rational-power derivative rules where proved. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.3-H: Type the standard limit used in the proof that $\\frac{d}{dx}\\sin x=\\cos x$.",
+        promptLatex: "\\frac{d}{dx}\\sin x",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\lim_{h\\to0}\\frac{\\sin h}{h}=1"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C4.3 Proofs of differentiation rules.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The sine derivative proof combines this limit with the angle-sum formula.",
+        solutionLatex: "\\lim_{h\\to0}\\frac{\\sin h}{h}=1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248114,7 +248108,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.3-H"
           }
         ],
-        tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style"],
+        tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248125,21 +248119,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000209",
         kind: "numeric",
         difficulty: 2,
-        promptMarkdown:
-          "Exam-style computation. C4.3-H: derivative of sin x from first principles and rational-power derivative rules where proved. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "14",
+        promptMarkdown: "C4.3-H: Enter the coefficient in $\\frac{d}{dx}x^5=5x^4$.",
+        promptLatex: "\\frac{d}{dx}x^5",
         validation: {
           kind: "numeric",
-          expected: 14,
+          expected: 5,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C4.3 Proofs of differentiation rules.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "14",
+        solutionMarkdown: "The power rule gives $\\frac{d}{dx}x^n=nx^{n-1}$.",
+        solutionLatex: "5",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248148,7 +248140,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.3-H"
           }
         ],
-        tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style"],
+        tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248159,40 +248151,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000209",
         kind: "mcq",
         difficulty: 2,
-        promptMarkdown:
-          "Concept discrimination. C4.3-H: derivative of sin x from first principles and rational-power derivative rules where proved. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C4.3-H: Choose the product-rule proof move.",
+        promptLatex: "\\frac{(fg)(x+h)-(fg)(x)}{h}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002083-3",
+            id: "00000007-0000-4000-8000-000000002083-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Add and subtract $f(x)g(x+h)$ so the product difference splits into two derivative quotients."
           },
           {
-            id: "00000007-0000-4000-8000-000000002083-4",
+            id: "00000007-0000-4000-8000-000000002083-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Cancel $f(x+h)$ with $f(x)$ before splitting."
           },
           {
-            id: "00000007-0000-4000-8000-000000002083-5",
+            id: "00000007-0000-4000-8000-000000002083-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Assume $g(x+h)=g(x)$ before taking the limit."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002083-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002083-a"]
         },
         hints: [
-          "Use the theorem role and the section C4.3 Proofs of differentiation rules.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The inserted middle term separates the change in $f$ from the change in $g$.",
+        solutionLatex: "+f(x)g(x+h)-f(x)g(x+h)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248201,7 +248190,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.3-H"
           }
         ],
-        tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style"],
+        tags: ["C4", "C4.3", "theorem", "C4.3-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248212,21 +248201,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000210",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.4-T: differentiating implicitly defined relations. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.4-T: Find $\\frac{dy}{dx}$ from $x^2+y^2=1$.",
+        promptLatex: "x^2+y^2=1",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["-\\frac{x}{y}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C4.4 Implicit differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Implicit differentiation gives $2x+2y\\frac{dy}{dx}=0$.",
+        solutionLatex: "-\\frac{x}{y}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248235,7 +248222,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.4-T"
           }
         ],
-        tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style"],
+        tags: [
+          "C4",
+          "C4.4",
+          "definition",
+          "C4.4-T",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248247,20 +248241,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C4.4-T: differentiating implicitly defined relations. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+          "C4.4-T: For $x^2+y^2=25$, enter $\\frac{dy}{dx}$ at $(3,4)$ as a decimal.",
+        promptLatex: "\\frac{dy}{dx}=-\\frac{x}{y},\\quad (x,y)=(3,4)",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: -0.75,
           tolerance: 0.001
         },
         hints: [
-          "Use the definition role and the section C4.4 Implicit differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+          "The derivative is $-x/y$, so at $(3,4)$ the slope is $-3/4$.",
+        solutionLatex: "-\\frac34",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248269,7 +248263,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.4-T"
           }
         ],
-        tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style"],
+        tags: [
+          "C4",
+          "C4.4",
+          "definition",
+          "C4.4-T",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248280,40 +248281,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000210",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.4-T: differentiating implicitly defined relations. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C4.4-T: Choose the key implicit-differentiation rule.",
+        promptLatex: "\\frac{d}{dx}g(y)",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002093-3",
+            id: "00000007-0000-4000-8000-000000002093-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Every time a $y$ expression is differentiated with respect to $x$, the chain rule contributes $dy/dx$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002093-4",
+            id: "00000007-0000-4000-8000-000000002093-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "Treat $y$ as a constant when differentiating with respect to $x$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002093-5",
+            id: "00000007-0000-4000-8000-000000002093-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Differentiate $y^2$ as $2y$ with no chain-rule factor."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002093-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002093-a"]
         },
         hints: [
-          "Use the definition role and the section C4.4 Implicit differentiation.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Implicit differentiation treats $y$ as a function of $x$.",
+        solutionLatex: "g'(y)\\frac{dy}{dx}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248322,7 +248320,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.4-T"
           }
         ],
-        tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style"],
+        tags: [
+          "C4",
+          "C4.4",
+          "definition",
+          "C4.4-T",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248331,23 +248336,35 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000210",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.4-T: differentiating implicitly defined relations. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.4-T: Fill the implicit differentiation steps for $x^2-xy+y^2=6$.",
+        promptLatex: "x^2-xy+y^2=6",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000021091",
+              promptMarkdown: "Differentiated equation.",
+              acceptedLatex: ["2x-y-x\\frac{dy}{dx}+2y\\frac{dy}{dx}=0"],
+              hintMarkdown: "Use the product rule on $xy$ and the chain rule on $y^2$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000021092",
+              promptMarkdown: "Expression for $dy/dx$.",
+              acceptedLatex: ["\\frac{y-2x}{2y-x}"],
+              hintMarkdown: "Collect the $dy/dx$ terms and solve."
+            }
+          ]
         },
         hints: [
-          "Use the definition role and the section C4.4 Implicit differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The $dy/dx$ terms have coefficient $-x+2y$, and the remaining term is $2x-y$.",
+        solutionLatex: "\\frac{dy}{dx}=\\frac{y-2x}{2y-x}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248356,7 +248373,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.4-T"
           }
         ],
-        tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style"],
+        tags: [
+          "C4",
+          "C4.4",
+          "definition",
+          "C4.4-T",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248367,21 +248391,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000210",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.4-T: differentiating implicitly defined relations. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.4-T: Type the tangent line to $x^3+y^3=3(x+y)$ at $(1,2)$.",
+        promptLatex: "x^3+y^3=3(x+y),\\quad (1,2)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["y=2"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C4.4 Implicit differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "Implicit differentiation gives slope $0$ at $(1,2)$, so the tangent is horizontal.",
+        solutionLatex: "y=2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248390,7 +248413,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.4-T"
           }
         ],
-        tags: ["C4", "C4.4", "definition", "C4.4-T", "exam-style"],
+        tags: [
+          "C4",
+          "C4.4",
+          "definition",
+          "C4.4-T",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248401,21 +248431,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000211",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.4-C: find dy/dx from implicit equations; tangent lines to implicit curves. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.4-C: Find $\\frac{dy}{dx}$ from $x^2+y^2=1$.",
+        promptLatex: "x^2+y^2=1",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["-\\frac{x}{y}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.4 Implicit differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Implicit differentiation gives $2x+2y\\frac{dy}{dx}=0$.",
+        solutionLatex: "-\\frac{x}{y}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248424,7 +248452,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.4-C"
           }
         ],
-        tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.4",
+          "computation",
+          "C4.4-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248433,23 +248468,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000211",
-        kind: "vector",
+        kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Vector answer. C4.4-C: find dy/dx from implicit equations; tangent lines to implicit curves. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+          "C4.4-C: For $x^2+y^2=25$, enter $\\frac{dy}{dx}$ at $(3,4)$ as a decimal.",
+        promptLatex: "\\frac{dy}{dx}=-\\frac{x}{y},\\quad (x,y)=(3,4)",
         validation: {
-          kind: "vector",
-          expected: [1, 2, 11],
+          kind: "numeric",
+          expected: -0.75,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C4.4 Implicit differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,2,11)",
+          "The derivative is $-x/y$, so at $(3,4)$ the slope is $-3/4$.",
+        solutionLatex: "-\\frac34",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248458,7 +248493,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.4-C"
           }
         ],
-        tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.4",
+          "computation",
+          "C4.4-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248469,40 +248511,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000211",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.4-C: find dy/dx from implicit equations; tangent lines to implicit curves. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C4.4-C: Choose the key implicit-differentiation rule.",
+        promptLatex: "\\frac{d}{dx}g(y)",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002103-3",
+            id: "00000007-0000-4000-8000-000000002103-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Every time a $y$ expression is differentiated with respect to $x$, the chain rule contributes $dy/dx$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002103-4",
+            id: "00000007-0000-4000-8000-000000002103-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "Treat $y$ as a constant when differentiating with respect to $x$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002103-5",
+            id: "00000007-0000-4000-8000-000000002103-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Differentiate $y^2$ as $2y$ with no chain-rule factor."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002103-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002103-a"]
         },
         hints: [
-          "Use the computation role and the section C4.4 Implicit differentiation.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Implicit differentiation treats $y$ as a function of $x$.",
+        solutionLatex: "g'(y)\\frac{dy}{dx}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248511,7 +248550,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.4-C"
           }
         ],
-        tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.4",
+          "computation",
+          "C4.4-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248520,23 +248566,35 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000211",
-        kind: "vector",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Vector answer. C4.4-C: find dy/dx from implicit equations; tangent lines to implicit curves. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+          "C4.4-C: Fill the implicit differentiation steps for $x^2-xy+y^2=6$.",
+        promptLatex: "x^2-xy+y^2=6",
         validation: {
-          kind: "vector",
-          expected: [1, 4, 11],
-          tolerance: 0.001
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000021191",
+              promptMarkdown: "Differentiated equation.",
+              acceptedLatex: ["2x-y-x\\frac{dy}{dx}+2y\\frac{dy}{dx}=0"],
+              hintMarkdown: "Use the product rule on $xy$ and the chain rule on $y^2$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000021192",
+              promptMarkdown: "Expression for $dy/dx$.",
+              acceptedLatex: ["\\frac{y-2x}{2y-x}"],
+              hintMarkdown: "Collect the $dy/dx$ terms and solve."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C4.4 Implicit differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,4,11)",
+          "The $dy/dx$ terms have coefficient $-x+2y$, and the remaining term is $2x-y$.",
+        solutionLatex: "\\frac{dy}{dx}=\\frac{y-2x}{2y-x}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248545,7 +248603,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.4-C"
           }
         ],
-        tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.4",
+          "computation",
+          "C4.4-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248554,23 +248619,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000211",
-        kind: "vector",
+        kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Vector answer. C4.4-C: find dy/dx from implicit equations; tangent lines to implicit curves. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        promptMarkdown: "C4.4-C: Type the tangent line to $x^3+y^3=3(x+y)$ at $(1,2)$.",
+        promptLatex: "x^3+y^3=3(x+y),\\quad (1,2)",
         validation: {
-          kind: "vector",
-          expected: [1, 5, 11],
-          tolerance: 0.001
+          kind: "latex",
+          acceptedLatex: ["y=2"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.4 Implicit differentiation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,5,11)",
+          "Implicit differentiation gives slope $0$ at $(1,2)$, so the tangent is horizontal.",
+        solutionLatex: "y=2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248579,7 +248643,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.4-C"
           }
         ],
-        tags: ["C4", "C4.4", "computation", "C4.4-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.4",
+          "computation",
+          "C4.4-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248591,20 +248662,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.5-H: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.5-H: Type the theorem relating differentiability and continuity at $a$.",
+        promptLatex: "\\text{differentiability and continuity}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: [
+            "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a"
+          ],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C4.5 Differentiation, continuity and split functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Differentiability is stronger than continuity.",
+        solutionLatex:
+          "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248613,7 +248686,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.5-H"
           }
         ],
-        tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style"],
+        tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248622,23 +248695,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000212",
-        kind: "vector",
+        kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Vector answer. C4.5-H: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+          "C4.5-H: Enter 1 if $f(x)=|x|$ is differentiable at $0$, and 0 otherwise.",
+        promptLatex: "f(x)=|x|,\\quad x=0",
         validation: {
-          kind: "vector",
-          expected: [1, 2, 11],
+          kind: "numeric",
+          expected: 0,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C4.5 Differentiation, continuity and split functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,2,11)",
+          "The left and right difference-quotient limits are $-1$ and $1$.",
+        solutionLatex: "0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248647,7 +248720,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.5-H"
           }
         ],
-        tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style"],
+        tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248659,39 +248732,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "mcq",
         difficulty: 1,
         promptMarkdown:
-          "Concept discrimination. C4.5-H: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+          "C4.5-H: Choose the correct continuity/differentiability statement.",
+        promptLatex: "|x|\\text{ at }0",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002113-3",
+            id: "00000007-0000-4000-8000-000000002113-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Continuity at a point does not guarantee differentiability there."
           },
           {
-            id: "00000007-0000-4000-8000-000000002113-4",
+            id: "00000007-0000-4000-8000-000000002113-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Every continuous function is differentiable."
           },
           {
-            id: "00000007-0000-4000-8000-000000002113-5",
+            id: "00000007-0000-4000-8000-000000002113-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Every non-differentiable function is discontinuous."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002113-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002113-a"]
         },
         hints: [
-          "Use the theorem role and the section C4.5 Differentiation, continuity and split functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "$|x|$ is the standard continuous-but-not-differentiable example.",
+        solutionLatex: "\\text{continuous need not mean differentiable}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248700,7 +248771,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.5-H"
           }
         ],
-        tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style"],
+        tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248712,32 +248783,33 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C4.5-H: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C4.5-H: Fill the split-function conditions for differentiability at $0$.",
+        promptLatex: "f(x)=\\sin x\\ (x\\ge0),\\quad f(x)=x^2+bx+c\\ (x<0)",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000011031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000021291",
+              promptMarkdown: "Continuity condition.",
+              acceptedLatex: ["c=0"],
+              hintMarkdown: "First match the function values at the split point."
             },
             {
-              id: "00000012-0000-4000-8000-000000011032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000021292",
+              promptMarkdown: "Derivative matching condition.",
+              acceptedLatex: ["b=1"],
+              hintMarkdown:
+                "Match the left derivative to the right derivative $\\cos0=1$."
             }
           ]
         },
         hints: [
-          "Use the theorem role and the section C4.5 Differentiation, continuity and split functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+          "A differentiable split function must first be continuous, then have matching one-sided derivatives.",
+        solutionLatex: "b=1,\\quad c=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248746,7 +248818,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.5-H"
           }
         ],
-        tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style"],
+        tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248755,35 +248827,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000212",
-        kind: "step-derivation",
+        kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C4.5-H: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C4.5-H: After continuity at $a$ is checked, type the derivative-matching condition for a split function.",
+        promptLatex: "f(x)=p(x)\\ (x\\ge a),\\quad f(x)=q(x)\\ (x<a)",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000011041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000011042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "latex",
+          acceptedLatex: ["p'(a)=q'(a)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C4.5 Differentiation, continuity and split functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+          "For differentiable pieces, matching one-sided derivatives at the join gives differentiability.",
+        solutionLatex: "p'(a)=q'(a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248792,7 +248852,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.5-H"
           }
         ],
-        tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style"],
+        tags: ["C4", "C4.5", "theorem", "C4.5-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -248804,20 +248864,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.5-C: test differentiability and continuity of piecewise/split functions. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.5-C: Type the theorem relating differentiability and continuity at $a$.",
+        promptLatex: "\\text{differentiability and continuity}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: [
+            "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a"
+          ],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.5 Differentiation, continuity and split functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Differentiability is stronger than continuity.",
+        solutionLatex:
+          "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248826,7 +248888,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.5-C"
           }
         ],
-        tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.5",
+          "computation",
+          "C4.5-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248838,20 +248907,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C4.5-C: test differentiability and continuity of piecewise/split functions. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+          "C4.5-C: Enter 1 if $f(x)=|x|$ is differentiable at $0$, and 0 otherwise.",
+        promptLatex: "f(x)=|x|,\\quad x=0",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: 0,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C4.5 Differentiation, continuity and split functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+          "The left and right difference-quotient limits are $-1$ and $1$.",
+        solutionLatex: "0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248860,7 +248929,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.5-C"
           }
         ],
-        tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.5",
+          "computation",
+          "C4.5-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248872,39 +248948,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "mcq",
         difficulty: 1,
         promptMarkdown:
-          "Concept discrimination. C4.5-C: test differentiability and continuity of piecewise/split functions. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+          "C4.5-C: Choose the correct continuity/differentiability statement.",
+        promptLatex: "|x|\\text{ at }0",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002123-3",
+            id: "00000007-0000-4000-8000-000000002123-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Continuity at a point does not guarantee differentiability there."
           },
           {
-            id: "00000007-0000-4000-8000-000000002123-4",
+            id: "00000007-0000-4000-8000-000000002123-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Every continuous function is differentiable."
           },
           {
-            id: "00000007-0000-4000-8000-000000002123-5",
+            id: "00000007-0000-4000-8000-000000002123-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Every non-differentiable function is discontinuous."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002123-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002123-a"]
         },
         hints: [
-          "Use the computation role and the section C4.5 Differentiation, continuity and split functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "$|x|$ is the standard continuous-but-not-differentiable example.",
+        solutionLatex: "\\text{continuous need not mean differentiable}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248913,7 +248987,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.5-C"
           }
         ],
-        tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.5",
+          "computation",
+          "C4.5-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248922,23 +249003,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000213",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.5-C: test differentiability and continuity of piecewise/split functions. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.5-C: Fill the split-function conditions for differentiability at $0$.",
+        promptLatex: "f(x)=\\sin x\\ (x\\ge0),\\quad f(x)=x^2+bx+c\\ (x<0)",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000021391",
+              promptMarkdown: "Continuity condition.",
+              acceptedLatex: ["c=0"],
+              hintMarkdown: "First match the function values at the split point."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000021392",
+              promptMarkdown: "Derivative matching condition.",
+              acceptedLatex: ["b=1"],
+              hintMarkdown:
+                "Match the left derivative to the right derivative $\\cos0=1$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C4.5 Differentiation, continuity and split functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "A differentiable split function must first be continuous, then have matching one-sided derivatives.",
+        solutionLatex: "b=1,\\quad c=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248947,7 +249041,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.5-C"
           }
         ],
-        tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.5",
+          "computation",
+          "C4.5-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248959,20 +249060,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.5-C: test differentiability and continuity of piecewise/split functions. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.5-C: After continuity at $a$ is checked, type the derivative-matching condition for a split function.",
+        promptLatex: "f(x)=p(x)\\ (x\\ge a),\\quad f(x)=q(x)\\ (x<a)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["p'(a)=q'(a)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.5 Differentiation, continuity and split functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "For differentiable pieces, matching one-sided derivatives at the join gives differentiability.",
+        solutionLatex: "p'(a)=q'(a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -248981,7 +249082,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.5-C"
           }
         ],
-        tags: ["C4", "C4.5", "computation", "C4.5-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.5",
+          "computation",
+          "C4.5-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -248992,21 +249100,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000214",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.6-T: derivatives and function approximation; linear approximation and local tangent-line approximation. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.6-T: Type the linear approximation to $f(x)$ near $x=a$.",
+        promptLatex: "f(x)\\approx",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f(a)+f'(a)(x-a)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C4.6 Function approximation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "This is the tangent-line approximation to the graph near $a$.",
+        solutionLatex: "f(a)+f'(a)(x-a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249015,7 +249122,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.6-T"
           }
         ],
-        tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style"],
+        tags: [
+          "C4",
+          "C4.6",
+          "definition",
+          "C4.6-T",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249024,23 +249138,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000214",
-        kind: "vector",
+        kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Vector answer. C4.6-T: derivatives and function approximation; linear approximation and local tangent-line approximation. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+          "C4.6-T: Enter the tangent-line approximation $3+\\frac{1}{6000}$ as a decimal.",
+        promptLatex: "\\sqrt{9.001}\\approx3+\\frac{1}{6000}",
         validation: {
-          kind: "vector",
-          expected: [1, 2, 11],
+          kind: "numeric",
+          expected: 3.0001666667,
           tolerance: 0.001
         },
         hints: [
-          "Use the definition role and the section C4.6 Function approximation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,2,11)",
+        solutionMarkdown: "Using $f(x)=\\sqrt{x}$ at $a=9$ gives $3+(9.001-9)/6$.",
+        solutionLatex: "3.0001666667",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249049,7 +249162,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.6-T"
           }
         ],
-        tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style"],
+        tags: [
+          "C4",
+          "C4.6",
+          "definition",
+          "C4.6-T",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249060,40 +249180,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000214",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.6-T: derivatives and function approximation; linear approximation and local tangent-line approximation. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C4.6-T: Choose the reliable linear-approximation workflow.",
+        promptLatex: "f(x)\\approx f(a)+f'(a)(x-a)",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002133-3",
+            id: "00000007-0000-4000-8000-000000002133-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Choose a nearby input where $f(a)$ and $f'(a)$ are easy to compute, then use the tangent line."
           },
           {
-            id: "00000007-0000-4000-8000-000000002133-4",
+            id: "00000007-0000-4000-8000-000000002133-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "Always approximate by rounding the input and ignoring the derivative."
           },
           {
-            id: "00000007-0000-4000-8000-000000002133-5",
+            id: "00000007-0000-4000-8000-000000002133-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "Use a tangent line at the target input before knowing the exact value."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002133-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002133-a"]
         },
         hints: [
-          "Use the definition role and the section C4.6 Function approximation.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The derivative adds first-order correction to the rough nearby value.",
+        solutionLatex: "\\text{nearby clean input plus tangent line}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249102,7 +249221,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.6-T"
           }
         ],
-        tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style"],
+        tags: [
+          "C4",
+          "C4.6",
+          "definition",
+          "C4.6-T",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249111,23 +249237,34 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000214",
-        kind: "vector",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Vector answer. C4.6-T: derivatives and function approximation; linear approximation and local tangent-line approximation. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+          "C4.6-T: Fill the tangent approximation for $\\sqrt[3]{8.01}$ at $8$.",
+        promptLatex: "\\sqrt[3]{8.01}",
         validation: {
-          kind: "vector",
-          expected: [1, 4, 11],
-          tolerance: 0.001
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000021491",
+              promptMarkdown: "Derivative value at $8$.",
+              acceptedLatex: ["\\frac{1}{12}"],
+              hintMarkdown: "For $f(x)=x^{1/3}$, evaluate $f'(8)$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000021492",
+              promptMarkdown: "Linear approximation.",
+              acceptedLatex: ["2+\\frac{0.01}{12}"],
+              hintMarkdown: "Use $f(8)+f'(8)(8.01-8)$."
+            }
+          ]
         },
         hints: [
-          "Use the definition role and the section C4.6 Function approximation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,4,11)",
+        solutionMarkdown: "$f(8)=2$ and $f'(8)=1/12$, so the correction is $0.01/12$.",
+        solutionLatex: "2+\\frac{0.01}{12}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249136,7 +249273,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.6-T"
           }
         ],
-        tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style"],
+        tags: [
+          "C4",
+          "C4.6",
+          "definition",
+          "C4.6-T",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249145,23 +249289,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000214",
-        kind: "vector",
+        kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Vector answer. C4.6-T: derivatives and function approximation; linear approximation and local tangent-line approximation. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+          "C4.6-T: Type the point-gradient tangent-line equation at $x=a$.",
+        promptLatex: "\\text{tangent at }a",
         validation: {
-          kind: "vector",
-          expected: [1, 5, 11],
-          tolerance: 0.001
+          kind: "latex",
+          acceptedLatex: ["y-f(a)=f'(a)(x-a)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C4.6 Function approximation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,5,11)",
+          "The tangent line is the linear model used for local approximation.",
+        solutionLatex: "y-f(a)=f'(a)(x-a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249170,7 +249314,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.6-T"
           }
         ],
-        tags: ["C4", "C4.6", "definition", "C4.6-T", "exam-style"],
+        tags: [
+          "C4",
+          "C4.6",
+          "definition",
+          "C4.6-T",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249181,21 +249332,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000215",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.6-C: approximate function values using derivatives. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.6-C: Type the linear approximation to $f(x)$ near $x=a$.",
+        promptLatex: "f(x)\\approx",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f(a)+f'(a)(x-a)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.6 Function approximation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "This is the tangent-line approximation to the graph near $a$.",
+        solutionLatex: "f(a)+f'(a)(x-a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249204,7 +249354,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.6-C"
           }
         ],
-        tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.6",
+          "computation",
+          "C4.6-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249216,20 +249373,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C4.6-C: approximate function values using derivatives. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+          "C4.6-C: Enter the tangent-line approximation $3+\\frac{1}{6000}$ as a decimal.",
+        promptLatex: "\\sqrt{9.001}\\approx3+\\frac{1}{6000}",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: 3.0001666667,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C4.6 Function approximation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+        solutionMarkdown: "Using $f(x)=\\sqrt{x}$ at $a=9$ gives $3+(9.001-9)/6$.",
+        solutionLatex: "3.0001666667",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249238,7 +249394,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.6-C"
           }
         ],
-        tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.6",
+          "computation",
+          "C4.6-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249249,40 +249412,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000215",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.6-C: approximate function values using derivatives. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C4.6-C: Choose the reliable linear-approximation workflow.",
+        promptLatex: "f(x)\\approx f(a)+f'(a)(x-a)",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002143-3",
+            id: "00000007-0000-4000-8000-000000002143-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Choose a nearby input where $f(a)$ and $f'(a)$ are easy to compute, then use the tangent line."
           },
           {
-            id: "00000007-0000-4000-8000-000000002143-4",
+            id: "00000007-0000-4000-8000-000000002143-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "Always approximate by rounding the input and ignoring the derivative."
           },
           {
-            id: "00000007-0000-4000-8000-000000002143-5",
+            id: "00000007-0000-4000-8000-000000002143-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "Use a tangent line at the target input before knowing the exact value."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002143-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002143-a"]
         },
         hints: [
-          "Use the computation role and the section C4.6 Function approximation.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The derivative adds first-order correction to the rough nearby value.",
+        solutionLatex: "\\text{nearby clean input plus tangent line}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249291,7 +249453,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.6-C"
           }
         ],
-        tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.6",
+          "computation",
+          "C4.6-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249300,23 +249469,34 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000215",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.6-C: approximate function values using derivatives. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.6-C: Fill the tangent approximation for $\\sqrt[3]{8.01}$ at $8$.",
+        promptLatex: "\\sqrt[3]{8.01}",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000021591",
+              promptMarkdown: "Derivative value at $8$.",
+              acceptedLatex: ["\\frac{1}{12}"],
+              hintMarkdown: "For $f(x)=x^{1/3}$, evaluate $f'(8)$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000021592",
+              promptMarkdown: "Linear approximation.",
+              acceptedLatex: ["2+\\frac{0.01}{12}"],
+              hintMarkdown: "Use $f(8)+f'(8)(8.01-8)$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C4.6 Function approximation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "$f(8)=2$ and $f'(8)=1/12$, so the correction is $0.01/12$.",
+        solutionLatex: "2+\\frac{0.01}{12}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249325,7 +249505,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.6-C"
           }
         ],
-        tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.6",
+          "computation",
+          "C4.6-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249337,20 +249524,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.6-C: approximate function values using derivatives. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.6-C: Type the point-gradient tangent-line equation at $x=a$.",
+        promptLatex: "\\text{tangent at }a",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["y-f(a)=f'(a)(x-a)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.6 Function approximation.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The tangent line is the linear model used for local approximation.",
+        solutionLatex: "y-f(a)=f'(a)(x-a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249359,7 +249546,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.6-C"
           }
         ],
-        tags: ["C4", "C4.6", "computation", "C4.6-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.6",
+          "computation",
+          "C4.6-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249371,20 +249565,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.7-A: derivatives and rates of change, including related-rate style interpretations. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.7-A: Type the chain-rule relation connecting $dV/dt$, $dV/dr$, and $dr/dt$.",
+        promptLatex: "V=V(r),\\quad r=r(t)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the application role and the section C4.7 Rates of change.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Volume changes with time through the changing radius.",
+        solutionLatex: "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249393,7 +249586,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.7-A"
           }
         ],
-        tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style"],
+        tags: [
+          "C4",
+          "C4.7",
+          "application",
+          "C4.7-A",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249405,20 +249605,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C4.7-A: derivatives and rates of change, including related-rate style interpretations. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+          "C4.7-A: For the balloon example, enter the coefficient of $\\pi$ in $\\frac{dV}{dt}$.",
+        promptLatex: "V=\\frac43\\pi r^3,\\quad \\frac{dr}{dt}=6,\\quad r=20",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: 9600,
           tolerance: 0.001
         },
         hints: [
-          "Use the application role and the section C4.7 Rates of change.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+          "$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}=4\\pi(20)^2(6)=9600\\pi$.",
+        solutionLatex: "9600\\pi",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249427,7 +249627,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.7-A"
           }
         ],
-        tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style"],
+        tags: [
+          "C4",
+          "C4.7",
+          "application",
+          "C4.7-A",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249438,40 +249645,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000216",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.7-A: derivatives and rates of change, including related-rate style interpretations. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "model\\to result",
+        promptMarkdown: "C4.7-A: Choose the correct related-rates workflow.",
+        promptLatex: "\\text{related rates}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002153-3",
+            id: "00000007-0000-4000-8000-000000002153-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Define variables, write known rates, write the relation, differentiate with respect to time, then substitute."
           },
           {
-            id: "00000007-0000-4000-8000-000000002153-4",
+            id: "00000007-0000-4000-8000-000000002153-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Substitute all numbers first, then differentiate constants."
           },
           {
-            id: "00000007-0000-4000-8000-000000002153-5",
+            id: "00000007-0000-4000-8000-000000002153-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "Differentiate with respect to the wrong variable and ignore units."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002153-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002153-a"]
         },
         hints: [
-          "Use the application role and the section C4.7 Rates of change.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Substitution comes after differentiating the relation.",
+        solutionLatex: "\\text{variables}\\to\\text{relation}\\to\\frac{d}{dt}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249480,7 +249684,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.7-A"
           }
         ],
-        tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style"],
+        tags: [
+          "C4",
+          "C4.7",
+          "application",
+          "C4.7-A",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249489,23 +249700,34 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000216",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.7-A: derivatives and rates of change, including related-rate style interpretations. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.7-A: Fill the moving-points related-rate calculation for $x=30$, $y=40$, $dx/dt=5$, $dy/dt=10$.",
+        promptLatex: "s^2=x^2+y^2",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000021691",
+              promptMarkdown: "Distance $s$ at the instant.",
+              acceptedLatex: ["50"],
+              hintMarkdown: "Use the $30$-$40$-$50$ triangle."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000021692",
+              promptMarkdown: "Value of $ds/dt$.",
+              acceptedLatex: ["11"],
+              hintMarkdown: "Use $s\\frac{ds}{dt}=x\\frac{dx}{dt}+y\\frac{dy}{dt}$."
+            }
+          ]
         },
         hints: [
-          "Use the application role and the section C4.7 Rates of change.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "$50\\frac{ds}{dt}=30(5)+40(10)$, so $ds/dt=11$.",
+        solutionLatex: "\\frac{ds}{dt}=11",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249514,7 +249736,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.7-A"
           }
         ],
-        tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style"],
+        tags: [
+          "C4",
+          "C4.7",
+          "application",
+          "C4.7-A",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249526,20 +249755,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.7-A: derivatives and rates of change, including related-rate style interpretations. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.7-A: For an equilateral triangle with side $a$ increasing at rate $r$, type $dA/dt$.",
+        promptLatex: "A=\\frac{\\sqrt3}{4}a^2,\\quad \\frac{da}{dt}=r",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac{\\sqrt3}{2}ar"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the application role and the section C4.7 Rates of change.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "Differentiate $A=\\frac{\\sqrt3}{4}a^2$ with respect to time.",
+        solutionLatex: "\\frac{\\sqrt3}{2}ar",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249548,7 +249777,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.7-A"
           }
         ],
-        tags: ["C4", "C4.7", "application", "C4.7-A", "exam-style"],
+        tags: [
+          "C4",
+          "C4.7",
+          "application",
+          "C4.7-A",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249560,20 +249796,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.7-C: translate physical/geometric rate statements into derivative equations. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.7-C: Type the chain-rule relation connecting $dV/dt$, $dV/dr$, and $dr/dt$.",
+        promptLatex: "V=V(r),\\quad r=r(t)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.7 Rates of change.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Volume changes with time through the changing radius.",
+        solutionLatex: "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249582,7 +249817,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.7-C"
           }
         ],
-        tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.7",
+          "computation",
+          "C4.7-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249594,20 +249836,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C4.7-C: translate physical/geometric rate statements into derivative equations. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+          "C4.7-C: For the balloon example, enter the coefficient of $\\pi$ in $\\frac{dV}{dt}$.",
+        promptLatex: "V=\\frac43\\pi r^3,\\quad \\frac{dr}{dt}=6,\\quad r=20",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: 9600,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C4.7 Rates of change.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+          "$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}=4\\pi(20)^2(6)=9600\\pi$.",
+        solutionLatex: "9600\\pi",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249616,7 +249858,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.7-C"
           }
         ],
-        tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.7",
+          "computation",
+          "C4.7-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249627,40 +249876,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000217",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.7-C: translate physical/geometric rate statements into derivative equations. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C4.7-C: Choose the correct related-rates workflow.",
+        promptLatex: "\\text{related rates}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002163-3",
+            id: "00000007-0000-4000-8000-000000002163-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Define variables, write known rates, write the relation, differentiate with respect to time, then substitute."
           },
           {
-            id: "00000007-0000-4000-8000-000000002163-4",
+            id: "00000007-0000-4000-8000-000000002163-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Substitute all numbers first, then differentiate constants."
           },
           {
-            id: "00000007-0000-4000-8000-000000002163-5",
+            id: "00000007-0000-4000-8000-000000002163-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "Differentiate with respect to the wrong variable and ignore units."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002163-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002163-a"]
         },
         hints: [
-          "Use the computation role and the section C4.7 Rates of change.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Substitution comes after differentiating the relation.",
+        solutionLatex: "\\text{variables}\\to\\text{relation}\\to\\frac{d}{dt}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249669,7 +249915,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.7-C"
           }
         ],
-        tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.7",
+          "computation",
+          "C4.7-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249678,23 +249931,34 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000217",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.7-C: translate physical/geometric rate statements into derivative equations. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.7-C: Fill the moving-points related-rate calculation for $x=30$, $y=40$, $dx/dt=5$, $dy/dt=10$.",
+        promptLatex: "s^2=x^2+y^2",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000021791",
+              promptMarkdown: "Distance $s$ at the instant.",
+              acceptedLatex: ["50"],
+              hintMarkdown: "Use the $30$-$40$-$50$ triangle."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000021792",
+              promptMarkdown: "Value of $ds/dt$.",
+              acceptedLatex: ["11"],
+              hintMarkdown: "Use $s\\frac{ds}{dt}=x\\frac{dx}{dt}+y\\frac{dy}{dt}$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C4.7 Rates of change.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "$50\\frac{ds}{dt}=30(5)+40(10)$, so $ds/dt=11$.",
+        solutionLatex: "\\frac{ds}{dt}=11",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249703,7 +249967,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.7-C"
           }
         ],
-        tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.7",
+          "computation",
+          "C4.7-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249715,20 +249986,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.7-C: translate physical/geometric rate statements into derivative equations. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.7-C: For an equilateral triangle with side $a$ increasing at rate $r$, type $dA/dt$.",
+        promptLatex: "A=\\frac{\\sqrt3}{4}a^2,\\quad \\frac{da}{dt}=r",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac{\\sqrt3}{2}ar"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.7 Rates of change.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "Differentiate $A=\\frac{\\sqrt3}{4}a^2$ with respect to time.",
+        solutionLatex: "\\frac{\\sqrt3}{2}ar",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249737,7 +250008,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.7-C"
           }
         ],
-        tags: ["C4", "C4.7", "computation", "C4.7-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.7",
+          "computation",
+          "C4.7-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249749,20 +250027,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.8-D: local maximum, local minimum and stationary points; critical point where introduced. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.8-D: Type the derivative conclusion at an interior differentiable local extremum $c$.",
+        promptLatex: "\\text{interior differentiable local extremum}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f'(c)=0"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C4.8 Stationary points.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The tangent is horizontal at an interior differentiable local maximum or minimum.",
+        solutionLatex: "f'(c)=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249771,7 +250049,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-D"
           }
         ],
-        tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style"],
+        tags: [
+          "C4",
+          "C4.8",
+          "definition",
+          "C4.8-D",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249783,20 +250068,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C4.8-D: local maximum, local minimum and stationary points; critical point where introduced. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+          "C4.8-D: Enter the number of stationary points from $f'(x)=20x^2(x+2)(x-3)$.",
+        promptLatex: "f'(x)=20x^2(x+2)(x-3)",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: 3,
           tolerance: 0.001
         },
         hints: [
-          "Use the definition role and the section C4.8 Stationary points.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+        solutionMarkdown: "The zeros are $x=-2$, $x=0$, and $x=3$.",
+        solutionLatex: "3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249805,7 +250089,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-D"
           }
         ],
-        tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style"],
+        tags: [
+          "C4",
+          "C4.8",
+          "definition",
+          "C4.8-D",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249816,40 +250107,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000218",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.8-D: local maximum, local minimum and stationary points; critical point where introduced. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C4.8-D: Choose the correct stationary-point warning.",
+        promptLatex: "f'(c)=0",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002173-3",
+            id: "00000007-0000-4000-8000-000000002173-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "$f'(c)=0$ is necessary for an interior differentiable local extremum, but it is not sufficient."
           },
           {
-            id: "00000007-0000-4000-8000-000000002173-4",
+            id: "00000007-0000-4000-8000-000000002173-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Every stationary point is a local maximum or minimum."
           },
           {
-            id: "00000007-0000-4000-8000-000000002173-5",
+            id: "00000007-0000-4000-8000-000000002173-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Local extrema can never occur where the derivative is zero."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002173-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002173-a"]
         },
         hints: [
-          "Use the definition role and the section C4.8 Stationary points.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "C4 finds candidates; later chapters classify them systematically.",
+        solutionLatex: "\\text{necessary, not sufficient}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249858,7 +250146,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-D"
           }
         ],
-        tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style"],
+        tags: [
+          "C4",
+          "C4.8",
+          "definition",
+          "C4.8-D",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249867,23 +250162,34 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000218",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.8-D: local maximum, local minimum and stationary points; critical point where introduced. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.8-D: Fill the stationary-point calculation.",
+        promptLatex: "f(x)=4x^5-5x^4-40x^3-2",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000021891",
+              promptMarkdown: "Factored derivative.",
+              acceptedLatex: ["20x^2(x+2)(x-3)"],
+              hintMarkdown: "Differentiate and factor."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000021892",
+              promptMarkdown: "Stationary $x$-values.",
+              acceptedLatex: ["-2,0,3", "0,-2,3", "-2,3,0"],
+              hintMarkdown: "Set each factor equal to zero."
+            }
+          ]
         },
         hints: [
-          "Use the definition role and the section C4.8 Stationary points.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "Stationary points are where the derivative exists and equals zero.",
+        solutionLatex: "x=-2,0,3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249892,7 +250198,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-D"
           }
         ],
-        tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style"],
+        tags: [
+          "C4",
+          "C4.8",
+          "definition",
+          "C4.8-D",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249903,21 +250216,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000218",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.8-D: local maximum, local minimum and stationary points; critical point where introduced. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.8-D: Type the local-minimum inequality near $c$.",
+        promptLatex: "\\text{local minimum at }c",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f(c)\\le f(x)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C4.8 Stationary points.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "A local minimum is no larger than nearby function values.",
+        solutionLatex: "f(c)\\le f(x)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249926,7 +250237,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-D"
           }
         ],
-        tags: ["C4", "C4.8", "definition", "C4.8-D", "exam-style"],
+        tags: [
+          "C4",
+          "C4.8",
+          "definition",
+          "C4.8-D",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -249938,20 +250256,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 2,
         promptMarkdown:
-          "Typed LaTeX answer. C4.8-H: derivative-zero necessary condition for interior extrema. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.8-H: Type the derivative conclusion at an interior differentiable local extremum $c$.",
+        promptLatex: "\\text{interior differentiable local extremum}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f'(c)=0"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C4.8 Stationary points.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The tangent is horizontal at an interior differentiable local maximum or minimum.",
+        solutionLatex: "f'(c)=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249960,7 +250278,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-H"
           }
         ],
-        tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style"],
+        tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -249972,20 +250290,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 2,
         promptMarkdown:
-          "Exam-style computation. C4.8-H: derivative-zero necessary condition for interior extrema. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "14",
+          "C4.8-H: Enter the number of stationary points from $f'(x)=20x^2(x+2)(x-3)$.",
+        promptLatex: "f'(x)=20x^2(x+2)(x-3)",
         validation: {
           kind: "numeric",
-          expected: 14,
+          expected: 3,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C4.8 Stationary points.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "14",
+        solutionMarkdown: "The zeros are $x=-2$, $x=0$, and $x=3$.",
+        solutionLatex: "3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -249994,7 +250311,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-H"
           }
         ],
-        tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style"],
+        tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -250005,40 +250322,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000219",
         kind: "mcq",
         difficulty: 2,
-        promptMarkdown:
-          "Concept discrimination. C4.8-H: derivative-zero necessary condition for interior extrema. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C4.8-H: Choose the correct stationary-point warning.",
+        promptLatex: "f'(c)=0",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002183-3",
+            id: "00000007-0000-4000-8000-000000002183-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "$f'(c)=0$ is necessary for an interior differentiable local extremum, but it is not sufficient."
           },
           {
-            id: "00000007-0000-4000-8000-000000002183-4",
+            id: "00000007-0000-4000-8000-000000002183-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Every stationary point is a local maximum or minimum."
           },
           {
-            id: "00000007-0000-4000-8000-000000002183-5",
+            id: "00000007-0000-4000-8000-000000002183-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Local extrema can never occur where the derivative is zero."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002183-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002183-a"]
         },
         hints: [
-          "Use the theorem role and the section C4.8 Stationary points.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "C4 finds candidates; later chapters classify them systematically.",
+        solutionLatex: "\\text{necessary, not sufficient}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250047,7 +250361,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-H"
           }
         ],
-        tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style"],
+        tags: ["C4", "C4.8", "theorem", "C4.8-H", "exam-style", "authored-c4-practice"],
         isExtension: false
       },
       {
@@ -250059,20 +250373,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C4.8-C: find and classify stationary points at an introductory level. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.8-C: Type the derivative conclusion at an interior differentiable local extremum $c$.",
+        promptLatex: "\\text{interior differentiable local extremum}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f'(c)=0"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.8 Stationary points.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The tangent is horizontal at an interior differentiable local maximum or minimum.",
+        solutionLatex: "f'(c)=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250081,7 +250395,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-C"
           }
         ],
-        tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.8",
+          "computation",
+          "C4.8-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -250093,20 +250414,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C4.8-C: find and classify stationary points at an introductory level. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "13",
+          "C4.8-C: Enter the number of stationary points from $f'(x)=20x^2(x+2)(x-3)$.",
+        promptLatex: "f'(x)=20x^2(x+2)(x-3)",
         validation: {
           kind: "numeric",
-          expected: 13,
+          expected: 3,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C4.8 Stationary points.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "13",
+        solutionMarkdown: "The zeros are $x=-2$, $x=0$, and $x=3$.",
+        solutionLatex: "3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250115,7 +250435,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-C"
           }
         ],
-        tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.8",
+          "computation",
+          "C4.8-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -250126,40 +250453,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000220",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C4.8-C: find and classify stationary points at an introductory level. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C4.8-C: Choose the correct stationary-point warning.",
+        promptLatex: "f'(c)=0",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002193-3",
+            id: "00000007-0000-4000-8000-000000002193-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "$f'(c)=0$ is necessary for an interior differentiable local extremum, but it is not sufficient."
           },
           {
-            id: "00000007-0000-4000-8000-000000002193-4",
+            id: "00000007-0000-4000-8000-000000002193-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Every stationary point is a local maximum or minimum."
           },
           {
-            id: "00000007-0000-4000-8000-000000002193-5",
+            id: "00000007-0000-4000-8000-000000002193-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Local extrema can never occur where the derivative is zero."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002193-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002193-a"]
         },
         hints: [
-          "Use the computation role and the section C4.8 Stationary points.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "C4 finds candidates; later chapters classify them systematically.",
+        solutionLatex: "\\text{necessary, not sufficient}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250168,7 +250492,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-C"
           }
         ],
-        tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.8",
+          "computation",
+          "C4.8-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -250177,23 +250508,34 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000011",
         subTopicId: "00000003-0000-4000-8000-000000000220",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.8-C: find and classify stationary points at an introductory level. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.8-C: Fill the stationary-point calculation.",
+        promptLatex: "f(x)=4x^5-5x^4-40x^3-2",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000022091",
+              promptMarkdown: "Factored derivative.",
+              acceptedLatex: ["20x^2(x+2)(x-3)"],
+              hintMarkdown: "Differentiate and factor."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000022092",
+              promptMarkdown: "Stationary $x$-values.",
+              acceptedLatex: ["-2,0,3", "0,-2,3", "-2,3,0"],
+              hintMarkdown: "Set each factor equal to zero."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C4.8 Stationary points.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "Stationary points are where the derivative exists and equals zero.",
+        solutionLatex: "x=-2,0,3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250202,7 +250544,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-C"
           }
         ],
-        tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.8",
+          "computation",
+          "C4.8-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -250213,21 +250562,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000220",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.8-C: find and classify stationary points at an introductory level. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.8-C: Type the local-minimum inequality near $c$.",
+        promptLatex: "\\text{local minimum at }c",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f(c)\\le f(x)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.8 Stationary points.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "A local minimum is no larger than nearby function values.",
+        solutionLatex: "f(c)\\le f(x)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250236,7 +250583,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.8-C"
           }
         ],
-        tags: ["C4", "C4.8", "computation", "C4.8-C", "exam-style"],
+        tags: [
+          "C4",
+          "C4.8",
+          "computation",
+          "C4.8-C",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -250248,20 +250602,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 2,
         promptMarkdown:
-          "Typed LaTeX answer. C4.9-A: Maple derivative syntax, implicit differentiation, and plotting derivatives. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+          "C4.9-A: Type a Maple-style command for $\\frac{d}{dx}(x^3e^{5x})$.",
+        promptLatex: "\\frac{d}{dx}(x^3e^{5x})",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\texttt{diff}(x^3*exp(5*x),x)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the application role and the section C4.9 Maple notes.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.9 Maple notes: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+        solutionMarkdown: "Use `diff(expression,x)` for a first derivative.",
+        solutionLatex: "\\texttt{diff}(x^3*exp(5*x),x)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250270,7 +250623,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.9-A"
           }
         ],
-        tags: ["C4", "C4.9", "application", "C4.9-A", "exam-style"],
+        tags: [
+          "C4",
+          "C4.9",
+          "application",
+          "C4.9-A",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -250282,20 +250642,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 2,
         promptMarkdown:
-          "Exam-style computation. C4.9-A: Maple derivative syntax, implicit differentiation, and plotting derivatives. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "14",
+          "C4.9-A: In Maple-style syntax, what derivative order does `x$2` request?",
+        promptLatex: "\\texttt{diff}(f(x),x\\$2)",
         validation: {
           kind: "numeric",
-          expected: 14,
+          expected: 2,
           tolerance: 0.001
         },
         hints: [
-          "Use the application role and the section C4.9 Maple notes.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.9 Maple notes: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "14",
+        solutionMarkdown: "`x$2` requests the second derivative with respect to $x$.",
+        solutionLatex: "2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250304,7 +250663,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.9-A"
           }
         ],
-        tags: ["C4", "C4.9", "application", "C4.9-A", "exam-style"],
+        tags: [
+          "C4",
+          "C4.9",
+          "application",
+          "C4.9-A",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -250315,40 +250681,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000221",
         kind: "mcq",
         difficulty: 2,
-        promptMarkdown:
-          "Concept discrimination. C4.9-A: Maple derivative syntax, implicit differentiation, and plotting derivatives. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "model\\to result",
+        promptMarkdown: "C4.9-A: Choose the correct Maple habit for C4.",
+        promptLatex: "\\texttt{diff}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002203-3",
+            id: "00000007-0000-4000-8000-000000002203-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Use Maple output as a computational check, then still identify the derivative rule and simplify."
           },
           {
-            id: "00000007-0000-4000-8000-000000002203-4",
+            id: "00000007-0000-4000-8000-000000002203-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Maple output replaces the need to understand the chain rule."
           },
           {
-            id: "00000007-0000-4000-8000-000000002203-5",
+            id: "00000007-0000-4000-8000-000000002203-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Maple cannot compute higher derivatives."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002203-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002203-a"]
         },
         hints: [
-          "Use the application role and the section C4.9 Maple notes.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.9 Maple notes: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The app remains local-first; symbolic commands support, but do not replace, reasoning.",
+        solutionLatex: "\\text{check and interpret}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250357,7 +250720,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.9-A"
           }
         ],
-        tags: ["C4", "C4.9", "application", "C4.9-A", "exam-style"],
+        tags: [
+          "C4",
+          "C4.9",
+          "application",
+          "C4.9-A",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -250368,21 +250738,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000222",
         kind: "free-form-latex",
         difficulty: 2,
-        promptMarkdown:
-          "Typed LaTeX answer. C4.P-Q: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. State the rule and simplify before evaluating at a point.",
-        promptLatex: "\\frac{d}{dx}x^2",
+        promptMarkdown: "C4.P-Q: Type the C4 practice checklist.",
+        promptLatex: "C4\\text{ checklist}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-          requireEquivalentExpression: true
+          acceptedLatex: [
+            "\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}"
+          ],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C4.P Problems for Chapter 4.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.P Problems for Chapter 4: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "C4 mixes first principles, derivative rules, and interpretation.",
+        solutionLatex:
+          "\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250391,7 +250763,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.P-Q"
           }
         ],
-        tags: ["C4", "C4.P", "computation", "C4.P-Q", "exam-style"],
+        tags: [
+          "C4",
+          "C4.P",
+          "computation",
+          "C4.P-Q",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -250403,20 +250782,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 2,
         promptMarkdown:
-          "Exam-style computation. C4.P-Q: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "14",
+          "C4.P-Q: Enter 1 if differentiability at $a$ implies continuity at $a$, and 0 otherwise.",
+        promptLatex: "f\\text{ differentiable at }a",
         validation: {
           kind: "numeric",
-          expected: 14,
+          expected: 1,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C4.P Problems for Chapter 4.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C4 method from C4.P Problems for Chapter 4: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
-        solutionMarkdown:
-          "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "14",
+        solutionMarkdown: "Differentiability implies continuity.",
+        solutionLatex: "1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250425,7 +250803,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.P-Q"
           }
         ],
-        tags: ["C4", "C4.P", "computation", "C4.P-Q", "exam-style"],
+        tags: [
+          "C4",
+          "C4.P",
+          "computation",
+          "C4.P-Q",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       },
       {
@@ -250436,40 +250821,38 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000222",
         kind: "mcq",
         difficulty: 2,
-        promptMarkdown:
-          "Concept discrimination. C4.P-Q: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C4.P-Q: Choose the safest C4 exam habit.",
+        promptLatex: "\\text{C4 method choice}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002213-3",
+            id: "00000007-0000-4000-8000-000000002213-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Choose the derivative rule, compute cleanly, and interpret the derivative in context."
+              "Use first principles only when requested; otherwise choose the relevant rule or interpretation workflow."
           },
           {
-            id: "00000007-0000-4000-8000-000000002213-4",
+            id: "00000007-0000-4000-8000-000000002213-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "Use first principles for every derivative even when a rule is available."
           },
           {
-            id: "00000007-0000-4000-8000-000000002213-5",
+            id: "00000007-0000-4000-8000-000000002213-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Ignore units and domain once a derivative has been computed."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002213-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002213-a"]
         },
         hints: [
-          "Use the computation role and the section C4.P Problems for Chapter 4.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C4 method from C4.P Problems for Chapter 4: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
+          "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
         ],
         solutionMarkdown:
-          "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "2x",
+          "The required method depends on whether the question asks for proof, computation, tangent, rate, or approximation.",
+        solutionLatex: "\\text{choose method before computing}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -250478,7 +250861,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C4.P-Q"
           }
         ],
-        tags: ["C4", "C4.P", "computation", "C4.P-Q", "exam-style"],
+        tags: [
+          "C4",
+          "C4.P",
+          "computation",
+          "C4.P-Q",
+          "exam-style",
+          "authored-c4-practice"
+        ],
         isExtension: false
       }
     ],
@@ -250695,7 +251085,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002031",
-        title: "C4.1-D answer help",
+        title: "C4.1-D C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250716,7 +251106,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002032",
-        title: "C4.1-D answer help",
+        title: "C4.1-D C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250736,7 +251126,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002033",
-        title: "C4.1-D answer help",
+        title: "C4.1-D C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250756,12 +251146,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002034",
-        title: "C4.1-D answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C4.1-D C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -250777,7 +251166,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002035",
-        title: "C4.1-D answer help",
+        title: "C4.1-D C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250798,7 +251187,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002041",
-        title: "C4.1-C answer help",
+        title: "C4.1-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250819,7 +251208,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002042",
-        title: "C4.1-C answer help",
+        title: "C4.1-C C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250839,7 +251228,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002043",
-        title: "C4.1-C answer help",
+        title: "C4.1-C C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250859,12 +251248,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002044",
-        title: "C4.1-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C4.1-C C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -250880,7 +251268,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002045",
-        title: "C4.1-C answer help",
+        title: "C4.1-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250901,7 +251289,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002051",
-        title: "C4.2-H answer help",
+        title: "C4.2-H C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250922,7 +251310,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002052",
-        title: "C4.2-H answer help",
+        title: "C4.2-H C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250942,7 +251330,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002053",
-        title: "C4.2-H answer help",
+        title: "C4.2-H C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250962,7 +251350,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002054",
-        title: "C4.2-H answer help",
+        title: "C4.2-H C4 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -250982,11 +251370,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002055",
-        title: "C4.2-H answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "C4.2-H C4 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question."
+          "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required."
         ],
         sourceRefs: [
           {
@@ -251002,7 +251391,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002061",
-        title: "C4.2-C answer help",
+        title: "C4.2-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251023,7 +251412,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002062",
-        title: "C4.2-C answer help",
+        title: "C4.2-C C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251043,7 +251432,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002063",
-        title: "C4.2-C answer help",
+        title: "C4.2-C C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251063,12 +251452,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002064",
-        title: "C4.2-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C4.2-C C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -251084,7 +251472,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002065",
-        title: "C4.2-C answer help",
+        title: "C4.2-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251105,7 +251493,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002071",
-        title: "C4.3-P answer help",
+        title: "C4.3-P C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251126,7 +251514,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002072",
-        title: "C4.3-P answer help",
+        title: "C4.3-P C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251146,7 +251534,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002073",
-        title: "C4.3-P answer help",
+        title: "C4.3-P C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251166,7 +251554,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002081",
-        title: "C4.3-H answer help",
+        title: "C4.3-H C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251187,7 +251575,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002082",
-        title: "C4.3-H answer help",
+        title: "C4.3-H C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251207,7 +251595,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002083",
-        title: "C4.3-H answer help",
+        title: "C4.3-H C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251227,7 +251615,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002091",
-        title: "C4.4-T answer help",
+        title: "C4.4-T C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251248,7 +251636,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002092",
-        title: "C4.4-T answer help",
+        title: "C4.4-T C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251268,7 +251656,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002093",
-        title: "C4.4-T answer help",
+        title: "C4.4-T C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251288,12 +251676,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002094",
-        title: "C4.4-T answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C4.4-T C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -251309,7 +251696,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002095",
-        title: "C4.4-T answer help",
+        title: "C4.4-T C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251330,7 +251717,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002101",
-        title: "C4.4-C answer help",
+        title: "C4.4-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251352,8 +251739,8 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002102",
-        title: "C4.4-C answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C4.4-C C4 answer help",
+        examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
@@ -251373,7 +251760,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002103",
-        title: "C4.4-C answer help",
+        title: "C4.4-C C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251394,8 +251781,8 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002104",
-        title: "C4.4-C answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C4.4-C C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
@@ -251415,11 +251802,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002105",
-        title: "C4.4-C answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C4.4-C C4 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required.",
           "Mixing vector components with scalar magnitudes."
         ],
         sourceRefs: [
@@ -251436,7 +251824,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002111",
-        title: "C4.5-H answer help",
+        title: "C4.5-H C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251458,8 +251846,8 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002112",
-        title: "C4.5-H answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C4.5-H C4 answer help",
+        examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
@@ -251479,7 +251867,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002113",
-        title: "C4.5-H answer help",
+        title: "C4.5-H C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251500,7 +251888,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002114",
-        title: "C4.5-H answer help",
+        title: "C4.5-H C4 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251521,11 +251909,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002115",
-        title: "C4.5-H answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "C4.5-H C4 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required.",
           "Mixing vector components with scalar magnitudes."
         ],
         sourceRefs: [
@@ -251542,7 +251931,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002121",
-        title: "C4.5-C answer help",
+        title: "C4.5-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251563,7 +251952,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002122",
-        title: "C4.5-C answer help",
+        title: "C4.5-C C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251583,7 +251972,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002123",
-        title: "C4.5-C answer help",
+        title: "C4.5-C C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251603,12 +251992,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002124",
-        title: "C4.5-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C4.5-C C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -251624,7 +252012,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002125",
-        title: "C4.5-C answer help",
+        title: "C4.5-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251645,7 +252033,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002131",
-        title: "C4.6-T answer help",
+        title: "C4.6-T C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251667,8 +252055,8 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002132",
-        title: "C4.6-T answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C4.6-T C4 answer help",
+        examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
@@ -251688,7 +252076,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002133",
-        title: "C4.6-T answer help",
+        title: "C4.6-T C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251709,8 +252097,8 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002134",
-        title: "C4.6-T answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C4.6-T C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
@@ -251730,11 +252118,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002135",
-        title: "C4.6-T answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C4.6-T C4 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required.",
           "Mixing vector components with scalar magnitudes."
         ],
         sourceRefs: [
@@ -251751,7 +252140,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002141",
-        title: "C4.6-C answer help",
+        title: "C4.6-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251772,7 +252161,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002142",
-        title: "C4.6-C answer help",
+        title: "C4.6-C C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251792,7 +252181,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002143",
-        title: "C4.6-C answer help",
+        title: "C4.6-C C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251812,12 +252201,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002144",
-        title: "C4.6-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C4.6-C C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -251833,7 +252221,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002145",
-        title: "C4.6-C answer help",
+        title: "C4.6-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251854,7 +252242,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002151",
-        title: "C4.7-A answer help",
+        title: "C4.7-A C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251875,7 +252263,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002152",
-        title: "C4.7-A answer help",
+        title: "C4.7-A C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251895,7 +252283,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002153",
-        title: "C4.7-A answer help",
+        title: "C4.7-A C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251915,12 +252303,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002154",
-        title: "C4.7-A answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C4.7-A C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -251936,7 +252323,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002155",
-        title: "C4.7-A answer help",
+        title: "C4.7-A C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251957,7 +252344,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002161",
-        title: "C4.7-C answer help",
+        title: "C4.7-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251978,7 +252365,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002162",
-        title: "C4.7-C answer help",
+        title: "C4.7-C C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -251998,7 +252385,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002163",
-        title: "C4.7-C answer help",
+        title: "C4.7-C C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252018,12 +252405,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002164",
-        title: "C4.7-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C4.7-C C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -252039,7 +252425,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002165",
-        title: "C4.7-C answer help",
+        title: "C4.7-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252060,7 +252446,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002171",
-        title: "C4.8-D answer help",
+        title: "C4.8-D C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252081,7 +252467,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002172",
-        title: "C4.8-D answer help",
+        title: "C4.8-D C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252101,7 +252487,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002173",
-        title: "C4.8-D answer help",
+        title: "C4.8-D C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252121,12 +252507,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002174",
-        title: "C4.8-D answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C4.8-D C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -252142,7 +252527,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002175",
-        title: "C4.8-D answer help",
+        title: "C4.8-D C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252163,7 +252548,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002181",
-        title: "C4.8-H answer help",
+        title: "C4.8-H C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252184,7 +252569,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002182",
-        title: "C4.8-H answer help",
+        title: "C4.8-H C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252204,7 +252589,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002183",
-        title: "C4.8-H answer help",
+        title: "C4.8-H C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252224,7 +252609,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002191",
-        title: "C4.8-C answer help",
+        title: "C4.8-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252245,7 +252630,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002192",
-        title: "C4.8-C answer help",
+        title: "C4.8-C C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252265,7 +252650,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002193",
-        title: "C4.8-C answer help",
+        title: "C4.8-C C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252285,12 +252670,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002194",
-        title: "C4.8-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C4.8-C C4 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -252306,7 +252690,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002195",
-        title: "C4.8-C answer help",
+        title: "C4.8-C C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252327,7 +252711,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002201",
-        title: "C4.9-A answer help",
+        title: "C4.9-A C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252348,7 +252732,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002202",
-        title: "C4.9-A answer help",
+        title: "C4.9-A C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252368,7 +252752,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002203",
-        title: "C4.9-A answer help",
+        title: "C4.9-A C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252388,7 +252772,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002211",
-        title: "C4.P-Q answer help",
+        title: "C4.P-Q C4 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252409,7 +252793,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002212",
-        title: "C4.P-Q answer help",
+        title: "C4.P-Q C4 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252429,7 +252813,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002213",
-        title: "C4.P-Q answer help",
+        title: "C4.P-Q C4 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -252550,13 +252934,13 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         "00000007-0000-4000-8000-000000002031",
         "00000007-0000-4000-8000-000000002032",
         "00000007-0000-4000-8000-000000002033",
-        "00000007-0000-4000-8000-000000002034",
         "00000007-0000-4000-8000-000000002035",
         "00000007-0000-4000-8000-000000002041",
         "00000007-0000-4000-8000-000000002042",
         "00000007-0000-4000-8000-000000002043",
-        "00000007-0000-4000-8000-000000002044",
-        "00000007-0000-4000-8000-000000002045"
+        "00000007-0000-4000-8000-000000002045",
+        "00000007-0000-4000-8000-000000002051",
+        "00000007-0000-4000-8000-000000002052"
       ],
       timeLimitSeconds: 600,
       passingScorePercent: 70,
@@ -252588,20 +252972,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "limit-explorer",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002031",
           "00000007-0000-4000-8000-000000002032",
           "00000007-0000-4000-8000-000000002033",
-          "00000007-0000-4000-8000-000000002034",
           "00000007-0000-4000-8000-000000002035"
         ]
       },
@@ -252622,20 +253006,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "secant-tangent",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002041",
           "00000007-0000-4000-8000-000000002042",
           "00000007-0000-4000-8000-000000002043",
-          "00000007-0000-4000-8000-000000002044",
           "00000007-0000-4000-8000-000000002045"
         ]
       },
@@ -252657,18 +253041,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "proof-step-fill",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002051",
           "00000007-0000-4000-8000-000000002052",
-          "00000007-0000-4000-8000-000000002053"
+          "00000007-0000-4000-8000-000000002053",
+          "00000007-0000-4000-8000-000000002055"
         ]
       },
       {
@@ -252688,20 +253074,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002061",
           "00000007-0000-4000-8000-000000002062",
           "00000007-0000-4000-8000-000000002063",
-          "00000007-0000-4000-8000-000000002064",
           "00000007-0000-4000-8000-000000002065"
         ]
       },
@@ -252719,8 +253105,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "secant-tangent",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [
@@ -252743,8 +253130,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "secant-tangent",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [
@@ -252770,20 +253158,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "implicit-differentiation",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002091",
           "00000007-0000-4000-8000-000000002092",
           "00000007-0000-4000-8000-000000002093",
-          "00000007-0000-4000-8000-000000002094",
           "00000007-0000-4000-8000-000000002095"
         ]
       },
@@ -252800,18 +253188,24 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002104",
           "00000007-0000-4000-8000-000000002105"
         ],
-        questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+        questionKinds: [
+          "free-form-latex",
+          "numeric",
+          "mcq",
+          "step-derivation",
+          "free-form-latex"
+        ],
         questionCount: 5,
         widgetKey: "line-plane-explorer",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002101",
           "00000007-0000-4000-8000-000000002102",
           "00000007-0000-4000-8000-000000002103",
-          "00000007-0000-4000-8000-000000002104",
           "00000007-0000-4000-8000-000000002105"
         ]
       },
@@ -252830,21 +253224,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         ],
         questionKinds: [
           "free-form-latex",
-          "vector",
+          "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "line-plane-explorer",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002111",
           "00000007-0000-4000-8000-000000002112",
-          "00000007-0000-4000-8000-000000002113"
+          "00000007-0000-4000-8000-000000002113",
+          "00000007-0000-4000-8000-000000002115"
         ]
       },
       {
@@ -252864,20 +253260,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002121",
           "00000007-0000-4000-8000-000000002122",
           "00000007-0000-4000-8000-000000002123",
-          "00000007-0000-4000-8000-000000002124",
           "00000007-0000-4000-8000-000000002125"
         ]
       },
@@ -252894,18 +253290,24 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002134",
           "00000007-0000-4000-8000-000000002135"
         ],
-        questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+        questionKinds: [
+          "free-form-latex",
+          "numeric",
+          "mcq",
+          "step-derivation",
+          "free-form-latex"
+        ],
         questionCount: 5,
         widgetKey: "line-plane-explorer",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002131",
           "00000007-0000-4000-8000-000000002132",
           "00000007-0000-4000-8000-000000002133",
-          "00000007-0000-4000-8000-000000002134",
           "00000007-0000-4000-8000-000000002135"
         ]
       },
@@ -252926,20 +253328,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002141",
           "00000007-0000-4000-8000-000000002142",
           "00000007-0000-4000-8000-000000002143",
-          "00000007-0000-4000-8000-000000002144",
           "00000007-0000-4000-8000-000000002145"
         ]
       },
@@ -252960,20 +253362,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "secant-tangent",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002151",
           "00000007-0000-4000-8000-000000002152",
           "00000007-0000-4000-8000-000000002153",
-          "00000007-0000-4000-8000-000000002154",
           "00000007-0000-4000-8000-000000002155"
         ]
       },
@@ -252994,20 +253396,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "secant-tangent",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002161",
           "00000007-0000-4000-8000-000000002162",
           "00000007-0000-4000-8000-000000002163",
-          "00000007-0000-4000-8000-000000002164",
           "00000007-0000-4000-8000-000000002165"
         ]
       },
@@ -253028,20 +253430,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "mvt-optimization",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002171",
           "00000007-0000-4000-8000-000000002172",
           "00000007-0000-4000-8000-000000002173",
-          "00000007-0000-4000-8000-000000002174",
           "00000007-0000-4000-8000-000000002175"
         ]
       },
@@ -253059,8 +253461,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "secant-tangent",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [
@@ -253086,20 +253489,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "mvt-optimization",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002191",
           "00000007-0000-4000-8000-000000002192",
           "00000007-0000-4000-8000-000000002193",
-          "00000007-0000-4000-8000-000000002194",
           "00000007-0000-4000-8000-000000002195"
         ]
       },
@@ -253117,8 +253520,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "maple-sandbox",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [
@@ -253141,8 +253545,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "maple-sandbox",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C4 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [

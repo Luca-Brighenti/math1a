@@ -16,7 +16,8 @@ test("mobile shell has no horizontal overflow and exposes learning workflow", as
   expect(hasHorizontalOverflow).toBe(false);
 
   await page.getByRole("tab", { name: "Worked Examples" }).click();
-  await expect(page.getByText(/Worked example for/).first()).toBeVisible();
+  await expect(page.locator("[role='tabpanel'] article").first()).toBeVisible();
+  await expect(page.locator("[role='tabpanel'] ol li").first()).toBeVisible();
 
   await page.getByRole("tab", { name: "Practice" }).click();
   await expect(page.getByText("Mixed exam-style practice")).toBeVisible();
