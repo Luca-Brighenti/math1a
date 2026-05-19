@@ -90,8 +90,47 @@ describe("math validation", () => {
       validateLatexAnswer("frac{x}{2}", ["\\frac{x}{2}"], false)
     ).resolves.toMatchObject({
       correct: false,
+      feedbackCode: "latex-fraction",
       feedback: "Start fractions with \\frac{numerator}{denominator}."
     });
+  });
+
+  it("checks interval, inequality, and complex LaTeX formats", async () => {
+    await expect(
+      validateAgainstRule(
+        {
+          kind: "latex",
+          acceptedLatex: ["(-\\infty,2]"],
+          answerFormat: "interval",
+          requireEquivalentExpression: false
+        },
+        "(-\\infty,2]"
+      )
+    ).resolves.toMatchObject({ correct: true });
+
+    await expect(
+      validateAgainstRule(
+        {
+          kind: "latex",
+          acceptedLatex: ["x\\leq 2"],
+          answerFormat: "inequality",
+          requireEquivalentExpression: false
+        },
+        "x\\le 2"
+      )
+    ).resolves.toMatchObject({ correct: true });
+
+    await expect(
+      validateAgainstRule(
+        {
+          kind: "latex",
+          acceptedLatex: ["3+4i"],
+          answerFormat: "complex",
+          requireEquivalentExpression: false
+        },
+        "3+4i"
+      )
+    ).resolves.toMatchObject({ correct: true });
   });
 
   it("checks step-derivation answer maps", async () => {
@@ -115,6 +154,14 @@ describe("math validation", () => {
       validateAgainstRule(rule, { "step-1": "2x", "step-2": "f'(x)=2x" })
     ).resolves.toMatchObject({
       correct: true
+    });
+
+    await expect(
+      validateAgainstRule(rule, { "step-1": "x", "step-2": "f'(x)=2x" })
+    ).resolves.toMatchObject({
+      correct: false,
+      feedbackCode: "step-field-error",
+      fieldFeedback: { "step-1": "Check this derivation step." }
     });
   });
 

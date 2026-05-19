@@ -211,6 +211,7 @@ export interface NumericValidationRule {
 export interface LatexValidationRule {
   kind: "latex";
   acceptedLatex: string[];
+  answerFormat?: "expression" | "interval" | "inequality" | "complex";
   normalizedAnswer?: string;
   requireEquivalentExpression: boolean;
 }

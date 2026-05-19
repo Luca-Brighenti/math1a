@@ -68,4 +68,43 @@ describe("QuestionRunner", () => {
 
     expect(await screen.findByText(/Correct\. \+20 XP/)).toBeInTheDocument();
   });
+
+  it("reveals step-specific hints after two misses", async () => {
+    const user = userEvent.setup();
+    const question: Question = {
+      id: "90000000-0000-4000-8000-000000000011",
+      createdAt: "2026-05-18T00:00:00.000Z",
+      updatedAt: "2026-05-18T00:00:00.000Z",
+      topicId: "90000000-0000-4000-8000-000000000012",
+      subTopicId: "90000000-0000-4000-8000-000000000013",
+      kind: "step-derivation",
+      difficulty: 1,
+      promptMarkdown: "Complete the derivative proof.",
+      validation: {
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "90000000-0000-4000-8000-000000000014",
+            promptMarkdown: "Differentiate x^2.",
+            acceptedLatex: ["2x"],
+            hintMarkdown: "Use the power rule."
+          }
+        ]
+      },
+      hints: [],
+      solutionMarkdown: "The derivative is 2x.",
+      sourceRefs: [{ sourceId: "test", sourceFile: "test" }],
+      tags: ["step-test"],
+      isExtension: false
+    };
+
+    render(<QuestionRunner question={question} />);
+
+    await user.type(screen.getByLabelText("Derivation step 1"), "x");
+    await user.click(screen.getByRole("button", { name: /submit/i }));
+    await user.click(screen.getByRole("button", { name: /submit/i }));
+
+    expect(await screen.findByText(/Hint after 2 misses/)).toBeInTheDocument();
+    expect(screen.getAllByText(/Use the power rule/).length).toBeGreaterThan(0);
+  });
 });

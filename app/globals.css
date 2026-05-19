@@ -31,6 +31,25 @@ select {
   font: inherit;
 }
 
+@keyframes math1a-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(-4px);
+  }
+
+  75% {
+    transform: translateX(4px);
+  }
+}
+
+.math1a-shake {
+  animation: math1a-shake 160ms ease-in-out 0s 2;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -39,5 +58,9 @@ select {
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.001ms !important;
+  }
+
+  .math1a-shake {
+    animation: none !important;
   }
 }

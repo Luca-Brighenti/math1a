@@ -2,21 +2,20 @@
 
 import { CheckCircle2, Eye, Lightbulb, Send, XCircle } from "lucide-react";
 import * as React from "react";
-import { Math as InlineMath, MathBlock, MathText } from "@/components/math";
+import { MathBlock, MathText } from "@/components/math";
 import { Button } from "@/components/ui/button";
-import type {
-  JsonObject,
-  JsonValue,
-  Question,
-  QuestionAttempt,
-  UUID,
-  XPEvent
-} from "@/lib/content";
+import type { JsonValue, Question, QuestionAttempt, UUID, XPEvent } from "@/lib/content";
 import { calculateQuestionXpAward } from "@/lib/game";
 import { validateQuestionAnswer } from "@/lib/math/validation";
 import { useGameStore, useProgressStore } from "@/lib/state";
 import { nowIso } from "@/lib/state/defaults";
 import { cn } from "@/lib/utils";
+import {
+  AnswerInput,
+  AnswerInputGuide,
+  defaultAnswerForQuestion,
+  type StepFeedbackState
+} from "./answer-input";
 
 interface QuestionRunnerProps {
   className?: string;
@@ -46,7 +45,17 @@ export function QuestionRunner({
   const [status, setStatus] = React.useState<RunnerStatus>("idle");
   const [feedback, setFeedback] = React.useState("");
   const [awardedXp, setAwardedXp] = React.useState(0);
+  const [fieldFeedback, setFieldFeedback] = React.useState<Record<string, string>>({});
+  const [stepMissesById, setStepMissesById] = React.useState<Record<string, number>>({});
+  const [recentlyIncorrectStepIds, setRecentlyIncorrectStepIds] = React.useState(
+    new Set<string>()
+  );
   const startedAtRef = React.useRef(nowIso());
+  const stepFeedback: StepFeedbackState = {
+    fieldFeedback,
+    missesByStepId: stepMissesById,
+    recentlyIncorrectStepIds
+  };
 
   async function submitAnswer() {
     setStatus("checking");
@@ -106,6 +115,20 @@ export function QuestionRunner({
       addXPEvent(event);
       markQuestionCompleted(question.id);
       setAwardedXp(xpAward.amount);
+      setFieldFeedback({});
+      setRecentlyIncorrectStepIds(new Set());
+    } else {
+      const nextFieldFeedback = outcome.fieldFeedback ?? {};
+      const wrongStepIds = Object.keys(nextFieldFeedback);
+      setFieldFeedback(nextFieldFeedback);
+      setRecentlyIncorrectStepIds(new Set(wrongStepIds));
+      setStepMissesById((previous) => {
+        const next = { ...previous };
+        for (const stepId of wrongStepIds) {
+          next[stepId] = (next[stepId] ?? 0) + 1;
+        }
+        return next;
+      });
     }
 
     setStatus(outcome.correct ? "correct" : "incorrect");
@@ -151,7 +174,12 @@ export function QuestionRunner({
           text={question.promptMarkdown}
         />
         {question.promptLatex ? <MathBlock latex={question.promptLatex} /> : null}
-        {renderAnswerInput(question, answer, setAnswer)}
+        <AnswerInput
+          answer={answer}
+          onAnswerChange={setAnswer}
+          question={question}
+          stepFeedback={stepFeedback}
+        />
       </div>
 
       <AnswerInputGuide answer={answer} question={question} />
@@ -189,13 +217,13 @@ export function QuestionRunner({
           {status === "correct" ? (
             <span className="inline-flex items-center gap-2 text-primary">
               <CheckCircle2 className="size-4" aria-hidden="true" />
-              {feedback} +{awardedXp} XP
+              <MathText text={`${feedback} +${awardedXp} XP`} />
             </span>
           ) : null}
           {status === "incorrect" ? (
             <span className="inline-flex items-center gap-2 text-red-700">
               <XCircle className="size-4" aria-hidden="true" />
-              {feedback}
+              <MathText text={feedback} />
             </span>
           ) : null}
         </div>
@@ -223,212 +251,6 @@ export function QuestionRunner({
   );
 }
 
-function renderAnswerInput(
-  question: Question,
-  answer: JsonValue,
-  setAnswer: React.Dispatch<React.SetStateAction<JsonValue>>
-) {
-  switch (question.kind) {
-    case "mcq":
-      return (
-        <fieldset className="space-y-2">
-          <legend className="sr-only">Answer choices</legend>
-          {question.options?.map((option) => (
-            <label
-              className="flex min-h-11 cursor-pointer items-center gap-3 rounded-md border border-border bg-background px-3 py-2 text-sm has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary/25"
-              key={option.id}
-            >
-              <input
-                checked={answer === option.id}
-                className="size-4 accent-primary"
-                name={question.id}
-                onChange={() => setAnswer(option.id)}
-                type="radio"
-              />
-              <span>{option.label}</span>
-              {option.bodyLatex ? (
-                <InlineMath latex={option.bodyLatex} />
-              ) : (
-                <MathText text={option.bodyMarkdown} />
-              )}
-            </label>
-          ))}
-        </fieldset>
-      );
-    case "numeric":
-      return (
-        <input
-          aria-label="Numeric answer"
-          className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
-          inputMode="decimal"
-          onChange={(event) => setAnswer(event.target.value)}
-          placeholder="0"
-          type="text"
-          value={typeof answer === "string" ? answer : ""}
-        />
-      );
-    case "vector":
-      return (
-        <input
-          aria-label="Vector answer"
-          className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
-          onChange={(event) => setAnswer(event.target.value)}
-          placeholder="1, -2, 3"
-          type="text"
-          value={typeof answer === "string" ? answer : ""}
-        />
-      );
-    case "free-form-latex":
-      return (
-        <textarea
-          aria-label="LaTeX answer"
-          className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
-          onChange={(event) => setAnswer(event.target.value)}
-          placeholder="\\frac{x^2}{2}"
-          value={typeof answer === "string" ? answer : ""}
-        />
-      );
-    case "matrix":
-      return (
-        <textarea
-          aria-label="Matrix answer"
-          className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
-          onChange={(event) => setAnswer(event.target.value)}
-          placeholder="1, 0; 0, 1"
-          value={typeof answer === "string" ? answer : ""}
-        />
-      );
-    case "step-derivation":
-      if (question.validation.kind !== "step-derivation") {
-        return null;
-      }
-
-      return (
-        <fieldset className="space-y-3">
-          <legend className="sr-only">Derivation steps</legend>
-          {question.validation.steps.map((step, index) => {
-            const stepAnswer = isJsonObject(answer) ? answer[step.id] : "";
-            return (
-              <label className="grid gap-2 text-sm" key={step.id}>
-                <span className="font-medium">
-                  Step {index + 1}: <MathText text={step.promptMarkdown} />
-                </span>
-                <textarea
-                  aria-label={`Derivation step ${index + 1}`}
-                  className="min-h-20 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
-                  onChange={(event) => {
-                    const previous = isJsonObject(answer) ? answer : {};
-                    setAnswer({
-                      ...previous,
-                      [step.id]: event.target.value
-                    });
-                  }}
-                  placeholder={step.acceptedLatex[0] ?? "\\text{step}"}
-                  value={typeof stepAnswer === "string" ? stepAnswer : ""}
-                />
-                {step.hintMarkdown ? (
-                  <span className="text-xs text-muted-foreground">
-                    Hint after a miss: <MathText text={step.hintMarkdown} />
-                  </span>
-                ) : null}
-              </label>
-            );
-          })}
-        </fieldset>
-      );
-  }
-}
-
-function AnswerInputGuide({
-  answer,
-  question
-}: {
-  answer: JsonValue;
-  question: Question;
-}) {
-  const showLatexGuide =
-    question.kind === "free-form-latex" || question.kind === "step-derivation";
-  const showMatrixGuide = question.kind === "matrix";
-  const showVectorGuide = question.kind === "vector";
-
-  if (!showLatexGuide && !showMatrixGuide && !showVectorGuide) {
-    return null;
-  }
-
-  return (
-    <div className="mt-3 rounded-md border border-border bg-background px-3 py-3 text-sm">
-      <div className="grid gap-2 sm:grid-cols-3">
-        <span>
-          Fraction{" "}
-          <code className="font-mono">
-            \frac{"{a}"}
-            {"{b}"}
-          </code>
-        </span>
-        <span>
-          Vector <code className="font-mono">(1,-2,3)</code>
-        </span>
-        <span>
-          Matrix <code className="font-mono">1,0;0,1</code>
-        </span>
-        <span>
-          Trig <code className="font-mono">\sin x</code>
-        </span>
-        <span>
-          Limit <code className="font-mono">\lim_{"{x\\to a}"} f(x)</code>
-        </span>
-        <span>
-          Integral <code className="font-mono">\int x\,dx</code>
-        </span>
-      </div>
-      {question.kind === "free-form-latex" &&
-      typeof answer === "string" &&
-      answer.trim().length > 0 ? (
-        <div className="mt-3 rounded border border-border bg-white px-3 py-2">
-          <span className="text-xs text-muted-foreground">Live preview</span>
-          <MathBlock className="mt-2" latex={answer} />
-        </div>
-      ) : null}
-      {showMatrixGuide ? (
-        <p className="mt-3 text-xs text-muted-foreground">
-          Rows are separated by semicolons. A LaTeX matrix such as{" "}
-          <code className="font-mono">
-            \begin{"{pmatrix}"}1&amp;0\\0&amp;1\end{"{pmatrix}"}
-          </code>{" "}
-          is also accepted.
-        </p>
-      ) : null}
-      {showVectorGuide ? (
-        <p className="mt-3 text-xs text-muted-foreground">
-          Use comma-separated components. Brackets, parentheses, and angle brackets are
-          accepted.
-        </p>
-      ) : null}
-    </div>
-  );
-}
-
-function defaultAnswerForQuestion(question: Question): JsonValue {
-  if (question.kind === "mcq") {
-    return question.options?.[0]?.id ?? "";
-  }
-
-  if (
-    question.kind === "step-derivation" &&
-    question.validation.kind === "step-derivation"
-  ) {
-    return Object.fromEntries(
-      question.validation.steps.map((step) => [step.id, ""])
-    ) as JsonObject;
-  }
-
-  return "";
-}
-
 function createUuid(): UUID {
   return crypto.randomUUID();
-}
-
-function isJsonObject(value: JsonValue): value is JsonObject {
-  return typeof value === "object" && value !== null && !Array.isArray(value);
 }

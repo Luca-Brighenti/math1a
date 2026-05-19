@@ -1,6 +1,7 @@
 import type {
   JsonObject,
   JsonValue,
+  LatexValidationRule,
   MatrixValidationRule,
   Question,
   QuestionValidationRule,
@@ -10,9 +11,27 @@ import type {
 
 export interface ValidationOutcome {
   correct: boolean;
+  feedbackCode?: ValidationFeedbackCode;
+  fieldFeedback?: Record<string, string>;
   normalizedAnswer: JsonValue;
   feedback: string;
 }
+
+export type ValidationFeedbackCode =
+  | "correct"
+  | "incorrect"
+  | "invalid-format"
+  | "invalid-number"
+  | "latex-braces"
+  | "latex-fraction"
+  | "latex-sqrt"
+  | "latex-exponent"
+  | "interval-format"
+  | "inequality-format"
+  | "complex-format"
+  | "vector-format"
+  | "matrix-format"
+  | "step-field-error";
 
 type MathScope = Record<string, number>;
 
@@ -40,11 +59,7 @@ export async function validateAgainstRule(
     case "numeric":
       return validateNumeric(rule.expected, rule.tolerance, submittedAnswer);
     case "latex":
-      return validateLatexAnswer(
-        submittedAnswer,
-        rule.acceptedLatex,
-        rule.requireEquivalentExpression
-      );
+      return validateLatexAnswer(submittedAnswer, rule);
     case "vector":
       return validateVector(rule, submittedAnswer);
     case "matrix":
@@ -56,11 +71,22 @@ export async function validateAgainstRule(
 
 export async function validateLatexAnswer(
   submittedAnswer: JsonValue,
-  acceptedLatex: string[],
-  requireEquivalentExpression: boolean
+  ruleOrAcceptedLatex: LatexValidationRule | string[],
+  requireEquivalentExpression = false,
+  answerFormat: LatexValidationRule["answerFormat"] = "expression"
 ): Promise<ValidationOutcome> {
+  const acceptedLatex = Array.isArray(ruleOrAcceptedLatex)
+    ? ruleOrAcceptedLatex
+    : ruleOrAcceptedLatex.acceptedLatex;
+  const requiresEquivalence = Array.isArray(ruleOrAcceptedLatex)
+    ? requireEquivalentExpression
+    : ruleOrAcceptedLatex.requireEquivalentExpression;
+  const expectedFormat = Array.isArray(ruleOrAcceptedLatex)
+    ? answerFormat
+    : (ruleOrAcceptedLatex.answerFormat ?? "expression");
+
   if (typeof submittedAnswer !== "string") {
-    return fail(submittedAnswer, "Enter a LaTeX expression.");
+    return fail(submittedAnswer, "Enter a LaTeX expression.", "invalid-format");
   }
 
   const normalized = normalizeLatexForComparison(submittedAnswer);
@@ -72,7 +98,22 @@ export async function validateLatexAnswer(
     return pass(submittedAnswer, "Correct.");
   }
 
-  if (requireEquivalentExpression) {
+  if (expectedFormat === "interval" && isEquivalentInterval(submittedAnswer, acceptedLatex)) {
+    return pass(submittedAnswer, "Correct.");
+  }
+
+  if (
+    expectedFormat === "inequality" &&
+    isEquivalentInequality(submittedAnswer, acceptedLatex)
+  ) {
+    return pass(submittedAnswer, "Correct.");
+  }
+
+  if (expectedFormat === "complex" && isEquivalentComplex(submittedAnswer, acceptedLatex)) {
+    return pass(submittedAnswer, "Correct.");
+  }
+
+  if (requiresEquivalence) {
     const equivalent = await isEquivalentLatexExpression(
       submittedAnswer,
       acceptedLatex
@@ -82,9 +123,39 @@ export async function validateLatexAnswer(
     }
   }
 
+  const targetedFeedback = latexMistakeFeedback(submittedAnswer);
+  if (targetedFeedback) {
+    return fail(submittedAnswer, targetedFeedback.message, targetedFeedback.code);
+  }
+
+  if (expectedFormat === "interval") {
+    return fail(
+      submittedAnswer,
+      "Use interval notation such as (-\\infty,2] or [1,3)\\cup(4,\\infty).",
+      "interval-format"
+    );
+  }
+
+  if (expectedFormat === "inequality") {
+    return fail(
+      submittedAnswer,
+      "Write the inequality with a clear variable and relation, for example x\\le 2.",
+      "inequality-format"
+    );
+  }
+
+  if (expectedFormat === "complex") {
+    return fail(
+      submittedAnswer,
+      "Write the complex number in Cartesian, polar, or exponential form with i shown clearly.",
+      "complex-format"
+    );
+  }
+
   return fail(
     submittedAnswer,
-    latexMistakeFeedback(submittedAnswer) ?? "Not quite. Check the algebraic form."
+    "Not quite. Check the algebraic form.",
+    "incorrect"
   );
 }
 
@@ -95,8 +166,10 @@ export function normalizeLatexForComparison(latex: string) {
     .replace(/\\left|\\right/g, "")
     .replace(/\\dfrac|\\tfrac/g, "\\frac")
     .replace(/\\leq?/g, "<=")
+    .replace(/\u2264/g, "<=")
     .replace(/≤/g, "<=")
     .replace(/\\geq?/g, ">=")
+    .replace(/\u2265/g, ">=")
     .replace(/≥/g, ">=")
     .replace(/\\neq/g, "!=")
     .replace(/\\infty/g, "infty")
@@ -108,6 +181,89 @@ export function normalizeLatexForComparison(latex: string) {
     .replace(/\\exp/g, "e^")
     .replace(/\s+/g, "")
     .replace(/[{}]/g, "");
+}
+
+function isEquivalentInterval(candidate: string, acceptedLatex: string[]) {
+  const normalized = normalizeIntervalAnswer(candidate);
+  return acceptedLatex.some(
+    (accepted) => normalized === normalizeIntervalAnswer(accepted)
+  );
+}
+
+function normalizeIntervalAnswer(answer: string) {
+  return normalizeLatexForComparison(answer)
+    .replace(/\\-/g, "-")
+    .replace(/infinity/g, "infty")
+    .replace(/\u221e/g, "infty")
+    .replace(/,/g, ",")
+    .replace(/\u222a/g, "U")
+    .toLowerCase();
+}
+
+function isEquivalentInequality(candidate: string, acceptedLatex: string[]) {
+  const normalized = normalizeInequalityAnswer(candidate);
+  return acceptedLatex.some(
+    (accepted) => normalized === normalizeInequalityAnswer(accepted)
+  );
+}
+
+function normalizeInequalityAnswer(answer: string) {
+  return normalizeLatexForComparison(answer)
+    .replace(/\u2264/g, "<=")
+    .replace(/\u2265/g, ">=")
+    .replace(/=>/g, ">=")
+    .replace(/=</g, "<=")
+    .toLowerCase();
+}
+
+function isEquivalentComplex(candidate: string, acceptedLatex: string[]) {
+  const normalized = normalizeComplexAnswer(candidate);
+  if (acceptedLatex.some((accepted) => normalized === normalizeComplexAnswer(accepted))) {
+    return true;
+  }
+
+  const candidateCartesian = parseCartesianComplex(candidate);
+  if (!candidateCartesian) {
+    return false;
+  }
+
+  return acceptedLatex.some((accepted) => {
+    const expectedCartesian = parseCartesianComplex(accepted);
+    return (
+      expectedCartesian !== null &&
+      closeNumber(candidateCartesian.re, expectedCartesian.re) &&
+      closeNumber(candidateCartesian.im, expectedCartesian.im)
+    );
+  });
+}
+
+function normalizeComplexAnswer(answer: string) {
+  return normalizeLatexForComparison(answer)
+    .replace(/\\mathrm\{i\}/g, "i")
+    .replace(/\\operatorname\{cis\}/g, "cis")
+    .replace(/j/g, "i")
+    .toLowerCase();
+}
+
+function parseCartesianComplex(answer: string) {
+  const normalized = normalizeComplexAnswer(answer)
+    .replace(/\*/g, "")
+    .replace(/\u2212/g, "-");
+  const match = normalized.match(/^([+-]?\d+(?:\.\d+)?)?([+-]\d+(?:\.\d+)?)i$/);
+  if (match) {
+    return {
+      re: Number(match[1] ?? 0),
+      im: Number(match[2])
+    };
+  }
+
+  const pureImaginary = normalized.match(/^([+-]?\d+(?:\.\d+)?)i$/);
+  if (pureImaginary) {
+    return { re: 0, im: Number(pureImaginary[1]) };
+  }
+
+  const real = Number(normalized);
+  return Number.isFinite(real) ? { re: real, im: 0 } : null;
 }
 
 export function parseVectorInput(value: JsonValue): number[] | null {
@@ -150,7 +306,7 @@ function validateMultipleChoice(
 
   return correct
     ? pass(selected, "Correct.")
-    : fail(selected, "Choose the strongest option.");
+    : fail(selected, "Choose the strongest option.", "incorrect");
 }
 
 function validateNumeric(
@@ -166,18 +322,22 @@ function validateNumeric(
         : Number.NaN;
 
   if (!Number.isFinite(numeric)) {
-    return fail(submittedAnswer, "Enter a number.");
+    return fail(submittedAnswer, "Enter a number.", "invalid-number");
   }
 
   return Math.abs(numeric - expected) <= tolerance
     ? pass(numeric, "Correct.")
-    : fail(numeric, "The value is outside the accepted tolerance.");
+    : fail(numeric, "The value is outside the accepted tolerance.", "incorrect");
 }
 
 function validateVector(rule: VectorValidationRule, submittedAnswer: JsonValue) {
   const vector = parseVectorInput(submittedAnswer);
   if (!vector) {
-    return fail(submittedAnswer, "Enter vector components separated by commas.");
+    return fail(
+      submittedAnswer,
+      "Enter vector components separated by commas.",
+      "vector-format"
+    );
   }
 
   const correct =
@@ -188,13 +348,13 @@ function validateVector(rule: VectorValidationRule, submittedAnswer: JsonValue) 
 
   return correct
     ? pass(vector, "Correct.")
-    : fail(vector, "One or more components are off.");
+    : fail(vector, "One or more components are off.", "incorrect");
 }
 
 function validateMatrix(rule: MatrixValidationRule, submittedAnswer: JsonValue) {
   const matrix = parseMatrixInput(submittedAnswer);
   if (!matrix) {
-    return fail(submittedAnswer, "Enter rows separated by semicolons.");
+    return fail(submittedAnswer, "Enter rows separated by semicolons.", "matrix-format");
   }
 
   const correct =
@@ -216,28 +376,39 @@ function validateMatrix(rule: MatrixValidationRule, submittedAnswer: JsonValue) 
 
   return correct
     ? pass(matrix, "Correct.")
-    : fail(matrix, "One or more matrix entries are off.");
+    : fail(matrix, "One or more matrix entries are off.", "incorrect");
 }
 
 function validateStepDerivation(rule: StepValidationRule, submittedAnswer: JsonValue) {
   if (!isJsonObject(submittedAnswer)) {
-    return fail(submittedAnswer, "Fill each derivation step.");
+    return fail(submittedAnswer, "Fill each derivation step.", "step-field-error");
   }
 
+  const fieldFeedback: Record<string, string> = {};
   const allCorrect = rule.steps.every((step) => {
     const value = submittedAnswer[step.id];
-    return (
+    const correct =
       typeof value === "string" &&
       step.acceptedLatex.some(
         (accepted) =>
           normalizeLatexForComparison(value) === normalizeLatexForComparison(accepted)
-      )
-    );
+      );
+
+    if (!correct) {
+      fieldFeedback[step.id] = step.hintMarkdown ?? "Check this derivation step.";
+    }
+
+    return correct;
   });
 
   return allCorrect
     ? pass(submittedAnswer, "Correct.")
-    : fail(submittedAnswer, "At least one derivation step needs revision.");
+    : fail(
+        submittedAnswer,
+        "At least one derivation step needs revision.",
+        "step-field-error",
+        fieldFeedback
+      );
 }
 
 async function isEquivalentLatexExpression(
@@ -338,28 +509,45 @@ function normalizeStructuredInput(value: string) {
     .replace(/&/g, ",");
 }
 
-function latexMistakeFeedback(answer: string) {
+function latexMistakeFeedback(answer: string):
+  | { code: ValidationFeedbackCode; message: string }
+  | null {
   const openBraces = [...answer].filter((character) => character === "{").length;
   const closeBraces = [...answer].filter((character) => character === "}").length;
 
   if (openBraces !== closeBraces) {
-    return "Check your braces: every { needs a matching }.";
+    return {
+      code: "latex-braces",
+      message: "Check your braces: every { needs a matching }."
+    };
   }
 
   if (/(^|[^\\])frac\{/.test(answer)) {
-    return "Start fractions with \\frac{numerator}{denominator}.";
+    return {
+      code: "latex-fraction",
+      message: "Start fractions with \\frac{numerator}{denominator}."
+    };
   }
 
   if (/\\frac(?!\{)/.test(answer)) {
-    return "Use braces after \\frac, for example \\frac{x+1}{2}.";
+    return {
+      code: "latex-fraction",
+      message: "Use braces after \\frac, for example \\frac{x+1}{2}."
+    };
   }
 
   if (/\\sqrt(?!\{)/.test(answer)) {
-    return "Use braces after \\sqrt, for example \\sqrt{x+1}.";
+    return {
+      code: "latex-sqrt",
+      message: "Use braces after \\sqrt, for example \\sqrt{x+1}."
+    };
   }
 
   if (/\^[A-Za-z0-9]{2,}/.test(answer)) {
-    return "Wrap multi-character exponents in braces, for example x^{10}.";
+    return {
+      code: "latex-exponent",
+      message: "Wrap multi-character exponents in braces, for example x^{10}."
+    };
   }
 
   return null;
@@ -380,9 +568,14 @@ function isJsonObject(value: JsonValue): value is JsonObject {
 }
 
 function pass(normalizedAnswer: JsonValue, feedback: string): ValidationOutcome {
-  return { correct: true, normalizedAnswer, feedback };
+  return { correct: true, normalizedAnswer, feedback, feedbackCode: "correct" };
 }
 
-function fail(normalizedAnswer: JsonValue, feedback: string): ValidationOutcome {
-  return { correct: false, normalizedAnswer, feedback };
+function fail(
+  normalizedAnswer: JsonValue,
+  feedback: string,
+  feedbackCode: ValidationFeedbackCode,
+  fieldFeedback?: Record<string, string>
+): ValidationOutcome {
+  return { correct: false, normalizedAnswer, feedback, feedbackCode, fieldFeedback };
 }

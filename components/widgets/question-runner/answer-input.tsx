@@ -1,0 +1,276 @@
+"use client";
+
+import * as React from "react";
+import { Math as InlineMath, MathBlock, MathText } from "@/components/math";
+import type { JsonObject, JsonValue, Question } from "@/lib/content";
+import { cn } from "@/lib/utils";
+
+export interface StepFeedbackState {
+  fieldFeedback?: Record<string, string>;
+  missesByStepId?: Record<string, number>;
+  recentlyIncorrectStepIds?: Set<string>;
+}
+
+interface AnswerInputProps {
+  answer: JsonValue;
+  disabled?: boolean;
+  onAnswerChange: React.Dispatch<React.SetStateAction<JsonValue>>;
+  question: Question;
+  stepFeedback?: StepFeedbackState;
+}
+
+export function AnswerInput({
+  answer,
+  disabled = false,
+  onAnswerChange,
+  question,
+  stepFeedback
+}: AnswerInputProps) {
+  switch (question.kind) {
+    case "mcq":
+      return (
+        <fieldset className="space-y-2" disabled={disabled}>
+          <legend className="sr-only">Answer choices</legend>
+          {question.options?.map((option) => (
+            <label
+              className="flex min-h-11 cursor-pointer items-center gap-3 rounded-md border border-border bg-background px-3 py-2 text-sm has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary/25"
+              key={option.id}
+            >
+              <input
+                checked={answer === option.id}
+                className="size-4 accent-primary"
+                name={question.id}
+                onChange={() => onAnswerChange(option.id)}
+                type="radio"
+              />
+              <span>{option.label}</span>
+              {option.bodyLatex ? (
+                <InlineMath latex={option.bodyLatex} />
+              ) : (
+                <MathText text={option.bodyMarkdown} />
+              )}
+            </label>
+          ))}
+        </fieldset>
+      );
+    case "numeric":
+      return (
+        <input
+          aria-label="Numeric answer"
+          className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+          disabled={disabled}
+          inputMode="decimal"
+          onChange={(event) => onAnswerChange(event.target.value)}
+          placeholder="0"
+          type="text"
+          value={typeof answer === "string" ? answer : ""}
+        />
+      );
+    case "vector":
+      return (
+        <input
+          aria-label="Vector answer"
+          className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+          disabled={disabled}
+          onChange={(event) => onAnswerChange(event.target.value)}
+          placeholder="1, -2, 3"
+          type="text"
+          value={typeof answer === "string" ? answer : ""}
+        />
+      );
+    case "free-form-latex":
+      return (
+        <textarea
+          aria-label="LaTeX answer"
+          className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+          disabled={disabled}
+          onChange={(event) => onAnswerChange(event.target.value)}
+          placeholder="\\frac{x^2}{2}"
+          value={typeof answer === "string" ? answer : ""}
+        />
+      );
+    case "matrix":
+      return (
+        <textarea
+          aria-label="Matrix answer"
+          className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+          disabled={disabled}
+          onChange={(event) => onAnswerChange(event.target.value)}
+          placeholder="1, 0; 0, 1"
+          value={typeof answer === "string" ? answer : ""}
+        />
+      );
+    case "step-derivation":
+      return (
+        <StepDerivationInputs
+          answer={answer}
+          disabled={disabled}
+          onAnswerChange={onAnswerChange}
+          question={question}
+          stepFeedback={stepFeedback}
+        />
+      );
+  }
+}
+
+export function AnswerInputGuide({
+  answer,
+  question
+}: {
+  answer: JsonValue;
+  question: Question;
+}) {
+  const showLatexGuide =
+    question.kind === "free-form-latex" || question.kind === "step-derivation";
+  const showMatrixGuide = question.kind === "matrix";
+  const showVectorGuide = question.kind === "vector";
+
+  if (!showLatexGuide && !showMatrixGuide && !showVectorGuide) {
+    return null;
+  }
+
+  return (
+    <div className="mt-3 rounded-md border border-border bg-background px-3 py-3 text-sm">
+      <div className="grid gap-2 sm:grid-cols-3">
+        <span>
+          Fraction{" "}
+          <code className="font-mono">
+            \frac{"{a}"}
+            {"{b}"}
+          </code>
+        </span>
+        <span>
+          Vector <code className="font-mono">(1,-2,3)</code>
+        </span>
+        <span>
+          Matrix <code className="font-mono">1,0;0,1</code>
+        </span>
+        <span>
+          Trig <code className="font-mono">\sin x</code>
+        </span>
+        <span>
+          Limit <code className="font-mono">\lim_{"{x\\to a}"} f(x)</code>
+        </span>
+        <span>
+          Integral <code className="font-mono">\int x\,dx</code>
+        </span>
+      </div>
+      {question.kind === "free-form-latex" &&
+      typeof answer === "string" &&
+      answer.trim().length > 0 ? (
+        <div className="mt-3 rounded border border-border bg-white px-3 py-2">
+          <span className="text-xs text-muted-foreground">Live preview</span>
+          <MathBlock className="mt-2" latex={answer} />
+        </div>
+      ) : null}
+      {showMatrixGuide ? (
+        <p className="mt-3 text-xs text-muted-foreground">
+          Rows are separated by semicolons. A LaTeX matrix such as{" "}
+          <code className="font-mono">
+            \begin{"{pmatrix}"}1&amp;0\\0&amp;1\end{"{pmatrix}"}
+          </code>{" "}
+          is also accepted.
+        </p>
+      ) : null}
+      {showVectorGuide ? (
+        <p className="mt-3 text-xs text-muted-foreground">
+          Use comma-separated components. Brackets, parentheses, and angle brackets are
+          accepted.
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
+export function defaultAnswerForQuestion(question: Question): JsonValue {
+  if (question.kind === "mcq") {
+    return question.options?.[0]?.id ?? "";
+  }
+
+  if (
+    question.kind === "step-derivation" &&
+    question.validation.kind === "step-derivation"
+  ) {
+    return Object.fromEntries(
+      question.validation.steps.map((step) => [step.id, ""])
+    ) as JsonObject;
+  }
+
+  return "";
+}
+
+function StepDerivationInputs({
+  answer,
+  disabled,
+  onAnswerChange,
+  question,
+  stepFeedback
+}: AnswerInputProps) {
+  if (question.validation.kind !== "step-derivation") {
+    return null;
+  }
+
+  return (
+    <fieldset className="space-y-3" disabled={disabled}>
+      <legend className="sr-only">Derivation steps</legend>
+      {question.validation.steps.map((step, index) => {
+        const stepAnswer = isJsonObject(answer) ? answer[step.id] : "";
+        const value = typeof stepAnswer === "string" ? stepAnswer : "";
+        const misses = stepFeedback?.missesByStepId?.[step.id] ?? 0;
+        const fieldFeedback = stepFeedback?.fieldFeedback?.[step.id];
+        const showHint = misses >= 2 && step.hintMarkdown;
+        const recentlyIncorrect =
+          stepFeedback?.recentlyIncorrectStepIds?.has(step.id) ?? false;
+
+        return (
+          <label className="grid gap-2 text-sm" key={step.id}>
+            <span className="font-medium">
+              Step {index + 1}: <MathText text={step.promptMarkdown} />
+            </span>
+            <textarea
+              aria-describedby={`${step.id}-feedback ${step.id}-preview`}
+              aria-invalid={recentlyIncorrect}
+              aria-label={`Derivation step ${index + 1}`}
+              className={cn(
+                "min-h-20 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20",
+                recentlyIncorrect && "border-red-400 math1a-shake"
+              )}
+              onChange={(event) => {
+                const previous = isJsonObject(answer) ? answer : {};
+                onAnswerChange({
+                  ...previous,
+                  [step.id]: event.target.value
+                });
+              }}
+              placeholder={step.acceptedLatex[0] ?? "\\text{step}"}
+              value={value}
+            />
+            {value.trim().length > 0 ? (
+              <div
+                className="rounded border border-border bg-white px-3 py-2"
+                id={`${step.id}-preview`}
+              >
+                <span className="text-xs text-muted-foreground">Step preview</span>
+                <MathBlock className="mt-2" latex={value} />
+              </div>
+            ) : null}
+            {fieldFeedback ? (
+              <span className="text-xs text-red-700" id={`${step.id}-feedback`}>
+                <MathText text={fieldFeedback} />
+              </span>
+            ) : null}
+            {showHint ? (
+              <span className="text-xs text-muted-foreground">
+                Hint after 2 misses: <MathText text={step.hintMarkdown ?? ""} />
+              </span>
+            ) : null}
+          </label>
+        );
+      })}
+    </fieldset>
+  );
+}
+
+function isJsonObject(value: JsonValue): value is JsonObject {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
