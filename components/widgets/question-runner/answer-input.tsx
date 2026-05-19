@@ -28,7 +28,8 @@ export function AnswerInput({
   question,
   stepFeedback
 }: AnswerInputProps) {
-  const label = (value: string) => (labelPrefix ? `${labelPrefix} ${value}` : value);
+  const label = (value: string) =>
+    labelPrefix ? `${labelPrefix} ${value.toLowerCase()}` : value;
 
   switch (question.kind) {
     case "mcq":
@@ -61,7 +62,7 @@ export function AnswerInput({
     case "numeric":
       return (
         <input
-          aria-label={label("numeric answer")}
+          aria-label={label("Numeric answer")}
           className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
           disabled={disabled}
           inputMode="decimal"
@@ -74,7 +75,7 @@ export function AnswerInput({
     case "vector":
       return (
         <input
-          aria-label={label("vector answer")}
+          aria-label={label("Vector answer")}
           className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}
@@ -97,7 +98,7 @@ export function AnswerInput({
     case "matrix":
       return (
         <textarea
-          aria-label={label("matrix answer")}
+          aria-label={label("Matrix answer")}
           className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}

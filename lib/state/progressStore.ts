@@ -3,6 +3,7 @@ import type {
   ISODateString,
   LocalDateString,
   QuestionAttempt,
+  SRSCard,
   TopicProgressSnapshot,
   UserProgress,
   UUID
@@ -13,9 +14,11 @@ import { createDefaultUserProgress, nowIso } from "./defaults";
 export interface ProgressStoreState {
   progress: UserProgress;
   attemptsById: Record<UUID, QuestionAttempt>;
+  srsCardsById: Record<UUID, SRSCard>;
   isHydrated: boolean;
   setHydrated: (isHydrated: boolean) => void;
   applyProgress: (progress: UserProgress) => void;
+  applySrsCards: (cards: SRSCard[]) => void;
   addXp: (amount: number, updatedAt?: ISODateString) => void;
   setStreakDays: (
     currentStreakDays: number,
@@ -23,6 +26,7 @@ export interface ProgressStoreState {
     updatedAt?: ISODateString
   ) => void;
   upsertAttempt: (attempt: QuestionAttempt) => void;
+  upsertSrsCard: (card: SRSCard) => void;
   setTopicMastery: (topicId: UUID, masteryPercent: number) => void;
   unlockTopic: (topicId: UUID) => void;
   markQuestionCompleted: (questionId: UUID) => void;
@@ -40,9 +44,14 @@ function upsertUnique(values: UUID[], value: UUID) {
 export const useProgressStore = create<ProgressStoreState>()((set) => ({
   progress: createDefaultUserProgress(),
   attemptsById: {},
+  srsCardsById: {},
   isHydrated: false,
   setHydrated: (isHydrated) => set({ isHydrated }),
   applyProgress: (progress) => set({ progress }),
+  applySrsCards: (cards) =>
+    set({
+      srsCardsById: Object.fromEntries(cards.map((card) => [card.id, card]))
+    }),
   addXp: (amount, updatedAt = nowIso()) =>
     set((state) => {
       const totalXp = Math.max(0, state.progress.totalXp + amount);
@@ -70,6 +79,13 @@ export const useProgressStore = create<ProgressStoreState>()((set) => ({
       attemptsById: {
         ...state.attemptsById,
         [attempt.id]: attempt
+      }
+    })),
+  upsertSrsCard: (card) =>
+    set((state) => ({
+      srsCardsById: {
+        ...state.srsCardsById,
+        [card.id]: card
       }
     })),
   setTopicMastery: (topicId, masteryPercent) =>
@@ -120,6 +136,7 @@ export const useProgressStore = create<ProgressStoreState>()((set) => ({
     set({
       progress: createDefaultUserProgress(nowIso()),
       attemptsById: {},
+      srsCardsById: {},
       isHydrated: false
     })
 }));

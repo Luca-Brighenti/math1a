@@ -5,12 +5,13 @@ import {
   BookOpenCheck,
   Download,
   Keyboard,
+  Plus,
   Search,
   Upload,
   UserRound
 } from "lucide-react";
 import * as React from "react";
-import { Math as InlineMath, MathText } from "@/components/math";
+import { Math as InlineMath, MathBlock, MathText } from "@/components/math";
 import { CourseWidgetRenderer } from "@/components/widgets/course-widget-registry";
 import type {
   BossFight,
@@ -19,12 +20,14 @@ import type {
   LessonBlock,
   PracticeSet,
   Question,
+  SRSCard,
   Topic,
   UUID,
   WidgetChallenge,
   WorkedExample
 } from "@/lib/content";
 import type { CourseSearchIndexEntry } from "@/lib/content/fullCourseIndex";
+import { buildDailyWarmupPlan } from "@/lib/game";
 import {
   createProgressBackup,
   makeProfileStorageKey,
@@ -117,6 +120,14 @@ export function CourseLearningWorkspace({
               onDismiss={dismissOnboarding}
             />
           ) : null}
+          <ChapterActionPanel
+            activeTopic={activeTopic}
+            bossFight={bossFights.find((fight) => fight.topicId === activeTopic.id)}
+            lessons={lessons}
+            questions={questions}
+            setTab={setTab}
+            widgetChallenges={widgetChallenges}
+          />
           <div
             aria-label="Lesson sections"
             className="mt-4 flex gap-2 overflow-x-auto"
@@ -172,12 +183,37 @@ export function CourseLearningWorkspace({
 
         <div className="w-full shrink-0 space-y-4 xl:w-80">
           <MasteryDashboard topics={topics} />
+          <DailyWarmupPanel
+            onSelectQuestionIndex={onSelectQuestionIndex}
+            questions={questions}
+          />
           <ProfileBackupPanel />
         </div>
       </div>
     </section>
   );
 }
+
+type SearchFilter =
+  | "all"
+  | "topics"
+  | "definitions"
+  | "theorems"
+  | "proofs"
+  | "examples"
+  | "questions"
+  | "widgets";
+
+const SEARCH_FILTERS: { id: SearchFilter; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "topics", label: "Topics" },
+  { id: "definitions", label: "Definitions" },
+  { id: "theorems", label: "Theorems" },
+  { id: "proofs", label: "Proofs" },
+  { id: "examples", label: "Examples" },
+  { id: "questions", label: "Questions" },
+  { id: "widgets", label: "Widgets" }
+];
 
 function CourseSearch({
   onSelectTopic,
@@ -187,25 +223,30 @@ function CourseSearch({
   searchPool: CourseLearningWorkspaceProps["searchPool"];
 }) {
   const [query, setQuery] = React.useState("");
+  const [filter, setFilter] = React.useState<SearchFilter>("all");
   const normalized = query.trim().toLowerCase();
   const results = React.useMemo(() => {
     if (normalized.length < 2) {
       return [];
     }
 
-    const topicResults = searchPool.topics
-      .filter((topic) =>
-        `${topic.code} ${topic.title} ${topic.summary}`
-          .toLowerCase()
-          .includes(normalized)
-      )
-      .map((topic) => ({
-        id: topic.id,
-        topicId: topic.id,
-        title: `${topic.code} ${topic.title}`,
-        type: "Topic"
-      }));
-    const contentResults = searchPool.entries
+    const topicResults =
+      filter === "all" || filter === "topics"
+        ? searchPool.topics
+            .filter((topic) =>
+              `${topic.code} ${topic.title} ${topic.summary}`
+                .toLowerCase()
+                .includes(normalized)
+            )
+            .map((topic) => ({
+              id: topic.id,
+              topicId: topic.id,
+              title: `${topic.code} ${topic.title}`,
+              type: "Topic"
+            }))
+        : [];
+    const contentResults = (filter === "topics" ? [] : searchPool.entries)
+      .filter((entry) => entryMatchesSearchFilter(entry, filter))
       .filter((entry) =>
         `${entry.chapterCode} ${entry.code} ${entry.title} ${entry.contentType} ${entry.widgetKey} ${entry.qualityStatus}`
           .toLowerCase()
@@ -220,7 +261,7 @@ function CourseSearch({
       }));
 
     return [...topicResults, ...contentResults].slice(0, 12);
-  }, [normalized, searchPool.entries, searchPool.topics]);
+  }, [filter, normalized, searchPool.entries, searchPool.topics]);
 
   return (
     <div className="rounded-md border border-border bg-background p-3">
@@ -237,6 +278,19 @@ function CourseSearch({
           value={query}
         />
       </label>
+      <div className="mt-3 flex gap-2 overflow-x-auto" aria-label="Search filters">
+        {SEARCH_FILTERS.map((item) => (
+          <button
+            aria-pressed={filter === item.id}
+            className="min-h-11 shrink-0 rounded-md border border-border bg-white px-3 py-2 text-xs font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground"
+            key={item.id}
+            onClick={() => setFilter(item.id)}
+            type="button"
+          >
+            {item.label}
+          </button>
+        ))}
+      </div>
       {results.length > 0 ? (
         <div className="mt-3 grid gap-2">
           {results.map((result) => (
@@ -258,6 +312,87 @@ function CourseSearch({
   );
 }
 
+function entryMatchesSearchFilter(
+  entry: CourseSearchIndexEntry,
+  filter: SearchFilter
+) {
+  switch (filter) {
+    case "all":
+      return true;
+    case "topics":
+      return false;
+    case "definitions":
+      return entry.contentType === "definition";
+    case "theorems":
+      return entry.contentType === "theorem";
+    case "proofs":
+      return entry.contentType === "proof";
+    case "examples":
+      return entry.title.toLowerCase().includes("worked examples");
+    case "questions":
+      return entry.title.toLowerCase().includes("practice");
+    case "widgets":
+      return entry.widgetKey !== "active-recall" && entry.widgetKey !== "proof-step-fill";
+  }
+}
+
+function ChapterActionPanel({
+  activeTopic,
+  bossFight,
+  lessons,
+  questions,
+  setTab,
+  widgetChallenges
+}: {
+  activeTopic: Topic;
+  bossFight?: BossFight;
+  lessons: LessonBlock[];
+  questions: Question[];
+  setTab: (tab: LessonTab) => void;
+  widgetChallenges: WidgetChallenge[];
+}) {
+  const progress = useProgressStore((state) => state.progress);
+  const mastery = progress.topicProgress[activeTopic.id]?.masteryPercent ?? 0;
+  const completedQuestions = questions.filter((question) =>
+    progress.completedQuestionIds.includes(question.id)
+  ).length;
+  const nextAction: LessonTab =
+    mastery < 40 ? "learn" : completedQuestions < 3 ? "practice" : bossFight ? "boss" : "review";
+
+  return (
+    <section className="mt-4 rounded-md border border-border bg-background p-3">
+      <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p className="font-semibold">{activeTopic.code} chapter landing</p>
+          <p className="mt-1 text-sm text-muted-foreground">
+            Mastery {Math.round(mastery)}%, {completedQuestions} practice questions
+            completed, {widgetChallenges.length} widget checkpoints.
+          </p>
+        </div>
+        <button
+          className="min-h-11 rounded-md border border-primary bg-primary px-3 py-2 text-sm font-medium text-primary-foreground"
+          onClick={() => setTab(nextAction)}
+          type="button"
+        >
+          Next: {TABS.find((item) => item.id === nextAction)?.label}
+        </button>
+      </div>
+      <div className="mt-3 flex gap-2 overflow-x-auto" aria-label="Lesson leaf navigation">
+        {lessons.map((lesson) => (
+          <a
+            className="min-h-11 shrink-0 rounded-md border border-border bg-white px-3 py-2 text-xs font-medium text-foreground"
+            href={`#lesson-${lesson.id}`}
+            key={lesson.id}
+            onClick={() => setTab("learn")}
+          >
+            {lesson.inventoryCode}
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function OnboardingPanel({
   latexInputExamples,
   onDismiss
@@ -266,6 +401,8 @@ function OnboardingPanel({
   onDismiss: () => void;
 }) {
   const examples = latexInputExamples.slice(0, 6);
+  const [sampleLatex, setSampleLatex] = React.useState("\\frac{x^2+1}{2}");
+  const tutorialComplete = sampleLatex.includes("\\frac") && sampleLatex.includes("{");
 
   return (
     <section className="mt-4 rounded-md border border-primary/30 bg-primary/5 p-3">
@@ -276,17 +413,38 @@ function OnboardingPanel({
             First run setup
           </p>
           <p className="mt-1 text-sm leading-6 text-muted-foreground">
-            Pick a local profile in the right rail, export progress for backups, and
-            type answers with ordinary LaTeX syntax. Progress stays on this device.
+            Create a local profile in the right rail, export progress for backups,
+            and type answers with ordinary LaTeX syntax. Progress stays on this
+            device.
           </p>
         </div>
         <button
           className="min-h-11 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          disabled={!tutorialComplete}
           onClick={onDismiss}
           type="button"
         >
-          Start studying
+          Complete setup
         </button>
+      </div>
+      <div className="mt-3 grid gap-3 rounded-md border border-border bg-white p-3 md:grid-cols-[minmax(0,1fr)_220px]">
+        <label className="grid gap-2 text-sm">
+          Try a LaTeX answer
+          <input
+            aria-label="Onboarding LaTeX practice"
+            className="min-h-11 rounded-md border border-border bg-background px-3 py-2 font-mono"
+            onChange={(event) => setSampleLatex(event.target.value)}
+            value={sampleLatex}
+          />
+          <span className="text-xs text-muted-foreground">
+            Use braces for grouped expressions, for example \frac{"{x+1}"}
+            {"{2}"}.
+          </span>
+        </label>
+        <div>
+          <p className="text-sm font-medium">Rendered preview</p>
+          <MathBlock className="mt-2" latex={sampleLatex} />
+        </div>
       </div>
       <div className="mt-3 grid gap-2 md:grid-cols-2 xl:grid-cols-3">
         {examples.map((example) => (
@@ -383,6 +541,7 @@ function LearnPanel({
         return (
           <article
             className="rounded-md border border-border bg-background p-3"
+            id={`lesson-${lesson.id}`}
             key={lesson.id}
           >
             <div className="flex flex-wrap items-center gap-2">
@@ -596,6 +755,76 @@ function BossSummary({ bossFight }: { bossFight?: BossFight }) {
   );
 }
 
+function DailyWarmupPanel({
+  onSelectQuestionIndex,
+  questions
+}: {
+  onSelectQuestionIndex: (index: number) => void;
+  questions: Question[];
+}) {
+  const progress = useProgressStore((state) => state.progress);
+  const srsCardsById = useProgressStore((state) => state.srsCardsById);
+  const cards = React.useMemo(() => Object.values(srsCardsById), [srsCardsById]);
+  const plan = React.useMemo(
+    () => buildDailyWarmupPlan(cards, questions, progress, new Date(), 5),
+    [cards, progress, questions]
+  );
+  const randomQuestionIndex = plan.randomQuestion
+    ? questions.findIndex((question) => question.id === plan.randomQuestion?.id)
+    : -1;
+
+  return (
+    <section className="rounded-md border border-border bg-background p-3">
+      <h3 className="text-sm font-semibold">Daily Warmup</h3>
+      <p className="mt-2 text-sm leading-6 text-muted-foreground">
+        {plan.dueCards.length} due SRS cards, {cards.length} total cards,{" "}
+        {plan.randomQuestion ? "1 mastered-topic question ready" : "no mastered-topic question yet"}.
+      </p>
+      <div className="mt-3 grid gap-2 text-xs">
+        {plan.dueCards.slice(0, 3).map((card) => (
+          <WarmupCardSummary card={card} key={card.id} questions={questions} />
+        ))}
+      </div>
+      {plan.randomQuestion && randomQuestionIndex >= 0 ? (
+        <button
+          className="mt-3 min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 text-left text-sm"
+          onClick={() => onSelectQuestionIndex(randomQuestionIndex)}
+          type="button"
+        >
+          Start mixed question:{" "}
+          <span className="line-clamp-2">
+            <MathText text={plan.randomQuestion.promptMarkdown} />
+          </span>
+        </button>
+      ) : (
+        <p className="mt-3 rounded border border-border bg-white px-3 py-2 text-xs text-muted-foreground">
+          Complete a few questions correctly to create SRS cards and unlock mastered-topic
+          warmups.
+        </p>
+      )}
+    </section>
+  );
+}
+
+function WarmupCardSummary({
+  card,
+  questions
+}: {
+  card: SRSCard;
+  questions: Question[];
+}) {
+  const question = questions.find((candidate) => candidate.id === card.questionId);
+  return (
+    <div className="rounded border border-border bg-white px-2 py-2">
+      <p className="font-medium">{question?.tags[0] ?? "SRS card"}</p>
+      <p className="mt-1 text-muted-foreground">
+        Due {new Date(card.dueAt).toLocaleDateString()} because SM-2 scheduled this
+        after a correct answer.
+      </p>
+    </div>
+  );
+}
+
 function ReviewPanel({
   activeTopic,
   latexInputExamples,
@@ -685,16 +914,27 @@ function MasteryDashboard({ topics }: { topics: Topic[] }) {
   );
 }
 
+interface LocalProfile {
+  id: string;
+  name: string;
+}
+
+const PROFILE_LIST_KEY = "math1a-study-quest:profiles";
+const ACTIVE_PROFILE_KEY = "math1a-study-quest:active-profile";
+
 function ProfileBackupPanel() {
   const progress = useProgressStore((state) => state.progress);
   const attemptsById = useProgressStore((state) => state.attemptsById);
+  const srsCardsById = useProgressStore((state) => state.srsCardsById);
   const applyProgress = useProgressStore((state) => state.applyProgress);
+  const applySrsCards = useProgressStore((state) => state.applySrsCards);
   const upsertAttempt = useProgressStore((state) => state.upsertAttempt);
   const resetProgress = useProgressStore((state) => state.resetProgress);
   const xpEventsById = useGameStore((state) => state.xpEventsById);
   const achievementsById = useGameStore((state) => state.achievementsById);
   const bossFightAttemptsById = useGameStore((state) => state.bossFightAttemptsById);
   const attempts = React.useMemo(() => Object.values(attemptsById), [attemptsById]);
+  const srsCards = React.useMemo(() => Object.values(srsCardsById), [srsCardsById]);
   const xpEvents = React.useMemo(() => Object.values(xpEventsById), [xpEventsById]);
   const achievements = React.useMemo(
     () => Object.values(achievementsById),
@@ -704,56 +944,88 @@ function ProfileBackupPanel() {
     () => Object.values(bossFightAttemptsById),
     [bossFightAttemptsById]
   );
+  const [profiles, setProfiles] = React.useState<LocalProfile[]>(() =>
+    readProfiles()
+  );
   const [profileId, setProfileId] = React.useState(() => {
     if (typeof window === "undefined") {
       return "default";
     }
 
-    return (
-      window.localStorage.getItem("math1a-study-quest:active-profile") ?? "default"
-    );
+    return window.localStorage.getItem(ACTIVE_PROFILE_KEY) ?? "default";
   });
+  const [newProfileName, setNewProfileName] = React.useState("");
+  const [renameProfileName, setRenameProfileName] = React.useState("");
   const [backupText, setBackupText] = React.useState("");
   const [message, setMessage] = React.useState("");
 
-  function exportBackup() {
-    const backup = createProgressBackup({
+  function buildBackup(activeProfileId = profileId) {
+    return createProgressBackup({
       schemaVersion: 1,
       exportedAt: nowIso(),
-      activeProfileId: profileId,
+      activeProfileId,
       progress,
       attempts,
+      srsCards,
       xpEvents,
       achievements,
       bossFightAttempts
     });
-    setBackupText(backup);
-    window.localStorage.setItem(makeProfileStorageKey(profileId), backup);
-    setMessage("Progress exported and saved to this local profile.");
   }
 
-  function importBackup() {
+  function saveProfiles(nextProfiles: LocalProfile[]) {
+    setProfiles(nextProfiles);
+    window.localStorage.setItem(PROFILE_LIST_KEY, JSON.stringify(nextProfiles));
+  }
+
+  function createProfile() {
+    const name = newProfileName.trim();
+    if (!name) {
+      setMessage("Enter a profile name first.");
+      return;
+    }
+
+    const profile: LocalProfile = {
+      id: `profile-${crypto.randomUUID()}`,
+      name
+    };
+    saveProfiles([...profiles, profile]);
+    setNewProfileName("");
+    switchProfile(profile.id);
+  }
+
+  function renameProfile() {
+    const name = renameProfileName.trim();
+    if (!name) {
+      setMessage("Enter a new profile name first.");
+      return;
+    }
+
+    saveProfiles(
+      profiles.map((profile) =>
+        profile.id === profileId ? { ...profile, name } : profile
+      )
+    );
+    setRenameProfileName("");
+    setMessage("Profile renamed.");
+  }
+
+  function exportBackup() {
+    const backup = buildBackup();
+    setBackupText(backup);
+    window.localStorage.setItem(makeProfileStorageKey(profileId), backup);
+    downloadTextFile(`math1a-${profileId}-backup.json`, backup);
+    setMessage("Progress exported, downloaded, and saved to this local profile.");
+  }
+
+  function importBackupText(value = backupText) {
     try {
-      const parsed = parseProgressBackup(backupText);
-      useProgressStore.setState({ attemptsById: {} });
-      applyProgress(parsed.progress);
-      parsed.attempts.forEach(upsertAttempt);
-      useGameStore.setState({
-        xpEventsById: Object.fromEntries(
-          parsed.xpEvents.map((event) => [event.id, event])
-        ),
-        achievementsById: Object.fromEntries(
-          parsed.achievements.map((achievement) => [achievement.id, achievement])
-        ),
-        bossFightAttemptsById: Object.fromEntries(
-          parsed.bossFightAttempts.map((attempt) => [attempt.id, attempt])
-        )
-      });
+      const parsed = parseProgressBackup(value);
+      applyBackupPayload(parsed);
+      ensureProfileExists(parsed.activeProfileId, parsed.activeProfileId);
       setProfileId(parsed.activeProfileId);
-      window.localStorage.setItem(
-        "math1a-study-quest:active-profile",
-        parsed.activeProfileId
-      );
+      window.localStorage.setItem(ACTIVE_PROFILE_KEY, parsed.activeProfileId);
+      window.localStorage.setItem(makeProfileStorageKey(parsed.activeProfileId), value);
       setMessage("Progress backup imported.");
     } catch (error) {
       setMessage(
@@ -764,31 +1036,52 @@ function ProfileBackupPanel() {
     }
   }
 
+  async function importBackupFile(file: File) {
+    const text = await file.text();
+    setBackupText(text);
+    importBackupText(text);
+  }
+
+  function applyBackupPayload(parsed: ReturnType<typeof parseProgressBackup>) {
+    useProgressStore.setState({ attemptsById: {} });
+    applyProgress(parsed.progress);
+    applySrsCards(parsed.srsCards);
+    parsed.attempts.forEach(upsertAttempt);
+    useGameStore.setState({
+      xpEventsById: Object.fromEntries(
+        parsed.xpEvents.map((event) => [event.id, event])
+      ),
+      achievementsById: Object.fromEntries(
+        parsed.achievements.map((achievement) => [achievement.id, achievement])
+      ),
+      bossFightAttemptsById: Object.fromEntries(
+        parsed.bossFightAttempts.map((attempt) => [attempt.id, attempt])
+      )
+    });
+  }
+
+  function ensureProfileExists(nextProfileId: string, fallbackName: string) {
+    if (profiles.some((profile) => profile.id === nextProfileId)) {
+      return;
+    }
+
+    saveProfiles([...profiles, { id: nextProfileId, name: fallbackName }]);
+  }
+
   function switchProfile(nextProfileId: string) {
+    const currentBackup = buildBackup(profileId);
+    window.localStorage.setItem(makeProfileStorageKey(profileId), currentBackup);
     setProfileId(nextProfileId);
-    window.localStorage.setItem("math1a-study-quest:active-profile", nextProfileId);
+    window.localStorage.setItem(ACTIVE_PROFILE_KEY, nextProfileId);
     const stored = window.localStorage.getItem(makeProfileStorageKey(nextProfileId));
     if (stored) {
       setBackupText(stored);
       try {
-        const parsed = parseProgressBackup(stored);
-        useProgressStore.setState({ attemptsById: {} });
-        applyProgress(parsed.progress);
-        parsed.attempts.forEach(upsertAttempt);
-        useGameStore.setState({
-          xpEventsById: Object.fromEntries(
-            parsed.xpEvents.map((event) => [event.id, event])
-          ),
-          achievementsById: Object.fromEntries(
-            parsed.achievements.map((achievement) => [achievement.id, achievement])
-          ),
-          bossFightAttemptsById: Object.fromEntries(
-            parsed.bossFightAttempts.map((attempt) => [attempt.id, attempt])
-          )
-        });
-        setMessage(`Loaded local profile ${nextProfileId}.`);
+        applyBackupPayload(parseProgressBackup(stored));
+        setMessage(`Loaded local profile ${profileName(profiles, nextProfileId)}.`);
       } catch (error) {
         resetProgress();
+        applySrsCards([]);
         useGameStore.getState().resetGameState();
         setMessage(
           error instanceof Error
@@ -798,8 +1091,10 @@ function ProfileBackupPanel() {
       }
     } else {
       resetProgress();
+      applySrsCards([]);
       useGameStore.getState().resetGameState();
-      setMessage(`Started empty local profile ${nextProfileId}.`);
+      setBackupText("");
+      setMessage(`Started empty local profile ${profileName(profiles, nextProfileId)}.`);
     }
   }
 
@@ -816,11 +1111,48 @@ function ProfileBackupPanel() {
           onChange={(event) => switchProfile(event.target.value)}
           value={profileId}
         >
-          <option value="default">Default</option>
-          <option value="student-a">Student A</option>
-          <option value="student-b">Student B</option>
+          {profiles.map((profile) => (
+            <option key={profile.id} value={profile.id}>
+              {profile.name}
+            </option>
+          ))}
         </select>
       </label>
+      <div className="mt-3 grid gap-2">
+        <label className="grid gap-1 text-xs">
+          New profile
+          <input
+            className="min-h-11 rounded-md border border-border bg-white px-3 py-2"
+            onChange={(event) => setNewProfileName(event.target.value)}
+            placeholder="Student name"
+            value={newProfileName}
+          />
+        </label>
+        <button
+          className="inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium"
+          onClick={createProfile}
+          type="button"
+        >
+          <Plus className="size-4" aria-hidden="true" />
+          Create profile
+        </button>
+        <label className="grid gap-1 text-xs">
+          Rename active profile
+          <input
+            className="min-h-11 rounded-md border border-border bg-white px-3 py-2"
+            onChange={(event) => setRenameProfileName(event.target.value)}
+            placeholder={profileName(profiles, profileId)}
+            value={renameProfileName}
+          />
+        </label>
+        <button
+          className="min-h-11 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium"
+          onClick={renameProfile}
+          type="button"
+        >
+          Rename
+        </button>
+      </div>
       <div className="mt-3 flex flex-wrap gap-2">
         <button
           className="inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium"
@@ -828,27 +1160,81 @@ function ProfileBackupPanel() {
           type="button"
         >
           <Download className="size-4" aria-hidden="true" />
-          Export
+          Export JSON
         </button>
+        <label className="inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium">
+          <Upload className="size-4" aria-hidden="true" />
+          Import file
+          <input
+            accept="application/json"
+            className="sr-only"
+            onChange={(event) => {
+              const file = event.target.files?.[0];
+              if (file) {
+                void importBackupFile(file);
+              }
+            }}
+            type="file"
+          />
+        </label>
         <button
           className="inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium"
-          onClick={importBackup}
+          onClick={() => importBackupText()}
           type="button"
         >
-          <Upload className="size-4" aria-hidden="true" />
-          Import
+          Import text
         </button>
       </div>
       <textarea
         aria-label="Progress backup JSON"
         className="mt-3 min-h-24 w-full rounded-md border border-border bg-white px-3 py-2 font-mono text-xs"
         onChange={(event) => setBackupText(event.target.value)}
-        placeholder="Exported progress JSON appears here."
+        placeholder="Exported progress JSON appears here for recovery."
         value={backupText}
       />
       <p className="mt-2 min-h-5 text-xs text-muted-foreground">{message}</p>
     </section>
   );
+}
+
+function readProfiles(): LocalProfile[] {
+  if (typeof window === "undefined") {
+    return [{ id: "default", name: "Default" }];
+  }
+
+  try {
+    const parsed = JSON.parse(
+      window.localStorage.getItem(PROFILE_LIST_KEY) ?? "[]"
+    ) as LocalProfile[];
+    if (
+      Array.isArray(parsed) &&
+      parsed.every(
+        (profile) =>
+          typeof profile.id === "string" && typeof profile.name === "string"
+      ) &&
+      parsed.length > 0
+    ) {
+      return parsed;
+    }
+  } catch {
+    // A corrupt profile list should not block local study.
+  }
+
+  return [{ id: "default", name: "Default" }];
+}
+
+function profileName(profiles: LocalProfile[], profileId: string) {
+  return profiles.find((profile) => profile.id === profileId)?.name ?? profileId;
+}
+
+function downloadTextFile(filename: string, text: string) {
+  const blob = new Blob([text], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = filename;
+  link.click();
+  URL.revokeObjectURL(url);
 }
 
 function Metric({ label, value }: { label: string; value: React.ReactNode }) {

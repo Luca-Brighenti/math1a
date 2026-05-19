@@ -116,6 +116,7 @@ describe("Stage 1 state stores", () => {
       activeProfileId: "student-a",
       progress,
       attempts: [],
+      srsCards: [],
       xpEvents: [xpEvent],
       achievements: [achievement],
       bossFightAttempts: []
@@ -134,5 +135,21 @@ describe("Stage 1 state stores", () => {
     expect(V4_STORES.widgetChallenges).toContain("widgetKey");
     expect(V4_STORES.answerHelp).toContain("questionId");
     expect(V4_STORES.latexInputExamples).toContain("category");
+  });
+
+  it("accepts older backups that do not include SRS cards", () => {
+    const progress = createDefaultUserProgress("2026-05-18T00:00:00.000Z");
+    const backup = JSON.stringify({
+      schemaVersion: 1,
+      exportedAt: "2026-05-18T00:00:00.000Z",
+      activeProfileId: "student-a",
+      progress,
+      attempts: [],
+      xpEvents: [],
+      achievements: [],
+      bossFightAttempts: []
+    });
+
+    expect(parseProgressBackup(backup).srsCards).toEqual([]);
   });
 });

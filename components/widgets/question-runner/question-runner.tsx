@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import type { JsonValue, Question, QuestionAttempt, UUID, XPEvent } from "@/lib/content";
 import { calculateQuestionXpAward } from "@/lib/game";
 import { validateQuestionAnswer } from "@/lib/math/validation";
+import { createSRSCardFromAttempt } from "@/lib/srs";
 import { useGameStore, useProgressStore } from "@/lib/state";
 import { nowIso } from "@/lib/state/defaults";
 import { cn } from "@/lib/utils";
@@ -35,7 +36,9 @@ export function QuestionRunner({
   const markQuestionCompleted = useProgressStore(
     (state) => state.markQuestionCompleted
   );
+  const srsCardsById = useProgressStore((state) => state.srsCardsById);
   const upsertAttempt = useProgressStore((state) => state.upsertAttempt);
+  const upsertSrsCard = useProgressStore((state) => state.upsertSrsCard);
   const [answer, setAnswer] = React.useState<JsonValue>(() =>
     defaultAnswerForQuestion(question)
   );
@@ -114,6 +117,14 @@ export function QuestionRunner({
 
       addXPEvent(event);
       markQuestionCompleted(question.id);
+      if (!Object.values(srsCardsById).some((card) => card.questionId === question.id)) {
+        upsertSrsCard(
+          createSRSCardFromAttempt(attempt, {
+            id: `srs-${question.id}`,
+            createdAt: completedAt
+          })
+        );
+      }
       setAwardedXp(xpAward.amount);
       setFieldFeedback({});
       setRecentlyIncorrectStepIds(new Set());

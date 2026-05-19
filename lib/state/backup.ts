@@ -2,6 +2,7 @@ import type {
   Achievement,
   BossFightAttempt,
   QuestionAttempt,
+  SRSCard,
   UserProgress,
   XPEvent
 } from "@/lib/content";
@@ -12,6 +13,7 @@ export interface ProgressBackupPayload {
   activeProfileId: string;
   progress: UserProgress;
   attempts: QuestionAttempt[];
+  srsCards: SRSCard[];
   xpEvents: XPEvent[];
   achievements: Achievement[];
   bossFightAttempts: BossFightAttempt[];
@@ -37,7 +39,10 @@ export function parseProgressBackup(value: string): ProgressBackupPayload {
     throw new Error("Invalid MATH1A progress backup.");
   }
 
-  return parsed as ProgressBackupPayload;
+  return {
+    ...(parsed as ProgressBackupPayload),
+    srsCards: Array.isArray(parsed.srsCards) ? parsed.srsCards : []
+  };
 }
 
 export function makeProfileStorageKey(profileId: string) {

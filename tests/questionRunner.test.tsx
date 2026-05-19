@@ -31,6 +31,7 @@ describe("QuestionRunner", () => {
     expect(await screen.findByText(/Correct\. \+10 XP/)).toBeInTheDocument();
     expect(useProgressStore.getState().progress.totalXp).toBe(10);
     expect(Object.keys(useGameStore.getState().xpEventsById)).toHaveLength(1);
+    expect(Object.keys(useProgressStore.getState().srsCardsById)).toHaveLength(1);
   });
 
   it("renders step-derivation inputs and validates the answer map", async () => {
