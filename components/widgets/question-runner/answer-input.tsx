@@ -14,6 +14,7 @@ export interface StepFeedbackState {
 interface AnswerInputProps {
   answer: JsonValue;
   disabled?: boolean;
+  labelPrefix?: string;
   onAnswerChange: React.Dispatch<React.SetStateAction<JsonValue>>;
   question: Question;
   stepFeedback?: StepFeedbackState;
@@ -22,15 +23,18 @@ interface AnswerInputProps {
 export function AnswerInput({
   answer,
   disabled = false,
+  labelPrefix,
   onAnswerChange,
   question,
   stepFeedback
 }: AnswerInputProps) {
+  const label = (value: string) => (labelPrefix ? `${labelPrefix} ${value}` : value);
+
   switch (question.kind) {
     case "mcq":
       return (
         <fieldset className="space-y-2" disabled={disabled}>
-          <legend className="sr-only">Answer choices</legend>
+          <legend className="sr-only">{label("answer choices")}</legend>
           {question.options?.map((option) => (
             <label
               className="flex min-h-11 cursor-pointer items-center gap-3 rounded-md border border-border bg-background px-3 py-2 text-sm has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary/25"
@@ -42,6 +46,7 @@ export function AnswerInput({
                 name={question.id}
                 onChange={() => onAnswerChange(option.id)}
                 type="radio"
+                value={option.id}
               />
               <span>{option.label}</span>
               {option.bodyLatex ? (
@@ -56,7 +61,7 @@ export function AnswerInput({
     case "numeric":
       return (
         <input
-          aria-label="Numeric answer"
+          aria-label={label("numeric answer")}
           className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
           disabled={disabled}
           inputMode="decimal"
@@ -69,7 +74,7 @@ export function AnswerInput({
     case "vector":
       return (
         <input
-          aria-label="Vector answer"
+          aria-label={label("vector answer")}
           className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}
@@ -81,7 +86,7 @@ export function AnswerInput({
     case "free-form-latex":
       return (
         <textarea
-          aria-label="LaTeX answer"
+          aria-label={label("LaTeX answer")}
           className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}
@@ -92,7 +97,7 @@ export function AnswerInput({
     case "matrix":
       return (
         <textarea
-          aria-label="Matrix answer"
+          aria-label={label("matrix answer")}
           className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}
@@ -105,6 +110,7 @@ export function AnswerInput({
         <StepDerivationInputs
           answer={answer}
           disabled={disabled}
+          labelPrefix={labelPrefix}
           onAnswerChange={onAnswerChange}
           question={question}
           stepFeedback={stepFeedback}
@@ -202,6 +208,7 @@ export function defaultAnswerForQuestion(question: Question): JsonValue {
 function StepDerivationInputs({
   answer,
   disabled,
+  labelPrefix,
   onAnswerChange,
   question,
   stepFeedback
@@ -230,7 +237,11 @@ function StepDerivationInputs({
             <textarea
               aria-describedby={`${step.id}-feedback ${step.id}-preview`}
               aria-invalid={recentlyIncorrect}
-              aria-label={`Derivation step ${index + 1}`}
+              aria-label={
+                labelPrefix
+                  ? `${labelPrefix} derivation step ${index + 1}`
+                  : `Derivation step ${index + 1}`
+              }
               className={cn(
                 "min-h-20 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20",
                 recentlyIncorrect && "border-red-400 math1a-shake"
