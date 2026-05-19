@@ -92,7 +92,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003255"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Hyperbolic sine and cosine are exponential combinations:\n\n$$\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2.$$\n\nThey are not periodic trig functions. Their names come from the identity $\\cosh^2x-\\sinh^2x=1$, which parametrises a hyperbola in the same way $\\cos^2t+\\sin^2t=1$ parametrises a circle."
     },
     {
       id: "00000003-0000-4000-8000-000000000327",
@@ -122,7 +122,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003265"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic cosh/sinh properties and graph behaviour. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Differentiating the definitions gives\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,\\qquad \\frac{d}{dx}\\cosh x=\\sinh x.$$\n\nThe function $\\sinh$ is odd and increasing. The function $\\cosh$ is even, satisfies $\\cosh0=1$, has minimum value $1$, and decreases on $(-\\infty,0)$ then increases on $(0,\\infty)$. The key identity is $\\cosh^2x-\\sinh^2x=1$."
     },
     {
       id: "00000003-0000-4000-8000-000000000328",
@@ -151,7 +151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003275"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate and graph sinh/cosh. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The graph of $\\sinh x$ is odd, increasing, and behaves like $e^x/2$ for large positive $x$. The graph of $\\cosh x$ is even, has vertex $(0,1)$, and also behaves like $e^x/2$ for large positive $x$. The parametric curve $x=\\cosh t$, $y=\\sinh t$ lies on $x^2-y^2=1$, the right branch of a hyperbola."
     },
     {
       id: "00000003-0000-4000-8000-000000000329",
@@ -180,7 +180,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003285"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. tanh, coth, sech, csch. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The remaining hyperbolic functions are defined by analogy with trig ratios:\n\n$$\\tanh x=\\frac{\\sinh x}{\\cosh x},\\qquad \\coth x=\\frac{\\cosh x}{\\sinh x},$$\n\n$$\\operatorname{sech}x=\\frac1{\\cosh x},\\qquad \\operatorname{csch}x=\\frac1{\\sinh x}.$$\n\nThe domain restrictions come from the denominators: $\\coth x$ and $\\operatorname{csch}x$ are not defined at $x=0$."
     },
     {
       id: "00000003-0000-4000-8000-000000000330",
@@ -209,7 +209,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003295"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate and evaluate hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Because $\\tanh x=\\sinh x/\\cosh x$, the quotient rule and $\\cosh^2x-\\sinh^2x=1$ give\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nThe graph of $\\tanh x$ is odd, increasing, has slope $1$ at the origin, and approaches horizontal asymptotes $y=1$ and $y=-1$."
     },
     {
       id: "00000003-0000-4000-8000-000000000331",
@@ -239,7 +239,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003305"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic identities and analogies/differences from trig identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The main hyperbolic identities mirror trigonometry with sign changes:\n\n$$\\cosh^2x-\\sinh^2x=1,$$\n\n$$1-\\tanh^2x=\\operatorname{sech}^2x,$$\n\n$$\\coth^2x-1=\\operatorname{csch}^2x.$$\n\nThe addition formulas are $\\sinh(x\\pm y)=\\sinh x\\cosh y\\pm\\cosh x\\sinh y$ and $\\cosh(x\\pm y)=\\cosh x\\cosh y\\pm\\sinh x\\sinh y$."
     },
     {
       id: "00000003-0000-4000-8000-000000000332",
@@ -268,7 +268,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003315"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove and use hyperbolic identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Hyperbolic identities can be proved directly from the exponential definitions or by adapting trig identities with the sign changes noted in the course. The common double-angle identities are\n\n$$\\sinh(2x)=2\\sinh x\\cosh x,$$\n\n$$\\cosh(2x)=\\cosh^2x+\\sinh^2x,$$\n\n$$\\tanh(2x)=\\frac{2\\tanh x}{1+\\tanh^2x}.$$"
     },
     {
       id: "00000003-0000-4000-8000-000000000333",
@@ -298,7 +298,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003325"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic derivatives and integrals table for hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The most important derivatives are\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,$$\n\n$$\\frac{d}{dx}\\cosh x=\\sinh x,$$\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nOther useful derivatives include $\\coth' x=-\\operatorname{csch}^2x$, $\\operatorname{sech}'x=-\\operatorname{sech}x\\tanh x$, and $\\operatorname{csch}'x=-\\operatorname{csch}x\\coth x$. Integrals follow by reversing these derivative rules."
     },
     {
       id: "00000003-0000-4000-8000-000000000334",
@@ -327,7 +327,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003335"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate and integrate hyperbolic expressions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Hyperbolic integration usually reverses a derivative and then accounts for the chain rule. For example,\n\n$$\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C.$$\n\nFor products such as $\\int x\\cosh x\\,dx$, use integration by parts. For mixed exponential-hyperbolic expressions, expand $\\sinh x$ or $\\cosh x$ into exponentials."
     },
     {
       id: "00000003-0000-4000-8000-000000000335",
@@ -356,7 +356,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003345"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. inverse hyperbolic functions and logarithmic forms. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "$\\sinh$ is increasing on all of $\\mathbb R$, so $\\sinh^{-1}$ is defined on all real numbers. $\\tanh$ maps $\\mathbb R$ to $(-1,1)$, so $\\tanh^{-1}$ has domain $(-1,1)$. Since $\\cosh$ is not one-to-one on all of $\\mathbb R$, the inverse $\\cosh^{-1}$ uses the restricted function $\\cosh:[0,\\infty)\\to[1,\\infty)$."
     },
     {
       id: "00000003-0000-4000-8000-000000000336",
@@ -386,7 +386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003355"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The inverse hyperbolic functions have logarithmic forms:\n\n$$\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1}),$$\n\n$$\\cosh^{-1}x=\\ln(x+\\sqrt{x^2-1}),$$\n\n$$\\tanh^{-1}x=\\frac12\\ln\\left(\\frac{1+x}{1-x}\\right).$$\n\nTheir derivatives are $1/\\sqrt{1+x^2}$, $1/\\sqrt{x^2-1}$, and $1/(1-x^2)$ respectively, on the appropriate domains."
     },
     {
       id: "00000003-0000-4000-8000-000000000337",
@@ -416,7 +416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003365"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate, rewrite, and differentiate inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Inverse-hyperbolic simplification uses identities plus domain signs. For $\\sinh(\\cosh^{-1}(4/3))$, set $t=\\cosh^{-1}(4/3)$. Then $t\\ge0$ and $\\cosh t=4/3$. From $\\cosh^2t-\\sinh^2t=1$, we get $\\sinh^2t=7/9$, and the positive sign gives $\\sqrt7/3$."
     },
     {
       id: "00000003-0000-4000-8000-000000000338",
@@ -446,7 +446,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003375"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. recognize integrals that produce inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.6 Integration leading to inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The inverse hyperbolic derivative table gives standard integrals:\n\n$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C,$$\n\n$$\\int\\frac{dx}{\\sqrt{x^2-a^2}}=\\cosh^{-1}\\left(\\frac xa\\right)+C,$$\n\nand, for $|x|<a$,\n\n$$\\int\\frac{dx}{a^2-x^2}=\\frac1a\\tanh^{-1}\\left(\\frac xa\\right)+C.$$"
     },
     {
       id: "00000003-0000-4000-8000-000000000339",
@@ -476,7 +476,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003385"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. consolidated identity, derivative, integral, and inverse formula reference. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.7 Hyperbolic formula summary and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The formulas students should know first are the definitions of $\\sinh$ and $\\cosh$, their derivatives, $\\tanh x=\\sinh x/\\cosh x$, the identity $\\cosh^2x-\\sinh^2x=1$, the derivative $d(\\sinh^{-1}x)/dx=1/\\sqrt{1+x^2}$, and $d(\\tanh x)/dx=\\operatorname{sech}^2x$. Less central identities can be recovered from definitions or the standard-integrals table."
     },
     {
       id: "00000003-0000-4000-8000-000000000340",
@@ -503,7 +503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003393"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. catenary as a hyperbolic-cosine model. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The catenary appendix explains why a suspended cable is modelled by a hyperbolic cosine. With horizontal tension $H$ and weight per unit length $w$, a suitable coordinate choice gives\n\n$$y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right).$$\n\nThis is application material: the main study goal is to recognise why $\\cosh$ appears and how the differential equation comes from force balance and arc length."
     },
     {
       id: "00000003-0000-4000-8000-000000000341",
@@ -530,7 +530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003402"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. catenary equation theorem and supporting arc-length/differential-equation lemmas. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The catenary proof uses two supporting facts. The arc-length function satisfies\n\n$$\\ell'(x)=\\sqrt{1+(f'(x))^2}.$$\n\nForce balance gives $f'(x)=w\\ell(x)/H$, and differentiating this gives\n\n$$f''(x)=\\frac wH\\sqrt{1+(f'(x))^2}.$$\n\nSolving this differential equation produces the hyperbolic-cosine curve."
     },
     {
       id: "00000003-0000-4000-8000-000000000342",
@@ -558,7 +558,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003413"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for hyperbolic functions and inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.9 Maple notes and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The Maple notes use names such as $\\texttt{sinh}$, $\\texttt{cosh}$, $\\texttt{tanh}$, $\\texttt{csch}$, $\\texttt{sech}$, and $\\texttt{coth}$, with inverse names $\\texttt{arcsinh}$, $\\texttt{arccosh}$, $\\texttt{arctanh}$, $\\texttt{arccsch}$, $\\texttt{arcsech}$, and $\\texttt{arccoth}$. The local sandbox teaches these names as course syntax; it does not require external Maple."
     },
     {
       id: "00000003-0000-4000-8000-000000000343",
@@ -586,7 +586,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003423"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "The Chapter 10 problem set combines definitions, identities, graphs, derivatives, integrals, inverse hyperbolic functions, catenary context, and Maple syntax. The fastest exam path is to reduce questions to definitions in terms of $e^x$, the identity $\\cosh^2x-\\sinh^2x=1$, or the inverse-hyperbolic derivative table."
     }
   ],
   lessonBlocks: [
@@ -599,10 +599,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000326",
       inventoryCode: "C10.1-D",
       kind: "definition",
-      title: "C10.1-D Definitions",
+      title: "C10.1 Hyperbolic Sine And Cosine Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "Hyperbolic sine and cosine are exponential combinations:\n\n$$\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2.$$\n\nThey are not periodic trig functions. Their names come from the identity $\\cosh^2x-\\sinh^2x=1$, which parametrises a hyperbola in the same way $\\cos^2t+\\sin^2t=1$ parametrises a circle.",
+      bodyLatex: "\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -630,10 +630,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000327",
       inventoryCode: "C10.1-H",
       kind: "theorem",
-      title: "C10.1-H Theorem/proposition family",
+      title: "C10.1 Basic Properties Of $\\sinh$ And $\\cosh$",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic cosh/sinh properties and graph behaviour. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "P\\Rightarrow Q",
+        "Differentiating the definitions gives\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,\\qquad \\frac{d}{dx}\\cosh x=\\sinh x.$$\n\nThe function $\\sinh$ is odd and increasing. The function $\\cosh$ is even, satisfies $\\cosh0=1$, has minimum value $1$, and decreases on $(-\\infty,0)$ then increases on $(0,\\infty)$. The key identity is $\\cosh^2x-\\sinh^2x=1$.",
+      bodyLatex:
+        "\\frac{d}{dx}\\sinh x=\\cosh x,\\qquad \\frac{d}{dx}\\cosh x=\\sinh x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -661,10 +662,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000328",
       inventoryCode: "C10.1-C",
       kind: "computation",
-      title: "C10.1-C Worked examples",
+      title: "C10.1 Evaluating And Graphing $\\sinh$ And $\\cosh$",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate and graph sinh/cosh. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "answer",
+        "The graph of $\\sinh x$ is odd, increasing, and behaves like $e^x/2$ for large positive $x$. The graph of $\\cosh x$ is even, has vertex $(0,1)$, and also behaves like $e^x/2$ for large positive $x$. The parametric curve $x=\\cosh t$, $y=\\sinh t$ lies on $x^2-y^2=1$, the right branch of a hyperbola.",
+      bodyLatex:
+        "x(t)=\\cosh t,\\qquad y(t)=\\sinh t\\quad\\Rightarrow\\quad x^2-y^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -692,10 +694,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000329",
       inventoryCode: "C10.2-D",
       kind: "definition",
-      title: "C10.2-D Definitions",
+      title: "C10.2 Other Hyperbolic Function Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. tanh, coth, sech, csch. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The remaining hyperbolic functions are defined by analogy with trig ratios:\n\n$$\\tanh x=\\frac{\\sinh x}{\\cosh x},\\qquad \\coth x=\\frac{\\cosh x}{\\sinh x},$$\n\n$$\\operatorname{sech}x=\\frac1{\\cosh x},\\qquad \\operatorname{csch}x=\\frac1{\\sinh x}.$$\n\nThe domain restrictions come from the denominators: $\\coth x$ and $\\operatorname{csch}x$ are not defined at $x=0$.",
+      bodyLatex:
+        "\\tanh x=\\frac{\\sinh x}{\\cosh x},\\quad \\operatorname{sech}x=\\frac1{\\cosh x}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -723,10 +726,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000330",
       inventoryCode: "C10.2-C",
       kind: "computation",
-      title: "C10.2-C Worked examples",
+      title: "C10.2 Manipulating Hyperbolic Ratios",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate and evaluate hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "answer",
+        "Because $\\tanh x=\\sinh x/\\cosh x$, the quotient rule and $\\cosh^2x-\\sinh^2x=1$ give\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nThe graph of $\\tanh x$ is odd, increasing, has slope $1$ at the origin, and approaches horizontal asymptotes $y=1$ and $y=-1$.",
+      bodyLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -754,10 +757,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000331",
       inventoryCode: "C10.3-H",
       kind: "theorem",
-      title: "C10.3-H Theorem/formula family",
+      title: "C10.3 Hyperbolic Identities",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic identities and analogies/differences from trig identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The main hyperbolic identities mirror trigonometry with sign changes:\n\n$$\\cosh^2x-\\sinh^2x=1,$$\n\n$$1-\\tanh^2x=\\operatorname{sech}^2x,$$\n\n$$\\coth^2x-1=\\operatorname{csch}^2x.$$\n\nThe addition formulas are $\\sinh(x\\pm y)=\\sinh x\\cosh y\\pm\\cosh x\\sinh y$ and $\\cosh(x\\pm y)=\\cosh x\\cosh y\\pm\\sinh x\\sinh y$.",
+      bodyLatex: "\\cosh^2x-\\sinh^2x=1,\\qquad 1-\\tanh^2x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -785,10 +788,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000332",
       inventoryCode: "C10.3-C",
       kind: "computation",
-      title: "C10.3-C Worked examples",
+      title: "C10.3 Proving And Using Hyperbolic Identities",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove and use hyperbolic identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "answer",
+        "Hyperbolic identities can be proved directly from the exponential definitions or by adapting trig identities with the sign changes noted in the course. The common double-angle identities are\n\n$$\\sinh(2x)=2\\sinh x\\cosh x,$$\n\n$$\\cosh(2x)=\\cosh^2x+\\sinh^2x,$$\n\n$$\\tanh(2x)=\\frac{2\\tanh x}{1+\\tanh^2x}.$$",
+      bodyLatex: "\\cosh(2x)=\\cosh^2x+\\sinh^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -816,10 +819,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000333",
       inventoryCode: "C10.4-H",
       kind: "theorem",
-      title: "C10.4-H Theorem/formula family",
+      title: "C10.4 Hyperbolic Derivatives And Integrals",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic derivatives and integrals table for hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The most important derivatives are\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,$$\n\n$$\\frac{d}{dx}\\cosh x=\\sinh x,$$\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nOther useful derivatives include $\\coth' x=-\\operatorname{csch}^2x$, $\\operatorname{sech}'x=-\\operatorname{sech}x\\tanh x$, and $\\operatorname{csch}'x=-\\operatorname{csch}x\\coth x$. Integrals follow by reversing these derivative rules.",
+      bodyLatex:
+        "\\frac{d}{dx}\\sinh x=\\cosh x,\\quad \\frac{d}{dx}\\cosh x=\\sinh x,\\quad \\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -847,10 +851,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000334",
       inventoryCode: "C10.4-C",
       kind: "computation",
-      title: "C10.4-C Worked examples",
+      title: "C10.4 Hyperbolic Differentiation And Integration Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate and integrate hyperbolic expressions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "answer",
+        "Hyperbolic integration usually reverses a derivative and then accounts for the chain rule. For example,\n\n$$\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C.$$\n\nFor products such as $\\int x\\cosh x\\,dx$, use integration by parts. For mixed exponential-hyperbolic expressions, expand $\\sinh x$ or $\\cosh x$ into exponentials.",
+      bodyLatex: "\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -878,10 +882,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000335",
       inventoryCode: "C10.5-D",
       kind: "definition",
-      title: "C10.5-D Definitions",
+      title: "C10.5 Inverse Hyperbolic Functions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. inverse hyperbolic functions and logarithmic forms. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "$\\sinh$ is increasing on all of $\\mathbb R$, so $\\sinh^{-1}$ is defined on all real numbers. $\\tanh$ maps $\\mathbb R$ to $(-1,1)$, so $\\tanh^{-1}$ has domain $(-1,1)$. Since $\\cosh$ is not one-to-one on all of $\\mathbb R$, the inverse $\\cosh^{-1}$ uses the restricted function $\\cosh:[0,\\infty)\\to[1,\\infty)$.",
+      bodyLatex:
+        "\\sinh^{-1}:\\mathbb R\\to\\mathbb R,\\quad \\tanh^{-1}:(-1,1)\\to\\mathbb R",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -909,10 +914,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000336",
       inventoryCode: "C10.5-H",
       kind: "theorem",
-      title: "C10.5-H Theorem/proposition family",
+      title: "C10.5 Logarithmic Forms And Inverse Hyperbolic Derivatives",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The inverse hyperbolic functions have logarithmic forms:\n\n$$\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1}),$$\n\n$$\\cosh^{-1}x=\\ln(x+\\sqrt{x^2-1}),$$\n\n$$\\tanh^{-1}x=\\frac12\\ln\\left(\\frac{1+x}{1-x}\\right).$$\n\nTheir derivatives are $1/\\sqrt{1+x^2}$, $1/\\sqrt{x^2-1}$, and $1/(1-x^2)$ respectively, on the appropriate domains.",
+      bodyLatex:
+        "\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1}),\\qquad \\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -940,10 +946,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000337",
       inventoryCode: "C10.5-C",
       kind: "computation",
-      title: "C10.5-C Worked examples",
+      title: "C10.5 Inverse Hyperbolic Worked Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate, rewrite, and differentiate inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "answer",
+        "Inverse-hyperbolic simplification uses identities plus domain signs. For $\\sinh(\\cosh^{-1}(4/3))$, set $t=\\cosh^{-1}(4/3)$. Then $t\\ge0$ and $\\cosh t=4/3$. From $\\cosh^2t-\\sinh^2t=1$, we get $\\sinh^2t=7/9$, and the positive sign gives $\\sqrt7/3$.",
+      bodyLatex: "\\sinh(\\cosh^{-1}(4/3))=\\frac{\\sqrt7}{3}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -971,10 +977,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000338",
       inventoryCode: "C10.6-C",
       kind: "computation",
-      title: "C10.6-C Worked examples",
+      title: "C10.6 Integrals Leading To Inverse Hyperbolic Functions",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. recognize integrals that produce inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.6 Integration leading to inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "answer",
+        "The inverse hyperbolic derivative table gives standard integrals:\n\n$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C,$$\n\n$$\\int\\frac{dx}{\\sqrt{x^2-a^2}}=\\cosh^{-1}\\left(\\frac xa\\right)+C,$$\n\nand, for $|x|<a$,\n\n$$\\int\\frac{dx}{a^2-x^2}=\\frac1a\\tanh^{-1}\\left(\\frac xa\\right)+C.$$",
+      bodyLatex:
+        "\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1002,10 +1009,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000339",
       inventoryCode: "C10.7-T",
       kind: "definition",
-      title: "C10.7-T Topic",
+      title: "C10.7 Hyperbolic Formula Summary",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. consolidated identity, derivative, integral, and inverse formula reference. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.7 Hyperbolic formula summary and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The formulas students should know first are the definitions of $\\sinh$ and $\\cosh$, their derivatives, $\\tanh x=\\sinh x/\\cosh x$, the identity $\\cosh^2x-\\sinh^2x=1$, the derivative $d(\\sinh^{-1}x)/dx=1/\\sqrt{1+x^2}$, and $d(\\tanh x)/dx=\\operatorname{sech}^2x$. Less central identities can be recovered from definitions or the standard-integrals table.",
+      bodyLatex:
+        "\\sinh x=\\frac{e^x-e^{-x}}2,\\quad \\cosh x=\\frac{e^x+e^{-x}}2,\\quad \\cosh^2x-\\sinh^2x=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1033,10 +1041,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000340",
       inventoryCode: "C10.8-A",
       kind: "application",
-      title: "C10.8-A Application",
+      title: "C10.8 Catenary Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. catenary as a hyperbolic-cosine model. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "model\\to result",
+        "The catenary appendix explains why a suspended cable is modelled by a hyperbolic cosine. With horizontal tension $H$ and weight per unit length $w$, a suitable coordinate choice gives\n\n$$y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right).$$\n\nThis is application material: the main study goal is to recognise why $\\cosh$ appears and how the differential equation comes from force balance and arc length.",
+      bodyLatex: "y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1062,10 +1070,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000341",
       inventoryCode: "C10.8-H",
       kind: "theorem",
-      title: "C10.8-H Theorem/lemma family",
+      title: "C10.8 Catenary Supporting Lemmas",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. catenary equation theorem and supporting arc-length/differential-equation lemmas. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The catenary proof uses two supporting facts. The arc-length function satisfies\n\n$$\\ell'(x)=\\sqrt{1+(f'(x))^2}.$$\n\nForce balance gives $f'(x)=w\\ell(x)/H$, and differentiating this gives\n\n$$f''(x)=\\frac wH\\sqrt{1+(f'(x))^2}.$$\n\nSolving this differential equation produces the hyperbolic-cosine curve.",
+      bodyLatex:
+        "\\ell'(x)=\\sqrt{1+(f'(x))^2},\\qquad f''(x)=\\frac wH\\sqrt{1+(f'(x))^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1090,10 +1099,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000342",
       inventoryCode: "C10.9-A",
       kind: "application",
-      title: "C10.9-A Application",
+      title: "C10.9 Maple Hyperbolic Syntax",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for hyperbolic functions and inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.9 Maple notes and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "model\\to result",
+        "The Maple notes use names such as $\\texttt{sinh}$, $\\texttt{cosh}$, $\\texttt{tanh}$, $\\texttt{csch}$, $\\texttt{sech}$, and $\\texttt{coth}$, with inverse names $\\texttt{arcsinh}$, $\\texttt{arccosh}$, $\\texttt{arctanh}$, $\\texttt{arccsch}$, $\\texttt{arcsech}$, and $\\texttt{arccoth}$. The local sandbox teaches these names as course syntax; it does not require external Maple.",
+      bodyLatex:
+        "\\texttt{sinh},\\ \\texttt{cosh},\\ \\texttt{tanh},\\ \\texttt{arcsinh},\\ \\texttt{arccosh},\\ \\texttt{arctanh}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1119,10 +1129,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000343",
       inventoryCode: "C10.P-Q",
       kind: "computation",
-      title: "C10.P-Q Practice categories",
+      title: "C10 Problems Hyperbolic Review",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
-      bodyLatex: "answer",
+        "The Chapter 10 problem set combines definitions, identities, graphs, derivatives, integrals, inverse hyperbolic functions, catenary context, and Maple syntax. The fastest exam path is to reduce questions to definitions in terms of $e^x$, the identity $\\cosh^2x-\\sinh^2x=1$, or the inverse-hyperbolic derivative table.",
+      bodyLatex:
+        "\\text{definitions}\\to\\text{identities}\\to\\text{derivatives}\\to\\text{inverse forms}\\to\\text{integrals}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1149,18 +1160,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000326",
       inventoryCode: "C10.1-D",
-      title: "Worked example for C10.1-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials.",
+      title: "Evaluate at zero",
+      promptMarkdown: "Evaluate $\\sinh0$ and $\\cosh0$ from the definitions.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C10.1 Hyperbolic sine and cosine.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Use $e^0=1$ and $e^{-0}=1$.",
+        "$\\sinh0=(1-1)/2$.",
+        "$\\cosh0=(1+1)/2$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\sinh0=0$ and $\\cosh0=1$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1178,18 +1185,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000327",
       inventoryCode: "C10.1-H",
-      title: "Worked example for C10.1-H",
-      promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: basic cosh/sinh properties and graph behaviour.",
+      title: "Prove the main identity",
+      promptMarkdown: "Use definitions to prove $\\cosh^2x-\\sinh^2x=1$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C10.1 Hyperbolic sine and cosine.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Write $\\cosh x=(e^x+e^{-x})/2$ and $\\sinh x=(e^x-e^{-x})/2$.",
+        "Use difference of squares.",
+        "Simplify $e^xe^{-x}=1$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\cosh^2x-\\sinh^2x=1$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1207,18 +1210,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000328",
       inventoryCode: "C10.1-C",
-      title: "Worked example for C10.1-C",
+      title: "Eliminate the parameter",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: evaluate and graph sinh/cosh.",
+        "For $x(t)=\\cosh t$, $y(t)=\\sinh t$, find the Cartesian equation.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C10.1 Hyperbolic sine and cosine.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Use the identity $\\cosh^2t-\\sinh^2t=1$.",
+        "Substitute $x=\\cosh t$ and $y=\\sinh t$.",
+        "Note that $x>0$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The curve is $x^2-y^2=1$ with $x>0$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1236,18 +1236,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000329",
       inventoryCode: "C10.2-D",
-      title: "Worked example for C10.2-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: tanh, coth, sech, csch.",
-      stepsMarkdown: [
-        "Identify the item as a definition task from C10.2 Other hyperbolic functions.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
-      ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      title: "Evaluate $\\tanh0$",
+      promptMarkdown: "Use the definition to evaluate $\\tanh0$.",
+      stepsMarkdown: ["$\\sinh0=0$.", "$\\cosh0=1$.", "Divide $\\sinh0$ by $\\cosh0$."],
+      conclusionMarkdown: "$\\tanh0=0$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1265,18 +1257,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000330",
       inventoryCode: "C10.2-C",
-      title: "Worked example for C10.2-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: manipulate and evaluate hyperbolic functions.",
+      title: "Differentiate $\\tanh x$",
+      promptMarkdown: "Differentiate $\\tanh x=\\sinh x/\\cosh x$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C10.2 Other hyperbolic functions.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Apply the quotient rule.",
+        "Use $\\sinh' x=\\cosh x$ and $\\cosh' x=\\sinh x$.",
+        "Simplify with $\\cosh^2x-\\sinh^2x=1$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1294,18 +1282,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000331",
       inventoryCode: "C10.3-H",
-      title: "Worked example for C10.3-H",
-      promptMarkdown:
-        "Use the notes' theorem/formula family material to handle: hyperbolic identities and analogies/differences from trig identities.",
+      title: "Derive a ratio identity",
+      promptMarkdown: "Derive $1-\\tanh^2x=\\operatorname{sech}^2x$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C10.3 Hyperbolic identities.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Start from $\\cosh^2x-\\sinh^2x=1$.",
+        "Divide by $\\cosh^2x$.",
+        "Use the definitions of $\\tanh$ and $\\operatorname{sech}$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$1-\\tanh^2x=\\operatorname{sech}^2x$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1323,18 +1307,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000332",
       inventoryCode: "C10.3-C",
-      title: "Worked example for C10.3-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: prove and use hyperbolic identities.",
+      title: "Use a double-angle identity",
+      promptMarkdown: "Simplify $\\cosh(2\\sinh^{-1}3)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C10.3 Hyperbolic identities.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Use $\\cosh(2t)=1+2\\sinh^2t$.",
+        "Let $t=\\sinh^{-1}3$.",
+        "Then $\\sinh t=3$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\cosh(2\\sinh^{-1}3)=1+2\\cdot3^2=19$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1352,18 +1332,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000333",
       inventoryCode: "C10.4-H",
-      title: "Worked example for C10.4-H",
-      promptMarkdown:
-        "Use the notes' theorem/formula family material to handle: hyperbolic derivatives and integrals table for hyperbolic functions.",
+      title: "Differentiate a composite hyperbolic expression",
+      promptMarkdown: "Differentiate $f(x)=\\ln(\\operatorname{sech}(2x))$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Differentiate $\\operatorname{sech}(2x)$ using the chain rule.",
+        "Divide by $\\operatorname{sech}(2x)$ because $f=\\ln u$.",
+        "Cancel the common factor."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$f'(x)=-2\\tanh(2x)$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1381,18 +1357,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000334",
       inventoryCode: "C10.4-C",
-      title: "Worked example for C10.4-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: differentiate and integrate hyperbolic expressions.",
+      title: "Integrate a scaled hyperbolic sine",
+      promptMarkdown: "Find $\\int\\sinh(5x)\\,dx$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "The antiderivative of $\\sinh u$ is $\\cosh u$.",
+        "Here $u=5x$ and $du/dx=5$.",
+        "Divide by $5$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1410,18 +1382,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000335",
       inventoryCode: "C10.5-D",
-      title: "Worked example for C10.5-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: inverse hyperbolic functions and logarithmic forms.",
+      title: "Use the restricted inverse of $\\cosh$",
+      promptMarkdown: "Simplify $\\cosh^{-1}(\\cosh(-7))$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C10.5 Inverse hyperbolic functions.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Use evenness: $\\cosh(-7)=\\cosh7$.",
+        "$\\cosh^{-1}$ returns the non-negative input on the restricted domain.",
+        "Therefore the result is $7$, not $-7$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\cosh^{-1}(\\cosh(-7))=7$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1439,18 +1407,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000336",
       inventoryCode: "C10.5-H",
-      title: "Worked example for C10.5-H",
-      promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions.",
+      title: "Derive $\\sinh^{-1}$ as a logarithm",
+      promptMarkdown: "Outline the derivation of $\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C10.5 Inverse hyperbolic functions.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Set $y=\\sinh^{-1}x$, so $\\sinh y=x$.",
+        "Write $(e^y-e^{-y})/2=x$ and multiply by $2e^y$.",
+        "Solve the quadratic for $e^y$ and take logs."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1468,18 +1432,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000337",
       inventoryCode: "C10.5-C",
-      title: "Worked example for C10.5-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: evaluate, rewrite, and differentiate inverse hyperbolic functions.",
+      title: "Simplify a mixed inverse expression",
+      promptMarkdown: "Simplify $\\sinh(\\cosh^{-1}(4/3))$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C10.5 Inverse hyperbolic functions.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Let $t=\\cosh^{-1}(4/3)$.",
+        "Use $\\sinh^2t=\\cosh^2t-1$.",
+        "Choose the positive root because $t\\ge0$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\sinh(\\cosh^{-1}(4/3))=\\sqrt7/3$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1497,18 +1457,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000338",
       inventoryCode: "C10.6-C",
-      title: "Worked example for C10.6-C",
+      title: "Complete the square into an inverse hyperbolic form",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: recognize integrals that produce inverse hyperbolic functions.",
+        "Rewrite $\\int\\frac{dx}{\\sqrt{x^2-2x+10}}$ in inverse-hyperbolic form.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C10.6 Integration leading to inverse hyperbolic functions.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Complete the square: $x^2-2x+10=(x-1)^2+3^2$.",
+        "Set $u=x-1$.",
+        "Use the $\\sinh^{-1}(u/a)$ integral."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "$\\int\\frac{dx}{\\sqrt{x^2-2x+10}}=\\sinh^{-1}\\left(\\frac{x-1}{3}\\right)+C$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1526,18 +1484,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000339",
       inventoryCode: "C10.7-T",
-      title: "Worked example for C10.7-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: consolidated identity, derivative, integral, and inverse formula reference.",
+      title: "Build a minimal formula card",
+      promptMarkdown: "List the first three C10 formulas to memorise.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C10.7 Hyperbolic formula summary.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Start with definitions of $\\sinh$ and $\\cosh$.",
+        "Add $\\sinh' x=\\cosh x$ and $\\cosh' x=\\sinh x$.",
+        "Add $\\cosh^2x-\\sinh^2x=1$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Those formulas generate most C10 derivative, identity, and inverse calculations.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1555,18 +1510,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000340",
       inventoryCode: "C10.8-A",
-      title: "Worked example for C10.8-A",
-      promptMarkdown:
-        "Use the notes' application material to handle: catenary as a hyperbolic-cosine model.",
+      title: "Read the catenary equation",
+      promptMarkdown: "State the catenary model from Theorem 10.8.1.",
       stepsMarkdown: [
-        "Identify the item as a application task from C10.8 Catenary appendix.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Identify the constants $H$ and $w$.",
+        "The argument of $\\cosh$ is $wx/H$.",
+        "The vertical scale is $H/w$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$y=\\frac Hw\\cosh(wx/H)$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1584,18 +1535,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000341",
       inventoryCode: "C10.8-H",
-      title: "Worked example for C10.8-H",
-      promptMarkdown:
-        "Use the notes' theorem/lemma family material to handle: catenary equation theorem and supporting arc-length/differential-equation lemmas.",
+      title: "Connect arc length to force balance",
+      promptMarkdown: "Explain how the differential equation for the catenary begins.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C10.8 Catenary appendix.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Use vertical force balance to get $T\\sin\\theta=w\\ell(x)$.",
+        "Use horizontal force balance to get $T\\cos\\theta=H$.",
+        "Divide to obtain $f'(x)=\\tan\\theta=w\\ell(x)/H$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Differentiating and using $\\ell'(x)=\\sqrt{1+(f'(x))^2}$ gives the catenary equation.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1613,18 +1561,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000342",
       inventoryCode: "C10.9-A",
-      title: "Worked example for C10.9-A",
-      promptMarkdown:
-        "Use the notes' application material to handle: Maple syntax for hyperbolic functions and inverse hyperbolic functions.",
+      title: "Name an inverse hyperbolic function in Maple style",
+      promptMarkdown: "Give Maple-style syntax for $\\sinh^{-1}x$.",
       stepsMarkdown: [
-        "Identify the item as a application task from C10.9 Maple notes.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Maple uses the `arc` prefix for inverse hyperbolic functions.",
+        "The base function is `sinh`.",
+        "Apply it to the argument `x`."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\texttt{arcsinh}(x)$ is the Maple-style syntax.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1642,18 +1586,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000343",
       inventoryCode: "C10.P-Q",
-      title: "Worked example for C10.P-Q",
+      title: "Choose a C10 strategy",
       promptMarkdown:
-        "Use the notes' practice categories material to handle: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple.",
+        "Give a decision order for a mixed hyperbolic-functions question.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
-        "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
+        "Start from definitions if the expression involves $\\sinh$ or $\\cosh$ directly.",
+        "Use identities for simplification and inverse compositions.",
+        "Use derivative/integral tables for calculus questions."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Definitions plus the main identity are enough to reconstruct much of the chapter.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2134,21 +2076,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000326",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.1-D: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.1-D: Type the exponential definition of $\\sinh x$.",
+      promptLatex: "\\sinh x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sinh x=\\frac{e^x-e^{-x}}2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Hyperbolic sine is the odd exponential combination.",
+      solutionLatex: "\\sinh x=\\frac{e^x-e^{-x}}2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2157,7 +2097,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-D"
         }
       ],
-      tags: ["C10", "C10.1", "definition", "C10.1-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "definition",
+        "C10.1-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2168,21 +2115,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000326",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.1-D: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.1-D: Enter $\\cosh0$.",
+      promptLatex: "\\cosh0",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+      solutionMarkdown: "$\\cosh0=(1+1)/2=1$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2191,7 +2136,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-D"
         }
       ],
-      tags: ["C10", "C10.1", "definition", "C10.1-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "definition",
+        "C10.1-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2202,40 +2154,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000326",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.1-D: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.1-D: Choose the correct parity statement.",
+      promptLatex: "\\sinh,\\ \\cosh",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003253-3",
+          id: "00000007-0000-4000-8000-000000003253-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+          bodyMarkdown: "$\\sinh$ is odd and $\\cosh$ is even."
         },
         {
-          id: "00000007-0000-4000-8000-000000003253-4",
+          id: "00000007-0000-4000-8000-000000003253-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\sinh$ is even and $\\cosh$ is odd."
         },
         {
-          id: "00000007-0000-4000-8000-000000003253-5",
+          id: "00000007-0000-4000-8000-000000003253-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Both $\\sinh$ and $\\cosh$ are periodic."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003253-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003253-a"]
       },
       hints: [
-        "Use the definition role and the section C10.1 Hyperbolic sine and cosine.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This follows directly from the exponential definitions.",
+      solutionLatex: "\\sinh(-x)=-\\sinh x,\\quad \\cosh(-x)=\\cosh x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2244,7 +2191,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-D"
         }
       ],
-      tags: ["C10", "C10.1", "definition", "C10.1-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "definition",
+        "C10.1-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2253,23 +2207,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000326",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.1-D: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.1-D: Fill the proof of the main hyperbolic identity.",
+      promptLatex: "\\cosh^2x-\\sinh^2x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000032691",
+            promptMarkdown: "Expression after substituting definitions.",
+            acceptedLatex: [
+              "\\left(\\frac{e^x+e^{-x}}2\\right)^2-\\left(\\frac{e^x-e^{-x}}2\\right)^2"
+            ],
+            hintMarkdown: "Substitute the two definitions."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000032692",
+            promptMarkdown: "Simplified value.",
+            acceptedLatex: ["1"],
+            hintMarkdown: "Use difference of squares and $e^xe^{-x}=1$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+        "This identity is the hyperbola analogue of $\\cos^2x+\\sin^2x=1$.",
+      solutionLatex: "\\cosh^2x-\\sinh^2x=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2278,7 +2245,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-D"
         }
       ],
-      tags: ["C10", "C10.1", "definition", "C10.1-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "definition",
+        "C10.1-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2290,20 +2264,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C10.1-D: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C10.1-D: Type the Cartesian equation for the parametrised hyperbola.",
+      promptLatex: "x=\\cosh t,\\ y=\\sinh t",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x^2-y^2=1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Use $\\cosh^2t-\\sinh^2t=1$.",
+      solutionLatex: "x^2-y^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2312,7 +2285,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-D"
         }
       ],
-      tags: ["C10", "C10.1", "definition", "C10.1-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "definition",
+        "C10.1-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2323,21 +2303,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000327",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.1-H: basic cosh/sinh properties and graph behaviour. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.1-H: Type the exponential definition of $\\sinh x$.",
+      promptLatex: "\\sinh x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sinh x=\\frac{e^x-e^{-x}}2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Hyperbolic sine is the odd exponential combination.",
+      solutionLatex: "\\sinh x=\\frac{e^x-e^{-x}}2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2346,7 +2324,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-H"
         }
       ],
-      tags: ["C10", "C10.1", "theorem", "C10.1-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "theorem",
+        "C10.1-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2357,21 +2342,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000327",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.1-H: basic cosh/sinh properties and graph behaviour. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.1-H: Enter $\\cosh0$.",
+      promptLatex: "\\cosh0",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+      solutionMarkdown: "$\\cosh0=(1+1)/2=1$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2380,7 +2363,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-H"
         }
       ],
-      tags: ["C10", "C10.1", "theorem", "C10.1-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "theorem",
+        "C10.1-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2391,40 +2381,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000327",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.1-H: basic cosh/sinh properties and graph behaviour. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.1-H: Choose the correct parity statement.",
+      promptLatex: "\\sinh,\\ \\cosh",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003263-3",
+          id: "00000007-0000-4000-8000-000000003263-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+          bodyMarkdown: "$\\sinh$ is odd and $\\cosh$ is even."
         },
         {
-          id: "00000007-0000-4000-8000-000000003263-4",
+          id: "00000007-0000-4000-8000-000000003263-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\sinh$ is even and $\\cosh$ is odd."
         },
         {
-          id: "00000007-0000-4000-8000-000000003263-5",
+          id: "00000007-0000-4000-8000-000000003263-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Both $\\sinh$ and $\\cosh$ are periodic."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003263-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003263-a"]
       },
       hints: [
-        "Use the theorem role and the section C10.1 Hyperbolic sine and cosine.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This follows directly from the exponential definitions.",
+      solutionLatex: "\\sinh(-x)=-\\sinh x,\\quad \\cosh(-x)=\\cosh x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2433,7 +2418,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-H"
         }
       ],
-      tags: ["C10", "C10.1", "theorem", "C10.1-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "theorem",
+        "C10.1-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2442,23 +2434,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000327",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.1-H: basic cosh/sinh properties and graph behaviour. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.1-H: Fill the proof of the main hyperbolic identity.",
+      promptLatex: "\\cosh^2x-\\sinh^2x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000032791",
+            promptMarkdown: "Expression after substituting definitions.",
+            acceptedLatex: [
+              "\\left(\\frac{e^x+e^{-x}}2\\right)^2-\\left(\\frac{e^x-e^{-x}}2\\right)^2"
+            ],
+            hintMarkdown: "Substitute the two definitions."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000032792",
+            promptMarkdown: "Simplified value.",
+            acceptedLatex: ["1"],
+            hintMarkdown: "Use difference of squares and $e^xe^{-x}=1$."
+          }
+        ]
       },
       hints: [
-        "Use the theorem role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+        "This identity is the hyperbola analogue of $\\cos^2x+\\sin^2x=1$.",
+      solutionLatex: "\\cosh^2x-\\sinh^2x=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2467,7 +2472,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-H"
         }
       ],
-      tags: ["C10", "C10.1", "theorem", "C10.1-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "theorem",
+        "C10.1-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2479,20 +2491,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C10.1-H: basic cosh/sinh properties and graph behaviour. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "P\\Rightarrow Q",
+        "C10.1-H: Type the Cartesian equation for the parametrised hyperbola.",
+      promptLatex: "x=\\cosh t,\\ y=\\sinh t",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x^2-y^2=1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Use $\\cosh^2t-\\sinh^2t=1$.",
+      solutionLatex: "x^2-y^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2501,7 +2512,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-H"
         }
       ],
-      tags: ["C10", "C10.1", "theorem", "C10.1-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "theorem",
+        "C10.1-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2512,21 +2530,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000328",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.1-C: evaluate and graph sinh/cosh. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.1-C: Type the exponential definition of $\\sinh x$.",
+      promptLatex: "\\sinh x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sinh x=\\frac{e^x-e^{-x}}2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Hyperbolic sine is the odd exponential combination.",
+      solutionLatex: "\\sinh x=\\frac{e^x-e^{-x}}2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2535,7 +2551,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-C"
         }
       ],
-      tags: ["C10", "C10.1", "computation", "C10.1-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "computation",
+        "C10.1-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2546,21 +2569,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000328",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.1-C: evaluate and graph sinh/cosh. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.1-C: Enter $\\cosh0$.",
+      promptLatex: "\\cosh0",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+      solutionMarkdown: "$\\cosh0=(1+1)/2=1$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2569,7 +2590,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-C"
         }
       ],
-      tags: ["C10", "C10.1", "computation", "C10.1-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "computation",
+        "C10.1-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2580,40 +2608,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000328",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.1-C: evaluate and graph sinh/cosh. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.1-C: Choose the correct parity statement.",
+      promptLatex: "\\sinh,\\ \\cosh",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003273-3",
+          id: "00000007-0000-4000-8000-000000003273-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+          bodyMarkdown: "$\\sinh$ is odd and $\\cosh$ is even."
         },
         {
-          id: "00000007-0000-4000-8000-000000003273-4",
+          id: "00000007-0000-4000-8000-000000003273-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\sinh$ is even and $\\cosh$ is odd."
         },
         {
-          id: "00000007-0000-4000-8000-000000003273-5",
+          id: "00000007-0000-4000-8000-000000003273-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Both $\\sinh$ and $\\cosh$ are periodic."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003273-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003273-a"]
       },
       hints: [
-        "Use the computation role and the section C10.1 Hyperbolic sine and cosine.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This follows directly from the exponential definitions.",
+      solutionLatex: "\\sinh(-x)=-\\sinh x,\\quad \\cosh(-x)=\\cosh x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2622,7 +2645,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-C"
         }
       ],
-      tags: ["C10", "C10.1", "computation", "C10.1-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "computation",
+        "C10.1-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2631,23 +2661,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000328",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.1-C: evaluate and graph sinh/cosh. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.1-C: Fill the proof of the main hyperbolic identity.",
+      promptLatex: "\\cosh^2x-\\sinh^2x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000032891",
+            promptMarkdown: "Expression after substituting definitions.",
+            acceptedLatex: [
+              "\\left(\\frac{e^x+e^{-x}}2\\right)^2-\\left(\\frac{e^x-e^{-x}}2\\right)^2"
+            ],
+            hintMarkdown: "Substitute the two definitions."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000032892",
+            promptMarkdown: "Simplified value.",
+            acceptedLatex: ["1"],
+            hintMarkdown: "Use difference of squares and $e^xe^{-x}=1$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+        "This identity is the hyperbola analogue of $\\cos^2x+\\sin^2x=1$.",
+      solutionLatex: "\\cosh^2x-\\sinh^2x=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2656,7 +2699,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-C"
         }
       ],
-      tags: ["C10", "C10.1", "computation", "C10.1-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "computation",
+        "C10.1-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2668,20 +2718,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C10.1-C: evaluate and graph sinh/cosh. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+        "C10.1-C: Type the Cartesian equation for the parametrised hyperbola.",
+      promptLatex: "x=\\cosh t,\\ y=\\sinh t",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x^2-y^2=1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.1 Hyperbolic sine and cosine.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Use $\\cosh^2t-\\sinh^2t=1$.",
+      solutionLatex: "x^2-y^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2690,7 +2739,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.1-C"
         }
       ],
-      tags: ["C10", "C10.1", "computation", "C10.1-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.1",
+        "computation",
+        "C10.1-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2701,21 +2757,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000329",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.2-D: tanh, coth, sech, csch. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.2-D: Type the definition of $\\tanh x$.",
+      promptLatex: "\\tanh x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\tanh x=\\frac{\\sinh x}{\\cosh x}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C10.2 Other hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This is the hyperbolic analogue of tangent.",
+      solutionLatex: "\\tanh x=\\frac{\\sinh x}{\\cosh x}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2724,7 +2778,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.2-D"
         }
       ],
-      tags: ["C10", "C10.2", "definition", "C10.2-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.2",
+        "definition",
+        "C10.2-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2735,21 +2796,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000329",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.2-D: tanh, coth, sech, csch. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.2-D: Enter $\\tanh0$.",
+      promptLatex: "\\tanh0",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C10.2 Other hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+      solutionMarkdown: "$\\tanh0=\\sinh0/\\cosh0=0/1=0$.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2758,7 +2817,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.2-D"
         }
       ],
-      tags: ["C10", "C10.2", "definition", "C10.2-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.2",
+        "definition",
+        "C10.2-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2769,40 +2835,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000329",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.2-D: tanh, coth, sech, csch. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.2-D: Choose the correct graph feature.",
+      promptLatex: "\\tanh x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003283-3",
+          id: "00000007-0000-4000-8000-000000003283-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+          bodyMarkdown: "$\\tanh x\\to1$ as $x\\to\\infty$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003283-4",
+          id: "00000007-0000-4000-8000-000000003283-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\tanh x\\to\\infty$ as $x\\to\\infty$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003283-5",
+          id: "00000007-0000-4000-8000-000000003283-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\tanh x$ is undefined at $x=0$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003283-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003283-a"]
       },
       hints: [
-        "Use the definition role and the section C10.2 Other hyperbolic functions.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The graph has horizontal asymptote $y=1$.",
+      solutionLatex: "\\lim_{x\\to\\infty}\\tanh x=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2811,7 +2872,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.2-D"
         }
       ],
-      tags: ["C10", "C10.2", "definition", "C10.2-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.2",
+        "definition",
+        "C10.2-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2820,23 +2888,33 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000329",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.2-D: tanh, coth, sech, csch. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.2-D: Fill the derivative of $\\tanh x$.",
+      promptLatex: "\\frac{d}{dx}\\tanh x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000032991",
+            promptMarkdown: "Derivative before using the identity.",
+            acceptedLatex: ["\\frac{\\cosh^2x-\\sinh^2x}{\\cosh^2x}"],
+            hintMarkdown: "Apply the quotient rule to $\\sinh x/\\cosh x$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000032992",
+            promptMarkdown: "Simplified derivative.",
+            acceptedLatex: ["\\operatorname{sech}^2x"],
+            hintMarkdown: "Use $\\cosh^2x-\\sinh^2x=1$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C10.2 Other hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The derivative is always positive.",
+      solutionLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2845,7 +2923,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.2-D"
         }
       ],
-      tags: ["C10", "C10.2", "definition", "C10.2-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.2",
+        "definition",
+        "C10.2-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2856,21 +2941,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000329",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.2-D: tanh, coth, sech, csch. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.2-D: Type the definition of $\\operatorname{sech}x$.",
+      promptLatex: "\\operatorname{sech}x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\operatorname{sech}x=\\frac1{\\cosh x}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C10.2 Other hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This is the reciprocal hyperbolic cosine.",
+      solutionLatex: "\\operatorname{sech}x=\\frac1{\\cosh x}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2879,7 +2962,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.2-D"
         }
       ],
-      tags: ["C10", "C10.2", "definition", "C10.2-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.2",
+        "definition",
+        "C10.2-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2890,21 +2980,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000330",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.2-C: manipulate and evaluate hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.2-C: Type the definition of $\\tanh x$.",
+      promptLatex: "\\tanh x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\tanh x=\\frac{\\sinh x}{\\cosh x}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.2 Other hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This is the hyperbolic analogue of tangent.",
+      solutionLatex: "\\tanh x=\\frac{\\sinh x}{\\cosh x}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2913,7 +3001,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.2-C"
         }
       ],
-      tags: ["C10", "C10.2", "computation", "C10.2-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.2",
+        "computation",
+        "C10.2-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2924,21 +3019,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000330",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.2-C: manipulate and evaluate hyperbolic functions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.2-C: Enter $\\tanh0$.",
+      promptLatex: "\\tanh0",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.2 Other hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+      solutionMarkdown: "$\\tanh0=\\sinh0/\\cosh0=0/1=0$.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2947,7 +3040,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.2-C"
         }
       ],
-      tags: ["C10", "C10.2", "computation", "C10.2-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.2",
+        "computation",
+        "C10.2-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -2958,40 +3058,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000330",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.2-C: manipulate and evaluate hyperbolic functions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.2-C: Choose the correct graph feature.",
+      promptLatex: "\\tanh x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003293-3",
+          id: "00000007-0000-4000-8000-000000003293-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+          bodyMarkdown: "$\\tanh x\\to1$ as $x\\to\\infty$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003293-4",
+          id: "00000007-0000-4000-8000-000000003293-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\tanh x\\to\\infty$ as $x\\to\\infty$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003293-5",
+          id: "00000007-0000-4000-8000-000000003293-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\tanh x$ is undefined at $x=0$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003293-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003293-a"]
       },
       hints: [
-        "Use the computation role and the section C10.2 Other hyperbolic functions.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The graph has horizontal asymptote $y=1$.",
+      solutionLatex: "\\lim_{x\\to\\infty}\\tanh x=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3000,7 +3095,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.2-C"
         }
       ],
-      tags: ["C10", "C10.2", "computation", "C10.2-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.2",
+        "computation",
+        "C10.2-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3009,23 +3111,33 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000330",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.2-C: manipulate and evaluate hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.2-C: Fill the derivative of $\\tanh x$.",
+      promptLatex: "\\frac{d}{dx}\\tanh x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000033091",
+            promptMarkdown: "Derivative before using the identity.",
+            acceptedLatex: ["\\frac{\\cosh^2x-\\sinh^2x}{\\cosh^2x}"],
+            hintMarkdown: "Apply the quotient rule to $\\sinh x/\\cosh x$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033092",
+            promptMarkdown: "Simplified derivative.",
+            acceptedLatex: ["\\operatorname{sech}^2x"],
+            hintMarkdown: "Use $\\cosh^2x-\\sinh^2x=1$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.2 Other hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The derivative is always positive.",
+      solutionLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3034,7 +3146,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.2-C"
         }
       ],
-      tags: ["C10", "C10.2", "computation", "C10.2-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.2",
+        "computation",
+        "C10.2-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3045,21 +3164,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000330",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.2-C: manipulate and evaluate hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.2-C: Type the definition of $\\operatorname{sech}x$.",
+      promptLatex: "\\operatorname{sech}x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\operatorname{sech}x=\\frac1{\\cosh x}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.2 Other hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This is the reciprocal hyperbolic cosine.",
+      solutionLatex: "\\operatorname{sech}x=\\frac1{\\cosh x}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3068,7 +3185,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.2-C"
         }
       ],
-      tags: ["C10", "C10.2", "computation", "C10.2-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.2",
+        "computation",
+        "C10.2-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3080,20 +3204,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C10.3-H: hyperbolic identities and analogies/differences from trig identities. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "P\\Rightarrow Q",
+        "C10.3-H: Type the main $\\tanh$/$\\operatorname{sech}$ identity.",
+      promptLatex: "\\tanh,\\operatorname{sech}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["1-\\tanh^2x=\\operatorname{sech}^2x"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.3 Hyperbolic identities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Divide $\\cosh^2x-\\sinh^2x=1$ by $\\cosh^2x$.",
+      solutionLatex: "1-\\tanh^2x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3102,7 +3225,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.3-H"
         }
       ],
-      tags: ["C10", "C10.3", "theorem", "C10.3-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.3",
+        "theorem",
+        "C10.3-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3113,20 +3243,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000331",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.3-H: hyperbolic identities and analogies/differences from trig identities. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.3-H: Enter the value of $\\cosh(2\\sinh^{-1}3)$.",
+      promptLatex: "\\cosh(2\\sinh^{-1}3)",
       validation: {
         kind: "numeric",
         expected: 19,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C10.3 Hyperbolic identities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+      solutionMarkdown: "Use $\\cosh(2t)=1+2\\sinh^2t$.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -3136,7 +3264,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.3-H"
         }
       ],
-      tags: ["C10", "C10.3", "theorem", "C10.3-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.3",
+        "theorem",
+        "C10.3-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3147,40 +3282,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000331",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.3-H: hyperbolic identities and analogies/differences from trig identities. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.3-H: Choose the hyperbolic addition formula.",
+      promptLatex: "\\cosh(x+y)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003303-3",
+          id: "00000007-0000-4000-8000-000000003303-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+          bodyMarkdown: "$\\cosh(x+y)=\\cosh x\\cosh y+\\sinh x\\sinh y$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003303-4",
+          id: "00000007-0000-4000-8000-000000003303-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\cosh(x+y)=\\cosh x\\cosh y-\\sinh x\\sinh y$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003303-5",
+          id: "00000007-0000-4000-8000-000000003303-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\cosh(x+y)=\\sinh x\\cosh y+\\cosh x\\sinh y$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003303-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003303-a"]
       },
       hints: [
-        "Use the theorem role and the section C10.3 Hyperbolic identities.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The plus sign differs from the cosine addition formula.",
+      solutionLatex: "\\cosh x\\cosh y+\\sinh x\\sinh y",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3189,7 +3319,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.3-H"
         }
       ],
-      tags: ["C10", "C10.3", "theorem", "C10.3-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.3",
+        "theorem",
+        "C10.3-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3200,33 +3337,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000331",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C10.3-H: hyperbolic identities and analogies/differences from trig identities. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.3-H: Fill the identity proof.",
+      promptLatex: "1-\\tanh^2x",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000017031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000033191",
+            promptMarkdown: "Rewrite using $\\sinh$ and $\\cosh$.",
+            acceptedLatex: ["1-\\frac{\\sinh^2x}{\\cosh^2x}"],
+            hintMarkdown: "Use the definition of $\\tanh$."
           },
           {
-            id: "00000012-0000-4000-8000-000000017032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000033192",
+            promptMarkdown: "Single fraction.",
+            acceptedLatex: ["\\frac{\\cosh^2x-\\sinh^2x}{\\cosh^2x}"],
+            hintMarkdown: "Use a common denominator."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033193",
+            promptMarkdown: "Final identity.",
+            acceptedLatex: ["\\operatorname{sech}^2x"],
+            hintMarkdown: "Use the main identity and reciprocal definition."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C10.3 Hyperbolic identities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "This identity is used constantly in C10.",
+      solutionLatex: "1-\\tanh^2x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3235,7 +3376,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.3-H"
         }
       ],
-      tags: ["C10", "C10.3", "theorem", "C10.3-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.3",
+        "theorem",
+        "C10.3-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3244,35 +3392,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000331",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C10.3-H: hyperbolic identities and analogies/differences from trig identities. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.3-H: Type the double-angle identity for $\\sinh(2x)$.",
+      promptLatex: "\\sinh(2x)",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000017041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000017042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["\\sinh(2x)=2\\sinh x\\cosh x"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.3 Hyperbolic identities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "Set $y=x$ in the addition formula.",
+      solutionLatex: "\\sinh(2x)=2\\sinh x\\cosh x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3281,7 +3415,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.3-H"
         }
       ],
-      tags: ["C10", "C10.3", "theorem", "C10.3-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.3",
+        "theorem",
+        "C10.3-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3293,20 +3434,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C10.3-C: prove and use hyperbolic identities. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+        "C10.3-C: Type the main $\\tanh$/$\\operatorname{sech}$ identity.",
+      promptLatex: "\\tanh,\\operatorname{sech}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["1-\\tanh^2x=\\operatorname{sech}^2x"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.3 Hyperbolic identities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Divide $\\cosh^2x-\\sinh^2x=1$ by $\\cosh^2x$.",
+      solutionLatex: "1-\\tanh^2x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3315,7 +3455,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.3-C"
         }
       ],
-      tags: ["C10", "C10.3", "computation", "C10.3-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.3",
+        "computation",
+        "C10.3-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3326,20 +3473,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000332",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.3-C: prove and use hyperbolic identities. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.3-C: Enter the value of $\\cosh(2\\sinh^{-1}3)$.",
+      promptLatex: "\\cosh(2\\sinh^{-1}3)",
       validation: {
         kind: "numeric",
         expected: 19,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.3 Hyperbolic identities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+      solutionMarkdown: "Use $\\cosh(2t)=1+2\\sinh^2t$.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -3349,7 +3494,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.3-C"
         }
       ],
-      tags: ["C10", "C10.3", "computation", "C10.3-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.3",
+        "computation",
+        "C10.3-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3360,40 +3512,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000332",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.3-C: prove and use hyperbolic identities. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.3-C: Choose the hyperbolic addition formula.",
+      promptLatex: "\\cosh(x+y)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003313-3",
+          id: "00000007-0000-4000-8000-000000003313-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+          bodyMarkdown: "$\\cosh(x+y)=\\cosh x\\cosh y+\\sinh x\\sinh y$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003313-4",
+          id: "00000007-0000-4000-8000-000000003313-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\cosh(x+y)=\\cosh x\\cosh y-\\sinh x\\sinh y$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003313-5",
+          id: "00000007-0000-4000-8000-000000003313-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\cosh(x+y)=\\sinh x\\cosh y+\\cosh x\\sinh y$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003313-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003313-a"]
       },
       hints: [
-        "Use the computation role and the section C10.3 Hyperbolic identities.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The plus sign differs from the cosine addition formula.",
+      solutionLatex: "\\cosh x\\cosh y+\\sinh x\\sinh y",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3402,7 +3549,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.3-C"
         }
       ],
-      tags: ["C10", "C10.3", "computation", "C10.3-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.3",
+        "computation",
+        "C10.3-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3413,33 +3567,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000332",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C10.3-C: prove and use hyperbolic identities. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.3-C: Fill the identity proof.",
+      promptLatex: "1-\\tanh^2x",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000017031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000033291",
+            promptMarkdown: "Rewrite using $\\sinh$ and $\\cosh$.",
+            acceptedLatex: ["1-\\frac{\\sinh^2x}{\\cosh^2x}"],
+            hintMarkdown: "Use the definition of $\\tanh$."
           },
           {
-            id: "00000012-0000-4000-8000-000000017032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000033292",
+            promptMarkdown: "Single fraction.",
+            acceptedLatex: ["\\frac{\\cosh^2x-\\sinh^2x}{\\cosh^2x}"],
+            hintMarkdown: "Use a common denominator."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033293",
+            promptMarkdown: "Final identity.",
+            acceptedLatex: ["\\operatorname{sech}^2x"],
+            hintMarkdown: "Use the main identity and reciprocal definition."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section C10.3 Hyperbolic identities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "This identity is used constantly in C10.",
+      solutionLatex: "1-\\tanh^2x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3448,7 +3606,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.3-C"
         }
       ],
-      tags: ["C10", "C10.3", "computation", "C10.3-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.3",
+        "computation",
+        "C10.3-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3457,35 +3622,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000332",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C10.3-C: prove and use hyperbolic identities. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.3-C: Type the double-angle identity for $\\sinh(2x)$.",
+      promptLatex: "\\sinh(2x)",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000017041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000017042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["\\sinh(2x)=2\\sinh x\\cosh x"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.3 Hyperbolic identities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Set $y=x$ in the addition formula.",
+      solutionLatex: "\\sinh(2x)=2\\sinh x\\cosh x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3494,7 +3645,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.3-C"
         }
       ],
-      tags: ["C10", "C10.3", "computation", "C10.3-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.3",
+        "computation",
+        "C10.3-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3505,21 +3663,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000333",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.4-H: hyperbolic derivatives and integrals table for hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.4-H: Type the derivative of $\\tanh x$.",
+      promptLatex: "\\tanh x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This is one of the core derivatives to remember.",
+      solutionLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3528,7 +3684,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.4-H"
         }
       ],
-      tags: ["C10", "C10.4", "theorem", "C10.4-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.4",
+        "theorem",
+        "C10.4-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3539,21 +3702,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000333",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.4-H: hyperbolic derivatives and integrals table for hyperbolic functions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.4-H: Enter $\\int_0^{\\ln3/5}\\sinh(5x)\\,dx$ as a decimal.",
+      promptLatex: "\\int_0^{\\ln3/5}\\sinh(5x)\\,dx",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 0.4,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+      solutionMarkdown: "Use $(1/5)\\cosh(5x)$ and $\\cosh(\\ln3)=5/3$.",
+      solutionLatex: "\\frac{2}{5}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3562,7 +3723,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.4-H"
         }
       ],
-      tags: ["C10", "C10.4", "theorem", "C10.4-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.4",
+        "theorem",
+        "C10.4-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3573,40 +3741,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000333",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.4-H: hyperbolic derivatives and integrals table for hyperbolic functions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.4-H: Choose the derivative of $\\operatorname{sech}x$.",
+      promptLatex: "\\operatorname{sech}x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003323-3",
+          id: "00000007-0000-4000-8000-000000003323-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+            "$\\frac{d}{dx}\\operatorname{sech}x=-\\operatorname{sech}x\\tanh x$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003323-4",
+          id: "00000007-0000-4000-8000-000000003323-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\frac{d}{dx}\\operatorname{sech}x=\\operatorname{sech}^2x$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003323-5",
+          id: "00000007-0000-4000-8000-000000003323-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\frac{d}{dx}\\operatorname{sech}x=\\tanh x$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003323-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003323-a"]
       },
       hints: [
-        "Use the theorem role and the section C10.4 Hyperbolic derivatives and integrals.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Differentiate $1/\\cosh x$.",
+      solutionLatex: "-\\operatorname{sech}x\\tanh x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3615,7 +3779,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.4-H"
         }
       ],
-      tags: ["C10", "C10.4", "theorem", "C10.4-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.4",
+        "theorem",
+        "C10.4-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3626,33 +3797,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000333",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C10.4-H: hyperbolic derivatives and integrals table for hyperbolic functions. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.4-H: Fill the derivative calculation.",
+      promptLatex: "f(x)=\\ln(\\operatorname{sech}(2x))",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000017031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000033391",
+            promptMarkdown: "Derivative of the inside function.",
+            acceptedLatex: ["-2\\operatorname{sech}(2x)\\tanh(2x)"],
+            hintMarkdown: "Differentiate $\\operatorname{sech}(2x)$."
           },
           {
-            id: "00000012-0000-4000-8000-000000017032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000033392",
+            promptMarkdown: "Log derivative before cancellation.",
+            acceptedLatex: [
+              "\\frac{-2\\operatorname{sech}(2x)\\tanh(2x)}{\\operatorname{sech}(2x)}"
+            ],
+            hintMarkdown: "Use $d(\\ln u)/dx=u'/u$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033393",
+            promptMarkdown: "Final derivative.",
+            acceptedLatex: ["-2\\tanh(2x)"],
+            hintMarkdown: "Cancel $\\operatorname{sech}(2x)$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "This matches Example 10.4.1.",
+      solutionLatex: "f'(x)=-2\\tanh(2x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3661,7 +3838,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.4-H"
         }
       ],
-      tags: ["C10", "C10.4", "theorem", "C10.4-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.4",
+        "theorem",
+        "C10.4-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3670,35 +3854,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000333",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C10.4-H: hyperbolic derivatives and integrals table for hyperbolic functions. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.4-H: Type the antiderivative.",
+      promptLatex: "\\int\\sinh(5x)\\,dx",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000017041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000017042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "Reverse $d(\\cosh u)/du=\\sinh u$ and divide by $5$.",
+      solutionLatex: "\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3707,7 +3877,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.4-H"
         }
       ],
-      tags: ["C10", "C10.4", "theorem", "C10.4-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.4",
+        "theorem",
+        "C10.4-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3718,21 +3895,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000334",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.4-C: differentiate and integrate hyperbolic expressions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.4-C: Type the derivative of $\\tanh x$.",
+      promptLatex: "\\tanh x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This is one of the core derivatives to remember.",
+      solutionLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3741,7 +3916,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.4-C"
         }
       ],
-      tags: ["C10", "C10.4", "computation", "C10.4-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.4",
+        "computation",
+        "C10.4-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3752,21 +3934,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000334",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.4-C: differentiate and integrate hyperbolic expressions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.4-C: Enter $\\int_0^{\\ln3/5}\\sinh(5x)\\,dx$ as a decimal.",
+      promptLatex: "\\int_0^{\\ln3/5}\\sinh(5x)\\,dx",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 0.4,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+      solutionMarkdown: "Use $(1/5)\\cosh(5x)$ and $\\cosh(\\ln3)=5/3$.",
+      solutionLatex: "\\frac{2}{5}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3775,7 +3955,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.4-C"
         }
       ],
-      tags: ["C10", "C10.4", "computation", "C10.4-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.4",
+        "computation",
+        "C10.4-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3786,40 +3973,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000334",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.4-C: differentiate and integrate hyperbolic expressions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.4-C: Choose the derivative of $\\operatorname{sech}x$.",
+      promptLatex: "\\operatorname{sech}x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003333-3",
+          id: "00000007-0000-4000-8000-000000003333-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+            "$\\frac{d}{dx}\\operatorname{sech}x=-\\operatorname{sech}x\\tanh x$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003333-4",
+          id: "00000007-0000-4000-8000-000000003333-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\frac{d}{dx}\\operatorname{sech}x=\\operatorname{sech}^2x$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003333-5",
+          id: "00000007-0000-4000-8000-000000003333-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\frac{d}{dx}\\operatorname{sech}x=\\tanh x$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003333-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003333-a"]
       },
       hints: [
-        "Use the computation role and the section C10.4 Hyperbolic derivatives and integrals.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Differentiate $1/\\cosh x$.",
+      solutionLatex: "-\\operatorname{sech}x\\tanh x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3828,7 +4011,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.4-C"
         }
       ],
-      tags: ["C10", "C10.4", "computation", "C10.4-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.4",
+        "computation",
+        "C10.4-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3837,23 +4027,41 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000334",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.4-C: differentiate and integrate hyperbolic expressions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.4-C: Fill the derivative calculation.",
+      promptLatex: "f(x)=\\ln(\\operatorname{sech}(2x))",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000033491",
+            promptMarkdown: "Derivative of the inside function.",
+            acceptedLatex: ["-2\\operatorname{sech}(2x)\\tanh(2x)"],
+            hintMarkdown: "Differentiate $\\operatorname{sech}(2x)$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033492",
+            promptMarkdown: "Log derivative before cancellation.",
+            acceptedLatex: [
+              "\\frac{-2\\operatorname{sech}(2x)\\tanh(2x)}{\\operatorname{sech}(2x)}"
+            ],
+            hintMarkdown: "Use $d(\\ln u)/dx=u'/u$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033493",
+            promptMarkdown: "Final derivative.",
+            acceptedLatex: ["-2\\tanh(2x)"],
+            hintMarkdown: "Cancel $\\operatorname{sech}(2x)$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This matches Example 10.4.1.",
+      solutionLatex: "f'(x)=-2\\tanh(2x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3862,7 +4070,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.4-C"
         }
       ],
-      tags: ["C10", "C10.4", "computation", "C10.4-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.4",
+        "computation",
+        "C10.4-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3873,21 +4088,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000334",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.4-C: differentiate and integrate hyperbolic expressions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.4-C: Type the antiderivative.",
+      promptLatex: "\\int\\sinh(5x)\\,dx",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Reverse $d(\\cosh u)/du=\\sinh u$ and divide by $5$.",
+      solutionLatex: "\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3896,7 +4109,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.4-C"
         }
       ],
-      tags: ["C10", "C10.4", "computation", "C10.4-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.4",
+        "computation",
+        "C10.4-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3907,21 +4127,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000335",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.5-D: inverse hyperbolic functions and logarithmic forms. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.5-D: Type the logarithmic form of $\\sinh^{-1}x$.",
+      promptLatex: "\\sinh^{-1}x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This comes from solving $\\sinh y=x$ for $y$.",
+      solutionLatex: "\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3930,7 +4148,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-D"
         }
       ],
-      tags: ["C10", "C10.5", "definition", "C10.5-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "definition",
+        "C10.5-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3941,21 +4166,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000335",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.5-D: inverse hyperbolic functions and logarithmic forms. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.5-D: Enter $\\cosh^{-1}(\\cosh(-7))$.",
+      promptLatex: "\\cosh^{-1}(\\cosh(-7))",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 7,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+        "$\\cosh^{-1}$ returns the non-negative restricted-domain value.",
+      solutionLatex: "7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3964,7 +4188,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-D"
         }
       ],
-      tags: ["C10", "C10.5", "definition", "C10.5-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "definition",
+        "C10.5-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -3975,40 +4206,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000335",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.5-D: inverse hyperbolic functions and logarithmic forms. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.5-D: Choose the correct restriction for inverse cosh.",
+      promptLatex: "\\cosh^{-1}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003343-3",
+          id: "00000007-0000-4000-8000-000000003343-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+            "$\\cosh^{-1}$ is the inverse of $\\cosh$ restricted to $[0,\\infty)$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003343-4",
+          id: "00000007-0000-4000-8000-000000003343-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\cosh^{-1}$ is the inverse of $\\cosh$ on all real numbers."
         },
         {
-          id: "00000007-0000-4000-8000-000000003343-5",
+          id: "00000007-0000-4000-8000-000000003343-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\cosh^{-1}$ has domain $(-1,1)$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003343-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003343-a"]
       },
       hints: [
-        "Use the definition role and the section C10.5 Inverse hyperbolic functions.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Without this restriction, $\\cosh$ is not one-to-one.",
+      solutionLatex: "\\cosh:[0,\\infty)\\to[1,\\infty)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4017,7 +4244,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-D"
         }
       ],
-      tags: ["C10", "C10.5", "definition", "C10.5-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "definition",
+        "C10.5-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4026,23 +4260,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000335",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.5-D: inverse hyperbolic functions and logarithmic forms. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.5-D: Fill the derivative derivation.",
+      promptLatex: "y=\\sinh^{-1}x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000033591",
+            promptMarkdown: "Implicit equation.",
+            acceptedLatex: ["\\sinh y=x"],
+            hintMarkdown: "Apply $\\sinh$ to both sides."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033592",
+            promptMarkdown: "Differentiated equation.",
+            acceptedLatex: ["\\cosh y\\frac{dy}{dx}=1"],
+            hintMarkdown: "Differentiate implicitly."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033593",
+            promptMarkdown: "Derivative.",
+            acceptedLatex: ["\\frac1{\\sqrt{1+x^2}}"],
+            hintMarkdown: "Use $\\cosh^2y=1+\\sinh^2y=1+x^2$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The positive square root is used because $\\cosh y>0$.",
+      solutionLatex: "\\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4051,7 +4301,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-D"
         }
       ],
-      tags: ["C10", "C10.5", "definition", "C10.5-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "definition",
+        "C10.5-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4062,21 +4319,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000335",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.5-D: inverse hyperbolic functions and logarithmic forms. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.5-D: Type the derivative of $\\tanh^{-1}x$.",
+      promptLatex: "\\tanh^{-1}x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{d}{dx}\\tanh^{-1}x=\\frac1{1-x^2}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The domain is $-1<x<1$.",
+      solutionLatex: "\\frac{d}{dx}\\tanh^{-1}x=\\frac1{1-x^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4085,7 +4340,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-D"
         }
       ],
-      tags: ["C10", "C10.5", "definition", "C10.5-D", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "definition",
+        "C10.5-D",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4096,21 +4358,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000336",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.5-H: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.5-H: Type the logarithmic form of $\\sinh^{-1}x$.",
+      promptLatex: "\\sinh^{-1}x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This comes from solving $\\sinh y=x$ for $y$.",
+      solutionLatex: "\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4119,7 +4379,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-H"
         }
       ],
-      tags: ["C10", "C10.5", "theorem", "C10.5-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "theorem",
+        "C10.5-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4130,21 +4397,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000336",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.5-H: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.5-H: Enter $\\cosh^{-1}(\\cosh(-7))$.",
+      promptLatex: "\\cosh^{-1}(\\cosh(-7))",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 7,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+        "$\\cosh^{-1}$ returns the non-negative restricted-domain value.",
+      solutionLatex: "7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4153,7 +4419,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-H"
         }
       ],
-      tags: ["C10", "C10.5", "theorem", "C10.5-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "theorem",
+        "C10.5-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4164,40 +4437,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000336",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.5-H: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.5-H: Choose the correct restriction for inverse cosh.",
+      promptLatex: "\\cosh^{-1}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003353-3",
+          id: "00000007-0000-4000-8000-000000003353-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+            "$\\cosh^{-1}$ is the inverse of $\\cosh$ restricted to $[0,\\infty)$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003353-4",
+          id: "00000007-0000-4000-8000-000000003353-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\cosh^{-1}$ is the inverse of $\\cosh$ on all real numbers."
         },
         {
-          id: "00000007-0000-4000-8000-000000003353-5",
+          id: "00000007-0000-4000-8000-000000003353-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\cosh^{-1}$ has domain $(-1,1)$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003353-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003353-a"]
       },
       hints: [
-        "Use the theorem role and the section C10.5 Inverse hyperbolic functions.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Without this restriction, $\\cosh$ is not one-to-one.",
+      solutionLatex: "\\cosh:[0,\\infty)\\to[1,\\infty)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4206,7 +4475,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-H"
         }
       ],
-      tags: ["C10", "C10.5", "theorem", "C10.5-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "theorem",
+        "C10.5-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4217,33 +4493,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000336",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C10.5-H: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.5-H: Fill the derivative derivation.",
+      promptLatex: "y=\\sinh^{-1}x",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000017031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000033691",
+            promptMarkdown: "Implicit equation.",
+            acceptedLatex: ["\\sinh y=x"],
+            hintMarkdown: "Apply $\\sinh$ to both sides."
           },
           {
-            id: "00000012-0000-4000-8000-000000017032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000033692",
+            promptMarkdown: "Differentiated equation.",
+            acceptedLatex: ["\\cosh y\\frac{dy}{dx}=1"],
+            hintMarkdown: "Differentiate implicitly."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033693",
+            promptMarkdown: "Derivative.",
+            acceptedLatex: ["\\frac1{\\sqrt{1+x^2}}"],
+            hintMarkdown: "Use $\\cosh^2y=1+\\sinh^2y=1+x^2$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The positive square root is used because $\\cosh y>0$.",
+      solutionLatex: "\\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4252,7 +4532,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-H"
         }
       ],
-      tags: ["C10", "C10.5", "theorem", "C10.5-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "theorem",
+        "C10.5-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4261,35 +4548,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000336",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C10.5-H: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.5-H: Type the derivative of $\\tanh^{-1}x$.",
+      promptLatex: "\\tanh^{-1}x",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000017041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000017042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["\\frac{d}{dx}\\tanh^{-1}x=\\frac1{1-x^2}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The domain is $-1<x<1$.",
+      solutionLatex: "\\frac{d}{dx}\\tanh^{-1}x=\\frac1{1-x^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4298,7 +4571,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-H"
         }
       ],
-      tags: ["C10", "C10.5", "theorem", "C10.5-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "theorem",
+        "C10.5-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4309,21 +4589,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000337",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.5-C: evaluate, rewrite, and differentiate inverse hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.5-C: Type the logarithmic form of $\\sinh^{-1}x$.",
+      promptLatex: "\\sinh^{-1}x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This comes from solving $\\sinh y=x$ for $y$.",
+      solutionLatex: "\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4332,7 +4610,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-C"
         }
       ],
-      tags: ["C10", "C10.5", "computation", "C10.5-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "computation",
+        "C10.5-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4343,21 +4628,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000337",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.5-C: evaluate, rewrite, and differentiate inverse hyperbolic functions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.5-C: Enter $\\cosh^{-1}(\\cosh(-7))$.",
+      promptLatex: "\\cosh^{-1}(\\cosh(-7))",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 7,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+        "$\\cosh^{-1}$ returns the non-negative restricted-domain value.",
+      solutionLatex: "7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4366,7 +4650,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-C"
         }
       ],
-      tags: ["C10", "C10.5", "computation", "C10.5-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "computation",
+        "C10.5-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4377,40 +4668,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000337",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.5-C: evaluate, rewrite, and differentiate inverse hyperbolic functions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.5-C: Choose the correct restriction for inverse cosh.",
+      promptLatex: "\\cosh^{-1}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003363-3",
+          id: "00000007-0000-4000-8000-000000003363-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+            "$\\cosh^{-1}$ is the inverse of $\\cosh$ restricted to $[0,\\infty)$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003363-4",
+          id: "00000007-0000-4000-8000-000000003363-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\cosh^{-1}$ is the inverse of $\\cosh$ on all real numbers."
         },
         {
-          id: "00000007-0000-4000-8000-000000003363-5",
+          id: "00000007-0000-4000-8000-000000003363-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\cosh^{-1}$ has domain $(-1,1)$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003363-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003363-a"]
       },
       hints: [
-        "Use the computation role and the section C10.5 Inverse hyperbolic functions.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Without this restriction, $\\cosh$ is not one-to-one.",
+      solutionLatex: "\\cosh:[0,\\infty)\\to[1,\\infty)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4419,7 +4706,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-C"
         }
       ],
-      tags: ["C10", "C10.5", "computation", "C10.5-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "computation",
+        "C10.5-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4428,23 +4722,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000337",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.5-C: evaluate, rewrite, and differentiate inverse hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.5-C: Fill the derivative derivation.",
+      promptLatex: "y=\\sinh^{-1}x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000033791",
+            promptMarkdown: "Implicit equation.",
+            acceptedLatex: ["\\sinh y=x"],
+            hintMarkdown: "Apply $\\sinh$ to both sides."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033792",
+            promptMarkdown: "Differentiated equation.",
+            acceptedLatex: ["\\cosh y\\frac{dy}{dx}=1"],
+            hintMarkdown: "Differentiate implicitly."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033793",
+            promptMarkdown: "Derivative.",
+            acceptedLatex: ["\\frac1{\\sqrt{1+x^2}}"],
+            hintMarkdown: "Use $\\cosh^2y=1+\\sinh^2y=1+x^2$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The positive square root is used because $\\cosh y>0$.",
+      solutionLatex: "\\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4453,7 +4763,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-C"
         }
       ],
-      tags: ["C10", "C10.5", "computation", "C10.5-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "computation",
+        "C10.5-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4464,21 +4781,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000337",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.5-C: evaluate, rewrite, and differentiate inverse hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.5-C: Type the derivative of $\\tanh^{-1}x$.",
+      promptLatex: "\\tanh^{-1}x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{d}{dx}\\tanh^{-1}x=\\frac1{1-x^2}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.5 Inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The domain is $-1<x<1$.",
+      solutionLatex: "\\frac{d}{dx}\\tanh^{-1}x=\\frac1{1-x^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4487,7 +4802,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.5-C"
         }
       ],
-      tags: ["C10", "C10.5", "computation", "C10.5-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.5",
+        "computation",
+        "C10.5-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4499,20 +4821,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C10.6-C: recognize integrals that produce inverse hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+        "C10.6-C: Type the inverse-hyperbolic integral for $\\sqrt{x^2+a^2}$.",
+      promptLatex: "a>0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.6 Integration leading to inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.6 Integration leading to inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This is the general form of the $\\sinh^{-1}$ antiderivative.",
+      solutionLatex:
+        "\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4521,7 +4845,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.6-C"
         }
       ],
-      tags: ["C10", "C10.6", "computation", "C10.6-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.6",
+        "computation",
+        "C10.6-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4532,21 +4863,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000338",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.6-C: recognize integrals that produce inverse hyperbolic functions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.6-C: Enter $a$ after completing the square.",
+      promptLatex: "x^2-2x+10=(x-1)^2+a^2",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.6 Integration leading to inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.6 Integration leading to inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+      solutionMarkdown: "$x^2-2x+10=(x-1)^2+9$, so $a=3$.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4555,7 +4884,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.6-C"
         }
       ],
-      tags: ["C10", "C10.6", "computation", "C10.6-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.6",
+        "computation",
+        "C10.6-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4566,40 +4902,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000338",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.6-C: recognize integrals that produce inverse hyperbolic functions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.6-C: Choose the matching inverse hyperbolic function.",
+      promptLatex: "\\sqrt{x^2+a^2}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003373-3",
+          id: "00000007-0000-4000-8000-000000003373-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+          bodyMarkdown: "$\\int dx/\\sqrt{x^2+a^2}$ leads to $\\sinh^{-1}(x/a)+C$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003373-4",
+          id: "00000007-0000-4000-8000-000000003373-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\int dx/\\sqrt{x^2+a^2}$ leads to $\\cosh^{-1}(x/a)+C$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003373-5",
+          id: "00000007-0000-4000-8000-000000003373-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\int dx/\\sqrt{x^2+a^2}$ leads to $\\tanh^{-1}(x/a)+C$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003373-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003373-a"]
       },
       hints: [
-        "Use the computation role and the section C10.6 Integration leading to inverse hyperbolic functions.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.6 Integration leading to inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The plus sign inside the square root matches $\\sinh^{-1}$.",
+      solutionLatex: "\\sinh^{-1}\\left(\\frac xa\\right)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4608,7 +4939,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.6-C"
         }
       ],
-      tags: ["C10", "C10.6", "computation", "C10.6-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.6",
+        "computation",
+        "C10.6-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4617,23 +4955,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000338",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.6-C: recognize integrals that produce inverse hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.6-C: Fill the inverse-hyperbolic setup.",
+      promptLatex: "\\int\\frac{dx}{\\sqrt{x^2-2x+10}}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000033891",
+            promptMarkdown: "Quadratic rewrite.",
+            acceptedLatex: ["(x-1)^2+3^2"],
+            hintMarkdown: "Complete the square."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033892",
+            promptMarkdown: "Substitution.",
+            acceptedLatex: ["u=x-1"],
+            hintMarkdown: "Shift the variable."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033893",
+            promptMarkdown: "Final antiderivative.",
+            acceptedLatex: ["\\sinh^{-1}\\left(\\frac{x-1}{3}\\right)+C"],
+            hintMarkdown: "Use the $\\sqrt{u^2+a^2}$ formula with $a=3$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.6 Integration leading to inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.6 Integration leading to inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This is Example 10.6.1(b).",
+      solutionLatex: "\\sinh^{-1}\\left(\\frac{x-1}{3}\\right)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4642,7 +4996,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.6-C"
         }
       ],
-      tags: ["C10", "C10.6", "computation", "C10.6-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.6",
+        "computation",
+        "C10.6-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4653,21 +5014,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000338",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.6-C: recognize integrals that produce inverse hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.6-C: Type the antiderivative from Example 10.6.1(a).",
+      promptLatex: "\\int\\frac{dx}{\\sqrt{1+9x^2}}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac13\\sinh^{-1}(3x)+C"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.6 Integration leading to inverse hyperbolic functions.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.6 Integration leading to inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Factor the square root to match the standard form.",
+      solutionLatex: "\\frac13\\sinh^{-1}(3x)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4676,7 +5035,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.6-C"
         }
       ],
-      tags: ["C10", "C10.6", "computation", "C10.6-C", "exam-style"],
+      tags: [
+        "C10",
+        "C10.6",
+        "computation",
+        "C10.6-C",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4687,21 +5053,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000339",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.7-T: consolidated identity, derivative, integral, and inverse formula reference. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.7-T: Type the most important hyperbolic identity.",
+      promptLatex: "C10\\text{ summary}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\cosh^2x-\\sinh^2x=1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C10.7 Hyperbolic formula summary.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.7 Hyperbolic formula summary: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This identity drives simplification and inverse calculations.",
+      solutionLatex: "\\cosh^2x-\\sinh^2x=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4710,7 +5074,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.7-T"
         }
       ],
-      tags: ["C10", "C10.7", "definition", "C10.7-T", "exam-style"],
+      tags: [
+        "C10",
+        "C10.7",
+        "definition",
+        "C10.7-T",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4721,21 +5092,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000339",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C10.7-T: consolidated identity, derivative, integral, and inverse formula reference. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "19",
+      promptMarkdown: "C10.7-T: Enter the slope of $\\tanh x$ at $0$.",
+      promptLatex: "\\frac{d}{dx}\\tanh x\\bigg|_{x=0}",
       validation: {
         kind: "numeric",
-        expected: 19,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C10.7 Hyperbolic formula summary.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.7 Hyperbolic formula summary: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "19",
+      solutionMarkdown: "$\\tanh'0=\\operatorname{sech}^20=1$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4744,7 +5113,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.7-T"
         }
       ],
-      tags: ["C10", "C10.7", "definition", "C10.7-T", "exam-style"],
+      tags: [
+        "C10",
+        "C10.7",
+        "definition",
+        "C10.7-T",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4755,40 +5131,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000339",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C10.7-T: consolidated identity, derivative, integral, and inverse formula reference. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.7-T: Choose the correct formula-priority habit.",
+      promptLatex: "C10\\text{ formula priority}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003383-3",
+          id: "00000007-0000-4000-8000-000000003383-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+            "Know $\\sinh$, $\\cosh$, their derivatives, $\\tanh$, and $\\cosh^2-\\sinh^2=1$ first."
         },
         {
-          id: "00000007-0000-4000-8000-000000003383-4",
+          id: "00000007-0000-4000-8000-000000003383-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Memorise only Maple syntax."
         },
         {
-          id: "00000007-0000-4000-8000-000000003383-5",
+          id: "00000007-0000-4000-8000-000000003383-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Treat hyperbolic functions as periodic trig functions."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003383-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003383-a"]
       },
       hints: [
-        "Use the definition role and the section C10.7 Hyperbolic formula summary.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.7 Hyperbolic formula summary: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The remaining formulas can often be reconstructed.",
+      solutionLatex: "\\sinh,\\cosh,\\tanh,\\cosh^2-\\sinh^2=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4797,7 +5169,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.7-T"
         }
       ],
-      tags: ["C10", "C10.7", "definition", "C10.7-T", "exam-style"],
+      tags: [
+        "C10",
+        "C10.7",
+        "definition",
+        "C10.7-T",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4806,23 +5185,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000017",
       subTopicId: "00000003-0000-4000-8000-000000000339",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.7-T: consolidated identity, derivative, integral, and inverse formula reference. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C10.7-T: Fill the core formula card.",
+      promptLatex: "\\sinh,\\cosh\\text{ formula card}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000033991",
+            promptMarkdown: "$\\sinh$ definition.",
+            acceptedLatex: ["\\sinh x=\\frac{e^x-e^{-x}}2"],
+            hintMarkdown: "Start with the definition of $\\sinh$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033992",
+            promptMarkdown: "$\\cosh$ definition.",
+            acceptedLatex: ["\\cosh x=\\frac{e^x+e^{-x}}2"],
+            hintMarkdown: "Then write the definition of $\\cosh$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000033993",
+            promptMarkdown: "$\\sinh$ derivative.",
+            acceptedLatex: ["\\frac{d}{dx}\\sinh x=\\cosh x"],
+            hintMarkdown: "Add the first derivative rule."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C10.7 Hyperbolic formula summary.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.7 Hyperbolic formula summary: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "These two definitions are the safest starting point.",
+      solutionLatex: "\\sinh x=\\frac{e^x-e^{-x}}2,\\quad \\cosh x=\\frac{e^x+e^{-x}}2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4831,7 +5226,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.7-T"
         }
       ],
-      tags: ["C10", "C10.7", "definition", "C10.7-T", "exam-style"],
+      tags: [
+        "C10",
+        "C10.7",
+        "definition",
+        "C10.7-T",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4843,20 +5245,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C10.7-T: consolidated identity, derivative, integral, and inverse formula reference. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C10.7-T: Type the inverse-sinh derivative from the formula summary.",
+      promptLatex: "\\sinh^{-1}x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C10.7 Hyperbolic formula summary.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.7 Hyperbolic formula summary: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "This formula also underlies a standard integral.",
+      solutionLatex: "\\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4865,7 +5266,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.7-T"
         }
       ],
-      tags: ["C10", "C10.7", "definition", "C10.7-T", "exam-style"],
+      tags: [
+        "C10",
+        "C10.7",
+        "definition",
+        "C10.7-T",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4876,21 +5284,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000340",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.8-A: catenary as a hyperbolic-cosine model. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C10.8-A: Type the catenary equation from Theorem 10.8.1.",
+      promptLatex: "\\text{catenary}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C10.8 Catenary appendix.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.8 Catenary appendix: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.8-A as a application study unit: catenary as a hyperbolic-cosine model. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+        "A coordinate choice sets the vertex height to match this form.",
+      solutionLatex: "y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4899,7 +5306,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.8-A"
         }
       ],
-      tags: ["C10", "C10.8", "application", "C10.8-A", "exam-style"],
+      tags: [
+        "C10",
+        "C10.8",
+        "application",
+        "C10.8-A",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4911,20 +5325,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C10.8-A: catenary as a hyperbolic-cosine model. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+        "C10.8-A: Enter the value of $\\cosh0$, which controls the catenary vertex scale.",
+      promptLatex: "\\cosh0",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C10.8 Catenary appendix.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.8 Catenary appendix: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.8-A as a application study unit: catenary as a hyperbolic-cosine model. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+        "At $x=0$, the catenary has height $H/w$ in the chosen coordinates.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4933,7 +5347,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.8-A"
         }
       ],
-      tags: ["C10", "C10.8", "application", "C10.8-A", "exam-style"],
+      tags: [
+        "C10",
+        "C10.8",
+        "application",
+        "C10.8-A",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4944,40 +5365,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000340",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C10.8-A: catenary as a hyperbolic-cosine model. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C10.8-A: Choose the correct role of the catenary appendix.",
+      promptLatex: "f''(x)=\\frac wH\\sqrt{1+(f'(x))^2}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003393-3",
+          id: "00000007-0000-4000-8000-000000003393-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+            "The catenary proof uses arc length and force balance to produce a differential equation."
         },
         {
-          id: "00000007-0000-4000-8000-000000003393-4",
+          id: "00000007-0000-4000-8000-000000003393-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The catenary is assumed to be a parabola and then fitted to data."
         },
         {
-          id: "00000007-0000-4000-8000-000000003393-5",
+          id: "00000007-0000-4000-8000-000000003393-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The catenary theorem is a Maple plotting convention."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003393-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003393-a"]
       },
       hints: [
-        "Use the application role and the section C10.8 Catenary appendix.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.8 Catenary appendix: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.8-A as a application study unit: catenary as a hyperbolic-cosine model. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The differential equation solves to a hyperbolic cosine.",
+      solutionLatex: "\\text{force balance and arc length}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4986,7 +5404,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.8-A"
         }
       ],
-      tags: ["C10", "C10.8", "application", "C10.8-A", "exam-style"],
+      tags: [
+        "C10",
+        "C10.8",
+        "application",
+        "C10.8-A",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -4997,21 +5422,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000341",
       kind: "free-form-latex",
       difficulty: 3,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.8-H: catenary equation theorem and supporting arc-length/differential-equation lemmas. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C10.8-H: Type the catenary equation from Theorem 10.8.1.",
+      promptLatex: "\\text{catenary}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.8 Catenary appendix.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.8 Catenary appendix: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.8-H as a theorem study unit: catenary equation theorem and supporting arc-length/differential-equation lemmas. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+        "A coordinate choice sets the vertex height to match this form.",
+      solutionLatex: "y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5020,7 +5444,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.8-H"
         }
       ],
-      tags: ["C10", "C10.8", "theorem", "C10.8-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.8",
+        "theorem",
+        "C10.8-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: true
     },
     {
@@ -5032,20 +5463,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 3,
       promptMarkdown:
-        "Exam-style computation. C10.8-H: catenary equation theorem and supporting arc-length/differential-equation lemmas. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "21",
+        "C10.8-H: Enter the value of $\\cosh0$, which controls the catenary vertex scale.",
+      promptLatex: "\\cosh0",
       validation: {
         kind: "numeric",
-        expected: 21,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C10.8 Catenary appendix.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.8 Catenary appendix: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.8-H as a theorem study unit: catenary equation theorem and supporting arc-length/differential-equation lemmas. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "21",
+        "At $x=0$, the catenary has height $H/w$ in the chosen coordinates.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5054,7 +5485,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.8-H"
         }
       ],
-      tags: ["C10", "C10.8", "theorem", "C10.8-H", "exam-style"],
+      tags: [
+        "C10",
+        "C10.8",
+        "theorem",
+        "C10.8-H",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: true
     },
     {
@@ -5065,21 +5503,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000342",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.9-A: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C10.9-A: Type Maple-style syntax for $\\sinh^{-1}x$.",
+      promptLatex: "\\sinh^{-1}x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\texttt{arcsinh}(x)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C10.9 Maple notes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.9 Maple notes: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.9-A as a application study unit: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Maple uses the `arc` prefix for inverse hyperbolic functions.",
+      solutionLatex: "\\texttt{arcsinh}(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5088,7 +5524,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.9-A"
         }
       ],
-      tags: ["C10", "C10.9", "application", "C10.9-A", "exam-style"],
+      tags: [
+        "C10",
+        "C10.9",
+        "application",
+        "C10.9-A",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -5100,20 +5543,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C10.9-A: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+        "C10.9-A: Enter the number of named hyperbolic functions listed in the Maple notes.",
+      promptLatex:
+        "\\texttt{sinh},\\texttt{cosh},\\texttt{tanh},\\texttt{csch},\\texttt{sech},\\texttt{coth}",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 6,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C10.9 Maple notes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.9 Maple notes: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.9-A as a application study unit: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "The notes list six direct hyperbolic function names.",
+      solutionLatex: "6",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5122,7 +5565,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.9-A"
         }
       ],
-      tags: ["C10", "C10.9", "application", "C10.9-A", "exam-style"],
+      tags: [
+        "C10",
+        "C10.9",
+        "application",
+        "C10.9-A",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -5134,39 +5584,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 2,
       promptMarkdown:
-        "Concept discrimination. C10.9-A: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+        "C10.9-A: Choose the Maple-note warning about hyperbolic/trig analogy.",
+      promptLatex: "\\texttt{int(sech(x),x)}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003413-3",
+          id: "00000007-0000-4000-8000-000000003413-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+            "$\\texttt{int}(\\texttt{sech}(x),x)$ returns $\\arctan(\\sinh x)$ in the notes."
         },
         {
-          id: "00000007-0000-4000-8000-000000003413-4",
+          id: "00000007-0000-4000-8000-000000003413-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "$\\texttt{int}(\\texttt{sech}(x),x)$ returns $\\operatorname{sech}^2x$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003413-5",
+          id: "00000007-0000-4000-8000-000000003413-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "$\\texttt{int}(\\texttt{sech}(x),x)$ is not recognised by Maple."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003413-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003413-a"]
       },
       hints: [
-        "Use the application role and the section C10.9 Maple notes.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.9 Maple notes: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.9-A as a application study unit: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "Not every hyperbolic result follows the naive trig analogy.",
+      solutionLatex: "\\arctan(\\sinh x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5175,7 +5624,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.9-A"
         }
       ],
-      tags: ["C10", "C10.9", "application", "C10.9-A", "exam-style"],
+      tags: [
+        "C10",
+        "C10.9",
+        "application",
+        "C10.9-A",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -5186,21 +5642,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000343",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C10.P-Q: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Rewrite in exponentials when an identity or inverse form is unclear.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.P-Q: Type the C10 mixed-problem checklist.",
+      promptLatex: "C10\\text{ checklist}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\cosh^2x-\\sinh^2x", "1"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\text{definitions}\\to\\text{identities}\\to\\text{calculus}\\to\\text{inverse forms}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.P Problems for Chapter 10: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
-        "Use C10.P-Q as a computation study unit: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+        "This order handles graphs, proofs, derivatives, integrals, and inverse functions.",
+      solutionLatex:
+        "\\text{definitions}\\to\\text{identities}\\to\\text{calculus}\\to\\text{inverse forms}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5209,7 +5667,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.P-Q"
         }
       ],
-      tags: ["C10", "C10.P", "computation", "C10.P-Q", "exam-style"],
+      tags: [
+        "C10",
+        "C10.P",
+        "computation",
+        "C10.P-Q",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -5220,21 +5685,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000343",
       kind: "numeric",
       difficulty: 2,
-      promptMarkdown:
-        "Exam-style computation. C10.P-Q: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+      promptMarkdown: "C10.P-Q: As a C10 review, enter $\\cosh(2\\sinh^{-1}3)$.",
+      promptLatex: "\\cosh(2\\sinh^{-1}3)",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 19,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C10 method from C10.P Problems for Chapter 10: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.P-Q as a computation study unit: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "Use $\\cosh(2t)=1+2\\sinh^2t$.",
+      solutionLatex: "19",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5243,7 +5706,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.P-Q"
         }
       ],
-      tags: ["C10", "C10.P", "computation", "C10.P-Q", "exam-style"],
+      tags: [
+        "C10",
+        "C10.P",
+        "computation",
+        "C10.P-Q",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     },
     {
@@ -5254,40 +5724,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000343",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C10.P-Q: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C10.P-Q: Choose the safest C10 exam habit.",
+      promptLatex: "\\sinh x,\\ \\cosh x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003423-3",
+          id: "00000007-0000-4000-8000-000000003423-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Use exponential definitions to derive identities, derivatives, integrals, and inverses."
+          bodyMarkdown: "When unsure, rewrite $\\sinh$ and $\\cosh$ using exponentials."
         },
         {
-          id: "00000007-0000-4000-8000-000000003423-4",
+          id: "00000007-0000-4000-8000-000000003423-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "When unsure, assume the exact trig identity with no sign changes."
         },
         {
-          id: "00000007-0000-4000-8000-000000003423-5",
+          id: "00000007-0000-4000-8000-000000003423-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "When unsure, ignore domains of inverse hyperbolic functions."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003423-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003423-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C10 method from C10.P Problems for Chapter 10: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
+        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
-      solutionMarkdown:
-        "Use C10.P-Q as a computation study unit: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\cosh^2x-\\sinh^2x",
+      solutionMarkdown: "The definitions remove ambiguity.",
+      solutionLatex: "\\frac{e^x-e^{-x}}2,\\ \\frac{e^x+e^{-x}}2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5296,7 +5762,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C10.P-Q"
         }
       ],
-      tags: ["C10", "C10.P", "computation", "C10.P-Q", "exam-style"],
+      tags: [
+        "C10",
+        "C10.P",
+        "computation",
+        "C10.P-Q",
+        "exam-style",
+        "authored-c10-practice"
+      ],
       isExtension: false
     }
   ],
@@ -5425,7 +5898,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003251",
-      title: "C10.1-D answer help",
+      title: "C10.1-D C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5446,7 +5919,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003252",
-      title: "C10.1-D answer help",
+      title: "C10.1-D C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5466,7 +5939,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003253",
-      title: "C10.1-D answer help",
+      title: "C10.1-D C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5486,12 +5959,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003254",
-      title: "C10.1-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C10.1-D C10 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -5507,7 +5979,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003255",
-      title: "C10.1-D answer help",
+      title: "C10.1-D C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5528,7 +6000,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003261",
-      title: "C10.1-H answer help",
+      title: "C10.1-H C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5549,7 +6021,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003262",
-      title: "C10.1-H answer help",
+      title: "C10.1-H C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5569,7 +6041,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003263",
-      title: "C10.1-H answer help",
+      title: "C10.1-H C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5589,12 +6061,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003264",
-      title: "C10.1-H answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C10.1-H C10 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -5610,7 +6081,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003265",
-      title: "C10.1-H answer help",
+      title: "C10.1-H C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5631,7 +6102,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003271",
-      title: "C10.1-C answer help",
+      title: "C10.1-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5652,7 +6123,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003272",
-      title: "C10.1-C answer help",
+      title: "C10.1-C C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5672,7 +6143,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003273",
-      title: "C10.1-C answer help",
+      title: "C10.1-C C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5692,12 +6163,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003274",
-      title: "C10.1-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C10.1-C C10 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -5713,7 +6183,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003275",
-      title: "C10.1-C answer help",
+      title: "C10.1-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5734,7 +6204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003281",
-      title: "C10.2-D answer help",
+      title: "C10.2-D C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5755,7 +6225,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003282",
-      title: "C10.2-D answer help",
+      title: "C10.2-D C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5775,7 +6245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003283",
-      title: "C10.2-D answer help",
+      title: "C10.2-D C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5795,12 +6265,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003284",
-      title: "C10.2-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C10.2-D C10 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -5816,7 +6285,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003285",
-      title: "C10.2-D answer help",
+      title: "C10.2-D C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5837,7 +6306,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003291",
-      title: "C10.2-C answer help",
+      title: "C10.2-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5858,7 +6327,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003292",
-      title: "C10.2-C answer help",
+      title: "C10.2-C C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5878,7 +6347,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003293",
-      title: "C10.2-C answer help",
+      title: "C10.2-C C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5898,12 +6367,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003294",
-      title: "C10.2-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C10.2-C C10 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -5919,7 +6387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003295",
-      title: "C10.2-C answer help",
+      title: "C10.2-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5940,7 +6408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003301",
-      title: "C10.3-H answer help",
+      title: "C10.3-H C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5961,7 +6429,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003302",
-      title: "C10.3-H answer help",
+      title: "C10.3-H C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -5981,7 +6449,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003303",
-      title: "C10.3-H answer help",
+      title: "C10.3-H C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6001,7 +6469,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003304",
-      title: "C10.3-H answer help",
+      title: "C10.3-H C10 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6021,11 +6489,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003305",
-      title: "C10.3-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C10.3-H C10 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -6041,7 +6510,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003311",
-      title: "C10.3-C answer help",
+      title: "C10.3-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6062,7 +6531,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003312",
-      title: "C10.3-C answer help",
+      title: "C10.3-C C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6082,7 +6551,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003313",
-      title: "C10.3-C answer help",
+      title: "C10.3-C C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6102,7 +6571,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003314",
-      title: "C10.3-C answer help",
+      title: "C10.3-C C10 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6122,11 +6591,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003315",
-      title: "C10.3-C answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C10.3-C C10 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -6142,7 +6612,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003321",
-      title: "C10.4-H answer help",
+      title: "C10.4-H C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6163,7 +6633,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003322",
-      title: "C10.4-H answer help",
+      title: "C10.4-H C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6183,7 +6653,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003323",
-      title: "C10.4-H answer help",
+      title: "C10.4-H C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6203,7 +6673,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003324",
-      title: "C10.4-H answer help",
+      title: "C10.4-H C10 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6223,11 +6693,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003325",
-      title: "C10.4-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C10.4-H C10 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -6243,7 +6714,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003331",
-      title: "C10.4-C answer help",
+      title: "C10.4-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6264,7 +6735,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003332",
-      title: "C10.4-C answer help",
+      title: "C10.4-C C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6284,7 +6755,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003333",
-      title: "C10.4-C answer help",
+      title: "C10.4-C C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6304,12 +6775,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003334",
-      title: "C10.4-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C10.4-C C10 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6325,7 +6795,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003335",
-      title: "C10.4-C answer help",
+      title: "C10.4-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6346,7 +6816,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003341",
-      title: "C10.5-D answer help",
+      title: "C10.5-D C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6367,7 +6837,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003342",
-      title: "C10.5-D answer help",
+      title: "C10.5-D C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6387,7 +6857,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003343",
-      title: "C10.5-D answer help",
+      title: "C10.5-D C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6407,12 +6877,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003344",
-      title: "C10.5-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C10.5-D C10 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6428,7 +6897,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003345",
-      title: "C10.5-D answer help",
+      title: "C10.5-D C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6449,7 +6918,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003351",
-      title: "C10.5-H answer help",
+      title: "C10.5-H C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6470,7 +6939,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003352",
-      title: "C10.5-H answer help",
+      title: "C10.5-H C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6490,7 +6959,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003353",
-      title: "C10.5-H answer help",
+      title: "C10.5-H C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6510,7 +6979,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003354",
-      title: "C10.5-H answer help",
+      title: "C10.5-H C10 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6530,11 +6999,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003355",
-      title: "C10.5-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C10.5-H C10 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -6550,7 +7020,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003361",
-      title: "C10.5-C answer help",
+      title: "C10.5-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6571,7 +7041,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003362",
-      title: "C10.5-C answer help",
+      title: "C10.5-C C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6591,7 +7061,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003363",
-      title: "C10.5-C answer help",
+      title: "C10.5-C C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6611,12 +7081,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003364",
-      title: "C10.5-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C10.5-C C10 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6632,7 +7101,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003365",
-      title: "C10.5-C answer help",
+      title: "C10.5-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6653,7 +7122,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003371",
-      title: "C10.6-C answer help",
+      title: "C10.6-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6674,7 +7143,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003372",
-      title: "C10.6-C answer help",
+      title: "C10.6-C C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6694,7 +7163,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003373",
-      title: "C10.6-C answer help",
+      title: "C10.6-C C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6714,12 +7183,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003374",
-      title: "C10.6-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C10.6-C C10 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6735,7 +7203,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003375",
-      title: "C10.6-C answer help",
+      title: "C10.6-C C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6756,7 +7224,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003381",
-      title: "C10.7-T answer help",
+      title: "C10.7-T C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6777,7 +7245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003382",
-      title: "C10.7-T answer help",
+      title: "C10.7-T C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6797,7 +7265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003383",
-      title: "C10.7-T answer help",
+      title: "C10.7-T C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6817,12 +7285,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003384",
-      title: "C10.7-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C10.7-T C10 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6838,7 +7305,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003385",
-      title: "C10.7-T answer help",
+      title: "C10.7-T C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6859,7 +7326,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003391",
-      title: "C10.8-A answer help",
+      title: "C10.8-A C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6880,7 +7347,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003392",
-      title: "C10.8-A answer help",
+      title: "C10.8-A C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6900,7 +7367,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003393",
-      title: "C10.8-A answer help",
+      title: "C10.8-A C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6920,7 +7387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003401",
-      title: "C10.8-H answer help",
+      title: "C10.8-H C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6941,7 +7408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003402",
-      title: "C10.8-H answer help",
+      title: "C10.8-H C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6961,7 +7428,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003411",
-      title: "C10.9-A answer help",
+      title: "C10.9-A C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6982,7 +7449,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003412",
-      title: "C10.9-A answer help",
+      title: "C10.9-A C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7002,7 +7469,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003413",
-      title: "C10.9-A answer help",
+      title: "C10.9-A C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7022,7 +7489,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003421",
-      title: "C10.P-Q answer help",
+      title: "C10.P-Q C10 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7043,7 +7510,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003422",
-      title: "C10.P-Q answer help",
+      title: "C10.P-Q C10 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7063,7 +7530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003423",
-      title: "C10.P-Q answer help",
+      title: "C10.P-Q C10 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7183,13 +7650,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       "00000007-0000-4000-8000-000000003251",
       "00000007-0000-4000-8000-000000003252",
       "00000007-0000-4000-8000-000000003253",
-      "00000007-0000-4000-8000-000000003254",
       "00000007-0000-4000-8000-000000003255",
       "00000007-0000-4000-8000-000000003261",
       "00000007-0000-4000-8000-000000003262",
       "00000007-0000-4000-8000-000000003263",
-      "00000007-0000-4000-8000-000000003264",
-      "00000007-0000-4000-8000-000000003265"
+      "00000007-0000-4000-8000-000000003265",
+      "00000007-0000-4000-8000-000000003271",
+      "00000007-0000-4000-8000-000000003272"
     ],
     timeLimitSeconds: 600,
     passingScorePercent: 70,
@@ -7221,20 +7688,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003251",
         "00000007-0000-4000-8000-000000003252",
         "00000007-0000-4000-8000-000000003253",
-        "00000007-0000-4000-8000-000000003254",
         "00000007-0000-4000-8000-000000003255"
       ]
     },
@@ -7255,20 +7722,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "hyperbolic",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003261",
         "00000007-0000-4000-8000-000000003262",
         "00000007-0000-4000-8000-000000003263",
-        "00000007-0000-4000-8000-000000003264",
         "00000007-0000-4000-8000-000000003265"
       ]
     },
@@ -7289,20 +7756,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "hyperbolic",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003271",
         "00000007-0000-4000-8000-000000003272",
         "00000007-0000-4000-8000-000000003273",
-        "00000007-0000-4000-8000-000000003274",
         "00000007-0000-4000-8000-000000003275"
       ]
     },
@@ -7323,20 +7790,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003281",
         "00000007-0000-4000-8000-000000003282",
         "00000007-0000-4000-8000-000000003283",
-        "00000007-0000-4000-8000-000000003284",
         "00000007-0000-4000-8000-000000003285"
       ]
     },
@@ -7357,20 +7824,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003291",
         "00000007-0000-4000-8000-000000003292",
         "00000007-0000-4000-8000-000000003293",
-        "00000007-0000-4000-8000-000000003294",
         "00000007-0000-4000-8000-000000003295"
       ]
     },
@@ -7392,18 +7859,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003301",
         "00000007-0000-4000-8000-000000003302",
-        "00000007-0000-4000-8000-000000003303"
+        "00000007-0000-4000-8000-000000003303",
+        "00000007-0000-4000-8000-000000003305"
       ]
     },
     {
@@ -7424,18 +7893,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "hyperbolic",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003311",
         "00000007-0000-4000-8000-000000003312",
-        "00000007-0000-4000-8000-000000003313"
+        "00000007-0000-4000-8000-000000003313",
+        "00000007-0000-4000-8000-000000003315"
       ]
     },
     {
@@ -7456,18 +7927,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003321",
         "00000007-0000-4000-8000-000000003322",
-        "00000007-0000-4000-8000-000000003323"
+        "00000007-0000-4000-8000-000000003323",
+        "00000007-0000-4000-8000-000000003325"
       ]
     },
     {
@@ -7487,20 +7960,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003331",
         "00000007-0000-4000-8000-000000003332",
         "00000007-0000-4000-8000-000000003333",
-        "00000007-0000-4000-8000-000000003334",
         "00000007-0000-4000-8000-000000003335"
       ]
     },
@@ -7521,20 +7994,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003341",
         "00000007-0000-4000-8000-000000003342",
         "00000007-0000-4000-8000-000000003343",
-        "00000007-0000-4000-8000-000000003344",
         "00000007-0000-4000-8000-000000003345"
       ]
     },
@@ -7556,18 +8029,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003351",
         "00000007-0000-4000-8000-000000003352",
-        "00000007-0000-4000-8000-000000003353"
+        "00000007-0000-4000-8000-000000003353",
+        "00000007-0000-4000-8000-000000003355"
       ]
     },
     {
@@ -7587,20 +8062,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003361",
         "00000007-0000-4000-8000-000000003362",
         "00000007-0000-4000-8000-000000003363",
-        "00000007-0000-4000-8000-000000003364",
         "00000007-0000-4000-8000-000000003365"
       ]
     },
@@ -7621,20 +8096,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003371",
         "00000007-0000-4000-8000-000000003372",
         "00000007-0000-4000-8000-000000003373",
-        "00000007-0000-4000-8000-000000003374",
         "00000007-0000-4000-8000-000000003375"
       ]
     },
@@ -7655,20 +8130,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000003381",
         "00000007-0000-4000-8000-000000003382",
         "00000007-0000-4000-8000-000000003383",
-        "00000007-0000-4000-8000-000000003384",
         "00000007-0000-4000-8000-000000003385"
       ]
     },
@@ -7686,8 +8161,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "hyperbolic",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7709,8 +8185,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "hyperbolic",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 2,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -7732,8 +8209,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7756,8 +8234,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C10 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

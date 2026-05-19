@@ -46,7 +46,8 @@ const authoredChapterLeafCounts = {
   C6: 14,
   C7: 18,
   C8: 32,
-  C9: 15
+  C9: 15,
+  C10: 18
 };
 
 for (const [chapterCode, expectedCount] of Object.entries(authoredChapterLeafCounts)) {
