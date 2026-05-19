@@ -9,9 +9,9 @@ import {
   Upload,
   UserRound
 } from "lucide-react";
-import dynamic from "next/dynamic";
 import * as React from "react";
 import { Math as InlineMath, MathText } from "@/components/math";
+import { CourseWidgetRenderer } from "@/components/widgets/course-widget-registry";
 import type {
   BossFight,
   ContentQualityStatus,
@@ -35,21 +35,6 @@ import {
 } from "@/lib/state";
 
 type LessonTab = "learn" | "examples" | "practice" | "widget" | "boss" | "review";
-
-const FullCourseTopicWidget = dynamic(
-  () =>
-    import("@/components/widgets/full-course-topic").then(
-      (module) => module.FullCourseTopicWidget
-    ),
-  {
-    loading: () => (
-      <div className="rounded-md border border-border bg-background p-4 text-sm text-muted-foreground">
-        Loading widget...
-      </div>
-    ),
-    ssr: false
-  }
-);
 
 interface CourseLearningWorkspaceProps {
   activeTopic: Topic;
@@ -586,7 +571,7 @@ function WidgetPanel({ widgetChallenges }: { widgetChallenges: WidgetChallenge[]
           Review tabs for notation and workflow checks.
         </div>
       )}
-      <FullCourseTopicWidget widgetKey={selectedWidgetKey} />
+      <CourseWidgetRenderer widgetKey={selectedWidgetKey} />
     </div>
   );
 }

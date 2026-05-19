@@ -1,15 +1,27 @@
 import { describe, expect, it } from "vitest";
 import {
   complexPolar,
+  complexRoots,
+  cosh,
   cross,
   determinant2x2,
   gaussianSystemInitial,
   gaussianSystemOperations,
+  hyperbolicIdentityError,
+  inverse2x2,
+  inverseDerivative,
+  linePoint,
   limitLinearDelta,
+  mvtTangentSlopeForSquare,
+  planePoint,
+  pointPlaneDistance,
   projection,
   relatedRatesLadderDyDt,
   riemannApproximation,
+  scalarTripleProduct,
   secantSlopeForSquare,
+  sinh,
+  tanh,
   transformUnitSquare
 } from "@/lib/widgets/calculations";
 
@@ -34,6 +46,50 @@ describe("Stage 3 widget calculations", () => {
       y: 0,
       z: 0
     });
+    expect(linePoint({ x: 1, y: 0, z: 0 }, { x: 2, y: 1, z: -1 }, 2)).toEqual({
+      x: 5,
+      y: 2,
+      z: -2
+    });
+    expect(
+      planePoint(
+        { x: 0, y: 0, z: 1 },
+        { x: 1, y: 0, z: 0 },
+        { x: 0, y: 1, z: 0 },
+        2,
+        3
+      )
+    ).toEqual({ x: 2, y: 3, z: 1 });
+    expect(
+      scalarTripleProduct(
+        { x: 2, y: 0, z: 0 },
+        { x: 0, y: 3, z: 0 },
+        { x: 0, y: 0, z: 4 }
+      )
+    ).toBe(24);
+    expect(
+      pointPlaneDistance(
+        { x: 0, y: 0, z: 3 },
+        { x: 0, y: 0, z: 0 },
+        { x: 0, y: 0, z: 1 }
+      )
+    ).toBe(3);
+  });
+
+  it("computes advanced algebra and calculus widget quantities", () => {
+    expect(inverse2x2({ a: 2, b: 0, c: 0, d: 4 })).toEqual({
+      a: 0.5,
+      b: -0,
+      c: -0,
+      d: 0.25
+    });
+    expect(complexRoots(8, 0, 3)).toHaveLength(3);
+    expect(mvtTangentSlopeForSquare(1)).toBe(2);
+    expect(inverseDerivative(4)).toBe(0.25);
+    expect(cosh(0)).toBe(1);
+    expect(sinh(0)).toBe(0);
+    expect(tanh(0)).toBe(0);
+    expect(hyperbolicIdentityError(1)).toBeCloseTo(0);
   });
 
   it("computes calculus widget quantities", () => {

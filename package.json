@@ -13,6 +13,7 @@
     "audit:content": "python scripts/stage0_audit_inventory.py",
     "audit:coverage": "node scripts/generate_coverage_audit.mjs",
     "audit:quality": "node scripts/audit_quality.mjs",
+    "audit:widgets": "node scripts/audit_widget_fallbacks.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "vitest run",

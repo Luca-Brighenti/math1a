@@ -1,0 +1,73 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const root = process.cwd();
+const registryPath = path.join(root, "components/widgets/course-widget-registry.tsx");
+const indexPath = path.join(root, "lib/content/fullCourseIndex.ts");
+const interactiveLabPath = path.join(root, "components/widgets/interactive-lab.tsx");
+const workspacePath = path.join(root, "components/game/course-learning-workspace.tsx");
+
+const registrySource = fs.readFileSync(registryPath, "utf8");
+const indexSource = fs.readFileSync(indexPath, "utf8");
+const interactiveLabSource = fs.readFileSync(interactiveLabPath, "utf8");
+const workspaceSource = fs.readFileSync(workspacePath, "utf8");
+
+const requiredBespokeKeys = [
+  "line-plane-explorer",
+  "scalar-triple-volume",
+  "point-plane-distance",
+  "complex-roots-loci",
+  "parameter-gaussian-trainer",
+  "matrix-inverse-determinant",
+  "function-inequality-refresher",
+  "continuity-ivt",
+  "mvt-optimization",
+  "inverse-function",
+  "curve-sketching",
+  "integration-technique",
+  "log-exp",
+  "hyperbolic",
+  "revision-gauntlet"
+];
+
+const contentWidgetKeys = new Set(
+  [...indexSource.matchAll(/widgetKey:\s*"([^"]+)"/g)].map((match) => match[1])
+);
+
+const failures = [];
+
+for (const widgetKey of contentWidgetKeys) {
+  if (!registrySource.includes(`"${widgetKey}"`) && !registrySource.includes(`${widgetKey}:`)) {
+    failures.push(`Content widget key is not registered: ${widgetKey}`);
+  }
+}
+
+for (const widgetKey of requiredBespokeKeys) {
+  const definitionPattern = new RegExp(
+    `"${widgetKey}"\\s*:\\s*\\{[\\s\\S]*?kind:\\s*"(bespoke|revision-gauntlet)"`,
+    "m"
+  );
+  if (!definitionPattern.test(registrySource)) {
+    failures.push(`Required exam widget is not mapped to a bespoke implementation: ${widgetKey}`);
+  }
+}
+
+if (interactiveLabSource.includes("FullCourseTopicWidget")) {
+  failures.push("InteractiveLab still imports or renders FullCourseTopicWidget.");
+}
+
+if (workspaceSource.includes("FullCourseTopicWidget")) {
+  failures.push("CourseLearningWorkspace still imports or renders FullCourseTopicWidget.");
+}
+
+if (failures.length > 0) {
+  console.error("Widget fallback audit failed:");
+  for (const failure of failures) {
+    console.error(`- ${failure}`);
+  }
+  process.exit(1);
+}
+
+console.log(
+  `Widget fallback audit passed: ${contentWidgetKeys.size} content widget keys registered, ${requiredBespokeKeys.length} required exam widgets bespoke.`
+);
