@@ -1,33 +1,16 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "C10 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("C10 manual authored exam-quality pass");
 
 export const C10_AUTHORED_OVERLAYS = {
-  "C10.1-D#326": overlay({
+  "C10.1-D#319": overlay({
     lessonTitle: "C10.1 Hyperbolic Sine And Cosine Definitions",
     lessonBodyLatex:
       "\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2",
     lessonBodyMarkdown:
-      "Hyperbolic sine and cosine are exponential combinations:\n\n$$\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2.$$\n\nThey are not periodic trig functions. Their names come from the identity $\\cosh^2x-\\sinh^2x=1$, which parametrises a hyperbola in the same way $\\cos^2t+\\sin^2t=1$ parametrises a circle.",
+      "Forget circles and triangles. Hyperbolic functions are not fake trigonometry. They map structural tension.\n\nString a heavy physical cable between two anchor points and let it hang under its own weight. The shape it settles into is not a parabola. It is a perfect hyperbolic cosine curve, $\\cosh x$. The math is just bookkeeping on the balance between gravity pulling the cable down and tension pulling it sideways.\n\nUnderneath, $\\sinh$ and $\\cosh$ are pure exponential combinations:\n\n$$\\sinh x=\\frac{e^x-e^{-x}}2,\\qquad \\cosh x=\\frac{e^x+e^{-x}}2.$$\n\nNothing periodic, nothing oscillating. The name comes from the identity $\\cosh^2x-\\sinh^2x=1$, which traces a hyperbola exactly as $\\cos^2t+\\sin^2t=1$ traces a circle. In the Maple terminal you call the cable shape directly: `sinh(x)`, `cosh(x)`, and the ratio `tanh(x)`.",
+    visualDirective:
+      "Drag the two physical anchor points apart on the HUD. Watch how the heavy catenary cable dynamically sags and stretches, automatically calculating the exact $\\cosh(x)$ tension curve required to prevent the line from snapping.",
     workedExampleTitle: "Evaluate at zero",
     promptMarkdown: "Evaluate $\\sinh0$ and $\\cosh0$ from the definitions.",
     stepsMarkdown: [
@@ -38,7 +21,7 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\sinh0=0$ and $\\cosh0=1$."
   }),
 
-  "C10.1-H#327": overlay({
+  "C10.1-H#320": overlay({
     lessonTitle: "C10.1 Basic Properties Of $\\sinh$ And $\\cosh$",
     lessonBodyLatex:
       "\\frac{d}{dx}\\sinh x=\\cosh x,\\qquad \\frac{d}{dx}\\cosh x=\\sinh x",
@@ -54,7 +37,7 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\cosh^2x-\\sinh^2x=1$."
   }),
 
-  "C10.1-C#328": overlay({
+  "C10.1-C#321": overlay({
     lessonTitle: "C10.1 Evaluating And Graphing $\\sinh$ And $\\cosh$",
     lessonBodyLatex:
       "x(t)=\\cosh t,\\qquad y(t)=\\sinh t\\quad\\Rightarrow\\quad x^2-y^2=1",
@@ -71,19 +54,21 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The curve is $x^2-y^2=1$ with $x>0$."
   }),
 
-  "C10.2-D#329": overlay({
+  "C10.2-D#322": overlay({
     lessonTitle: "C10.2 Other Hyperbolic Function Definitions",
     lessonBodyLatex:
       "\\tanh x=\\frac{\\sinh x}{\\cosh x},\\quad \\operatorname{sech}x=\\frac1{\\cosh x}",
     lessonBodyMarkdown:
-      "The remaining hyperbolic functions are defined by analogy with trig ratios:\n\n$$\\tanh x=\\frac{\\sinh x}{\\cosh x},\\qquad \\coth x=\\frac{\\cosh x}{\\sinh x},$$\n\n$$\\operatorname{sech}x=\\frac1{\\cosh x},\\qquad \\operatorname{csch}x=\\frac1{\\sinh x}.$$\n\nThe domain restrictions come from the denominators: $\\coth x$ and $\\operatorname{csch}x$ are not defined at $x=0$.",
+      "Once you have the hanging cable, the other hyperbolic functions are just useful ratios read off it. The headline one is $\\tanh x$: it is the slope of the cable at a point.\n\nThe four ratios are defined by analogy with trig:\n\n$$\\tanh x=\\frac{\\sinh x}{\\cosh x},\\qquad \\coth x=\\frac{\\cosh x}{\\sinh x},$$\n\n$$\\operatorname{sech}x=\\frac1{\\cosh x},\\qquad \\operatorname{csch}x=\\frac1{\\sinh x}.$$\n\nWatch the denominators. Since $\\sinh 0=0$, both $\\coth x$ and $\\operatorname{csch}x$ blow up and are undefined at $x=0$, the bottom of the sag. The $\\tanh$ slope is the well-behaved one: it stays trapped between $-1$ and $1$ because a hanging cable never goes vertical. In the Maple terminal it is `tanh(x)`.",
+    visualDirective:
+      "Slide a marker along the catenary cable. Watch the $\\tanh$ readout report the local slope, climbing toward but never reaching the asymptote of $1$ near the anchors and sitting at exactly $0$ at the lowest point of the sag.",
     workedExampleTitle: "Evaluate $\\tanh0$",
     promptMarkdown: "Use the definition to evaluate $\\tanh0$.",
     stepsMarkdown: ["$\\sinh0=0$.", "$\\cosh0=1$.", "Divide $\\sinh0$ by $\\cosh0$."],
     conclusionMarkdown: "$\\tanh0=0$."
   }),
 
-  "C10.2-C#330": overlay({
+  "C10.2-C#323": overlay({
     lessonTitle: "C10.2 Manipulating Hyperbolic Ratios",
     lessonBodyLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
     lessonBodyMarkdown:
@@ -98,12 +83,14 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x$."
   }),
 
-  "C10.3-H#331": overlay({
+  "C10.3-H#324": overlay({
     lessonTitle: "C10.3 Hyperbolic Identities",
     lessonBodyLatex:
       "\\cosh^2x-\\sinh^2x=1,\\qquad 1-\\tanh^2x=\\operatorname{sech}^2x",
     lessonBodyMarkdown:
-      "The main hyperbolic identities mirror trigonometry with sign changes:\n\n$$\\cosh^2x-\\sinh^2x=1,$$\n\n$$1-\\tanh^2x=\\operatorname{sech}^2x,$$\n\n$$\\coth^2x-1=\\operatorname{csch}^2x.$$\n\nThe addition formulas are $\\sinh(x\\pm y)=\\sinh x\\cosh y\\pm\\cosh x\\sinh y$ and $\\cosh(x\\pm y)=\\cosh x\\cosh y\\pm\\sinh x\\sinh y$.",
+      "Hyperbolic identities are the structural constraints of the cable. They are not arbitrary trig facts to memorise. Each one is a rule that the tension geometry can never violate.\n\nThe master constraint is $\\cosh^2x-\\sinh^2x=1$. Read it as: no matter how you drag the anchors, this combination of vertical tension and horizontal tension always balances out to a fixed unit. Divide that one rule by $\\cosh^2x$ and the slope version drops out:\n\n$$\\cosh^2x-\\sinh^2x=1,$$\n\n$$1-\\tanh^2x=\\operatorname{sech}^2x,$$\n\n$$\\coth^2x-1=\\operatorname{csch}^2x.$$\n\nThe addition formulas, $\\sinh(x\\pm y)=\\sinh x\\cosh y\\pm\\cosh x\\sinh y$ and $\\cosh(x\\pm y)=\\cosh x\\cosh y\\pm\\sinh x\\sinh y$, mirror the trig ones but watch the signs: there is no sign flip on the $\\cosh$ addition. In the Maple terminal you can verify any of them with `simplify(cosh(x)^2 - sinh(x)^2)`.",
+    visualDirective:
+      "Drag the anchor points to reshape the cable. Watch the live identity meter holding $\\cosh^2x-\\sinh^2x$ pinned to exactly $1$ for every configuration, confirming the structural constraint never breaks.",
     workedExampleTitle: "Derive a ratio identity",
     promptMarkdown: "Derive $1-\\tanh^2x=\\operatorname{sech}^2x$.",
     stepsMarkdown: [
@@ -114,7 +101,7 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$1-\\tanh^2x=\\operatorname{sech}^2x$."
   }),
 
-  "C10.3-C#332": overlay({
+  "C10.3-C#325": overlay({
     lessonTitle: "C10.3 Proving And Using Hyperbolic Identities",
     lessonBodyLatex: "\\cosh(2x)=\\cosh^2x+\\sinh^2x",
     lessonBodyMarkdown:
@@ -129,12 +116,14 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\cosh(2\\sinh^{-1}3)=1+2\\cdot3^2=19$."
   }),
 
-  "C10.4-H#333": overlay({
+  "C10.4-H#326": overlay({
     lessonTitle: "C10.4 Hyperbolic Derivatives And Integrals",
     lessonBodyLatex:
       "\\frac{d}{dx}\\sinh x=\\cosh x,\\quad \\frac{d}{dx}\\cosh x=\\sinh x,\\quad \\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
     lessonBodyMarkdown:
-      "The most important derivatives are\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,$$\n\n$$\\frac{d}{dx}\\cosh x=\\sinh x,$$\n\n$$\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nOther useful derivatives include $\\coth' x=-\\operatorname{csch}^2x$, $\\operatorname{sech}'x=-\\operatorname{sech}x\\tanh x$, and $\\operatorname{csch}'x=-\\operatorname{csch}x\\coth x$. Integrals follow by reversing these derivative rules.",
+      "Hyperbolic calculus is cleaner than circular trigonometry because the cable does not loop or oscillate. There is no cycle to chase, so the sign bookkeeping is simpler.\n\nDifferentiating the cable curve gives its slope at each point: how steeply the cable rises there. Here is the rule that trips people up: unlike $\\cos$, whose derivative goes negative, the derivative of $\\cosh x$ is positive $\\sinh x$. No minus sign appears. The slope is steepest near the anchors and exactly zero at the lowest point of the sag.\n\n$$\\frac{d}{dx}\\sinh x=\\cosh x,\\qquad \\frac{d}{dx}\\cosh x=\\sinh x,\\qquad \\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x.$$\n\nThe reciprocal functions do carry minus signs: $\\coth' x=-\\operatorname{csch}^2x$, $\\operatorname{sech}'x=-\\operatorname{sech}x\\tanh x$, $\\operatorname{csch}'x=-\\operatorname{csch}x\\coth x$. Integration just reverses these, accumulating the total cable load between the towers. In the Maple terminal run `diff(cosh(x), x)` and trust the positive `sinh(x)` it returns.",
+    visualDirective:
+      "Slide the shear-force scanner along the hanging cable. Notice how the derivative readout perfectly tracks the steepest tension points near the anchors, while registering exactly zero shear stress at the absolute bottom of the sag.",
     workedExampleTitle: "Differentiate a composite hyperbolic expression",
     promptMarkdown: "Differentiate $f(x)=\\ln(\\operatorname{sech}(2x))$.",
     stepsMarkdown: [
@@ -145,7 +134,7 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$f'(x)=-2\\tanh(2x)$."
   }),
 
-  "C10.4-C#334": overlay({
+  "C10.4-C#327": overlay({
     lessonTitle: "C10.4 Hyperbolic Differentiation And Integration Examples",
     lessonBodyLatex: "\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C",
     lessonBodyMarkdown:
@@ -160,12 +149,14 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C$."
   }),
 
-  "C10.5-D#335": overlay({
+  "C10.5-D#328": overlay({
     lessonTitle: "C10.5 Inverse Hyperbolic Functions",
     lessonBodyLatex:
       "\\sinh^{-1}:\\mathbb R\\to\\mathbb R,\\quad \\tanh^{-1}:(-1,1)\\to\\mathbb R",
     lessonBodyMarkdown:
-      "$\\sinh$ is increasing on all of $\\mathbb R$, so $\\sinh^{-1}$ is defined on all real numbers. $\\tanh$ maps $\\mathbb R$ to $(-1,1)$, so $\\tanh^{-1}$ has domain $(-1,1)$. Since $\\cosh$ is not one-to-one on all of $\\mathbb R$, the inverse $\\cosh^{-1}$ uses the restricted function $\\cosh:[0,\\infty)\\to[1,\\infty)$.",
+      "The forward functions calculate the sag of the cable from the anchor towers. The inverse functions reverse-engineer the towers.\n\nIf all you know is the maximum tension your cable can survive and the depth of clearance you need, an inverse hyperbolic function back-solves the question: exactly how far apart must the physical anchor points be built? It runs the structural geometry backward.\n\nThe domains follow which forwards are reversible. Since $\\sinh$ is increasing across all of $\\mathbb R$, its inverse $\\sinh^{-1}$ accepts every real number. Since $\\tanh$ only ever lands in $(-1,1)$, its inverse $\\tanh^{-1}$ is defined only on $(-1,1)$. And $\\cosh$ is not one-to-one, so $\\cosh^{-1}$ uses the restricted branch $\\cosh:[0,\\infty)\\to[1,\\infty)$ and always returns the non-negative anchor coordinate.\n\nCritical Maple rule: never type `sinh^(-1)(x)`. The terminal reads that as a reciprocal power and corrupts the calculation. You must use the explicit functional commands `arcsinh(x)`, `arccosh(x)`, and `arctanh(x)`.",
+    visualDirective:
+      "Lock the maximum tension gauge and the required clearance depth. Watch the system run in reverse, automatically sliding the structural anchor towers to the exact physical coordinates required to support the load.",
     workedExampleTitle: "Use the restricted inverse of $\\cosh$",
     promptMarkdown: "Simplify $\\cosh^{-1}(\\cosh(-7))$.",
     stepsMarkdown: [
@@ -176,7 +167,7 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\cosh^{-1}(\\cosh(-7))=7$."
   }),
 
-  "C10.5-H#336": overlay({
+  "C10.5-H#329": overlay({
     lessonTitle: "C10.5 Logarithmic Forms And Inverse Hyperbolic Derivatives",
     lessonBodyLatex:
       "\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1}),\\qquad \\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
@@ -192,7 +183,7 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})$."
   }),
 
-  "C10.5-C#337": overlay({
+  "C10.5-C#330": overlay({
     lessonTitle: "C10.5 Inverse Hyperbolic Worked Examples",
     lessonBodyLatex: "\\sinh(\\cosh^{-1}(4/3))=\\frac{\\sqrt7}{3}",
     lessonBodyMarkdown:
@@ -207,12 +198,14 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\sinh(\\cosh^{-1}(4/3))=\\sqrt7/3$."
   }),
 
-  "C10.6-C#338": overlay({
+  "C10.6-C#331": overlay({
     lessonTitle: "C10.6 Integrals Leading To Inverse Hyperbolic Functions",
     lessonBodyLatex:
       "\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C",
     lessonBodyMarkdown:
-      "The inverse hyperbolic derivative table gives standard integrals:\n\n$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C,$$\n\n$$\\int\\frac{dx}{\\sqrt{x^2-a^2}}=\\cosh^{-1}\\left(\\frac xa\\right)+C,$$\n\nand, for $|x|<a$,\n\n$$\\int\\frac{dx}{a^2-x^2}=\\frac1a\\tanh^{-1}\\left(\\frac xa\\right)+C.$$",
+      "Whenever an integral hides a $\\sqrt{x^2+a^2}$ or $\\sqrt{x^2-a^2}$ in its denominator, that is the structural fingerprint of a cable problem running backward. The accumulation resolves straight into an inverse hyperbolic function.\n\nThe three standard results come from reversing the inverse-hyperbolic derivative table:\n\n$$\\int\\frac{dx}{\\sqrt{x^2+a^2}}=\\sinh^{-1}\\left(\\frac xa\\right)+C,$$\n\n$$\\int\\frac{dx}{\\sqrt{x^2-a^2}}=\\cosh^{-1}\\left(\\frac xa\\right)+C,$$\n\nand, for $|x|<a$,\n\n$$\\int\\frac{dx}{a^2-x^2}=\\frac1a\\tanh^{-1}\\left(\\frac xa\\right)+C.$$\n\nIf the quadratic is messy, complete the square first to expose the $a^2$. In the Maple terminal you write the answer with the functional name, never the reciprocal-power form: `arcsinh(x/a)`, not `sinh^(-1)`.",
+    visualDirective:
+      "Highlight the radical in the integrand. Watch the system match its $\\sqrt{x^2+a^2}$ structure to the catenary fingerprint and resolve the accumulation into the matching $\\operatorname{arcsinh}$ anchor-coordinate readout.",
     workedExampleTitle: "Complete the square into an inverse hyperbolic form",
     promptMarkdown:
       "Rewrite $\\int\\frac{dx}{\\sqrt{x^2-2x+10}}$ in inverse-hyperbolic form.",
@@ -225,12 +218,14 @@ export const C10_AUTHORED_OVERLAYS = {
       "$\\int\\frac{dx}{\\sqrt{x^2-2x+10}}=\\sinh^{-1}\\left(\\frac{x-1}{3}\\right)+C$."
   }),
 
-  "C10.7-T#339": overlay({
+  "C10.7-T#332": overlay({
     lessonTitle: "C10.7 Hyperbolic Formula Summary",
     lessonBodyLatex:
       "\\sinh x=\\frac{e^x-e^{-x}}2,\\quad \\cosh x=\\frac{e^x+e^{-x}}2,\\quad \\cosh^2x-\\sinh^2x=1",
     lessonBodyMarkdown:
-      "The formulas students should know first are the definitions of $\\sinh$ and $\\cosh$, their derivatives, $\\tanh x=\\sinh x/\\cosh x$, the identity $\\cosh^2x-\\sinh^2x=1$, the derivative $d(\\sinh^{-1}x)/dx=1/\\sqrt{1+x^2}$, and $d(\\tanh x)/dx=\\operatorname{sech}^2x$. Less central identities can be recovered from definitions or the standard-integrals table.",
+      "You do not memorise a wall of hyperbolic formulas. You memorise the cable, and the rest is recovered from it.\n\nThe core card is short. Hold the definitions of $\\sinh$ and $\\cosh$ in terms of $e^x$, since every other fact unpacks from there. Hold their derivatives, $\\sinh'x=\\cosh x$ and $\\cosh'x=\\sinh x$, with no minus signs. Hold the master constraint $\\cosh^2x-\\sinh^2x=1$. Then add $\\tanh x=\\sinh x/\\cosh x$ with $d(\\tanh x)/dx=\\operatorname{sech}^2x$, and the anchor-reversing derivative $d(\\sinh^{-1}x)/dx=1/\\sqrt{1+x^2}$.\n\nEverything less central, the double-angle identities and the standard integrals, can be regenerated from those few facts or read off the table. In the Maple terminal the same short list maps to `sinh`, `cosh`, `tanh`, and the `arc`-prefixed inverses.",
+    visualDirective:
+      "Step through the formula card panel. Watch each derived identity visibly fold back into the catenary definition it came from, confirming the whole chapter rebuilds from $\\sinh$, $\\cosh$, and $\\cosh^2x-\\sinh^2x=1$.",
     workedExampleTitle: "Build a minimal formula card",
     promptMarkdown: "List the first three C10 formulas to memorise.",
     stepsMarkdown: [
@@ -242,11 +237,13 @@ export const C10_AUTHORED_OVERLAYS = {
       "Those formulas generate most C10 derivative, identity, and inverse calculations."
   }),
 
-  "C10.8-A#340": overlay({
+  "C10.8-A#333": overlay({
     lessonTitle: "C10.8 Catenary Application",
     lessonBodyLatex: "y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right)",
     lessonBodyMarkdown:
-      "The catenary appendix explains why a suspended cable is modelled by a hyperbolic cosine. With horizontal tension $H$ and weight per unit length $w$, a suitable coordinate choice gives\n\n$$y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right).$$\n\nThis is application material: the main study goal is to recognise why $\\cosh$ appears and how the differential equation comes from force balance and arc length.",
+      "This is the payoff of the whole chapter: the real cable problem, written out in full. A suspended chain is modelled exactly by a hyperbolic cosine, and now you see precisely why.\n\nTwo physical numbers set the shape. The horizontal tension $H$ is how hard the anchors pull sideways. The weight per unit length $w$ is how heavy the cable is. With a sensible coordinate choice the cable settles into\n\n$$y=\\frac Hw\\cosh\\left(\\frac{wx}{H}\\right).$$\n\nRead the structure. The vertical scale is $H/w$, so more tension lifts a flatter, shallower cable. The argument $wx/H$ sets how fast it curves. This same equation describes ship mooring lines and the main cables of a suspension bridge. In the Maple terminal you map and probe it with `cosh(w*x/H)`.",
+    visualDirective:
+      "Adjust the horizontal-tension dial $H$ and the cable-weight dial $w$. Watch the catenary flatten as tension rises and deepen as weight rises, the curve always locking onto $y=(H/w)\\cosh(wx/H)$.",
     workedExampleTitle: "Read the catenary equation",
     promptMarkdown: "State the catenary model from Theorem 10.8.1.",
     stepsMarkdown: [
@@ -257,7 +254,7 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$y=\\frac Hw\\cosh(wx/H)$."
   }),
 
-  "C10.8-H#341": overlay({
+  "C10.8-H#334": overlay({
     lessonTitle: "C10.8 Catenary Supporting Lemmas",
     lessonBodyLatex:
       "\\ell'(x)=\\sqrt{1+(f'(x))^2},\\qquad f''(x)=\\frac wH\\sqrt{1+(f'(x))^2}",
@@ -274,12 +271,14 @@ export const C10_AUTHORED_OVERLAYS = {
       "Differentiating and using $\\ell'(x)=\\sqrt{1+(f'(x))^2}$ gives the catenary equation."
   }),
 
-  "C10.9-A#342": overlay({
+  "C10.9-A#335": overlay({
     lessonTitle: "C10.9 Maple Hyperbolic Syntax",
     lessonBodyLatex:
       "\\texttt{sinh},\\ \\texttt{cosh},\\ \\texttt{tanh},\\ \\texttt{arcsinh},\\ \\texttt{arccosh},\\ \\texttt{arctanh}",
     lessonBodyMarkdown:
-      "The Maple notes use names such as $\\texttt{sinh}$, $\\texttt{cosh}$, $\\texttt{tanh}$, $\\texttt{csch}$, $\\texttt{sech}$, and $\\texttt{coth}$, with inverse names $\\texttt{arcsinh}$, $\\texttt{arccosh}$, $\\texttt{arctanh}$, $\\texttt{arccsch}$, $\\texttt{arcsech}$, and $\\texttt{arccoth}$. The local sandbox teaches these names as course syntax; it does not require external Maple.",
+      "Maple is unforgiving with hyperbolic syntax. Two habits keep you from getting silently wrong answers.\n\nFirst, the forward functions are plain names: `sinh`, `cosh`, `tanh`, and the reciprocals `csch`, `sech`, `coth`. Second, and this is the one that breaks calculations, the inverses take the `arc` prefix: `arcsinh`, `arccosh`, `arctanh`, `arccsch`, `arcsech`, `arccoth`. Never write `sinh^(-1)`. The engine reads the $-1$ as a reciprocal power and silently corrupts the result.\n\nThe local sandbox teaches these names as course syntax, so nothing external is needed; the names match real Maple exactly.",
+    visualDirective:
+      "Use the interactive console macro chart below to verify your `arcsinh` syntax and your $\\cosh(x)$ derivative signs before deploying the final suspension geometry to the evaluator.",
     workedExampleTitle: "Name an inverse hyperbolic function in Maple style",
     promptMarkdown: "Give Maple-style syntax for $\\sinh^{-1}x$.",
     stepsMarkdown: [
@@ -290,12 +289,14 @@ export const C10_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\texttt{arcsinh}(x)$ is the Maple-style syntax."
   }),
 
-  "C10.P-Q#343": overlay({
+  "C10.P-Q#336": overlay({
     lessonTitle: "C10 Problems Hyperbolic Review",
     lessonBodyLatex:
       "\\text{definitions}\\to\\text{identities}\\to\\text{derivatives}\\to\\text{inverse forms}\\to\\text{integrals}",
     lessonBodyMarkdown:
-      "The Chapter 10 problem set combines definitions, identities, graphs, derivatives, integrals, inverse hyperbolic functions, catenary context, and Maple syntax. The fastest exam path is to reduce questions to definitions in terms of $e^x$, the identity $\\cosh^2x-\\sinh^2x=1$, or the inverse-hyperbolic derivative table.",
+      "This is the full chapter review. The Chapter 10 problem set ties everything together: definitions, identities, graphs, derivatives, integrals, inverse hyperbolic functions, the catenary, and Maple syntax.\n\nThree habits get you through cleanly. Map the catenary explicitly with `cosh`, never guessing the curve. Differentiate localised shear forces and trust the positive `sinh(x)` that `diff(cosh(x), x)` returns, with no phantom minus sign. And reverse-engineer anchor points with the `arc`-prefixed inverses, never the corrupting `sinh^(-1)` form.\n\nThe exam reflex underneath all of it is one reduction: collapse any question back to the $e^x$ definitions, the master constraint $\\cosh^2x-\\sinh^2x=1$, or the inverse-hyperbolic derivative table. Once a problem is in those terms it becomes a standard structural calculation.",
+    visualDirective:
+      "Use the interactive console macro chart below to classify each mixed problem as a forward catenary, a shear-force derivative, or an inverse anchor solve, then build the matching `sinh`/`cosh`/`arcsinh` command before running the final check.",
     workedExampleTitle: "Choose a C10 strategy",
     promptMarkdown: "Give a decision order for a mixed hyperbolic-functions question.",
     stepsMarkdown: [

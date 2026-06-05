@@ -4,8 +4,6 @@ export async function loadChapterContentBundle(
   chapterCode: string
 ): Promise<ChapterContentBundle> {
   switch (chapterCode) {
-    case "A0":
-      return import("./A0").then((module) => module.chapterContentBundle);
     case "A1":
       return import("./A1").then((module) => module.chapterContentBundle);
     case "A2":
@@ -16,8 +14,6 @@ export async function loadChapterContentBundle(
       return import("./A4").then((module) => module.chapterContentBundle);
     case "A5":
       return import("./A5").then((module) => module.chapterContentBundle);
-    case "C0":
-      return import("./C0").then((module) => module.chapterContentBundle);
     case "C1":
       return import("./C1").then((module) => module.chapterContentBundle);
     case "C2":

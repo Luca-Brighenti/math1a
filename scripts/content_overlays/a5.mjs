@@ -1,33 +1,22 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "A5 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("A5 manual authored exam-quality pass");
 
 export const A5_AUTHORED_OVERLAYS = {
-  "A5.1-D#123": overlay({
+  "A5.1-D#120": overlay({
     lessonTitle:
       "A5.1 Matrix Size, Equality, Addition, Scalar Multiplication, and Products",
     lessonBodyLatex: "A\\in M_{m\\times n}",
     lessonBodyMarkdown:
-      "An $m\\times n$ matrix has $m$ rows and $n$ columns. Two matrices are equal only when they have the same size and matching entries. Addition and scalar multiplication are entrywise and require matching sizes for addition. Matrix multiplication is defined only when the inner dimensions match:\n\n$$A\\in M_{m\\times n},\\quad B\\in M_{n\\times p}\\quad\\Rightarrow\\quad AB\\in M_{m\\times p}.$$",
+      "Matrix multiplication is not a random sequence of dot products.\n\n" +
+      "It is sequentially chaining physical transformations.\n\n" +
+      "If matrix B rotates a robotic arm and matrix A stretches it, the product $AB$ is a single master-code that executes both moves at once.\n\n" +
+      "$$A\\in M_{m\\times n},\\quad B\\in M_{n\\times p}\\ \\Rightarrow\\ AB\\in M_{m\\times p}.$$\n\n" +
+      "Order matters — socks then shoes is nothing like shoes then socks, so $AB$ is generally not $BA$.\n\n" +
+      "In a Maple-style terminal, multiply matrices with the dot operator `A . B`; a plain asterisk `*` triggers a scalar error.\n\n" +
+      "Chaining transformations this way is how 3D graphics stacks rotations and scalings into one step.",
+    visualDirective:
+      "Drag the sequence slider to watch Matrix B warp the grid, followed by Matrix A. Then hit the synthesis toggle to watch the multiplied matrix AB execute the exact same final state in a single, fluid motion.",
     workedExampleTitle: "Check compatible dimensions",
     promptMarkdown:
       "If $A$ is $2\\times3$ and $B$ is $3\\times4$, decide whether $AB$ exists and give its size.",
@@ -40,7 +29,7 @@ export const A5_AUTHORED_OVERLAYS = {
       "Always check dimensions before multiplying; do not start entry calculations until compatibility is confirmed."
   }),
 
-  "A5.1-T#124": overlay({
+  "A5.1-T#121": overlay({
     lessonTitle: "A5.1 Matrix Multiplication",
     lessonBodyLatex: "(AB)_{ij}=\\sum_k a_{ik}b_{kj}",
     lessonBodyMarkdown:
@@ -56,7 +45,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$AB=\\begin{pmatrix}2&1\\\\4&3\\end{pmatrix}$."
   }),
 
-  "A5.1-T#125": overlay({
+  "A5.1-T#122": overlay({
     lessonTitle: "A5.1 Matrices Encode Linear Systems",
     lessonBodyLatex: "Ax=b",
     lessonBodyMarkdown:
@@ -73,7 +62,7 @@ export const A5_AUTHORED_OVERLAYS = {
       "Every row of $A$ gives one equation; every column corresponds to one unknown."
   }),
 
-  "A5.1-H#126": overlay({
+  "A5.1-H#123": overlay({
     lessonTitle: "A5.1 Matrix Algebra Laws and Non-Commutativity",
     lessonBodyLatex: "AB\\neq BA\\text{ in general}",
     lessonBodyMarkdown:
@@ -90,7 +79,7 @@ export const A5_AUTHORED_OVERLAYS = {
       "Do not rearrange matrix products unless a theorem specifically allows it."
   }),
 
-  "A5.1-C#127": overlay({
+  "A5.1-C#124": overlay({
     lessonTitle: "A5.1 Matrix Arithmetic Worked Practice",
     lessonBodyLatex: "2A-B",
     lessonBodyMarkdown:
@@ -106,11 +95,18 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Entrywise operations require equal-sized matrices."
   }),
 
-  "A5.2-D#128": overlay({
+  "A5.2-D#125": overlay({
     lessonTitle: "A5.2 Transpose, Symmetric, and Skew-Symmetric Matrices",
     lessonBodyLatex: "(A^T)_{ij}=A_{ji}",
     lessonBodyMarkdown:
-      "The transpose swaps rows and columns:\n\n$$(A^T)_{ij}=A_{ji}.$$\n\nA square matrix is symmetric if $A^T=A$ and skew-symmetric if $A^T=-A$. A skew-symmetric matrix has zeros on the diagonal because each diagonal entry must equal its own negative.",
+      "The transpose is a physical mirror reflection of a matrix.\n\n" +
+      "It folds the whole grid across the main diagonal like a hinge, so every row swings into a column.\n\n" +
+      "$$(A^T)_{ij}=A_{ji}.$$\n\n" +
+      "A matrix that lands exactly on itself after the fold is symmetric; one that lands on its own negative is skew-symmetric.\n\n" +
+      "In a Maple-style terminal, flip a matrix with `Transpose(A)` or the shorthand superscript `A^%T`.\n\n" +
+      "The same flip turns a wide data table into a tall one, which is why the transpose shows up so often when reshaping data.",
+    visualDirective:
+      "Activate the transpose hinge on the HUD. Watch the 3D data array physically detach, rotate across its central diagonal axis, and lock perfectly back into the grid with its dimensions flipped.",
     workedExampleTitle: "Transpose a matrix",
     promptMarkdown:
       "Find the transpose of $A=\\begin{pmatrix}1&2&3\\\\4&5&6\\end{pmatrix}$.",
@@ -122,7 +118,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "A $2\\times3$ matrix transposes to a $3\\times2$ matrix."
   }),
 
-  "A5.2-T#129": overlay({
+  "A5.2-T#126": overlay({
     lessonTitle: "A5.2 Transposes in Dot Products and Symmetry Checks",
     lessonBodyLatex: "a\\cdot b=a^Tb",
     lessonBodyMarkdown:
@@ -138,7 +134,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The transpose product recovers the usual dot product."
   }),
 
-  "A5.2-H#130": overlay({
+  "A5.2-H#127": overlay({
     lessonTitle: "A5.2 Transpose Laws",
     lessonBodyLatex: "(AB)^T=B^TA^T",
     lessonBodyMarkdown:
@@ -153,7 +149,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The order reversal is not optional."
   }),
 
-  "A5.2-C#131": overlay({
+  "A5.2-C#128": overlay({
     lessonTitle: "A5.2 Transpose Computation Practice",
     lessonBodyLatex: "A^T=A",
     lessonBodyMarkdown:
@@ -169,11 +165,20 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The matrix is symmetric."
   }),
 
-  "A5.3-D#132": overlay({
+  "A5.3-D#129": overlay({
     lessonTitle: "A5.3 Inverse, Left Inverse, Right Inverse, and Singularity",
     lessonBodyLatex: "AA^{-1}=I=A^{-1}A",
     lessonBodyMarkdown:
-      "An inverse of a square matrix $A$ is a matrix $A^{-1}$ satisfying\n\n$$AA^{-1}=I=A^{-1}A.$$\n\nA matrix with an inverse is invertible; otherwise it is singular. Left and right inverses are defined separately for rectangular matrices, but for square matrices the course proves that a one-sided inverse becomes the two-sided inverse under the right hypotheses.",
+      "An inverse matrix is the absolute Undo button.\n\n" +
+      "It physically reverses whatever transformation the original matrix just executed.\n\n" +
+      "$$AA^{-1}=I=A^{-1}A.$$\n\n" +
+      "But the Undo only works if no information was destroyed.\n\n" +
+      "If the original matrix squashed 2D space flat onto a line, that information is gone and cannot be recovered.\n\n" +
+      "Such a matrix is singular and physically cannot be inverted.\n\n" +
+      "In a Maple-style terminal, reverse a transformation with `A^(-1)` or the explicit `MatrixInverse(A)`.\n\n" +
+      "This 'undo' is exactly what lets you solve $Ax=b$ by reversing the transformation A applied.",
+    visualDirective:
+      "Hit the transformation trigger to warp the grid, then hit the Inverse trigger to perfectly snap the grid back to its standard starting state. Notice that if you force the grid to collapse into a flat line, the Inverse trigger permanently locks out.",
     workedExampleTitle: "Check an inverse",
     promptMarkdown:
       "Check whether $B=\\begin{pmatrix}1&-1\\\\0&1\\end{pmatrix}$ is the inverse of $A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$.",
@@ -185,7 +190,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Therefore $B=A^{-1}$."
   }),
 
-  "A5.3-T#133": overlay({
+  "A5.3-T#130": overlay({
     lessonTitle: "A5.3 Inverse Laws",
     lessonBodyLatex: "(AB)^{-1}=B^{-1}A^{-1}",
     lessonBodyMarkdown:
@@ -200,7 +205,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Never write $F^{-1}G^{-1}H^{-1}$ for the inverse of $FGH$."
   }),
 
-  "A5.3-T#134": overlay({
+  "A5.3-T#131": overlay({
     lessonTitle: "A5.3 Finding an Inverse by Row Reducing $(A\\mid I)$",
     lessonBodyLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
     lessonBodyMarkdown:
@@ -216,7 +221,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$X=A^{-1}$."
   }),
 
-  "A5.3-T#135": overlay({
+  "A5.3-T#132": overlay({
     lessonTitle: "A5.3 The $2\\times2$ Inverse Formula",
     lessonBodyLatex:
       "\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}",
@@ -232,7 +237,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$A^{-1}=\\begin{pmatrix}-2&1\\\\3/2&-1/2\\end{pmatrix}$."
   }),
 
-  "A5.3-T#136": overlay({
+  "A5.3-T#133": overlay({
     lessonTitle: "A5.3 Solving $Ax=b$ with an Inverse",
     lessonBodyLatex: "x=A^{-1}b",
     lessonBodyMarkdown:
@@ -248,7 +253,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The solution is $x=(-2,5)$."
   }),
 
-  "A5.3-H#137": overlay({
+  "A5.3-H#134": overlay({
     lessonTitle: "A5.3 Invertibility Criteria",
     lessonBodyLatex: "A\\text{ invertible}\\iff Ax=0\\Rightarrow x=0",
     lessonBodyMarkdown:
@@ -264,7 +269,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "A non-trivial homogeneous solution proves singularity."
   }),
 
-  "A5.3-C#138": overlay({
+  "A5.3-C#135": overlay({
     lessonTitle: "A5.3 Inverse Worked Practice",
     lessonBodyLatex: "\\det A\\neq0",
     lessonBodyMarkdown:
@@ -279,11 +284,18 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Because the determinant is non-zero, the matrix is invertible."
   }),
 
-  "A5.4-D#139": overlay({
+  "A5.4-D#136": overlay({
     lessonTitle: "A5.4 Determinants, Minors, and Geometric Meaning",
     lessonBodyLatex: "\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc",
     lessonBodyMarkdown:
-      "The determinant is a number attached to a square matrix. For $2\\times2$ matrices,\n\n$$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc.$$\n\nFor larger matrices the course defines determinants recursively using minors. Geometrically, determinants measure signed area or volume scale.",
+      "The determinant is the scaling factor of a transformation: it tells you exactly how much a matrix stretches or shrinks space.\n\n" +
+      "$$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc.$$\n\n" +
+      "A determinant of 2 means the matrix doubles every area it touches.\n\n" +
+      "A determinant of 0 means the matrix has flattened space onto a line, so it is singular and has no inverse.\n\n" +
+      "In a Maple-style terminal, read the scaling factor with `Determinant(A)`; a non-zero result confirms the matrix is invertible.\n\n" +
+      "This is why a non-zero determinant is the quick test for whether a matrix can be inverted.",
+    visualDirective:
+      "Stretch the transformation matrix vectors. Watch the live Determinant readout on the HUD perfectly track the changing area of the shaded parallelogram. Notice it hits exactly 0 the moment the two vectors collapse onto the same line.",
     workedExampleTitle: "Compute a $2\\times2$ determinant",
     promptMarkdown: "Evaluate $\\det\\begin{pmatrix}2&-4\\\\-3&4\\end{pmatrix}$.",
     stepsMarkdown: [
@@ -294,7 +306,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "A negative determinant means orientation is reversed."
   }),
 
-  "A5.4-T#140": overlay({
+  "A5.4-T#137": overlay({
     lessonTitle: "A5.4 Recursive Determinant Expansion",
     lessonBodyLatex: "\\det A=\\sum_j(-1)^{1+j}a_{1j}M_{1j}",
     lessonBodyMarkdown:
@@ -310,7 +322,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The determinant is $3(-3)=-9$."
   }),
 
-  "A5.4-T#141": overlay({
+  "A5.4-T#138": overlay({
     lessonTitle: "A5.4 Determinant Row-Operation and Product Properties",
     lessonBodyLatex: "\\det(AB)=\\det(A)\\det(B)",
     lessonBodyMarkdown:
@@ -327,7 +339,7 @@ export const A5_AUTHORED_OVERLAYS = {
       "Track row-operation effects whenever using elimination for determinants."
   }),
 
-  "A5.4-T#142": overlay({
+  "A5.4-T#139": overlay({
     lessonTitle: "A5.4 Efficient Determinant Evaluation",
     lessonBodyLatex: "\\det U=u_{11}u_{22}\\cdots u_{nn}",
     lessonBodyMarkdown:
@@ -344,7 +356,7 @@ export const A5_AUTHORED_OVERLAYS = {
       "The determinant bookkeeping is as important as the elimination arithmetic."
   }),
 
-  "A5.4-T#143": overlay({
+  "A5.4-T#140": overlay({
     lessonTitle: "A5.4 Determinants and Solutions of $Ax=b$",
     lessonBodyLatex: "\\det(A)\\neq0\\iff A\\text{ invertible}",
     lessonBodyMarkdown:
@@ -360,7 +372,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$Ax=b$ has a unique solution for every right-hand side $b$."
   }),
 
-  "A5.4-H#144": overlay({
+  "A5.4-H#141": overlay({
     lessonTitle: "A5.4 Determinant Criteria and Inverse Determinant",
     lessonBodyLatex: "\\det(A^{-1})=\\frac{1}{\\det(A)}",
     lessonBodyMarkdown:
@@ -375,7 +387,7 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The inverse determinant is reciprocal, not negative."
   }),
 
-  "A5.4-C#145": overlay({
+  "A5.4-C#142": overlay({
     lessonTitle: "A5.4 Determinant Worked Practice",
     lessonBodyLatex: "\\det A=0",
     lessonBodyMarkdown:
@@ -392,12 +404,20 @@ export const A5_AUTHORED_OVERLAYS = {
       "The determinant calculation gives the invertibility classification."
   }),
 
-  "A5.5-A#146": overlay({
+  "A5.5-A#143": overlay({
     lessonTitle: "A5.5 Maple-Style Matrix Commands",
     lessonBodyLatex:
       "\\texttt{Transpose(A)},\\quad\\texttt{MatrixInverse(A)},\\quad\\texttt{Determinant(A)}",
     lessonBodyMarkdown:
-      "The Maple-style workflow uses the LinearAlgebra package. Common commands include `Transpose(A)`, `MatrixInverse(A)`, `Determinant(A)`, and `LinearSolve(A,b)`. Use software to check arithmetic, but still state the mathematical criterion: compatible dimensions, invertibility, determinant value, or solution type.",
+      "You cannot invert a 5x5 matrix by hand in a live engineering environment.\n\n" +
+      "The Maple terminal is your master automation console for matrices.\n\n" +
+      "It evaluates determinants for singularities, executes inversions, and chains transformations instantly.\n\n" +
+      "$$\\texttt{Determinant(A)},\\quad \\texttt{MatrixInverse(A)},\\quad \\texttt{Transpose(A)}.$$\n\n" +
+      "Multiply with the dot operator `A . B`, never a bare `*`, and solve systems with `LinearSolve(A, b)`.\n\n" +
+      "The console computes, but you still state the criterion — compatible dimensions, a non-zero determinant, invertibility.\n\n" +
+      "This habit keeps your calculations correct even when the matrices get large.",
+    visualDirective:
+      "Use the interactive console macro chart below to build your transformation matrices, check their determinants for collapse states, and execute the final A . B multiplications.",
     workedExampleTitle: "Choose a Maple command",
     promptMarkdown: "Which Maple-style command computes $\\det(A)$?",
     stepsMarkdown: [
@@ -408,12 +428,20 @@ export const A5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Use `Determinant(A)`."
   }),
 
-  "A5.P-Q#147": overlay({
+  "A5.P-Q#144": overlay({
     lessonTitle: "A5.P Chapter 5 Problem Strategy",
     lessonBodyLatex:
       "\\text{dimensions}\\to\\text{operation}\\to\\text{criterion}\\to\\text{interpretation}",
     lessonBodyMarkdown:
-      "Chapter 5 problems mix matrix arithmetic, transposes, inverses, determinants, systems, and Maple checks. The reliable order is\n\n$$\\text{dimensions}\\to\\text{operation}\\to\\text{criterion}\\to\\text{interpretation}.$$\n\nCheck whether products exist, whether inverse/determinant tests apply, and whether the final answer should be a matrix, scalar, vector, or classification.",
+      "Chapter 5 practice is the master matrix automation console.\n\n" +
+      "Arithmetic, transposes, inverses, determinants, and systems all converge here.\n\n" +
+      "$$\\text{dimensions}\\to\\text{operation}\\to\\text{criterion}\\to\\text{interpretation}.$$\n\n" +
+      "Check that a product exists before computing it, and check the determinant before reaching for an inverse.\n\n" +
+      "Decide whether the final answer should be a matrix, a scalar, a vector, or a classification.\n\n" +
+      "In a Maple-style terminal, chain `Determinant(A)`, `MatrixInverse(A)`, and `A . B` cleanly, never mixing in a scalar `*`.\n\n" +
+      "Working through the checklist in this order is what stops careless mistakes on mixed problems.",
+    visualDirective:
+      "Use the interactive console macro chart below to chain a determinant check, an inversion, and an A . B multiplication into one verified transformation script.",
     workedExampleTitle: "Use the A5 checklist",
     promptMarkdown:
       "What should you check before multiplying $AB$ and before using $A^{-1}$?",

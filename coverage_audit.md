@@ -6,8 +6,8 @@ This file maps every Stage 0 inventory leaf to the canonical full-course catalog
 
 ## Summary
 
-- Total inventory leaves: 357
-- Covered in the current app: 357
+- Total inventory leaves: 349
+- Covered in the current app: 349
 - Partially covered: 0
 - Gaps to close: 0
 
@@ -18,19 +18,6 @@ Status meanings:
 
 ## Leaf Mapping
 
-### A0. Algebra Source Logistics and Back Matter
-
-#### A0.1 Preface, syllabus, and problem schedule
-
-| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
-| --- | --- | --- | --- | --- | --- |
-| A0.1-A Application: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. | Covered | Full-course catalog lesson: A0. Algebra Source Logistics and Back Matter / A0.1 Preface, syllabus, and problem schedule. | Widget key: maple-sandbox. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| A0.1-A Application: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. | Covered | Full-course catalog lesson: A0. Algebra Source Logistics and Back Matter / A0.1 Preface, syllabus, and problem schedule. | Widget key: maple-sandbox. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-#### A0.2 Algebra selected answers
-
-| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
-| --- | --- | --- | --- | --- | --- |
-| A0.2-C Worked examples: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. | Covered | Full-course catalog lesson: A0. Algebra Source Logistics and Back Matter / A0.2 Algebra selected answers. | Widget key: active-recall. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
 ### A1. Introduction to Vectors
 
 #### A1.1 Vector quantities
@@ -365,20 +352,6 @@ Status meanings:
 | Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
 | --- | --- | --- | --- | --- | --- |
 | A5.P-Q Practice categories: matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. | Covered | Full-course catalog lesson: A5. Matrices / A5.P Problems for Chapter 5. | Widget key: maple-sandbox. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-### C0. Calculus Source Logistics and Back Matter
-
-#### C0.1 Preface, syllabus, and problem guidance
-
-| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
-| --- | --- | --- | --- | --- | --- |
-| C0.1-A Application: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. | Covered | Full-course catalog lesson: C0. Calculus Source Logistics and Back Matter / C0.1 Preface, syllabus, and problem guidance. | Widget key: maple-sandbox. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| C0.1-A Application: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. | Covered | Full-course catalog lesson: C0. Calculus Source Logistics and Back Matter / C0.1 Preface, syllabus, and problem guidance. | Widget key: active-recall. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-#### C0.2 Calculus selected answers and index
-
-| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
-| --- | --- | --- | --- | --- | --- |
-| C0.2-C Worked examples: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. | Covered | Full-course catalog lesson: C0. Calculus Source Logistics and Back Matter / C0.2 Calculus selected answers and index. | Widget key: active-recall. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| C0.2-A Application: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. | Covered | Full-course catalog lesson: C0. Calculus Source Logistics and Back Matter / C0.2 Calculus selected answers and index. | Widget key: active-recall. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
 ### C1. Sets, Inequalities and Functions
 
 #### C1.1 Sets of numbers
@@ -943,24 +916,71 @@ Status meanings:
 | Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
 | --- | --- | --- | --- | --- | --- |
 | C10.P-Q Practice categories: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. | Covered | Full-course catalog lesson: C10. Hyperbolic Functions / C10.P Problems for Chapter 10. | Widget key: maple-sandbox. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-### R1. Prerequisite algebra and calculus revision
+### R1. Prerequisite Algebra and Calculus Revision
 
-#### C10.P Problems for Chapter 10
+#### R1.1 Inequalities and Absolute Values
 
 | Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
 | --- | --- | --- | --- | --- | --- |
-| R1-Q Inequalities and absolute values: sketch regions, solve polynomial/rational/absolute inequalities. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R2-Q Trigonometry: exact values, compound/double-angle formulae, amplitude/period, single-sine form. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R3-Q Functions: domain/range, graph sketching, split functions, tangent identity. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R4-Q Limits of rational functions: evaluate finite and infinite rational limits. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R5-Q Simple differentiation: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R6-Q Tangents and normals: compute tangent/normal equations from derivatives. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R7-Q Stationary points: locate and classify stationary points. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R8-Q Integration: basic antiderivatives and definite integrals. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R9-Q Integration by substitution: choose substitutions and evaluate. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R10-Q Area and volume: areas under/between curves and volumes where included. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R11-Q Logarithms: simplify and solve logarithmic expressions/equations. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R12-Q Remainder theorem: use polynomial division/remainders. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R13-Q Binomial theorem: expand and identify binomial coefficients/terms. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
-| R14-C Answers for Revision Questions: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. | Covered | Full-course catalog lesson: R1. Prerequisite algebra and calculus revision / C10.P Problems for Chapter 10. | Widget key: revision-gauntlet. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+| R1-Q Inequalities and absolute values: sketch regions, solve polynomial/rational/absolute inequalities. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.1 Inequalities and Absolute Values. | Widget key: revision-inequality-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.2 Trigonometry
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R2-Q Trigonometry: exact values, compound/double-angle formulae, amplitude/period, single-sine form. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.2 Trigonometry. | Widget key: revision-trig-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.3 Functions
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R3-Q Functions: domain/range, graph sketching, split functions, tangent identity. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.3 Functions. | Widget key: revision-functions-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.4 Rational Function Limits
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R4-Q Limits of rational functions: evaluate finite and infinite rational limits. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.4 Rational Function Limits. | Widget key: revision-rational-limit-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.5 Simple Differentiation
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R5-Q Simple differentiation: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.5 Simple Differentiation. | Widget key: revision-differentiation-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.6 Tangents and Normals
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R6-Q Tangents and normals: compute tangent/normal equations from derivatives. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.6 Tangents and Normals. | Widget key: revision-tangent-normal-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.7 Stationary Points
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R7-Q Stationary points: locate and classify stationary points. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.7 Stationary Points. | Widget key: revision-stationary-points-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.8 Integration
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R8-Q Integration: basic antiderivatives and definite integrals. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.8 Integration. | Widget key: revision-integration-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.9 Integration by Substitution
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R9-Q Integration by substitution: choose substitutions and evaluate. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.9 Integration by Substitution. | Widget key: revision-substitution-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.10 Area and Volume
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R10-Q Area and volume: areas under/between curves and volumes where included. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.10 Area and Volume. | Widget key: revision-area-volume-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.11 Logarithms
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R11-Q Logarithms: simplify and solve logarithmic expressions/equations. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.11 Logarithms. | Widget key: revision-logarithms-simulator. | 5 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.12 Remainder Theorem and Polynomial Division
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R12-Q Remainder theorem: use polynomial division/remainders. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.12 Remainder Theorem and Polynomial Division. | Widget key: revision-remainder-theorem-simulator. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
+#### R1.13 Binomial Theorem
+
+| Leaf | Status | Taught in app | Widget | Questions | Gap / next action |
+| --- | --- | --- | --- | --- | --- |
+| R13-Q Binomial theorem: expand and identify binomial coefficients/terms. | Covered | Full-course catalog lesson: R1. Prerequisite Algebra and Calculus Revision / R1.13 Binomial Theorem. | Widget key: revision-binomial-theorem-simulator. | 3 SRS-eligible practice questions with hints and worked solutions. | None flagged by the coverage gate. |
 

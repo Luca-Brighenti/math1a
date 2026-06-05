@@ -50,20 +50,25 @@ export const useSettingsStore = create<SettingsStoreState>()((set) => ({
   settings: createDefaultSettings(),
   isHydrated: false,
   hydrateSettings: async () => {
-    const db = getMath1ADatabase();
-    if (!db) {
-      return;
-    }
+    try {
+      const db = getMath1ADatabase();
+      if (!db) {
+        set({ isHydrated: true });
+        return;
+      }
 
-    const saved = await db.settings.get(LOCAL_SETTINGS_ID);
-    if (saved) {
-      set({ settings: saved, isHydrated: true });
-      return;
-    }
+      const saved = await db.settings.get(LOCAL_SETTINGS_ID);
+      if (saved) {
+        set({ settings: saved, isHydrated: true });
+        return;
+      }
 
-    const settings = createDefaultSettings(nowIso());
-    await persistSettings(settings);
-    set({ settings, isHydrated: true });
+      const settings = createDefaultSettings(nowIso());
+      await persistSettings(settings);
+      set({ settings, isHydrated: true });
+    } catch {
+      set({ isHydrated: true });
+    }
   },
   applySettings: (settings) => set({ settings, isHydrated: true }),
   updateSettings: async (patch) => {

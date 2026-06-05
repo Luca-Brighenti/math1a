@@ -1,32 +1,21 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "C5 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("C5 manual authored exam-quality pass");
 
 export const C5_AUTHORED_OVERLAYS = {
-  "C5.1-H#223": overlay({
+  "C5.1-H#216": overlay({
     lessonTitle: "C5.1 Mean Value Theorem",
     lessonBodyLatex: "f'(c)=\\frac{f(b)-f(a)}{b-a}",
     lessonBodyMarkdown:
-      "The mean value theorem links an average rate of change to an instantaneous rate of change. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there is at least one point $c\\in(a,b)$ such that\n\n$$f'(c)=\\frac{f(b)-f(a)}{b-a}.$$\n\nThe hypotheses are part of the theorem. The function must not have a break on the closed interval and must not have a corner, cusp, vertical tangent, or undefined derivative inside the open interval.",
+      "Drive from one city to the next and your trip computer reports an average speed.\n\n" +
+      "The mean value theorem guarantees that at some exact instant your speedometer read precisely that average.\n\n" +
+      "Average 90 km/h and there was a moment your needle sat exactly on 90.\n\n" +
+      "$$f'(c)=\\frac{f(b)-f(a)}{b-a}.$$\n\n" +
+      "It only holds if the journey is unbroken — continuous on the closed interval and smooth, with no corner or cusp, on the inside.\n\n" +
+      "In a Maple-style terminal, get the instantaneous side with `diff(f(x), x)` and locate the point with `solve(...)`.\n\n" +
+      "This is what lets a measured average certify that some exact instantaneous value was actually reached.",
+    visualDirective:
+      "Drag the secant chord between the two endpoints, then watch the tangent laser slide along the curve until it locks perfectly parallel to that chord at the guaranteed mean-value point.",
     workedExampleTitle: "State the MVT conclusion with hypotheses",
     promptMarkdown:
       "State the conclusion of the mean value theorem for a function satisfying the required hypotheses on $[a,b]$.",
@@ -39,7 +28,7 @@ export const C5_AUTHORED_OVERLAYS = {
       "There exists $c\\in(a,b)$ such that $f'(c)=\\frac{f(b)-f(a)}{b-a}$."
   }),
 
-  "C5.1-C#224": overlay({
+  "C5.1-C#217": overlay({
     lessonTitle: "C5.1 Finding the MVT Point",
     lessonBodyLatex: "\\frac{f(b)-f(a)}{b-a}=f'(c)",
     lessonBodyMarkdown:
@@ -54,11 +43,20 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The required point is $c=2$, and $2\\in(1,3)$."
   }),
 
-  "C5.2-P#225": overlay({
+  "C5.2-P#218": overlay({
     lessonTitle: "C5.2 Proof of the Mean Value Theorem",
     lessonBodyLatex: "g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right)",
     lessonBodyMarkdown:
-      "The proof subtracts the chord joining $(a,f(a))$ and $(b,f(b))$. Define\n\n$$g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right).$$\n\nThis new function is continuous on $[a,b]$, differentiable on $(a,b)$, and satisfies $g(a)=g(b)=0$. Rolle's theorem then gives $g'(c)=0$, which rearranges to the mean value theorem conclusion.",
+      "The proof has one clever move — tilt the whole landscape until the chord becomes flat ground.\n\n" +
+      "You subtract the straight chord line from the function.\n\n" +
+      "$$g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right).$$\n\n" +
+      "Now the two endpoints sit at exactly the same height, since $g(a)=g(b)=0$.\n\n" +
+      "Any smooth path that starts and ends at the same height must have a flat spot somewhere, so Rolle's theorem hands you $g'(c)=0$.\n\n" +
+      "Untilt the landscape and that flat spot becomes the mean value theorem conclusion.\n\n" +
+      "In a Maple-style terminal, build the auxiliary function explicitly and confirm the endpoints with `subs(x = a, g)` and `subs(x = b, g)`.\n\n" +
+      "This levelling trick is the same one engineers use to strip a baseline trend out of a signal before analysing it.",
+    visualDirective:
+      "Pull the tilt slider to rotate the landscape until the chord lies perfectly horizontal. Watch the two endpoints drop to equal height and a guaranteed flat tangent appear between them.",
     workedExampleTitle: "Use the auxiliary function",
     promptMarkdown: "Explain why subtracting the chord helps prove the MVT.",
     stepsMarkdown: [
@@ -69,7 +67,7 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "From $g'(c)=0$, we obtain $f'(c)=\\frac{f(b)-f(a)}{b-a}$."
   }),
 
-  "C5.2-H#226": overlay({
+  "C5.2-H#219": overlay({
     lessonTitle: "C5.2 Rolle's Theorem",
     lessonBodyLatex: "g(a)=g(b)\\Rightarrow \\exists c\\in(a,b):g'(c)=0",
     lessonBodyMarkdown:
@@ -84,11 +82,20 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The Rolle point is $c=2$."
   }),
 
-  "C5.3-A#227": overlay({
+  "C5.3-A#220": overlay({
     lessonTitle: "C5.3 Inequalities from Derivative Bounds",
     lessonBodyLatex: "f(x)-f(a)=f'(c)(x-a)",
     lessonBodyMarkdown:
-      "For $x>a$, the mean value theorem gives\n\n$$f(x)-f(a)=f'(c)(x-a)$$\n\nfor some $c\\in(a,x)$. If $f'(t)<M$ on the interval, then\n\n$$f(x)<f(a)+M(x-a).$$\n\nIf $f'(t)>m$, the inequality reverses in the lower-bound direction. The exam skill is choosing a function whose derivative has a simple bound.",
+      "The mean value theorem turns a speed limit into a distance guarantee.\n\n" +
+      "$$f(x)-f(a)=f'(c)(x-a).$$\n\n" +
+      "If a derivative governor caps the rate so the derivative stays below $M$ across the interval, the total change cannot outrun it.\n\n" +
+      "That gives a clean upper bound — $f(x)<f(a)+M(x-a)$.\n\n" +
+      "A lower bound on the derivative flips the inequality the other way.\n\n" +
+      "The exam skill is picking a function whose derivative has an obvious, simple bound.\n\n" +
+      "In a Maple-style terminal, confirm the governor by checking `diff(f(x), x)` stays inside the bound across the interval.\n\n" +
+      "Engineers reason exactly this way to prove a component's drift can never exceed a tolerance over its operating range.",
+    visualDirective:
+      "Clamp the derivative-governor slider to a maximum rate. Watch the function track get visibly trapped beneath the straight bound line, unable to climb faster than the governor allows.",
     workedExampleTitle: "Turn a derivative bound into an inequality",
     promptMarkdown:
       "Use the MVT form to explain why derivative bounds control function values.",
@@ -101,7 +108,7 @@ export const C5_AUTHORED_OVERLAYS = {
       "Derivative bounds become value bounds because $x-a$ has a known sign."
   }),
 
-  "C5.3-C#228": overlay({
+  "C5.3-C#221": overlay({
     lessonTitle: "C5.3 Choosing the Function and Interval",
     lessonBodyLatex: "\\ln(1+x)<x\\quad(x>0)",
     lessonBodyMarkdown:
@@ -116,11 +123,20 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Therefore $\\ln(1+x)<x$ for $x>0$."
   }),
 
-  "C5.4-A#229": overlay({
+  "C5.4-A#222": overlay({
     lessonTitle: "C5.4 Error Bounds from the MVT",
     lessonBodyLatex: "|f(x)-f(a)|\\le M|x-a|",
     lessonBodyMarkdown:
-      "The MVT gives a practical error estimate. If $|f'(t)|\\le M$ between $a$ and $x$, then\n\n$$|f(x)-f(a)|\\le M|x-a|.$$\n\nThis is why nearby easy values can be used safely: the derivative tells you how much error the input change can produce.",
+      "Every approximation needs a guaranteed error budget.\n\n" +
+      "The mean value theorem supplies one directly.\n\n" +
+      "$$|f(x)-f(a)|\\le M|x-a|.$$\n\n" +
+      "If the derivative magnitude never exceeds $M$ between the two inputs, the output error cannot exceed $M$ times the input gap.\n\n" +
+      "The derivative is the amplification factor — it tells you how far a small input wobble can grow.\n\n" +
+      "This is why estimating with a nearby easy value is safe: the bound caps the worst case.\n\n" +
+      "In a Maple-style terminal, take `abs(diff(f(x), x))`, find its largest value on the interval, and multiply by the input gap.\n\n" +
+      "This same error budget is what underlies calibration and numerical-method tolerances.",
+    visualDirective:
+      "Widen the input-gap slider and watch the error band fan outward, its edges held strictly inside the derivative-bound cone the whole time.",
     workedExampleTitle: "Set up an approximation bound",
     promptMarkdown:
       "State the error bound when $|f'(t)|\\le M$ on the interval between $a$ and $x$.",
@@ -132,7 +148,7 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The error is bounded by $M|x-a|$."
   }),
 
-  "C5.4-C#230": overlay({
+  "C5.4-C#223": overlay({
     lessonTitle: "C5.4 Bounding Approximation Errors",
     lessonBodyLatex: "\\sqrt{17}\\approx\\sqrt{16}=4",
     lessonBodyMarkdown:
@@ -147,12 +163,21 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The absolute error is at most $\\frac18$."
   }),
 
-  "C5.5-H#231": overlay({
+  "C5.5-H#224": overlay({
     lessonTitle: "C5.5 The Sign of a Derivative",
     lessonBodyLatex:
       "f'(x)>0\\Rightarrow f\\text{ increasing},\\quad f'(x)<0\\Rightarrow f\\text{ decreasing}",
     lessonBodyMarkdown:
-      "The sign of the derivative controls monotonicity on an interval. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then\n\n$$f'(x)>0\\text{ on }(a,b)\\Rightarrow f\\text{ is increasing on }[a,b],$$\n\n$$f'(x)<0\\text{ on }(a,b)\\Rightarrow f\\text{ is decreasing on }[a,b],$$\n\nand $f'(x)=0$ on $(a,b)$ implies $f$ is constant on $[a,b]$.",
+      "The sign of the derivative is a climb-rate sensor strapped to the function.\n\n" +
+      "A positive reading means the system is climbing — the function is increasing.\n\n" +
+      "A negative reading means it is descending — the function is decreasing.\n\n" +
+      "$$f'(x)>0\\Rightarrow\\text{increasing},\\qquad f'(x)<0\\Rightarrow\\text{decreasing}.$$\n\n" +
+      "A reading pinned at zero across an interval means a perfectly flat plateau — the function is constant there.\n\n" +
+      "A sign chart is just the full flight log of that sensor across the domain.\n\n" +
+      "In a Maple-style terminal, compute `diff(f(x), x)` and use `solve(diff(f(x), x) = 0, x)` to mark where the climb-rate flips.\n\n" +
+      "Engineers read this sensor to map where a process is gaining or shedding load across its operating range.",
+    visualDirective:
+      "Slide the probe along the curve and watch the climb-rate sensor flip green for ascent and red for descent, switching exactly where the tangent goes flat.",
     workedExampleTitle: "Use derivative sign to prove increasing",
     promptMarkdown:
       "Explain why $f'(x)>0$ on an interval implies $f$ is increasing there.",
@@ -164,7 +189,7 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Since $x_2-x_1>0$, we get $f(x_2)>f(x_1)$."
   }),
 
-  "C5.5-C#232": overlay({
+  "C5.5-C#225": overlay({
     lessonTitle: "C5.5 Monotonicity from a Sign Chart",
     lessonBodyLatex: "f'(x)=(x-4)(x-1)(x+5)^2",
     lessonBodyMarkdown:
@@ -180,12 +205,20 @@ export const C5_AUTHORED_OVERLAYS = {
       "$x=1$ is a local maximum, $x=4$ is a local minimum, and $x=-5$ is neither."
   }),
 
-  "C5.6-D#233": overlay({
+  "C5.6-D#226": overlay({
     lessonTitle: "C5.6 Concavity and Inflection Behaviour",
     lessonBodyLatex:
       "f''(x)>0\\Rightarrow\\text{concave up},\\quad f''(x)<0\\Rightarrow\\text{concave down}",
     lessonBodyMarkdown:
-      "The second derivative measures how the first derivative is changing. On intervals where\n\n$$f''(x)>0,$$\n\nslopes increase and the graph is concave up. Where\n\n$$f''(x)<0,$$\n\nslopes decrease and the graph is concave down. A horizontal point of inflexion can occur when the tangent is horizontal and the concavity changes.",
+      "If the first derivative is a speedometer, the second derivative is the accelerometer.\n\n" +
+      "It measures whether the climb rate itself is speeding up or easing off.\n\n" +
+      "$$f''(x)>0\\Rightarrow\\text{concave up},\\qquad f''(x)<0\\Rightarrow\\text{concave down}.$$\n\n" +
+      "Concave up is a valley-shaped hull cradling the curve; concave down is a dome arching over it.\n\n" +
+      "An inflection point is the exact instant the accelerometer crosses zero and the curvature flips.\n\n" +
+      "In a Maple-style terminal, take the accelerometer reading with `diff(f(x), x, x)` and find inflection candidates with `solve(diff(f(x), x, x) = 0, x)`.\n\n" +
+      "Engineers track this curvature to find where a beam's bending or a trajectory's arc changes character.",
+    visualDirective:
+      "Drag the probe along the curve and watch the curvature gauge swing positive for a cradle and negative for a dome, snapping through zero at each inflection point.",
     workedExampleTitle: "Read concavity from the second derivative",
     promptMarkdown: "Determine concavity for $f''(x)=6x$.",
     stepsMarkdown: [
@@ -197,7 +230,7 @@ export const C5_AUTHORED_OVERLAYS = {
       "The graph is concave down for $x<0$, concave up for $x>0$, and has inflection behaviour at $0$ if the original function is sufficiently smooth."
   }),
 
-  "C5.6-H#234": overlay({
+  "C5.6-H#227": overlay({
     lessonTitle: "C5.6 Second Derivative Test",
     lessonBodyLatex:
       "f'(c)=0,\\ f''(c)>0\\Rightarrow\\text{local min};\\quad f''(c)<0\\Rightarrow\\text{local max}",
@@ -213,7 +246,7 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$x=1$ is a local maximum and $x=3$ is a local minimum."
   }),
 
-  "C5.6-C#235": overlay({
+  "C5.6-C#228": overlay({
     lessonTitle: "C5.6 Classifying Stationary Points",
     lessonBodyLatex: "f(x)=x^3-3x",
     lessonBodyMarkdown:
@@ -228,12 +261,21 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$x=-1$ is a local maximum and $x=1$ is a local minimum."
   }),
 
-  "C5.7-D#236": overlay({
+  "C5.7-D#229": overlay({
     lessonTitle: "C5.7 Critical Points and Extrema",
     lessonBodyLatex:
       "\\text{critical points}=\\text{endpoints}\\cup\\{f'=0\\}\\cup\\{f'\\text{ undefined}\\}",
     lessonBodyMarkdown:
-      "For a continuous function on $[a,b]$, critical points include the endpoints, interior points where $f'(x)=0$, and interior points where $f$ is not differentiable. Global maximum and minimum values on a closed interval must occur at critical points in this closed-interval sense.",
+      "To find the highest peak and lowest valley, you first draw up a candidate shortlist.\n\n" +
+      "An extreme value can only hide in three kinds of place.\n\n" +
+      "It hides where the climb-rate sensor reads zero, where the sensor fails to read at all, or right at the fence line — the endpoints.\n\n" +
+      "$$\\text{critical points}=\\{f'=0\\}\\cup\\{f'\\text{ undefined}\\}\\cup\\text{endpoints}.$$\n\n" +
+      "On a closed interval, the global maximum and minimum must be somewhere on that shortlist.\n\n" +
+      "Evaluate the function at every candidate and simply pick the largest and smallest.\n\n" +
+      "In a Maple-style terminal, generate the shortlist with `solve(diff(f(x), x) = 0, x)`, then evaluate each candidate.\n\n" +
+      "This is the standard recipe for finding a worst-case maximum or a guaranteed minimum.",
+    visualDirective:
+      "Drop candidate markers at every flat tangent and at both endpoints. Watch the HUD evaluate each one and crown the tallest as the maximum and the lowest as the minimum.",
     workedExampleTitle: "List critical points",
     promptMarkdown: "Find the critical points of $f(x)=3(x-1)^{2/3}$ on $[0,2]$.",
     stepsMarkdown: [
@@ -244,7 +286,7 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The critical points on $[0,2]$ are $0,1,2$."
   }),
 
-  "C5.7-H#237": overlay({
+  "C5.7-H#230": overlay({
     lessonTitle: "C5.7 Closed-Interval Extrema Theorem",
     lessonBodyLatex:
       "f\\text{ continuous on }[a,b]\\Rightarrow\\max\\text{ and }\\min\\text{ occur at critical points}",
@@ -261,7 +303,7 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Evaluate $f$ at all candidates and compare."
   }),
 
-  "C5.7-C#238": overlay({
+  "C5.7-C#231": overlay({
     lessonTitle: "C5.7 Optimization Computations",
     lessonBodyLatex: "f(x)=x^2-4x+1\\quad 0\\le x\\le5",
     lessonBodyMarkdown:
@@ -277,12 +319,21 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The global minimum value is $-3$ and the maximum value is $6$."
   }),
 
-  "C5.8-A#239": overlay({
+  "C5.8-A#232": overlay({
     lessonTitle: "C5.8 Counting Zeros",
     lessonBodyLatex:
       "f'\\text{ fixed sign}\\Rightarrow\\text{at most one zero on the interval}",
     lessonBodyMarkdown:
-      "Counting zeros combines the intermediate value theorem with monotonicity. If $f$ is strictly increasing or strictly decreasing on an interval, then it has at most one zero there. If the function also changes sign over that interval, the IVT gives at least one zero, so together the result is exactly one zero.",
+      "Counting zeros bolts two guarantees together.\n\n" +
+      "A strictly monotone function is a one-way staircase — always climbing or always descending.\n\n" +
+      "A one-way staircase can cross any given floor level at most once.\n\n" +
+      "$$f'\\text{ has fixed sign}\\ \\Rightarrow\\ \\text{at most one zero}.$$\n\n" +
+      "If that same function also starts below the floor and ends above it, the intermediate value theorem forces at least one crossing.\n\n" +
+      "At most one plus at least one pins the count to exactly one zero.\n\n" +
+      "In a Maple-style terminal, confirm the monotonic direction with `diff(f(x), x)` and locate the crossing with `fsolve(f(x) = 0, x)`.\n\n" +
+      "Engineers use this paired argument to prove a control equation has one and only one operating point.",
+    visualDirective:
+      "Lock the curve into a strictly climbing track, then drag its endpoints across the zero line and watch the single guaranteed crossing slide along — never a second one.",
     workedExampleTitle: "Use monotonicity plus IVT",
     promptMarkdown:
       "Explain the two ingredients needed to prove exactly one zero on an interval.",
@@ -294,7 +345,7 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "At most one plus at least one means exactly one zero."
   }),
 
-  "C5.8-C#240": overlay({
+  "C5.8-C#233": overlay({
     lessonTitle: "C5.8 Zero-Counting Examples",
     lessonBodyLatex: "f(x)=x^3-6x^2-15x+8",
     lessonBodyMarkdown:
@@ -310,11 +361,20 @@ export const C5_AUTHORED_OVERLAYS = {
       "There is exactly one root in each interval, so the cubic has exactly three real roots."
   }),
 
-  "C5.9-D#241": overlay({
+  "C5.9-D#234": overlay({
     lessonTitle: "C5.9 Antiderivatives and Primitives",
     lessonBodyLatex: "F'(x)=f(x)",
     lessonBodyMarkdown:
-      "An antiderivative, or primitive, reverses differentiation. If $f$ is continuous on an open interval $I$, then $F$ is an antiderivative of $f$ on $I$ when\n\n$$F'(x)=f(x)\\quad\\text{for all }x\\in I.$$\n\nAntiderivatives come in families because adding a constant does not change the derivative.",
+      "An antiderivative runs differentiation in reverse.\n\n" +
+      "Given a complete record of a system's rate, it reconstructs the quantity that was changing.\n\n" +
+      "$$F'(x)=f(x).$$\n\n" +
+      "It is the speedometer trace played backwards into a position log.\n\n" +
+      "Antiderivatives always come in a family, because shifting the whole graph up or down never changes its slope.\n\n" +
+      "That unknown vertical shift is the constant `+C` — the starting line the rate alone can never reveal.\n\n" +
+      "In a Maple-style terminal, reverse the operation with `int(f(x), x)`, and remember the result carries an unstated `+C`.\n\n" +
+      "Engineers reconstruct exactly this way — turning a measured flow rate back into total volume, or a current back into total charge.",
+    visualDirective:
+      "Shift the +C slider up and down. Watch the whole antiderivative curve glide vertically while its slope at every point stays identical, proving the family shares one derivative.",
     workedExampleTitle: "Recognise an antiderivative",
     promptMarkdown: "Give a family of antiderivatives for $f(x)=x^3$.",
     stepsMarkdown: [
@@ -325,7 +385,7 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "A family is $F(x)=\\frac{x^4}{4}+C$."
   }),
 
-  "C5.9-H#242": overlay({
+  "C5.9-H#235": overlay({
     lessonTitle: "C5.9 Antiderivatives Differ by a Constant",
     lessonBodyLatex: "G'(x)=F'(x)=f(x)\\Rightarrow G(x)=F(x)+C",
     lessonBodyMarkdown:
@@ -340,7 +400,7 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Thus $G(x)=F(x)+C$ on the interval."
   }),
 
-  "C5.9-C#243": overlay({
+  "C5.9-C#236": overlay({
     lessonTitle: "C5.9 Basic Antidifferentiation",
     lessonBodyLatex: "3x^2+2\\cos x\\mapsto x^3+2\\sin x+C",
     lessonBodyMarkdown:
@@ -355,11 +415,20 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The family is $x^3+2\\sin x+C$."
   }),
 
-  "C5.10-H#244": overlay({
+  "C5.10-H#237": overlay({
     lessonTitle: "C5.10 L'Hopital's Rule",
     lessonBodyLatex: "\\lim\\frac{f(x)}{g(x)}=\\lim\\frac{f'(x)}{g'(x)}",
     lessonBodyMarkdown:
-      "L'Hopital's rule applies only after checking an indeterminate quotient form. If $f(x)$ and $g(x)$ both tend to $0$, or both tend to infinity, and the derivative quotient has a limit, then\n\n$$\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}.$$\n\nThe rule also has one-sided and infinite-limit versions. It is not a licence to differentiate any numerator and denominator.",
+      "An indeterminate form like 0/0 is an unresolved drag race between numerator and denominator.\n\n" +
+      "Staring at the finish-line readings tells you nothing.\n\n" +
+      "L'Hopital's rule settles the race by comparing the two racers' instantaneous speeds instead.\n\n" +
+      "$$\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}.$$\n\n" +
+      "It is only legal once you have confirmed a genuine 0/0 or infinity-over-infinity form.\n\n" +
+      "It is not a licence to differentiate any numerator and denominator on sight.\n\n" +
+      "In a Maple-style terminal, differentiate each racer with `diff(f(x), x)` and `diff(g(x), x)`, then take the limit with `limit(...)`.\n\n" +
+      "Engineers apply this to resolve rate-versus-rate ratios that collapse to 0/0 at a steady-state operating point.",
+    visualDirective:
+      "Zoom the console in on the 0/0 trouble point and watch the two derivative-speed read-outs settle into a clean, finite ratio the raw fraction could never show.",
     workedExampleTitle: "Check the conditions before applying the rule",
     promptMarkdown: "State the valid setup for L'Hopital's rule.",
     stepsMarkdown: [
@@ -371,7 +440,7 @@ export const C5_AUTHORED_OVERLAYS = {
       "Under those hypotheses, the original quotient limit equals the derivative quotient limit."
   }),
 
-  "C5.10-C#245": overlay({
+  "C5.10-C#238": overlay({
     lessonTitle: "C5.10 Evaluating L'Hopital Limits",
     lessonBodyLatex: "\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}=\\frac15",
     lessonBodyMarkdown:
@@ -386,12 +455,21 @@ export const C5_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The limit is $\\frac15$."
   }),
 
-  "C5.P-Q#246": overlay({
+  "C5.P-Q#239": overlay({
     lessonTitle: "C5 Practice Strategy",
     lessonBodyLatex:
       "\\text{hypotheses}\\to\\text{derivative information}\\to\\text{conclusion}",
     lessonBodyMarkdown:
-      "C5 problems are theorem-selection problems. Start by checking hypotheses, then decide whether the derivative information gives an MVT point, an inequality, an error bound, monotonicity, extrema, root counts, antiderivatives, or a L'Hopital limit. The most common exam error is using the right theorem before proving its conditions.",
+      "Chapter 5 problems are theorem-selection problems run from one diagnostics console.\n\n" +
+      "The first move is always the same — check the hypotheses before you reach for a theorem.\n\n" +
+      "$$\\text{hypotheses}\\to\\text{derivative information}\\to\\text{conclusion}.$$\n\n" +
+      "Then read what the derivative is telling you.\n\n" +
+      "It might hand you a mean-value point, an inequality, an error bound, a monotonic stretch, an extremum, a zero count, an antiderivative, or a L'Hopital limit.\n\n" +
+      "The most common exam fault is firing the right theorem before its conditions are proven.\n\n" +
+      "In a Maple-style terminal, lean on `diff`, `solve`, `int`, and `limit` — but verify continuity and differentiability yourself first.\n\n" +
+      "This same check-then-conclude discipline is what makes a full analysis trustworthy.",
+    visualDirective:
+      "Use the master diagnostics console below to route each problem to its theorem — checking hypotheses, reading the derivative telemetry, and confirming the conclusion before submitting.",
     workedExampleTitle: "Choose the correct C5 method",
     promptMarkdown: "Build a checklist for C5 exam questions.",
     stepsMarkdown: [

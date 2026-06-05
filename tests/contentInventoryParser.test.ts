@@ -35,10 +35,10 @@ describe("content inventory parser", () => {
     const entries = parseContentInventory(inventory);
     const summary = summarizeContentInventory(entries);
 
-    expect(summary.total).toBe(357);
+    expect(summary.total).toBe(349);
     expect(summary.byStrand.Algebra).toBeGreaterThan(100);
     expect(summary.byStrand.Calculus).toBeGreaterThan(150);
-    expect(summary.byStrand.Revision).toBe(14);
+    expect(summary.byStrand.Revision).toBe(13);
     expect(summary.byContentType.definition).toBeGreaterThan(80);
     expect(summary.byInteractivity["step-fill"]).toBeGreaterThan(40);
     expect(summary.byPriority[1]).toBeGreaterThan(150);

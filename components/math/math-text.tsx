@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { cn } from "@/lib/utils";
+import { studentFacingText } from "@/lib/content/displayCopy";
 import { Math, MathBlock } from "./math";
 
 interface MathTextProps {
@@ -34,7 +35,7 @@ export function MathText({
   inlineClassName,
   text
 }: MathTextProps) {
-  const tokens = React.useMemo(() => tokenizeMathText(text), [text]);
+  const tokens = React.useMemo(() => tokenizeMathText(studentFacingText(text)), [text]);
 
   return (
     <Component className={cn("whitespace-pre-wrap", className)}>

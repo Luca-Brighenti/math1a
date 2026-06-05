@@ -278,6 +278,8 @@ export const stage2Questions: Question[] = [
       requireEquivalentExpression: true
     },
     hints: ["Use the power rule.", "For x^n, the derivative is n x^{n-1}."],
+    syntaxHint:
+      "Type exact answers in calculator syntax with explicit multiplication, e.g. (sqrt(6) + sqrt(2)) / 4.",
     solutionMarkdown: "Apply the power rule with n = 2.",
     solutionLatex: "f'(x)=2x",
     sourceRefs: [
@@ -302,6 +304,7 @@ export const stage2Questions: Question[] = [
     promptLatex: "|3+4i|",
     validation: { kind: "numeric", expected: 5, tolerance: 0.001 },
     hints: ["Use |a+bi| = sqrt(a^2+b^2)."],
+    syntaxHint: "Enter a plain number. Decimals are allowed; do not type units.",
     solutionMarkdown: "The modulus is the hypotenuse of the 3-4-5 triangle.",
     solutionLatex: "|3+4i|=\\sqrt{3^2+4^2}=5",
     sourceRefs: [
@@ -326,6 +329,7 @@ export const stage2Questions: Question[] = [
     promptLatex: "a+2b",
     validation: { kind: "vector", expected: [5, -1, -5], tolerance: 0.001 },
     hints: ["Double each component of b before adding a."],
+    syntaxHint: "Use Maple angle brackets for vectors, e.g. <1, -2, 3>.",
     solutionMarkdown: "Compute componentwise.",
     solutionLatex: "(1,-1,3)+2(2,0,-4)=(5,-1,-5)",
     sourceRefs: [
@@ -371,6 +375,7 @@ export const stage2Questions: Question[] = [
       correctOptionIds: ["04000000-0000-4000-8000-000000000002"]
     },
     hints: ["A limit describes nearby values, not necessarily the value at the point."],
+    syntaxHint: "",
     solutionMarkdown:
       "The limit concerns f(x) for x close to a, with x not necessarily equal to a.",
     sourceRefs: [

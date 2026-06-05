@@ -16,6 +16,7 @@ import {
   fullCourseWorkedExamples,
   parseContentInventory
 } from "@/lib/content";
+import { fullCourseSubLessons } from "@/lib/content/courseShellIndex";
 import qualityManifest from "@/lib/content/fullCourseQualityManifest.json";
 import { validateQuestionAnswer } from "@/lib/math/validation";
 
@@ -32,12 +33,12 @@ describe("full course content catalog", () => {
       fullCoursePracticeSets.map((practiceSet) => practiceSet.id)
     );
 
-    expect(parsedInventory).toHaveLength(357);
-    expect(fullCourseInventoryEntries).toHaveLength(357);
-    expect(fullCourseSubTopics).toHaveLength(357);
-    expect(fullCourseLessonBlocks).toHaveLength(357);
-    expect(fullCourseWorkedExamples).toHaveLength(357);
-    expect(fullCoursePracticeSets).toHaveLength(357);
+    expect(parsedInventory).toHaveLength(349);
+    expect(fullCourseInventoryEntries).toHaveLength(349);
+    expect(fullCourseSubTopics).toHaveLength(349);
+    expect(fullCourseLessonBlocks).toHaveLength(349);
+    expect(fullCourseWorkedExamples).toHaveLength(349);
+    expect(fullCoursePracticeSets).toHaveLength(349);
 
     for (const [index, leaf] of parsedInventory.entries()) {
       const leafKey = `${leaf.code}#${String(index + 1).padStart(3, "0")}`;
@@ -73,7 +74,7 @@ describe("full course content catalog", () => {
       }
     }
 
-    expect(fullCourseQuestions).toHaveLength(1640);
+    expect(fullCourseQuestions).toHaveLength(1616);
   });
 
   it("keeps questions JSON-safe, sourced, hinted, solved, tagged, and validatable", async () => {
@@ -83,7 +84,7 @@ describe("full course content catalog", () => {
       expect(seenIds.has(question.id), question.id).toBe(false);
       seenIds.add(question.id);
       expect(question.sourceRefs.length, question.id).toBeGreaterThan(0);
-      expect(question.hints.length, question.id).toBeGreaterThan(0);
+      expect(question.hints.length, question.id).toBe(3);
       expect(question.solutionMarkdown.trim().length, question.id).toBeGreaterThan(0);
       expect(question.tags.length, question.id).toBeGreaterThan(0);
       expect(question.tags, question.id).toContain("exam-style");
@@ -140,7 +141,7 @@ describe("full course content catalog", () => {
     expect(fullCourseAnswerHelp).toHaveLength(fullCourseQuestions.length);
     expect(fullCourseLatexInputExamples).toHaveLength(10);
     expect(qualityManifest.totals).toMatchObject({
-      totalLeaves: 357,
+      totalLeaves: 349,
       generatedExamLeaves: 0,
       generatedBossQuestions: 0,
       a1AuthoredLeaves: 33,
@@ -173,8 +174,8 @@ describe("full course content catalog", () => {
       c9AuthoredQuestionLeaves: 15,
       c10AuthoredLeaves: 18,
       c10AuthoredQuestionLeaves: 18,
-      r1AuthoredLeaves: 14,
-      r1AuthoredQuestionLeaves: 14,
+      r1AuthoredLeaves: 13,
+      r1AuthoredQuestionLeaves: 13,
       insufficientNonMcqLeaves: 0
     });
     expect(
@@ -359,16 +360,16 @@ describe("full course content catalog", () => {
     ).toHaveLength(18);
     expect(
       qualityManifest.entries.filter(
-        (entry) => entry.chapterCode === "R1" && entry.authoredOverlay
+        (entry) => entry.chapterCode.startsWith("R1") && entry.authoredOverlay
       )
-    ).toHaveLength(14);
+    ).toHaveLength(13);
     expect(
       qualityManifest.entries.filter(
         (entry) =>
-          entry.chapterCode === "R1" &&
+          entry.chapterCode.startsWith("R1") &&
           entry.authoredQuestionCount === entry.questionCount
       )
-    ).toHaveLength(14);
+    ).toHaveLength(13);
     expect(
       qualityManifest.entries.filter(
         (entry) =>
@@ -377,6 +378,29 @@ describe("full course content catalog", () => {
           entry.status !== "exam-ready"
       )
     ).toHaveLength(0);
+  });
+
+  it("groups every leaf into a 3-tier sub-lesson under its parent chapter", () => {
+    expect(fullCourseSubLessons.length).toBeGreaterThan(0);
+    expect(new Set(fullCourseSubLessons.map((sub) => sub.chapterCode)).size).toBe(16);
+
+    const lessonBlockIds = new Set(fullCourseLessonBlocks.map((lesson) => lesson.id));
+    const coveredLessonBlocks = new Set<string>();
+
+    for (const subLesson of fullCourseSubLessons) {
+      expect(subLesson.lessonBlockIds.length, subLesson.code).toBeGreaterThan(0);
+      expect(subLesson.summary?.trim().length, subLesson.code).toBeGreaterThan(0);
+      expect(subLesson.quickCheckCount, subLesson.code).toBe(
+        subLesson.questionIds.length
+      );
+      for (const lessonBlockId of subLesson.lessonBlockIds) {
+        expect(lessonBlockIds.has(lessonBlockId), lessonBlockId).toBe(true);
+        expect(coveredLessonBlocks.has(lessonBlockId), lessonBlockId).toBe(false);
+        coveredLessonBlocks.add(lessonBlockId);
+      }
+    }
+
+    expect(coveredLessonBlocks.size).toBe(fullCourseLessonBlocks.length);
   });
 });
 

@@ -1,535 +1,963 @@
 "use client";
 
 import {
-  BadgeCheck,
-  BookOpenCheck,
-  Download,
-  Keyboard,
-  Plus,
-  Search,
-  Upload,
-  UserRound
+  ArrowDown,
+  ArrowLeft,
+  ArrowRight,
+  Check,
+  CheckCircle2,
+  Lock,
+  Target,
+  Trophy
 } from "lucide-react";
 import * as React from "react";
-import { Math as InlineMath, MathBlock, MathText } from "@/components/math";
+import { MathBlock, MathText } from "@/components/math";
+import { Button } from "@/components/ui/button";
 import { CourseWidgetRenderer } from "@/components/widgets/course-widget-registry";
+import { QuestionRunner } from "@/components/widgets/question-runner";
 import type {
-  ContentQualityStatus,
-  LatexInputExample,
   LessonBlock,
-  PracticeSet,
   Question,
-  SRSCard,
   Topic,
-  UUID,
   WidgetChallenge,
   WorkedExample
 } from "@/lib/content";
-import type { BossFightIndexEntry } from "@/lib/content/courseShellIndex";
-import type { CourseSearchIndexEntry } from "@/lib/content/courseSearchIndex";
-import { buildDailyWarmupPlan } from "@/lib/game/dailyWarmup";
+import { studentTopicTitle } from "@/lib/content/displayCopy";
 import {
-  MAPLE_STYLE_INPUT_DESCRIPTION,
-  mathInputToLatexPreview
-} from "@/lib/math/plainInput";
-import {
-  createProgressBackup,
-  makeProfileStorageKey,
-  nowIso,
-  parseProgressBackup,
-  useGameStore,
-  useProgressStore
-} from "@/lib/state";
+  AFTER_HINT_XP_MULTIPLIER,
+  AFTER_SOLUTION_XP,
+  FIRST_TRY_XP_MULTIPLIER
+} from "@/lib/game/xp";
+import { launchConfetti, useReducedMotion } from "@/lib/motion";
+import { cn } from "@/lib/utils";
 
-type LessonTab = "learn" | "examples" | "practice" | "widget" | "boss" | "review";
+type LessonTab = "learn" | "examples" | "practice" | "review";
 
 interface CourseLearningWorkspaceProps {
   activeTopic: Topic;
-  bossFights: BossFightIndexEntry[];
   contentRequested: boolean;
   error: string;
   examples: WorkedExample[];
-  latexInputExamples: LatexInputExample[];
+  initialTab?: LessonTab;
   lessons: LessonBlock[];
   loading: boolean;
-  onSelectQuestionIndex: (index: number) => void;
-  onSelectTopic: (topicId: UUID) => void;
+  onLessonComplete?: () => void;
+  onQuestionAnswered?: (question: Question, correct: boolean) => void;
+  onQuestCompleteContinue?: () => void;
   onRequestContent: () => void;
-  practiceSets: PracticeSet[];
-  qualityEntries: {
-    leafKey: string;
-    chapterCode: string;
-    status: ContentQualityStatus;
-    questionIds: UUID[];
-    nonMcqCount: number;
-    requiredNonMcqCount: number;
-  }[];
   questions: Question[];
   searchPool: {
     topics: Topic[];
   };
-  topics: Topic[];
   widgetChallenges: WidgetChallenge[];
 }
 
-const TABS: { id: LessonTab; label: string }[] = [
-  { id: "learn", label: "Learn" },
-  { id: "examples", label: "Worked Examples" },
-  { id: "practice", label: "Practice" },
-  { id: "widget", label: "Widget" },
-  { id: "boss", label: "Boss Fight" },
-  { id: "review", label: "Review" }
+type LessonFlowStep = "idea" | "visual" | "example" | "check";
+interface LessonFlowStepDef {
+  id: LessonFlowStep;
+  label: string;
+}
+
+const BASE_LESSON_FLOW_STEPS: LessonFlowStepDef[] = [
+  { id: "idea", label: "The Big Idea" },
+  { id: "visual", label: "The Visual Sandbox" },
+  { id: "example", label: "Interactive Walkthrough" },
+  { id: "check", label: "Quick Check" }
 ];
 
 export function CourseLearningWorkspace({
   activeTopic,
-  bossFights,
   contentRequested,
   error,
   examples,
-  latexInputExamples,
+  initialTab = "learn",
   lessons,
   loading,
-  onSelectQuestionIndex,
-  onSelectTopic,
+  onLessonComplete,
+  onQuestionAnswered,
+  onQuestCompleteContinue,
   onRequestContent,
-  practiceSets,
-  qualityEntries,
   questions,
   searchPool,
-  topics,
   widgetChallenges
 }: CourseLearningWorkspaceProps) {
-  const [tab, setTab] = React.useState<LessonTab>("learn");
-  const [onboardingDismissed, setOnboardingDismissed] = React.useState(() => {
-    if (typeof window === "undefined") {
-      return true;
+  const activeLesson = lessons[0] ?? null;
+  const flowSteps = BASE_LESSON_FLOW_STEPS;
+  const [stepIndex, setStepIndex] = React.useState(() =>
+    initialLessonStepIndex(initialTab, flowSteps)
+  );
+  const [quickCheckAnswered, setQuickCheckAnswered] = React.useState(false);
+  const [checkIndex, setCheckIndex] = React.useState(0);
+  const [lessonComplete, setLessonComplete] = React.useState(false);
+  // Track which Quick Check questions have been answered correctly. The lesson
+  // can only be finished once every question is cleared (see goToNextStep).
+  const [correctQuestionIds, setCorrectQuestionIds] = React.useState<Set<string>>(
+    () => new Set<string>()
+  );
+  const currentStep = flowSteps[stepIndex] ?? flowSteps[0]!;
+  const activeExample = examples[0] ?? null;
+  const safeCheckIndex = checkIndex < questions.length ? checkIndex : 0;
+  const activeQuestion = questions[safeCheckIndex] ?? null;
+  // The completion gate: a lesson with no Quick Check questions stays
+  // completable; otherwise every question must be cleared.
+  const clearedCheckCount = questions.reduce(
+    (count, question) => (correctQuestionIds.has(question.id) ? count + 1 : count),
+    0
+  );
+  const allQuickChecksCleared =
+    questions.length === 0 || clearedCheckCount === questions.length;
+  const finishBlocked =
+    currentStep.id === "check" && !allQuickChecksCleared;
+  const visualWidgetKey = pickVisualWidgetKey(lessons, widgetChallenges);
+  const visualChallenge =
+    widgetChallenges.find((challenge) => challenge.widgetKey === visualWidgetKey) ??
+    widgetChallenges[0] ??
+    null;
+
+  function goToPreviousStep() {
+    setLessonComplete(false);
+    setStepIndex((current) => Math.max(0, current - 1));
+  }
+
+  function goToNextStep() {
+    if (stepIndex < flowSteps.length - 1) {
+      setStepIndex((current) => current + 1);
+      return;
     }
 
-    return (
-      window.localStorage.getItem("math1a-study-quest:onboarding-complete") === "true"
-    );
-  });
+    // Bug B gate: the final step is the Quick Check. The lesson is only marked
+    // complete (mastery -> 100, card -> CLEARED) once every question has been
+    // answered correctly, so practice can never be skipped.
+    if (!allQuickChecksCleared) {
+      return;
+    }
 
-  function dismissOnboarding() {
-    window.localStorage.setItem("math1a-study-quest:onboarding-complete", "true");
-    setOnboardingDismissed(true);
+    setLessonComplete(true);
+    onLessonComplete?.();
   }
 
   return (
-    <section className="rounded-lg border border-border bg-white/82 p-4 shadow-sm">
-      <div className="flex flex-col gap-4 xl:flex-row">
-        <div className="min-w-0 flex-1">
-          <CourseSearch onSelectTopic={onSelectTopic} searchPool={searchPool} />
-          {!onboardingDismissed ? (
-            <OnboardingPanel
-              latexInputExamples={latexInputExamples}
-              onDismiss={dismissOnboarding}
-            />
-          ) : null}
-          <ChapterActionPanel
-            activeTopic={activeTopic}
-            bossFight={bossFights.find((fight) => fight.topicId === activeTopic.id)}
-            lessons={lessons}
-            onRequestContent={onRequestContent}
-            questions={questions}
-            setTab={setTab}
-            widgetChallenges={widgetChallenges}
+    <section
+      aria-labelledby="lesson-flow-heading"
+      className="mx-auto w-full max-w-[920px] rounded-xl border-2 border-rim bg-surface p-6 shadow-hard md:p-8"
+    >
+      {loading ? <LoadingPanel /> : null}
+      {!contentRequested ? (
+        <ContentLoadPrompt onRequestContent={onRequestContent} />
+      ) : null}
+      {contentRequested && !loading && error ? <ErrorPanel message={error} /> : null}
+      {contentRequested && !loading && !error && lessonComplete ? (
+        <LessonCompletePanel
+          activeTopic={activeTopic}
+          nextTopic={nextTopicAfter(activeTopic, searchPool.topics)}
+          onContinue={onQuestCompleteContinue}
+        />
+      ) : null}
+      {contentRequested && !loading && !error && !lessonComplete ? (
+        <div className="min-w-0">
+          <LessonStepHeader
+            currentStep={currentStep}
+            flowSteps={flowSteps}
+            stepIndex={stepIndex}
           />
-          <div
-            aria-label="Lesson sections"
-            className="mt-4 flex gap-2 overflow-x-auto"
-            role="tablist"
-          >
-            {TABS.map((item) => (
-              <button
-                aria-selected={tab === item.id}
-                className="min-h-11 shrink-0 rounded-md border border-border bg-background px-3 py-2 text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary aria-selected:border-primary aria-selected:bg-primary aria-selected:text-primary-foreground"
-                key={item.id}
-                onClick={() => {
-                  setTab(item.id);
-                  onRequestContent();
+
+          <div className="mt-8 min-h-[420px]" role="region" aria-live="polite">
+            {currentStep.id === "idea" ? (
+              <BigIdeaStep activeLesson={activeLesson} activeTopic={activeTopic} />
+            ) : null}
+            {currentStep.id === "visual" ? (
+              <VisualStep
+                directive={activeLesson?.visualDirective}
+                visualChallenge={visualChallenge}
+                widgetKey={visualWidgetKey}
+              />
+            ) : null}
+            {currentStep.id === "example" ? (
+              <WorkedExampleStep example={activeExample} />
+            ) : null}
+            {currentStep.id === "check" ? (
+              <QuickCheckStep
+                clearedCount={clearedCheckCount}
+                isQuestionCleared={
+                  activeQuestion ? correctQuestionIds.has(activeQuestion.id) : false
+                }
+                onAnswered={(correct) => {
+                  if (activeQuestion) {
+                    setQuickCheckAnswered(correct);
+                    if (correct) {
+                      setCorrectQuestionIds((current) => {
+                        if (current.has(activeQuestion.id)) {
+                          return current;
+                        }
+                        const next = new Set(current);
+                        next.add(activeQuestion.id);
+                        return next;
+                      });
+                    }
+                    onQuestionAnswered?.(activeQuestion, correct);
+                  }
                 }}
-                role="tab"
+                onSelectQuestion={(nextIndex) => {
+                  setQuickCheckAnswered(false);
+                  setCheckIndex(nextIndex);
+                }}
+                question={activeQuestion}
+                questionIndex={safeCheckIndex}
+                questionTotal={questions.length}
+                quickCheckAnswered={quickCheckAnswered}
+              />
+            ) : null}
+          </div>
+
+          <div className="mt-8 space-y-3">
+            {finishBlocked ? (
+              <p
+                aria-live="polite"
+                className="rounded-xl border-2 border-review/40 bg-review/10 px-4 py-3 text-sm font-medium text-foreground"
+              >
+                <Lock className="mr-2 inline size-4 -translate-y-0.5" aria-hidden="true" />
+                Clear every Quick Check to finish — {clearedCheckCount}/{questions.length}{" "}
+                correct so far. Answer the remaining{" "}
+                {questions.length - clearedCheckCount === 1
+                  ? "question"
+                  : "questions"}{" "}
+                correctly to bank this lesson.
+              </p>
+            ) : null}
+            <div className="flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <Button
+                className="btn-tactile border-2 border-rim"
+                disabled={stepIndex === 0}
+                onClick={goToPreviousStep}
+                type="button"
+                variant="outline"
+              >
+                <ArrowLeft className="size-4" aria-hidden="true" />
+                Back
+              </Button>
+              <Button
+                aria-disabled={finishBlocked}
+                className="btn-tactile w-full border-2 border-rim bg-primary px-7 py-3 text-base text-white hover:bg-primary sm:w-auto"
+                disabled={finishBlocked}
+                onClick={goToNextStep}
                 type="button"
               >
-                {item.label}
-              </button>
-            ))}
-          </div>
-
-          <div className="mt-4" role="tabpanel">
-            {loading ? <LoadingPanel /> : null}
-            {!contentRequested ? (
-              <ContentLoadPrompt onRequestContent={onRequestContent} />
-            ) : null}
-            {contentRequested && !loading && error ? (
-              <ErrorPanel message={error} />
-            ) : null}
-            {contentRequested && !loading && !error && tab === "learn" ? (
-              <LearnPanel lessons={lessons} qualityEntries={qualityEntries} />
-            ) : null}
-            {contentRequested && !loading && !error && tab === "examples" ? (
-              <ExamplesPanel examples={examples} />
-            ) : null}
-            {contentRequested && !loading && !error && tab === "practice" ? (
-              <PracticePanel
-                onSelectQuestionIndex={onSelectQuestionIndex}
-                practiceSets={practiceSets}
-                questions={questions}
-              />
-            ) : null}
-            {contentRequested && !loading && !error && tab === "widget" ? (
-              <WidgetPanel key={activeTopic.id} widgetChallenges={widgetChallenges} />
-            ) : null}
-            {contentRequested && !loading && !error && tab === "boss" ? (
-              <BossSummary
-                bossFight={bossFights.find((fight) => fight.topicId === activeTopic.id)}
-              />
-            ) : null}
-            {contentRequested && !loading && !error && tab === "review" ? (
-              <ReviewPanel
-                activeTopic={activeTopic}
-                latexInputExamples={latexInputExamples}
-                questions={questions}
-              />
-            ) : null}
+                {stepIndex === flowSteps.length - 1 ? "Finish Steps" : "Next"}
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </Button>
+            </div>
           </div>
         </div>
+      ) : null}
+    </section>
+  );
+}
 
-        <div className="w-full shrink-0 space-y-4 xl:w-80">
-          <MasteryDashboard topics={topics} />
-          <DailyWarmupPanel
-            onSelectQuestionIndex={onSelectQuestionIndex}
-            questions={questions}
+function LessonStepHeader({
+  currentStep,
+  flowSteps,
+  stepIndex
+}: {
+  currentStep: LessonFlowStepDef;
+  flowSteps: LessonFlowStepDef[];
+  stepIndex: number;
+}) {
+  const totalSteps = flowSteps.length;
+  return (
+    <header>
+      <p className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-primary">
+        ▸ Step {stepIndex + 1} of {totalSteps} — {currentStep.label}
+      </p>
+      <h2
+        className="mt-2 font-display text-2xl text-foreground"
+        id="lesson-flow-heading"
+      >
+        {currentStep.label}
+      </h2>
+
+      {/* Retro checkpoint mini-map */}
+      <ol className="mt-5 flex items-center" aria-hidden="true">
+        {flowSteps.map((step, index) => {
+          const done = index < stepIndex;
+          const current = index === stepIndex;
+          return (
+            <React.Fragment key={step.id}>
+              {index > 0 ? (
+                <span
+                  className={cn(
+                    "h-1.5 flex-1",
+                    index <= stepIndex ? "bg-success" : "bg-surface-alt"
+                  )}
+                />
+              ) : null}
+              <span className="relative grid size-9 shrink-0 place-items-center">
+                <span
+                  className={cn(
+                    "size-6 rotate-45 border-2 border-rim transition-colors",
+                    done && "bg-success",
+                    current && "checkpoint-pulse bg-accent",
+                    !done && !current && "bg-rim"
+                  )}
+                />
+                {done ? (
+                  <Check
+                    className="math1a-check-draw absolute size-3.5 text-white"
+                    aria-hidden="true"
+                  />
+                ) : (
+                  <span
+                    className={cn(
+                      "absolute font-mono text-[0.62rem] font-bold",
+                      current ? "text-rim" : "text-white/55"
+                    )}
+                  >
+                    {index + 1}
+                  </span>
+                )}
+              </span>
+            </React.Fragment>
+          );
+        })}
+      </ol>
+    </header>
+  );
+}
+
+function BigIdeaStep({
+  activeLesson,
+  activeTopic
+}: {
+  activeLesson: LessonBlock | null;
+  activeTopic: Topic;
+}) {
+  const [explainLikeFive, setExplainLikeFive] = React.useState(false);
+
+  if (!activeLesson) {
+    return <EmptyPanel label="lesson content" />;
+  }
+
+  // The "Explain it like I'm 5" toggle appears on any lesson that carries an
+  // eli5Markdown body — Revision originally, now Algebra/Calculus too.
+  const hasEli5Explanation =
+    typeof activeLesson.eli5Markdown === "string" &&
+    activeLesson.eli5Markdown.trim().length > 0;
+  const explanationMarkdown =
+    hasEli5Explanation && explainLikeFive
+      ? activeLesson.eli5Markdown!
+      : activeLesson.bodyMarkdown;
+  const sections = splitTeachingSections(explanationMarkdown);
+  const lessonBody =
+    sectionBody(sections, "What this means") || studentTopicTitle(activeTopic);
+  const whyItMatters = sectionBody(sections, "Why this matters");
+  // Break dense prose into single-sentence "beats" so beginners can scan it.
+  const beats = splitIntoBeats(lessonBody);
+  const boundaryDiagramIndex =
+    activeLesson.inventoryCode === "R1-Q"
+      ? beats.findIndex((beat) => beat.includes("These points split the number line"))
+      : -1;
+
+  return (
+    <article className="space-y-6">
+      {hasEli5Explanation ? (
+        <div className="flex justify-end">
+          <Button
+            aria-pressed={explainLikeFive}
+            className="btn-tactile border-2 border-rim"
+            onClick={() => setExplainLikeFive((current) => !current)}
+            type="button"
+            variant={explainLikeFive ? "default" : "outline"}
+          >
+            Explain it like I&apos;m 5
+          </Button>
+        </div>
+      ) : null}
+      <div className="rounded-xl border border-rim/30 bg-surface-soft p-6 shadow-hard-sm">
+        <p className="text-xs font-semibold uppercase tracking-[0.08em] text-primary">
+          {activeTopic.code}
+        </p>
+        <div className="mt-3 space-y-3">
+          {beats.map((beat, index) => (
+            <React.Fragment key={`${activeLesson.id}-beat-${index}`}>
+              <MathText
+                as="div"
+                className="text-base leading-7 text-foreground"
+                text={beat}
+              />
+              {index === boundaryDiagramIndex ? <BoundaryPointSketch /> : null}
+            </React.Fragment>
+          ))}
+        </div>
+      </div>
+      {activeLesson.bodyLatex ? (
+        <section className="rounded-xl border-2 border-rim bg-rim p-5 shadow-hard-sm">
+          <p className="font-mono text-[0.62rem] font-bold uppercase tracking-[0.18em] text-accent">
+            ▸ Core formula
+          </p>
+          <MathBlock
+            className="mt-2 border-0 bg-transparent text-white"
+            latex={activeLesson.bodyLatex}
           />
-          <ProfileBackupPanel />
+        </section>
+      ) : null}
+      {whyItMatters ? (
+        <section className="rounded-xl border border-rim/30 bg-white p-5 shadow-hard-sm">
+          <h3 className="text-sm font-semibold text-foreground">Why it matters</h3>
+          <MathText
+            as="div"
+            className="mt-2 text-sm leading-7 text-ink-muted"
+            text={whyItMatters}
+          />
+        </section>
+      ) : null}
+    </article>
+  );
+}
+
+function BoundaryPointSketch() {
+  const intervals = [
+    {
+      interval: "$(-\\infty,0)$",
+      keep: "keep",
+      product: "+",
+      testValue: "$-1$",
+      xMinusOneSign: "-",
+      xSign: "-"
+    },
+    {
+      interval: "$(0,1)$",
+      keep: "drop",
+      product: "-",
+      testValue: "$\\tfrac12$",
+      xMinusOneSign: "-",
+      xSign: "+"
+    },
+    {
+      interval: "$(1,\\infty)$",
+      keep: "keep",
+      product: "+",
+      testValue: "$2$",
+      xMinusOneSign: "+",
+      xSign: "+"
+    }
+  ];
+
+  return (
+    <section
+      aria-labelledby="r1-boundary-sketch-title"
+      className="mt-6 border-t border-rim/20 pt-5"
+    >
+      <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <h3
+            className="text-sm font-semibold text-foreground"
+            id="r1-boundary-sketch-title"
+          >
+            Boundary points split the number line
+          </h3>
+          <p className="mt-1 text-sm leading-6 text-ink-muted">
+            The only possible sign flips happen at the zeros of the factors.
+          </p>
         </div>
+        <MathText
+          className="font-mono text-xs font-semibold text-primary"
+          text="$x(x-1)>0$"
+        />
+      </div>
+
+      <div
+        aria-label="Number line split by boundary points x equals 0 and x equals 1 into three intervals."
+        className="mt-5 overflow-x-auto pb-2"
+      >
+        <div className="min-w-[560px]">
+          <div className="grid grid-cols-[1fr_42px_1fr_42px_1fr] items-end gap-2 text-center text-xs font-semibold text-ink-muted">
+            <MathText className="whitespace-nowrap" text={"$(-\\infty,0)$"} />
+            <span />
+            <MathText className="whitespace-nowrap" text={"$(0,1)$"} />
+            <span />
+            <MathText className="whitespace-nowrap" text={"$(1,\\infty)$"} />
+          </div>
+
+          <div className="mt-2 grid grid-cols-[1fr_42px_1fr_42px_1fr] items-center gap-2">
+            <div className="relative h-2 rounded-full bg-success/70">
+              <span className="absolute -left-1 top-1/2 -translate-y-1/2 text-xs font-semibold text-ink-muted">
+                -∞
+              </span>
+            </div>
+            <BoundaryMarker label="$0$" />
+            <div className="h-2 rounded-full bg-review/70" />
+            <BoundaryMarker label="$1$" />
+            <div className="relative h-2 rounded-full bg-success/70">
+              <span className="absolute -right-1 top-1/2 -translate-y-1/2 text-xs font-semibold text-ink-muted">
+                ∞
+              </span>
+            </div>
+          </div>
+
+          <div className="mt-2 grid grid-cols-[1fr_42px_1fr_42px_1fr] items-start gap-2 text-center text-[0.68rem] font-semibold uppercase tracking-[0.08em]">
+            <span className="text-success">positive</span>
+            <span className="text-foreground">zero</span>
+            <span className="text-review">negative</span>
+            <span className="text-foreground">zero</span>
+            <span className="text-success">positive</span>
+          </div>
+        </div>
+      </div>
+
+      <div className="mt-4 overflow-x-auto">
+        <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+          <thead>
+            <tr className="border-b border-rim/20 text-xs uppercase tracking-[0.08em] text-ink-muted">
+              <th className="py-2 pr-3 font-semibold">Interval</th>
+              <th className="px-3 py-2 font-semibold">Test</th>
+              <th className="px-3 py-2 font-semibold">Sign of x</th>
+              <th className="px-3 py-2 font-semibold">Sign of x - 1</th>
+              <th className="px-3 py-2 font-semibold">Product</th>
+              <th className="py-2 pl-3 font-semibold">For &gt; 0</th>
+            </tr>
+          </thead>
+          <tbody>
+            {intervals.map((row) => (
+              <tr className="border-b border-rim/10 last:border-0" key={row.interval}>
+                <td className="py-2 pr-3">
+                  <MathText text={row.interval} />
+                </td>
+                <td className="px-3 py-2">
+                  <MathText text={row.testValue} />
+                </td>
+                <td className="px-3 py-2 font-mono font-bold">{row.xSign}</td>
+                <td className="px-3 py-2 font-mono font-bold">
+                  {row.xMinusOneSign}
+                </td>
+                <td
+                  className={cn(
+                    "px-3 py-2 font-mono font-bold",
+                    row.product === "+" ? "text-success" : "text-review"
+                  )}
+                >
+                  {row.product}
+                </td>
+                <td className="py-2 pl-3 font-semibold">
+                  <span
+                    className={cn(
+                      "rounded-md px-2 py-1",
+                      row.keep === "keep"
+                        ? "bg-success/10 text-success"
+                        : "bg-review/10 text-review"
+                    )}
+                  >
+                    {row.keep}
+                  </span>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </div>
     </section>
   );
 }
 
-type SearchFilter =
-  | "all"
-  | "topics"
-  | "definitions"
-  | "theorems"
-  | "proofs"
-  | "examples"
-  | "questions"
-  | "widgets";
-
-const SEARCH_FILTERS: { id: SearchFilter; label: string }[] = [
-  { id: "all", label: "All" },
-  { id: "topics", label: "Topics" },
-  { id: "definitions", label: "Definitions" },
-  { id: "theorems", label: "Theorems" },
-  { id: "proofs", label: "Proofs" },
-  { id: "examples", label: "Examples" },
-  { id: "questions", label: "Questions" },
-  { id: "widgets", label: "Widgets" }
-];
-
-function CourseSearch({
-  onSelectTopic,
-  searchPool
-}: {
-  onSelectTopic: (topicId: UUID) => void;
-  searchPool: CourseLearningWorkspaceProps["searchPool"];
-}) {
-  const [query, setQuery] = React.useState("");
-  const [filter, setFilter] = React.useState<SearchFilter>("all");
-  const [entries, setEntries] = React.useState<CourseSearchIndexEntry[]>([]);
-  const [searchStatus, setSearchStatus] = React.useState<
-    "idle" | "loading" | "ready" | "error"
-  >("idle");
-  const normalized = query.trim().toLowerCase();
-  const ensureSearchIndex = React.useCallback(() => {
-    if (searchStatus !== "idle") {
-      return;
-    }
-
-    setSearchStatus("loading");
-    import("@/lib/content/courseSearchIndex")
-      .then((module) => {
-        setEntries(module.fullCourseSearchIndex);
-        setSearchStatus("ready");
-      })
-      .catch(() => {
-        setSearchStatus("error");
-      });
-  }, [searchStatus]);
-
-  const results = React.useMemo(() => {
-    if (normalized.length < 2) {
-      return [];
-    }
-
-    const topicResults =
-      filter === "all" || filter === "topics"
-        ? searchPool.topics
-            .filter((topic) =>
-              `${topic.code} ${topic.title} ${topic.summary}`
-                .toLowerCase()
-                .includes(normalized)
-            )
-            .map((topic) => ({
-              id: topic.id,
-              topicId: topic.id,
-              title: `${topic.code} ${topic.title}`,
-              type: "Topic"
-            }))
-        : [];
-    const contentResults = (filter === "topics" ? [] : entries)
-      .filter((entry) => entryMatchesSearchFilter(entry, filter))
-      .filter((entry) =>
-        `${entry.chapterCode} ${entry.code} ${entry.title} ${entry.contentType} ${entry.widgetKey} ${entry.qualityStatus}`
-          .toLowerCase()
-          .includes(normalized)
-      )
-      .slice(0, 10)
-      .map((entry) => ({
-        id: entry.id,
-        topicId: entry.topicId,
-        title: `${entry.code} ${entry.title}`,
-        type: `${entry.contentType} · ${entry.qualityStatus}`
-      }));
-
-    return [...topicResults, ...contentResults].slice(0, 12);
-  }, [entries, filter, normalized, searchPool.topics]);
-
+function BoundaryMarker({ label }: { label: string }) {
   return (
-    <div className="rounded-md border border-border bg-background p-3">
-      <label className="grid gap-2 text-sm">
-        <span className="flex items-center gap-2 font-medium">
-          <Search className="size-4 text-primary" aria-hidden="true" />
-          Course search
-        </span>
-        <input
-          aria-label="Search course content"
-          className="min-h-11 rounded-md border border-border bg-white px-3 py-2"
-          onChange={(event) => {
-            setQuery(event.target.value);
-            if (event.target.value.trim()) {
-              ensureSearchIndex();
-            }
-          }}
-          onFocus={ensureSearchIndex}
-          placeholder="Search definitions, theorems, examples, questions..."
-          value={query}
-        />
-      </label>
-      <div className="mt-3 flex gap-2 overflow-x-auto" aria-label="Search filters">
-        {SEARCH_FILTERS.map((item) => (
-          <button
-            aria-pressed={filter === item.id}
-            className="min-h-11 shrink-0 rounded-md border border-border bg-white px-3 py-2 text-xs font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground"
-            key={item.id}
-            onClick={() => setFilter(item.id)}
-            type="button"
-          >
-            {item.label}
-          </button>
-        ))}
-      </div>
-      {normalized.length >= 2 ? (
-        <div className="mt-3 grid gap-2">
-          {searchStatus === "loading" ? (
-            <p className="text-sm text-muted-foreground">Loading course index...</p>
-          ) : null}
-          {searchStatus === "error" ? (
-            <p className="text-sm font-medium text-destructive">
-              Search index could not be loaded. Topic search is still available.
-            </p>
-          ) : null}
-          {results.length === 0 && searchStatus !== "loading" ? (
-            <p className="text-sm text-muted-foreground">No matches yet.</p>
-          ) : null}
-          {results.map((result) => (
-            <button
-              className="min-h-11 rounded-md border border-border bg-white px-3 py-2 text-left text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-              key={`${result.type}-${result.id}`}
-              onClick={() => onSelectTopic(result.topicId)}
-              type="button"
-            >
-              <span className="font-mono text-xs text-primary">{result.type}</span>
-              <span className="mt-1 block line-clamp-2">
-                <MathText text={result.title} />
-              </span>
-            </button>
-          ))}
-        </div>
+    <span className="grid justify-items-center gap-1">
+      <span className="size-5 rounded-full border-2 border-rim bg-accent shadow-hard-sm" />
+      <MathText className="text-xs font-bold text-foreground" text={label} />
+    </span>
+  );
+}
+
+// Split a paragraph block into single-sentence beats, keeping any inline or
+// display math ($...$ / $$...$$) intact rather than breaking mid-expression.
+function splitIntoBeats(text: string): string[] {
+  const beats: string[] = [];
+
+  for (const paragraph of text.split(/\n\n+/)) {
+    const trimmed = paragraph.trim();
+    if (trimmed.length === 0) {
+      continue;
+    }
+
+    let buffer = "";
+    let insideMath = false;
+    for (let index = 0; index < trimmed.length; index += 1) {
+      const char = trimmed[index]!;
+      buffer += char;
+      if (char === "$") {
+        insideMath = !insideMath;
+      }
+      const nextChar = trimmed[index + 1] ?? " ";
+      const endsSentence = char === "." || char === "!" || char === "?";
+      if (endsSentence && !insideMath && /\s/.test(nextChar)) {
+        beats.push(buffer.trim());
+        buffer = "";
+      }
+    }
+    if (buffer.trim().length > 0) {
+      beats.push(buffer.trim());
+    }
+  }
+
+  return beats.length > 0 ? beats : [text.trim()];
+}
+
+function VisualStep({
+  directive,
+  visualChallenge,
+  widgetKey
+}: {
+  directive?: string;
+  visualChallenge: WidgetChallenge | null;
+  widgetKey: string;
+}) {
+  return (
+    <div className="space-y-5">
+      {directive ? (
+        <section className="rounded-2xl border border-rim/30 bg-surface-soft p-5 shadow-hard-sm">
+          <p className="text-xs font-semibold uppercase tracking-[0.08em] text-primary">
+            How to use this visual
+          </p>
+          <MathText
+            as="div"
+            className="mt-2 text-sm leading-7 text-foreground"
+            text={directive}
+          />
+        </section>
+      ) : visualChallenge ? (
+        <section className="rounded-2xl border border-rim/30 bg-surface-soft p-5 shadow-hard-sm">
+          <h3 className="text-sm font-semibold text-foreground">
+            <MathText text={visualChallenge.title} />
+          </h3>
+          <MathText
+            as="div"
+            className="mt-2 text-sm leading-7 text-ink-muted"
+            text={visualChallenge.promptMarkdown}
+          />
+        </section>
       ) : null}
+      <div className="lesson-widget-shell overflow-hidden rounded-2xl border border-rim/30 bg-white p-3 shadow-hard-sm sm:p-4">
+        <CourseWidgetRenderer widgetKey={widgetKey} />
+      </div>
     </div>
   );
 }
 
-function entryMatchesSearchFilter(entry: CourseSearchIndexEntry, filter: SearchFilter) {
-  switch (filter) {
-    case "all":
-      return true;
-    case "topics":
-      return false;
-    case "definitions":
-      return entry.contentType === "definition";
-    case "theorems":
-      return entry.contentType === "theorem";
-    case "proofs":
-      return entry.contentType === "proof";
-    case "examples":
-      return entry.title.toLowerCase().includes("worked examples");
-    case "questions":
-      return entry.title.toLowerCase().includes("practice");
-    case "widgets":
-      return (
-        entry.widgetKey !== "active-recall" && entry.widgetKey !== "proof-step-fill"
-      );
-  }
-}
+function WorkedExampleStep({ example }: { example: WorkedExample | null }) {
+  const reducedMotion = useReducedMotion();
+  // The walkthrough reveals one mathematical step at a time so students
+  // process the intermediate logic instead of skimming the final line.
+  const [visibleSteps, setVisibleSteps] = React.useState(1);
+  const newestStepRef = React.useRef<HTMLLIElement | null>(null);
+  const isFirstRenderRef = React.useRef(true);
 
-function ChapterActionPanel({
-  activeTopic,
-  bossFight,
-  lessons,
-  onRequestContent,
-  questions,
-  setTab,
-  widgetChallenges
-}: {
-  activeTopic: Topic;
-  bossFight?: BossFightIndexEntry;
-  lessons: LessonBlock[];
-  onRequestContent: () => void;
-  questions: Question[];
-  setTab: (tab: LessonTab) => void;
-  widgetChallenges: WidgetChallenge[];
-}) {
-  const progress = useProgressStore((state) => state.progress);
-  const mastery = progress.topicProgress[activeTopic.id]?.masteryPercent ?? 0;
-  const completedQuestions = questions.filter((question) =>
-    progress.completedQuestionIds.includes(question.id)
-  ).length;
-  const nextAction: LessonTab =
-    mastery < 40
-      ? "learn"
-      : completedQuestions < 3
-        ? "practice"
-        : bossFight
-          ? "boss"
-          : "review";
+  React.useEffect(() => {
+    if (isFirstRenderRef.current) {
+      isFirstRenderRef.current = false;
+      return;
+    }
+    newestStepRef.current?.scrollIntoView({
+      behavior: reducedMotion ? "auto" : "smooth",
+      block: "nearest"
+    });
+  }, [visibleSteps, reducedMotion]);
+
+  if (!example) {
+    return <EmptyPanel label="worked example" />;
+  }
+
+  const totalSteps = example.stepsMarkdown.length;
+  const allRevealed = visibleSteps >= totalSteps;
+  const lockedStep = example.stepsMarkdown[visibleSteps];
+  const revealsSolution = visibleSteps === totalSteps - 1;
 
   return (
-    <section className="mt-4 rounded-md border border-border bg-background p-3">
-      <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-        <div>
-          <p className="font-semibold">{activeTopic.code} chapter landing</p>
-          <p className="mt-1 text-sm text-muted-foreground">
-            Mastery {Math.round(mastery)}%, {completedQuestions} practice questions
-            completed, {widgetChallenges.length} widget checkpoints.
-          </p>
-        </div>
-        <button
-          className="min-h-11 rounded-md border border-primary bg-primary px-3 py-2 text-sm font-medium text-primary-foreground"
-          onClick={() => {
-            setTab(nextAction);
-            onRequestContent();
-          }}
-          type="button"
-        >
-          Next: {TABS.find((item) => item.id === nextAction)?.label}
-        </button>
+    <article className="space-y-5">
+      <div className="rounded-xl border border-rim/30 bg-surface-soft p-5 shadow-hard-sm">
+        <h3 className="text-lg font-semibold text-foreground">
+          <MathText text={example.title} />
+        </h3>
+        <MathText
+          as="div"
+          className="mt-3 text-sm leading-7 text-ink-muted"
+          text={example.promptMarkdown}
+        />
       </div>
-      <div
-        className="mt-3 flex gap-2 overflow-x-auto"
-        aria-label="Lesson leaf navigation"
-      >
-        {lessons.map((lesson) => (
-          <a
-            className="min-h-11 shrink-0 rounded-md border border-border bg-white px-3 py-2 text-xs font-medium text-foreground"
-            href={`#lesson-${lesson.id}`}
-            key={lesson.id}
-            onClick={() => {
-              setTab("learn");
-              onRequestContent();
-            }}
+      <ol className="grid gap-3">
+        {example.stepsMarkdown.slice(0, visibleSteps).map((step, index) => (
+          <li
+            className={cn(
+              "rounded-xl border border-rim/30 bg-white p-4 text-sm leading-7 shadow-hard-sm",
+              index === visibleSteps - 1 && "math1a-step-unfurl"
+            )}
+            key={`${example.id}-${index}`}
+            ref={index === visibleSteps - 1 ? newestStepRef : undefined}
           >
-            {lesson.inventoryCode}
-          </a>
+            <span className="mb-2 inline-flex size-7 items-center justify-center rounded-full bg-accent-soft text-xs font-semibold text-foreground">
+              {index + 1}
+            </span>
+            <MathText as="div" text={step} />
+          </li>
         ))}
-      </div>
-    </section>
+      </ol>
+      {!allRevealed ? (
+        <div className="space-y-3">
+          <div className="relative overflow-hidden rounded-xl border border-rim/30 shadow-hard-sm">
+            <div
+              aria-hidden="true"
+              className="select-none bg-white p-4 text-sm leading-7 blur-sm"
+            >
+              <span className="mb-2 inline-flex size-7 items-center justify-center rounded-full bg-accent-soft text-xs font-semibold text-foreground">
+                {visibleSteps + 1}
+              </span>
+              <MathText as="div" text={lockedStep ?? ""} />
+            </div>
+            <div className="absolute inset-0 grid place-items-center bg-rim/75">
+              <span className="flex items-center gap-2 font-mono text-[0.66rem] font-bold uppercase tracking-[0.16em] text-white/80">
+                <Lock className="size-3.5" aria-hidden="true" />
+                Hidden next step
+              </span>
+            </div>
+          </div>
+          <Button
+            className="btn-tactile w-full border-2 border-rim bg-primary px-7 py-3 text-base text-white hover:bg-primary"
+            onClick={() =>
+              setVisibleSteps((current) => Math.min(totalSteps, current + 1))
+            }
+            type="button"
+          >
+            {revealsSolution ? "Reveal the Solution" : "Reveal Next Step"}
+            <ArrowDown className="size-4" aria-hidden="true" />
+          </Button>
+        </div>
+      ) : (
+        <p className="math1a-step-unfurl rounded-xl border-2 border-rim bg-surface-soft p-5 text-sm font-medium leading-7 shadow-hard-sm">
+          <MathText text={example.conclusionMarkdown} />
+        </p>
+      )}
+    </article>
   );
 }
 
-function OnboardingPanel({
-  latexInputExamples,
-  onDismiss
+function QuickCheckStep({
+  clearedCount,
+  isQuestionCleared,
+  onAnswered,
+  onSelectQuestion,
+  question,
+  questionIndex,
+  questionTotal,
+  quickCheckAnswered
 }: {
-  latexInputExamples: LatexInputExample[];
-  onDismiss: () => void;
+  clearedCount: number;
+  isQuestionCleared: boolean;
+  onAnswered: (correct: boolean) => void;
+  onSelectQuestion: (index: number) => void;
+  question: Question | null;
+  questionIndex: number;
+  questionTotal: number;
+  quickCheckAnswered: boolean;
 }) {
-  const examples = latexInputExamples.slice(0, 6);
-  const [sampleInput, setSampleInput] = React.useState("(x^2+1)/(2)");
-  const tutorialComplete =
-    sampleInput.includes("^") && sampleInput.includes("/") && sampleInput.includes("(");
+  if (!question) {
+    return <EmptyPanel label="Quick Check" />;
+  }
+
+  const hasPrevious = questionIndex > 0;
+  const hasNext = questionIndex < questionTotal - 1;
 
   return (
-    <section className="mt-4 rounded-md border border-primary/30 bg-primary/5 p-3">
-      <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
-        <div>
-          <p className="flex items-center gap-2 text-sm font-semibold">
-            <BookOpenCheck className="size-4 text-primary" aria-hidden="true" />
-            First run setup
-          </p>
-          <p className="mt-1 text-sm leading-6 text-muted-foreground">
-            Create a local profile in the right rail, export progress for backups, and
-            type answers with Maple-style input. Progress stays on this device.
-          </p>
-        </div>
-        <button
-          className="min-h-11 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-          disabled={!tutorialComplete}
-          onClick={onDismiss}
-          type="button"
-        >
-          Complete setup
-        </button>
+    <div className="space-y-5">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <p className="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-wide text-ink-muted">
+          {isQuestionCleared ? (
+            <CheckCircle2 className="size-4 text-success" aria-hidden="true" />
+          ) : null}
+          {clearedCount}/{questionTotal} cleared
+        </p>
       </div>
-      <div className="mt-3 grid gap-3 rounded-md border border-border bg-white p-3 md:grid-cols-[minmax(0,1fr)_220px]">
-        <label className="grid gap-2 text-sm">
-          Try a Maple-style answer
-          <input
-            aria-label="Onboarding math input practice"
-            className="min-h-11 rounded-md border border-border bg-background px-3 py-2 font-mono"
-            onChange={(event) => setSampleInput(event.target.value)}
-            value={sampleInput}
+      {questionTotal > 1 ? (
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <p className="font-mono text-xs font-bold uppercase tracking-wide text-ink-muted">
+            ▸ Question {questionIndex + 1} of {questionTotal}
+          </p>
+          <div className="flex gap-2">
+            <Button
+              className="btn-tactile border-2 border-rim"
+              disabled={!hasPrevious}
+              onClick={() => onSelectQuestion(questionIndex - 1)}
+              type="button"
+              variant="outline"
+            >
+              <ArrowLeft className="size-4" aria-hidden="true" />
+              Previous
+            </Button>
+            <Button
+              className="btn-tactile border-2 border-rim"
+              disabled={!hasNext}
+              onClick={() => onSelectQuestion(questionIndex + 1)}
+              type="button"
+              variant="outline"
+            >
+              Next question
+              <ArrowRight className="size-4" aria-hidden="true" />
+            </Button>
+          </div>
+        </div>
+      ) : null}
+      <XpSupportScale difficulty={question.difficulty} />
+      {quickCheckAnswered ? (
+        <div className="flex items-start gap-3 rounded-2xl border border-rim/30 bg-success/10 p-4 text-sm leading-7 text-foreground shadow-hard-sm">
+          <CheckCircle2
+            className="mt-0.5 size-5 shrink-0 text-success"
+            aria-hidden="true"
           />
-          <span className="text-xs text-muted-foreground">
-            {MAPLE_STYLE_INPUT_DESCRIPTION}
-          </span>
-        </label>
-        <div>
-          <p className="text-sm font-medium">Rendered preview</p>
-          <MathBlock className="mt-2" latex={mathInputToLatexPreview(sampleInput)} />
+          <p>
+            {hasNext
+              ? "Nice. Move to the next question, or finish the steps when you are ready."
+              : "Nice. This idea is ready to move into review."}
+          </p>
         </div>
-      </div>
-      <div className="mt-3 grid gap-2 md:grid-cols-2 xl:grid-cols-3">
-        {examples.map((example) => (
+      ) : null}
+      <QuestionRunner
+        className="border-0 bg-white p-0 shadow-none"
+        key={question.id}
+        onAnswered={onAnswered}
+        question={question}
+        submitVariant="outline"
+      />
+    </div>
+  );
+}
+
+function XpSupportScale({ difficulty }: { difficulty: Question["difficulty"] }) {
+  // Keep these in lockstep with calculateQuestionBaseXp in lib/game/xp.ts.
+  const entries = [
+    {
+      label: "solved on the first try",
+      value: FIRST_TRY_XP_MULTIPLIER * difficulty
+    },
+    { label: "after using a hint", value: AFTER_HINT_XP_MULTIPLIER * difficulty },
+    { label: "after viewing the solution", value: AFTER_SOLUTION_XP }
+  ];
+
+  return (
+    <section className="rounded-2xl border border-rim/30 bg-surface-soft p-5 shadow-hard-sm">
+      <h3 className="flex items-center gap-2 text-sm font-semibold text-foreground">
+        <Target className="size-4 text-review" aria-hidden="true" />
+        XP available on this question
+      </h3>
+      <div className="mt-3 grid gap-2 sm:grid-cols-2">
+        {entries.map((entry) => (
           <div
-            className="rounded border border-border bg-white px-3 py-2 text-sm"
-            key={example.id}
+            className="flex items-center gap-2 rounded-xl border border-rim/30 bg-white px-3 py-2 text-sm shadow-hard-sm"
+            key={entry.label}
           >
-            <span className="font-medium">{example.label}</span>
-            <code className="mt-1 block font-mono text-xs">{example.latex}</code>
-            <span className="mt-1 block text-xs text-muted-foreground">
-              {example.renderedHint}
+            <span className="text-accent" aria-hidden="true">
+              *
             </span>
+            <span className="font-semibold">{entry.value}</span>
+            <span className="text-ink-muted">{entry.label}</span>
           </div>
         ))}
       </div>
     </section>
   );
+}
+
+function LessonCompletePanel({
+  activeTopic,
+  nextTopic,
+  onContinue
+}: {
+  activeTopic: Topic;
+  nextTopic?: Topic;
+  onContinue?: () => void;
+}) {
+  const reducedMotion = useReducedMotion();
+
+  React.useEffect(() => {
+    void launchConfetti({ reducedMotion, variant: "quest" });
+  }, [reducedMotion]);
+
+  return (
+    <section
+      aria-label="Quest Complete"
+      aria-modal="false"
+      className="math1a-quest-complete-enter rounded-2xl bg-surface-soft p-6 shadow-hero"
+      role="dialog"
+    >
+      <div className="flex items-center gap-3">
+        <span className="grid size-12 place-items-center rounded-full bg-accent text-ink shadow-card">
+          <Trophy className="math1a-trophy-reveal size-6" aria-hidden="true" />
+        </span>
+        <p className="text-sm font-semibold text-success">Quest Complete!</p>
+      </div>
+      <h2
+        className="mt-4 font-display text-2xl text-foreground"
+        id="quest-complete-title"
+      >
+        {activeTopic.code} {studentTopicTitle(activeTopic)}
+      </h2>
+      <dl className="mt-5 grid gap-3 text-sm">
+        <div className="rounded-2xl border border-rim/30 bg-white p-4 shadow-hard-sm">
+          <dt className="font-semibold text-foreground">Reward</dt>
+          <dd className="mt-1 text-ink-muted">
+            +80 XP · {studentTopicTitle(activeTopic)} badge
+          </dd>
+        </div>
+        <div className="rounded-2xl border border-rim/30 bg-white p-4 shadow-hard-sm">
+          <dt className="font-semibold text-foreground">Next quest preview</dt>
+          <dd className="mt-1 text-ink-muted">
+            {nextTopic
+              ? `${nextTopic.code} ${studentTopicTitle(nextTopic)}`
+              : "Review mission ready"}
+          </dd>
+        </div>
+      </dl>
+      <Button className="mt-6 w-full sm:w-auto" onClick={onContinue} type="button">
+        Continue
+      </Button>
+    </section>
+  );
+}
+
+function initialLessonStepIndex(initialTab: LessonTab, flowSteps: LessonFlowStepDef[]) {
+  // Resolve by step id so tab changes land on the right page regardless of
+  // future flow-step edits.
+  const targetId: LessonFlowStep = ((): LessonFlowStep => {
+    switch (initialTab) {
+      case "examples":
+        return "example";
+      case "practice":
+      case "review":
+        return "check";
+      case "learn":
+      default:
+        return flowSteps[0]?.id ?? "idea";
+    }
+  })();
+  const index = flowSteps.findIndex((step) => step.id === targetId);
+  return index === -1 ? 0 : index;
+}
+
+function pickVisualWidgetKey(
+  lessons: LessonBlock[],
+  widgetChallenges: WidgetChallenge[]
+) {
+  // Every lesson carries the bespoke, context-matched widget key for its own
+  // sub-lesson (revision sims, the per-topic Algebra/Calculus sims, etc.), so it
+  // is always the most specific choice. The chapter-level challenge widget is
+  // only a fallback for a lesson that somehow has no widget key — previously the
+  // chapter challenge was preferred, which made every sub-lesson in a chapter
+  // render the identical generic widget.
+  const lessonWidgetKey = lessons.find((lesson) => lesson.widgetKey)?.widgetKey;
+  return lessonWidgetKey ?? widgetChallenges[0]?.widgetKey ?? "active-recall";
+}
+
+function nextTopicAfter(activeTopic: Topic, topics: Topic[]) {
+  return topics.find((topic) => topic.prerequisiteTopicIds.includes(activeTopic.id));
+}
+
+function sectionBody(sections: TeachingSection[], heading: TeachingSectionHeading) {
+  return sections.find((section) => section.heading === heading)?.body ?? "";
 }
 
 function LoadingPanel() {
@@ -548,7 +976,7 @@ function ErrorPanel({ message }: { message: string }) {
   return (
     <div
       aria-live="assertive"
-      className="rounded-md border border-red-300 bg-red-50 p-4 text-sm text-red-950"
+      className="rounded-md border border-review/40 bg-accent-soft/70 p-4 text-sm text-foreground"
     >
       <p className="font-semibold">Chapter content could not be loaded.</p>
       <p className="mt-1">{message}</p>
@@ -566,11 +994,11 @@ function ContentLoadPrompt({ onRequestContent }: { onRequestContent: () => void 
     <div className="rounded-md border border-border bg-background p-4 text-sm">
       <p className="font-medium">Open the chapter pack when you are ready.</p>
       <p className="mt-2 leading-6 text-muted-foreground">
-        Lessons, worked examples, practice, widgets, and review queues load locally on
-        demand so the first screen stays fast.
+        Lessons, worked examples, Quick Checks, visual activities, and review queues
+        load locally on demand so the first screen stays fast.
       </p>
       <button
-        className="mt-3 min-h-11 rounded-md border border-primary bg-primary px-3 py-2 text-sm font-medium text-primary-foreground"
+        className="mt-3 min-h-11 rounded-full border border-border bg-surface px-4 py-2 text-sm font-semibold text-foreground shadow-card focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         onClick={onRequestContent}
         type="button"
       >
@@ -584,87 +1012,6 @@ function EmptyPanel({ label }: { label: string }) {
   return (
     <div className="rounded-md border border-border bg-background p-4 text-sm text-muted-foreground">
       No {label} is available for this chapter yet.
-    </div>
-  );
-}
-
-function LearnPanel({
-  lessons,
-  qualityEntries
-}: {
-  lessons: LessonBlock[];
-  qualityEntries: CourseLearningWorkspaceProps["qualityEntries"];
-}) {
-  if (lessons.length === 0) {
-    return <EmptyPanel label="lesson content" />;
-  }
-
-  const statusCounts = qualityEntries.reduce<Record<ContentQualityStatus, number>>(
-    (counts, entry) => ({
-      ...counts,
-      [entry.status]: (counts[entry.status] ?? 0) + 1
-    }),
-    {
-      authored: 0,
-      "exam-ready": 0,
-      generated: 0,
-      reviewed: 0,
-      "reviewed-reference": 0
-    }
-  );
-
-  return (
-    <div className="grid gap-3">
-      <dl className="grid gap-2 rounded-md border border-border bg-background p-3 text-sm md:grid-cols-3">
-        <Metric label="Exam-ready leaves" value={statusCounts["exam-ready"]} />
-        <Metric label="Reviewed reference" value={statusCounts["reviewed-reference"]} />
-        <Metric label="Generated leaves" value={statusCounts.generated} />
-      </dl>
-      <div className="rounded-md border border-primary/20 bg-primary/5 p-3 text-sm leading-6">
-        <p className="font-semibold text-primary">Start from scratch path</p>
-        <p className="mt-1 text-muted-foreground">
-          Read each lesson in order: meaning, purpose, method, small example, trap, then
-          the ready check. Every formula below is rendered for reading; only answers you
-          type in Practice use Maple-style input.
-        </p>
-      </div>
-      {lessons.map((lesson) => {
-        const linkedQuality = qualityEntries.find((entry) =>
-          entry.leafKey.startsWith(`${lesson.inventoryCode}#`)
-        );
-
-        return (
-          <article
-            className="rounded-md border border-border bg-background p-3"
-            id={`lesson-${lesson.id}`}
-            key={lesson.id}
-          >
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded border border-border bg-white px-2 py-1 font-mono text-xs text-primary">
-                {lesson.inventoryCode}
-              </span>
-              <span className="rounded border border-border bg-white px-2 py-1 text-xs">
-                {lesson.kind}
-              </span>
-              {linkedQuality ? (
-                <span className="inline-flex items-center gap-1 rounded border border-primary/30 bg-primary/5 px-2 py-1 text-xs text-primary">
-                  <BadgeCheck className="size-3" aria-hidden="true" />
-                  {linkedQuality.status}
-                </span>
-              ) : null}
-            </div>
-            <h3 className="mt-2 text-base font-semibold">
-              <MathText text={lesson.title} />
-            </h3>
-            <LessonBodyText text={lesson.bodyMarkdown} />
-            {lesson.bodyLatex ? (
-              <div className="mt-3 rounded border border-border bg-white px-3 py-2 text-sm">
-                Formal anchor: <InlineMath latex={lesson.bodyLatex} />
-              </div>
-            ) : null}
-          </article>
-        );
-      })}
     </div>
   );
 }
@@ -683,40 +1030,6 @@ type TeachingSectionHeading = (typeof TEACHING_SECTION_HEADINGS)[number];
 interface TeachingSection {
   body: string;
   heading: TeachingSectionHeading | "";
-}
-
-function LessonBodyText({ text }: { text: string }) {
-  const sections = React.useMemo(() => splitTeachingSections(text), [text]);
-
-  if (sections.length === 1 && sections[0]?.heading === "") {
-    return (
-      <MathText
-        as="div"
-        className="mt-2 text-sm leading-6 text-muted-foreground"
-        text={text}
-      />
-    );
-  }
-
-  return (
-    <div className="mt-3 grid gap-3">
-      {sections.map((section) => (
-        <section
-          className="rounded border border-border bg-white px-3 py-2"
-          key={section.heading}
-        >
-          <h4 className="text-xs font-semibold uppercase tracking-wide text-primary">
-            {section.heading}
-          </h4>
-          <MathText
-            as="div"
-            className="mt-1 text-sm leading-6 text-muted-foreground"
-            text={section.body}
-          />
-        </section>
-      ))}
-    </div>
-  );
 }
 
 function splitTeachingSections(text: string): TeachingSection[] {
@@ -741,678 +1054,4 @@ function splitTeachingSections(text: string): TeachingSection[] {
       };
     })
     .filter((section) => section.body.length > 0);
-}
-
-function ExamplesPanel({ examples }: { examples: WorkedExample[] }) {
-  if (examples.length === 0) {
-    return <EmptyPanel label="worked examples" />;
-  }
-
-  return (
-    <div className="grid gap-3">
-      {examples.map((example) => (
-        <article
-          className="rounded-md border border-border bg-background p-3"
-          key={example.id}
-        >
-          <h3 className="text-base font-semibold">
-            <MathText text={example.title} />
-          </h3>
-          <MathText
-            as="div"
-            className="mt-2 text-sm leading-6 text-muted-foreground"
-            text={example.promptMarkdown}
-          />
-          <ol className="mt-3 grid gap-2">
-            {example.stepsMarkdown.map((step, index) => (
-              <li
-                className="rounded border border-border bg-white px-3 py-2 text-sm"
-                key={step}
-              >
-                {index + 1}. <MathText text={step} />
-              </li>
-            ))}
-          </ol>
-          <p className="mt-3 text-sm font-medium">
-            <MathText text={example.conclusionMarkdown} />
-          </p>
-        </article>
-      ))}
-    </div>
-  );
-}
-
-function PracticePanel({
-  onSelectQuestionIndex,
-  practiceSets,
-  questions
-}: {
-  onSelectQuestionIndex: (index: number) => void;
-  practiceSets: PracticeSet[];
-  questions: Question[];
-}) {
-  if (practiceSets.length === 0 || questions.length === 0) {
-    return <EmptyPanel label="practice questions" />;
-  }
-
-  const kindCounts = questions.reduce<Record<string, number>>((counts, question) => {
-    counts[question.kind] = (counts[question.kind] ?? 0) + 1;
-    return counts;
-  }, {});
-  const nonMcqCount = questions.filter((question) => question.kind !== "mcq").length;
-
-  return (
-    <div className="space-y-3">
-      <div className="rounded-md border border-border bg-background p-3 text-sm leading-6">
-        <p className="font-semibold">Mixed exam-style practice</p>
-        <p className="mt-1 text-muted-foreground">
-          {practiceSets.length} practice sets, {questions.length} questions,{" "}
-          {nonMcqCount} typed or structured answers. Correct answers become SRS cards
-          after the first successful attempt.
-        </p>
-        <div className="mt-3 flex flex-wrap gap-2">
-          {Object.entries(kindCounts).map(([kind, count]) => (
-            <span
-              className="rounded border border-border bg-white px-2 py-1 font-mono text-xs"
-              key={kind}
-            >
-              {questionKindLabel(kind)}: {count}
-            </span>
-          ))}
-        </div>
-      </div>
-      <div className="grid gap-2 md:grid-cols-2">
-        {questions.map((question, index) => (
-          <button
-            className="min-h-11 rounded-md border border-border bg-white px-3 py-2 text-left text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-            key={question.id}
-            onClick={() => onSelectQuestionIndex(index)}
-            type="button"
-          >
-            <span className="font-mono text-xs text-primary">
-              Difficulty {question.difficulty}
-            </span>
-            <span className="mt-1 block line-clamp-2">
-              <MathText text={question.promptMarkdown} />
-            </span>
-          </button>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function questionKindLabel(kind: string) {
-  return kind === "free-form-latex" ? "maple-style" : kind;
-}
-
-function WidgetPanel({ widgetChallenges }: { widgetChallenges: WidgetChallenge[] }) {
-  const [selectedWidgetKey, setSelectedWidgetKey] = React.useState(
-    widgetChallenges[0]?.widgetKey ?? "active-recall"
-  );
-  const selectedChallenge =
-    widgetChallenges.find((challenge) => challenge.widgetKey === selectedWidgetKey) ??
-    widgetChallenges[0];
-
-  return (
-    <div className="space-y-3">
-      {widgetChallenges.length > 0 ? (
-        <div className="rounded-md border border-border bg-background p-3">
-          <p className="flex items-center gap-2 text-sm font-semibold">
-            <Keyboard className="size-4 text-primary" aria-hidden="true" />
-            Widget challenges
-          </p>
-          <div className="mt-3 flex gap-2 overflow-x-auto">
-            {widgetChallenges.map((challenge) => (
-              <button
-                aria-pressed={challenge.widgetKey === selectedWidgetKey}
-                className="min-h-11 shrink-0 rounded-md border border-border bg-white px-3 py-2 text-left text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground"
-                key={challenge.id}
-                onClick={() => setSelectedWidgetKey(challenge.widgetKey)}
-                type="button"
-              >
-                <span className="block font-medium">
-                  <MathText text={challenge.title} />
-                </span>
-                <span className="mt-1 block font-mono text-xs">
-                  {challenge.widgetKey}
-                </span>
-              </button>
-            ))}
-          </div>
-          {selectedChallenge ? (
-            <div className="mt-3 rounded border border-border bg-white px-3 py-2 text-sm">
-              <p>
-                <MathText text={selectedChallenge.promptMarkdown} />
-              </p>
-              <p className="mt-1 text-muted-foreground">
-                Completion:{" "}
-                <MathText text={selectedChallenge.successConditionMarkdown} /> +{" "}
-                {selectedChallenge.xp} XP.
-              </p>
-            </div>
-          ) : null}
-        </div>
-      ) : (
-        <div className="rounded-md border border-border bg-background p-3 text-sm text-muted-foreground">
-          No visual widget is required for this reference chapter. Use the Learn and
-          Review tabs for notation and workflow checks.
-        </div>
-      )}
-      <CourseWidgetRenderer widgetKey={selectedWidgetKey} />
-    </div>
-  );
-}
-
-function BossSummary({ bossFight }: { bossFight?: BossFightIndexEntry }) {
-  if (!bossFight) {
-    return (
-      <div className="rounded-md border border-border bg-background p-3 text-sm">
-        This chapter is source logistics and does not require a timed boss fight.
-      </div>
-    );
-  }
-
-  return (
-    <div className="rounded-md border border-border bg-background p-3">
-      <p className="font-semibold">{bossFight.title}</p>
-      <p className="mt-2 text-sm leading-6 text-muted-foreground">
-        {bossFight.description} The fight has {bossFight.questionCount} questions, no
-        hints, a 10 minute timer, and a {bossFight.passingScorePercent}% pass mark.
-      </p>
-    </div>
-  );
-}
-
-function DailyWarmupPanel({
-  onSelectQuestionIndex,
-  questions
-}: {
-  onSelectQuestionIndex: (index: number) => void;
-  questions: Question[];
-}) {
-  const progress = useProgressStore((state) => state.progress);
-  const srsCardsById = useProgressStore((state) => state.srsCardsById);
-  const cards = React.useMemo(() => Object.values(srsCardsById), [srsCardsById]);
-  const plan = React.useMemo(
-    () => buildDailyWarmupPlan(cards, questions, progress, new Date(), 5),
-    [cards, progress, questions]
-  );
-  const randomQuestionIndex = plan.randomQuestion
-    ? questions.findIndex((question) => question.id === plan.randomQuestion?.id)
-    : -1;
-
-  return (
-    <section className="rounded-md border border-border bg-background p-3">
-      <h3 className="text-sm font-semibold">Daily Warmup</h3>
-      <p className="mt-2 text-sm leading-6 text-muted-foreground">
-        {plan.dueCards.length} due SRS cards, {cards.length} total cards,{" "}
-        {plan.randomQuestion
-          ? "1 mastered-topic question ready"
-          : "no mastered-topic question yet"}
-        .
-      </p>
-      <div className="mt-3 grid gap-2 text-xs">
-        {plan.dueCards.slice(0, 3).map((card) => (
-          <WarmupCardSummary card={card} key={card.id} questions={questions} />
-        ))}
-      </div>
-      {plan.randomQuestion && randomQuestionIndex >= 0 ? (
-        <button
-          className="mt-3 min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 text-left text-sm"
-          onClick={() => onSelectQuestionIndex(randomQuestionIndex)}
-          type="button"
-        >
-          Start mixed question:{" "}
-          <span className="line-clamp-2">
-            <MathText text={plan.randomQuestion.promptMarkdown} />
-          </span>
-        </button>
-      ) : (
-        <p className="mt-3 rounded border border-border bg-white px-3 py-2 text-xs text-muted-foreground">
-          Complete a few questions correctly to create SRS cards and unlock
-          mastered-topic warmups.
-        </p>
-      )}
-    </section>
-  );
-}
-
-function WarmupCardSummary({
-  card,
-  questions
-}: {
-  card: SRSCard;
-  questions: Question[];
-}) {
-  const question = questions.find((candidate) => candidate.id === card.questionId);
-  return (
-    <div className="rounded border border-border bg-white px-2 py-2">
-      <p className="font-medium">{question?.tags[0] ?? "SRS card"}</p>
-      <p className="mt-1 text-muted-foreground">
-        Due {new Date(card.dueAt).toLocaleDateString()} because SM-2 scheduled this
-        after a correct answer.
-      </p>
-    </div>
-  );
-}
-
-function ReviewPanel({
-  activeTopic,
-  latexInputExamples,
-  questions
-}: {
-  activeTopic: Topic;
-  latexInputExamples: LatexInputExample[];
-  questions: Question[];
-}) {
-  return (
-    <div className="space-y-3">
-      <div className="rounded-md border border-border bg-background p-3 text-sm leading-6">
-        <p className="flex items-center gap-2 font-semibold">
-          <BookOpenCheck className="size-4 text-primary" aria-hidden="true" />
-          {activeTopic.code} review plan
-        </p>
-        <p className="mt-2 text-muted-foreground">
-          Correct answers create SRS cards. This chapter exposes {questions.length}{" "}
-          reviewable prompts across definitions, theorems, computations, applications,
-          and proofs. Daily Warmup uses due cards first, then adds one mastered-topic
-          mixed question.
-        </p>
-      </div>
-      <div className="rounded-md border border-border bg-background p-3">
-        <p className="text-sm font-semibold">Maple-style answer patterns</p>
-        <div className="mt-3 grid gap-2 md:grid-cols-2">
-          {latexInputExamples.map((example) => (
-            <div
-              className="rounded border border-border bg-white px-3 py-2 text-sm"
-              key={example.id}
-            >
-              <span className="font-medium">{example.label}</span>
-              <code className="mt-1 block font-mono text-xs">{example.latex}</code>
-              <span className="mt-2 block">
-                Preview: <InlineMath latex={mathInputToLatexPreview(example.latex)} />
-              </span>
-              <span className="mt-1 block text-xs text-muted-foreground">
-                {example.renderedHint}
-              </span>
-            </div>
-          ))}
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function MasteryDashboard({ topics }: { topics: Topic[] }) {
-  const progress = useProgressStore((state) => state.progress);
-  const bossFightAttemptsById = useGameStore((state) => state.bossFightAttemptsById);
-  const bossAttempts = React.useMemo(
-    () => Object.values(bossFightAttemptsById),
-    [bossFightAttemptsById]
-  );
-  const topicProgress = topics.map((topic) => ({
-    topic,
-    mastery: progress.topicProgress[topic.id]?.masteryPercent ?? 0
-  }));
-  const weakCount = topicProgress.filter((item) => item.mastery < 70).length;
-
-  return (
-    <section className="rounded-md border border-border bg-background p-3">
-      <h3 className="text-sm font-semibold">Mastery dashboard</h3>
-      <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
-        <Metric label="Total XP" value={progress.totalXp} />
-        <Metric label="Level" value={progress.level} />
-        <Metric label="Weak chapters" value={weakCount} />
-        <Metric label="Boss attempts" value={bossAttempts.length} />
-      </dl>
-      <div className="mt-3 max-h-52 space-y-2 overflow-auto pr-1">
-        {topicProgress.map(({ topic, mastery }) => (
-          <div key={topic.id}>
-            <div className="flex justify-between gap-2 text-xs">
-              <span>{topic.code}</span>
-              <span>{Math.round(mastery)}%</span>
-            </div>
-            <div className="mt-1 h-2 rounded-full bg-white">
-              <div
-                className="h-full rounded-full bg-primary"
-                style={{ width: `${Math.min(100, mastery)}%` }}
-              />
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-  );
-}
-
-interface LocalProfile {
-  id: string;
-  name: string;
-}
-
-const PROFILE_LIST_KEY = "math1a-study-quest:profiles";
-const ACTIVE_PROFILE_KEY = "math1a-study-quest:active-profile";
-
-function ProfileBackupPanel() {
-  const progress = useProgressStore((state) => state.progress);
-  const attemptsById = useProgressStore((state) => state.attemptsById);
-  const srsCardsById = useProgressStore((state) => state.srsCardsById);
-  const applyProgress = useProgressStore((state) => state.applyProgress);
-  const applySrsCards = useProgressStore((state) => state.applySrsCards);
-  const upsertAttempt = useProgressStore((state) => state.upsertAttempt);
-  const resetProgress = useProgressStore((state) => state.resetProgress);
-  const xpEventsById = useGameStore((state) => state.xpEventsById);
-  const achievementsById = useGameStore((state) => state.achievementsById);
-  const bossFightAttemptsById = useGameStore((state) => state.bossFightAttemptsById);
-  const attempts = React.useMemo(() => Object.values(attemptsById), [attemptsById]);
-  const srsCards = React.useMemo(() => Object.values(srsCardsById), [srsCardsById]);
-  const xpEvents = React.useMemo(() => Object.values(xpEventsById), [xpEventsById]);
-  const achievements = React.useMemo(
-    () => Object.values(achievementsById),
-    [achievementsById]
-  );
-  const bossFightAttempts = React.useMemo(
-    () => Object.values(bossFightAttemptsById),
-    [bossFightAttemptsById]
-  );
-  const [profiles, setProfiles] = React.useState<LocalProfile[]>(() => readProfiles());
-  const [profileId, setProfileId] = React.useState(() => {
-    if (typeof window === "undefined") {
-      return "default";
-    }
-
-    return window.localStorage.getItem(ACTIVE_PROFILE_KEY) ?? "default";
-  });
-  const [newProfileName, setNewProfileName] = React.useState("");
-  const [renameProfileName, setRenameProfileName] = React.useState("");
-  const [backupText, setBackupText] = React.useState("");
-  const [message, setMessage] = React.useState("");
-
-  function buildBackup(activeProfileId = profileId) {
-    return createProgressBackup({
-      schemaVersion: 1,
-      exportedAt: nowIso(),
-      activeProfileId,
-      progress,
-      attempts,
-      srsCards,
-      xpEvents,
-      achievements,
-      bossFightAttempts
-    });
-  }
-
-  function saveProfiles(nextProfiles: LocalProfile[]) {
-    setProfiles(nextProfiles);
-    window.localStorage.setItem(PROFILE_LIST_KEY, JSON.stringify(nextProfiles));
-  }
-
-  function createProfile() {
-    const name = newProfileName.trim();
-    if (!name) {
-      setMessage("Enter a profile name first.");
-      return;
-    }
-
-    const profile: LocalProfile = {
-      id: `profile-${crypto.randomUUID()}`,
-      name
-    };
-    saveProfiles([...profiles, profile]);
-    setNewProfileName("");
-    switchProfile(profile.id);
-  }
-
-  function renameProfile() {
-    const name = renameProfileName.trim();
-    if (!name) {
-      setMessage("Enter a new profile name first.");
-      return;
-    }
-
-    saveProfiles(
-      profiles.map((profile) =>
-        profile.id === profileId ? { ...profile, name } : profile
-      )
-    );
-    setRenameProfileName("");
-    setMessage("Profile renamed.");
-  }
-
-  function exportBackup() {
-    const backup = buildBackup();
-    setBackupText(backup);
-    window.localStorage.setItem(makeProfileStorageKey(profileId), backup);
-    downloadTextFile(`math1a-${profileId}-backup.json`, backup);
-    setMessage("Progress exported, downloaded, and saved to this local profile.");
-  }
-
-  function importBackupText(value = backupText) {
-    try {
-      const parsed = parseProgressBackup(value);
-      applyBackupPayload(parsed);
-      ensureProfileExists(parsed.activeProfileId, parsed.activeProfileId);
-      setProfileId(parsed.activeProfileId);
-      window.localStorage.setItem(ACTIVE_PROFILE_KEY, parsed.activeProfileId);
-      window.localStorage.setItem(makeProfileStorageKey(parsed.activeProfileId), value);
-      setMessage("Progress backup imported.");
-    } catch (error) {
-      setMessage(
-        error instanceof Error
-          ? `Could not import this backup: ${error.message}`
-          : "Could not import this backup."
-      );
-    }
-  }
-
-  async function importBackupFile(file: File) {
-    const text = await file.text();
-    setBackupText(text);
-    importBackupText(text);
-  }
-
-  function applyBackupPayload(parsed: ReturnType<typeof parseProgressBackup>) {
-    useProgressStore.setState({ attemptsById: {} });
-    applyProgress(parsed.progress);
-    applySrsCards(parsed.srsCards);
-    parsed.attempts.forEach(upsertAttempt);
-    useGameStore.setState({
-      xpEventsById: Object.fromEntries(
-        parsed.xpEvents.map((event) => [event.id, event])
-      ),
-      achievementsById: Object.fromEntries(
-        parsed.achievements.map((achievement) => [achievement.id, achievement])
-      ),
-      bossFightAttemptsById: Object.fromEntries(
-        parsed.bossFightAttempts.map((attempt) => [attempt.id, attempt])
-      )
-    });
-  }
-
-  function ensureProfileExists(nextProfileId: string, fallbackName: string) {
-    if (profiles.some((profile) => profile.id === nextProfileId)) {
-      return;
-    }
-
-    saveProfiles([...profiles, { id: nextProfileId, name: fallbackName }]);
-  }
-
-  function switchProfile(nextProfileId: string) {
-    const currentBackup = buildBackup(profileId);
-    window.localStorage.setItem(makeProfileStorageKey(profileId), currentBackup);
-    setProfileId(nextProfileId);
-    window.localStorage.setItem(ACTIVE_PROFILE_KEY, nextProfileId);
-    const stored = window.localStorage.getItem(makeProfileStorageKey(nextProfileId));
-    if (stored) {
-      setBackupText(stored);
-      try {
-        applyBackupPayload(parseProgressBackup(stored));
-        setMessage(`Loaded local profile ${profileName(profiles, nextProfileId)}.`);
-      } catch (error) {
-        resetProgress();
-        applySrsCards([]);
-        useGameStore.getState().resetGameState();
-        setMessage(
-          error instanceof Error
-            ? `Profile backup was corrupt: ${error.message}`
-            : "Profile backup was corrupt. Started an empty local profile."
-        );
-      }
-    } else {
-      resetProgress();
-      applySrsCards([]);
-      useGameStore.getState().resetGameState();
-      setBackupText("");
-      setMessage(
-        `Started empty local profile ${profileName(profiles, nextProfileId)}.`
-      );
-    }
-  }
-
-  return (
-    <section className="rounded-md border border-border bg-background p-3">
-      <h3 className="flex items-center gap-2 text-sm font-semibold">
-        <UserRound className="size-4 text-primary" aria-hidden="true" />
-        Local profile and backup
-      </h3>
-      <label className="mt-3 grid gap-1 text-sm">
-        Profile
-        <select
-          className="min-h-11 rounded-md border border-border bg-white px-3 py-2"
-          onChange={(event) => switchProfile(event.target.value)}
-          value={profileId}
-        >
-          {profiles.map((profile) => (
-            <option key={profile.id} value={profile.id}>
-              {profile.name}
-            </option>
-          ))}
-        </select>
-      </label>
-      <div className="mt-3 grid gap-2">
-        <label className="grid gap-1 text-xs">
-          New profile
-          <input
-            className="min-h-11 rounded-md border border-border bg-white px-3 py-2"
-            onChange={(event) => setNewProfileName(event.target.value)}
-            placeholder="Student name"
-            value={newProfileName}
-          />
-        </label>
-        <button
-          className="inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium"
-          onClick={createProfile}
-          type="button"
-        >
-          <Plus className="size-4" aria-hidden="true" />
-          Create profile
-        </button>
-        <label className="grid gap-1 text-xs">
-          Rename active profile
-          <input
-            className="min-h-11 rounded-md border border-border bg-white px-3 py-2"
-            onChange={(event) => setRenameProfileName(event.target.value)}
-            placeholder={profileName(profiles, profileId)}
-            value={renameProfileName}
-          />
-        </label>
-        <button
-          className="min-h-11 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium"
-          onClick={renameProfile}
-          type="button"
-        >
-          Rename
-        </button>
-      </div>
-      <div className="mt-3 flex flex-wrap gap-2">
-        <button
-          className="inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium"
-          onClick={exportBackup}
-          type="button"
-        >
-          <Download className="size-4" aria-hidden="true" />
-          Export JSON
-        </button>
-        <label className="inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium">
-          <Upload className="size-4" aria-hidden="true" />
-          Import file
-          <input
-            accept="application/json"
-            className="sr-only"
-            onChange={(event) => {
-              const file = event.target.files?.[0];
-              if (file) {
-                void importBackupFile(file);
-              }
-            }}
-            type="file"
-          />
-        </label>
-        <button
-          className="inline-flex min-h-11 items-center gap-2 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium"
-          onClick={() => importBackupText()}
-          type="button"
-        >
-          Import text
-        </button>
-      </div>
-      <textarea
-        aria-label="Progress backup JSON"
-        className="mt-3 min-h-24 w-full rounded-md border border-border bg-white px-3 py-2 font-mono text-xs"
-        onChange={(event) => setBackupText(event.target.value)}
-        placeholder="Exported progress JSON appears here for recovery."
-        value={backupText}
-      />
-      <p className="mt-2 min-h-5 text-xs text-muted-foreground">{message}</p>
-    </section>
-  );
-}
-
-function readProfiles(): LocalProfile[] {
-  if (typeof window === "undefined") {
-    return [{ id: "default", name: "Default" }];
-  }
-
-  try {
-    const parsed = JSON.parse(
-      window.localStorage.getItem(PROFILE_LIST_KEY) ?? "[]"
-    ) as LocalProfile[];
-    if (
-      Array.isArray(parsed) &&
-      parsed.every(
-        (profile) => typeof profile.id === "string" && typeof profile.name === "string"
-      ) &&
-      parsed.length > 0
-    ) {
-      return parsed;
-    }
-  } catch {
-    // A corrupt profile list should not block local study.
-  }
-
-  return [{ id: "default", name: "Default" }];
-}
-
-function profileName(profiles: LocalProfile[], profileId: string) {
-  return profiles.find((profile) => profile.id === profileId)?.name ?? profileId;
-}
-
-function downloadTextFile(filename: string, text: string) {
-  const blob = new Blob([text], { type: "application/json" });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = filename;
-  link.click();
-  URL.revokeObjectURL(url);
-}
-
-function Metric({ label, value }: { label: string; value: React.ReactNode }) {
-  return (
-    <div className="rounded border border-border bg-white px-2 py-2">
-      <dt className="text-xs text-muted-foreground">{label}</dt>
-      <dd className="mt-1 font-mono">{value}</dd>
-    </div>
-  );
 }

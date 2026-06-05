@@ -8,18 +8,25 @@ import type {
   JsonValue,
   Question,
   QuestionAttempt,
+  SRSCard,
   UUID,
   XPEvent
 } from "@/lib/content";
-import { calculateQuestionXpAward } from "@/lib/game/xp";
-import { validateQuestionAnswer } from "@/lib/math/validation";
-import { createSRSCardFromAttempt } from "@/lib/srs";
+import {
+  calculateNextStreakDays,
+  calculateQuestionXpAward,
+  toLocalDateString,
+  type QuestionXpAward
+} from "@/lib/game/xp";
+import { validateQuestionAnswer, type ValidationOutcome } from "@/lib/math/validation";
+import { createSRSCardFromAttempt, reviewSRSCard } from "@/lib/srs";
 import { useGameStore, useProgressStore } from "@/lib/state";
 import { nowIso } from "@/lib/state/defaults";
 import { cn } from "@/lib/utils";
 import {
   AnswerInput,
   AnswerInputGuide,
+  SyntaxBoundaryBanner,
   defaultAnswerForQuestion,
   type StepFeedbackState
 } from "./answer-input";
@@ -28,20 +35,34 @@ interface QuestionRunnerProps {
   className?: string;
   onAnswered?: (correct: boolean) => void;
   question: Question;
+  submitVariant?: "default" | "outline" | "secondary";
 }
 
 type RunnerStatus = "idle" | "checking" | "correct" | "incorrect";
 
+interface BuildQuestionAttemptInput {
+  completedAt: string;
+  hintCount: number;
+  nextAttemptCount: number;
+  outcome: ValidationOutcome;
+  question: Question;
+  solutionShown: boolean;
+  startedAt: string;
+  xpAwarded: number;
+}
+
 export function QuestionRunner({
   className,
   onAnswered,
-  question
+  question,
+  submitVariant = "default"
 }: QuestionRunnerProps) {
   const addXPEvent = useGameStore((state) => state.addXPEvent);
   const progress = useProgressStore((state) => state.progress);
   const markQuestionCompleted = useProgressStore(
     (state) => state.markQuestionCompleted
   );
+  const setStreakDays = useProgressStore((state) => state.setStreakDays);
   const srsCardsById = useProgressStore((state) => state.srsCardsById);
   const upsertAttempt = useProgressStore((state) => state.upsertAttempt);
   const upsertSrsCard = useProgressStore((state) => state.upsertSrsCard);
@@ -69,11 +90,24 @@ export function QuestionRunner({
   };
 
   async function submitAnswer() {
+    if (status === "checking" || status === "correct") {
+      return;
+    }
+
     setStatus("checking");
     const outcome = await validateQuestionAnswer(question, answer);
     const completedAt = nowIso();
     const nextAttemptCount = attemptCount + 1;
     setAttemptCount(nextAttemptCount);
+    const wasAlreadyCompleted = progress.completedQuestionIds.includes(question.id);
+    const activityDate = toLocalDateString(new Date(completedAt));
+    // Studying counts as activity whether or not the answer was correct, so
+    // a day of practice never silently breaks the streak.
+    const nextStreakDays = calculateNextStreakDays(
+      progress.currentStreakDays,
+      progress.lastStudyDate,
+      activityDate
+    );
 
     const xpAward = calculateQuestionXpAward({
       difficulty: question.difficulty,
@@ -81,64 +115,36 @@ export function QuestionRunner({
       firstTry: nextAttemptCount === 1,
       hintCount,
       solutionShown,
-      streakDays: progress.currentStreakDays
+      streakDays: nextStreakDays
     });
 
-    const attempt: QuestionAttempt = {
-      id: createUuid(),
-      questionId: question.id,
-      topicId: question.topicId,
-      subTopicId: question.subTopicId,
-      result: outcome.correct ? "correct" : "incorrect",
-      submittedAnswer: outcome.normalizedAnswer,
-      attemptNumber: nextAttemptCount,
-      hintCount,
-      solutionShown,
-      firstTry: nextAttemptCount === 1,
-      xpAwarded: outcome.correct ? xpAward.amount : 0,
-      startedAt: startedAtRef.current,
+    const attempt = buildQuestionAttempt({
       completedAt,
-      durationMs: Math.max(
-        0,
-        Date.parse(completedAt) - Date.parse(startedAtRef.current)
-      ),
-      createdAt: startedAtRef.current,
-      updatedAt: completedAt
-    };
-
+      hintCount,
+      nextAttemptCount,
+      outcome,
+      question,
+      solutionShown,
+      startedAt: startedAtRef.current,
+      xpAwarded: outcome.correct && !wasAlreadyCompleted ? xpAward.amount : 0
+    });
     upsertAttempt(attempt);
+    setStreakDays(nextStreakDays, activityDate, completedAt);
+    const existingSrsCard = findSrsCardForQuestion(srsCardsById, question.id);
 
     if (outcome.correct) {
-      const event: XPEvent = {
-        id: createUuid(),
-        createdAt: completedAt,
-        updatedAt: completedAt,
-        occurredAt: completedAt,
-        reason: xpAward.reason,
-        amount: xpAward.amount,
-        baseAmount: xpAward.baseAmount,
-        multiplier: xpAward.multiplier,
-        difficulty: question.difficulty,
-        questionId: question.id,
-        questionAttemptId: attempt.id
-      };
-
-      addXPEvent(event);
-      markQuestionCompleted(question.id);
-      if (
-        !Object.values(srsCardsById).some((card) => card.questionId === question.id)
-      ) {
-        upsertSrsCard(
-          createSRSCardFromAttempt(attempt, {
-            id: `srs-${question.id}`,
-            createdAt: completedAt
-          })
-        );
+      if (!wasAlreadyCompleted) {
+        addXPEvent(buildQuestionXpEvent(question, attempt.id, xpAward, completedAt));
       }
-      setAwardedXp(xpAward.amount);
+      markQuestionCompleted(question.id);
+      upsertSrsCard(getNextSrsCard(attempt, existingSrsCard, 5, completedAt));
+      setAwardedXp(wasAlreadyCompleted ? 0 : xpAward.amount);
       setFieldFeedback({});
       setRecentlyIncorrectStepIds(new Set());
     } else {
+      if (existingSrsCard) {
+        upsertSrsCard(getNextSrsCard(attempt, existingSrsCard, 2, completedAt));
+      }
       const nextFieldFeedback = outcome.fieldFeedback ?? {};
       const wrongStepIds = Object.keys(nextFieldFeedback);
       setFieldFeedback(nextFieldFeedback);
@@ -153,7 +159,7 @@ export function QuestionRunner({
     }
 
     setStatus(outcome.correct ? "correct" : "incorrect");
-    setFeedback(outcome.feedback);
+    setFeedback(getFeedbackMessage(outcome, wasAlreadyCompleted));
     onAnswered?.(outcome.correct);
   }
 
@@ -177,7 +183,7 @@ export function QuestionRunner({
       <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
         <div>
           <p className="font-mono text-xs uppercase tracking-normal text-primary">
-            Practice runner
+            Quick Check
           </p>
           <h2 id="question-runner-title" className="text-lg font-semibold">
             {question.tags[0] ?? "MATH1A practice"}
@@ -195,12 +201,15 @@ export function QuestionRunner({
           text={question.promptMarkdown}
         />
         {question.promptLatex ? <MathBlock latex={question.promptLatex} /> : null}
-        <AnswerInput
-          answer={answer}
-          onAnswerChange={setAnswer}
-          question={question}
-          stepFeedback={stepFeedback}
-        />
+        <div>
+          <SyntaxBoundaryBanner question={question} />
+          <AnswerInput
+            answer={answer}
+            onAnswerChange={setAnswer}
+            question={question}
+            stepFeedback={stepFeedback}
+          />
+        </div>
       </div>
 
       <AnswerInputGuide answer={answer} question={question} />
@@ -236,13 +245,13 @@ export function QuestionRunner({
       <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div aria-live="polite" className="min-h-6 text-sm">
           {status === "correct" ? (
-            <span className="inline-flex items-center gap-2 text-primary">
-              <CheckCircle2 className="size-4" aria-hidden="true" />
+            <span className="math1a-correct-flash inline-flex items-center gap-2 px-2 py-1 text-success">
+              <CheckCircle2 className="math1a-check-draw size-4" aria-hidden="true" />
               <MathText text={`${feedback} +${awardedXp} XP`} />
             </span>
           ) : null}
           {status === "incorrect" ? (
-            <span className="inline-flex items-center gap-2 text-red-700">
+            <span className="inline-flex items-center gap-2 text-review">
               <XCircle className="size-4" aria-hidden="true" />
               <MathText text={feedback} />
             </span>
@@ -250,6 +259,7 @@ export function QuestionRunner({
         </div>
         <div className="flex flex-wrap gap-2">
           <Button
+            className="btn-tactile border-2 border-rim"
             disabled={hintCount >= question.hints.length}
             onClick={revealHint}
             type="button"
@@ -258,11 +268,22 @@ export function QuestionRunner({
             <Lightbulb className="size-4" aria-hidden="true" />
             Hint
           </Button>
-          <Button onClick={revealSolution} type="button" variant="outline">
+          <Button
+            className="btn-tactile border-2 border-rim"
+            onClick={revealSolution}
+            type="button"
+            variant="outline"
+          >
             <Eye className="size-4" aria-hidden="true" />
             Solution
           </Button>
-          <Button disabled={status === "checking"} onClick={submitAnswer} type="button">
+          <Button
+            className="btn-tactile border-2 border-rim bg-primary text-white hover:bg-primary"
+            disabled={status === "checking" || status === "correct"}
+            onClick={submitAnswer}
+            type="button"
+            variant={submitVariant}
+          >
             <Send className="size-4" aria-hidden="true" />
             Submit
           </Button>
@@ -274,4 +295,95 @@ export function QuestionRunner({
 
 function createUuid(): UUID {
   return crypto.randomUUID();
+}
+
+function buildQuestionAttempt({
+  completedAt,
+  hintCount,
+  nextAttemptCount,
+  outcome,
+  question,
+  solutionShown,
+  startedAt,
+  xpAwarded
+}: BuildQuestionAttemptInput): QuestionAttempt {
+  return {
+    id: createUuid(),
+    questionId: question.id,
+    topicId: question.topicId,
+    subTopicId: question.subTopicId,
+    result: outcome.correct ? "correct" : "incorrect",
+    submittedAnswer: outcome.normalizedAnswer,
+    attemptNumber: nextAttemptCount,
+    hintCount,
+    solutionShown,
+    firstTry: nextAttemptCount === 1,
+    xpAwarded,
+    startedAt,
+    completedAt,
+    durationMs: Math.max(0, Date.parse(completedAt) - Date.parse(startedAt)),
+    createdAt: startedAt,
+    updatedAt: completedAt
+  };
+}
+
+function buildQuestionXpEvent(
+  question: Question,
+  questionAttemptId: UUID,
+  xpAward: QuestionXpAward,
+  occurredAt: string
+): XPEvent {
+  return {
+    id: `xp-question-${question.id}`,
+    createdAt: occurredAt,
+    updatedAt: occurredAt,
+    occurredAt,
+    reason: xpAward.reason,
+    amount: xpAward.amount,
+    baseAmount: xpAward.baseAmount,
+    multiplier: xpAward.multiplier,
+    difficulty: question.difficulty,
+    questionId: question.id,
+    questionAttemptId
+  };
+}
+
+function findSrsCardForQuestion(srsCardsById: Record<UUID, SRSCard>, questionId: UUID) {
+  return Object.values(srsCardsById).find((card) => card.questionId === questionId);
+}
+
+function getNextSrsCard(
+  attempt: QuestionAttempt,
+  existingCard: SRSCard | undefined,
+  grade: 2 | 5,
+  completedAt: string
+) {
+  if (existingCard) {
+    return reviewSRSCard(existingCard, grade, new Date(completedAt)).card;
+  }
+
+  return createSRSCardFromAttempt(attempt, {
+    id: `srs-${attempt.questionId}`,
+    createdAt: completedAt
+  });
+}
+
+function getFeedbackMessage(outcome: ValidationOutcome, wasAlreadyCompleted: boolean) {
+  if (!outcome.correct) {
+    const feedback = outcome.feedback.trim();
+    return feedback.toLowerCase().startsWith("not quite")
+      ? `${feedback} Want a hint, or see the first step?`
+      : `Not quite. Want a hint, or see the first step? ${feedback}`;
+  }
+
+  const feedback =
+    outcome.feedback.trim().toLowerCase() === "correct."
+      ? "Nice - that is the right idea."
+      : `Nice - ${outcome.feedback}`;
+
+  if (!wasAlreadyCompleted) {
+    return feedback;
+  }
+
+  return `${feedback} This question is already complete, so no extra XP was awarded.`;
 }

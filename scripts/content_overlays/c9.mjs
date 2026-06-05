@@ -1,32 +1,15 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "C9 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("C9 manual authored exam-quality pass");
 
 export const C9_AUTHORED_OVERLAYS = {
-  "C9.1-T#311": overlay({
+  "C9.1-T#304": overlay({
     lessonTitle: "C9.1 Powers And Logarithm Laws",
     lessonBodyLatex: "\\log_b(xy)=\\log_bx+\\log_by,\\qquad \\log_b(x^r)=r\\log_bx",
     lessonBodyMarkdown:
-      "Chapter 9 begins by reviewing the algebra of powers and logarithms. For $b>0$ and rational $p/q$ with $q>0$, the notes define\n\n$$b^{p/q}=\\sqrt[q]{b^p}.$$\n\nThe familiar laws are then used as prerequisites: $\\log_b1=0$, $\\log_bb=1$, $\\log_b(xy)=\\log_bx+\\log_by$, $\\log_b(x/y)=\\log_bx-\\log_by$, and $\\log_b(x^r)=r\\log_bx$. The important caveat is that the early definition only handles values known to be powers of $b$ with rational exponent; later sections replace it with a complete definition.",
+      "A logarithm is a structural tool. Its whole job is to decouple a calculation that is too big to handle in one piece. It takes a number locked up as a power and tells you the exponent that built it.\n\nThat is why the laws look the way they do. A logarithm trades a hard operation for an easy one: multiplication becomes addition, $\\log_b(xy)=\\log_bx+\\log_by$, and a power becomes a plain multiplier, $\\log_b(x^r)=r\\log_bx$. The anchors $\\log_b1=0$ and $\\log_bb=1$ just fix the scale.\n\nThink of decibels: sound intensities span a brutal range, so they are read on a log scale where each step is an addition instead of a multiplication.\n\nFor $b>0$ and rational $p/q$ with $q>0$, the notes start from\n\n$$b^{p/q}=\\sqrt[q]{b^p}.$$\n\nThis early definition only handles exponents that are rational; the later sections rebuild it for every real exponent. In the Maple terminal you write the natural log as `ln(x)`, and any other base with the bracketed form `log[b](x)`.",
+    visualDirective:
+      "Slide the input magnitude across many orders of magnitude. Watch the raw linear readout blow off the chart, while the logarithmic readout beside it compresses every multiplicative jump into an even, evenly-spaced addition ladder.",
     workedExampleTitle: "Use a logarithm law",
     promptMarkdown: "Simplify $\\log_b(x^3y)$ using log laws.",
     stepsMarkdown: [
@@ -37,11 +20,13 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\log_b(x^3y)=3\\log_bx+\\log_by$."
   }),
 
-  "C9.2-D#312": overlay({
+  "C9.2-D#305": overlay({
     lessonTitle: "C9.2 Natural Logarithm Definition",
     lessonBodyLatex: "\\ln x=\\int_1^x\\frac1t\\,dt",
     lessonBodyMarkdown:
-      "The natural logarithm is defined rigorously by an integral:\n\n$$\\ln x=\\int_1^x\\frac1t\\,dt,\\qquad x>0.$$\n\nFor $x>1$ this is area under $y=1/t$ from $1$ to $x$; for $0<x<1$ the reversed orientation makes the value negative. The domain is $(0,\\infty)$ and the range is all real numbers.",
+      "The natural logarithm reverse-engineers continuous growth. It asks one question: how much time exactly did it take for this system to reach this specific size?\n\nC9 pins that idea down rigorously, defining $\\ln$ not by a guess but by an accumulated area:\n\n$$\\ln x=\\int_1^x\\frac1t\\,dt,\\qquad x>0.$$\n\nStart the clock at size $1$. For a target $x>1$ you accumulate area under $y=1/t$, banking positive elapsed time. For a target $0<x<1$ you run the interval backward, so the value is negative, meaning the system was smaller than $1$ in the past.\n\nThis is exactly how a continuously decaying quantity works: $\\ln$ back-calculates the time at which it reached a given level. The domain is every positive size $(0,\\infty)$, and the range is all real time. In the Maple terminal this function is `ln(x)`.",
+    visualDirective:
+      "Drag the target-size marker $x$ along the positive axis. Watch the shaded region under $y=1/t$ grow as the timestamp readout climbs, then flip negative and shade backward as you pull $x$ below $1$.",
     workedExampleTitle: "Read $\\ln x$ as signed area",
     promptMarkdown: "Explain why $\\ln 1=0$ from the definition.",
     stepsMarkdown: [
@@ -52,7 +37,7 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\ln1=0$."
   }),
 
-  "C9.2-H#313": overlay({
+  "C9.2-H#306": overlay({
     lessonTitle: "C9.2 Properties Of The Natural Logarithm",
     lessonBodyLatex: "\\frac{d}{dx}\\ln x=\\frac1x,\\qquad \\ln(xy)=\\ln x+\\ln y",
     lessonBodyMarkdown:
@@ -67,7 +52,7 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\ln(xy)=\\ln x+\\ln y$."
   }),
 
-  "C9.2-C#314": overlay({
+  "C9.2-C#307": overlay({
     lessonTitle: "C9.2 Logarithm Computations",
     lessonBodyLatex: "\\frac{d}{dx}\\ln(g(x))=\\frac{g'(x)}{g(x)}",
     lessonBodyMarkdown:
@@ -82,11 +67,13 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$f'(x)=\\frac{3x^2}{x^3+1}$."
   }),
 
-  "C9.3-D#315": overlay({
+  "C9.3-D#308": overlay({
     lessonTitle: "C9.3 Exponential Function Definition",
     lessonBodyLatex: "\\exp=\\ln^{-1}",
     lessonBodyMarkdown:
-      "The exponential function is defined as the inverse of $\\ln:(0,\\infty)\\to\\mathbb R$:\n\n$$\\exp:\\mathbb R\\to(0,\\infty).$$\n\nThus $\\exp(\\ln x)=x$ for $x>0$ and $\\ln(\\exp x)=x$ for all real $x$. Reflecting $y=\\ln x$ in the line $y=x$ gives the graph of $y=\\exp x$.",
+      "An exponential function is a continuous feedback loop. The bigger the system gets, the faster it grows, and that faster growth makes it bigger still. The loop never breaks.\n\nIf $\\ln$ runs that loop backward, asking how much time a size took, then the exponential runs it forward, asking what size a given amount of time produces. So $\\exp$ is defined as the exact inverse of $\\ln$:\n\n$$\\exp:\\mathbb R\\to(0,\\infty),\\qquad \\exp(\\ln x)=x,\\qquad \\ln(\\exp x)=x.$$\n\nFeed it elapsed time, get back system size. Graphically you just reflect $y=\\ln x$ across the line $y=x$.\n\nHere is the single most important Maple rule of this chapter. Never type `e^x` in the terminal. The engine does not treat `e` as the growth constant; it will misread it. You must always call the function explicitly as `exp(x)`. That command is the continuous feedback loop itself.",
+    visualDirective:
+      "Slide the continuous-growth throttle. Watch the exponential feedback loop compound in real-time, while the natural log readout instantly back-calculates the exact timestamp required to reach the target mass.",
     workedExampleTitle: "Use inverse identities",
     promptMarkdown: "Simplify $\\ln(\\exp(3))$.",
     stepsMarkdown: [
@@ -97,7 +84,7 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\ln(\\exp3)=3$."
   }),
 
-  "C9.3-H#316": overlay({
+  "C9.3-H#309": overlay({
     lessonTitle: "C9.3 Exponential Properties",
     lessonBodyLatex: "\\frac{d}{dx}\\exp x=\\exp x,\\qquad \\exp(x+y)=\\exp x\\exp y",
     lessonBodyMarkdown:
@@ -112,7 +99,7 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{d}{dx}\\exp x=\\exp x$."
   }),
 
-  "C9.3-C#317": overlay({
+  "C9.3-C#310": overlay({
     lessonTitle: "C9.3 Exponential Calculations",
     lessonBodyLatex: "\\int e^{kx}\\,dx=\\frac1k e^{kx}+C",
     lessonBodyMarkdown:
@@ -127,11 +114,13 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\int e^{2x}\\,dx=\\frac12e^{2x}+C$."
   }),
 
-  "C9.4-D#318": overlay({
+  "C9.4-D#311": overlay({
     lessonTitle: "C9.4 Exponentials And Logarithms With Other Bases",
     lessonBodyLatex: "b^x=e^{x\\ln b}",
     lessonBodyMarkdown:
-      "For any positive base $b$, the notes define real powers by\n\n$$b^x=e^{x\\ln b}.$$\n\nThis extends the rational-power definition to irrational exponents. If $b>0$ and $b\\ne1$, the logarithm $\\log_bx$ is then defined as the inverse of $b^x$ on $(0,\\infty)$.",
+      "Base $e$ is the perfect 1:1 mechanical gear ratio of continuous growth. Every other base is just that same engine running through a fixed gearbox.\n\nThat is what this definition says. For any positive base $b$, a real power is built by routing $e$ through a gear factor of $\\ln b$:\n\n$$b^x=e^{x\\ln b}.$$\n\nA base larger than $e$ is geared up, a base smaller than $e$ is geared down, but the underlying motor is always the same continuous loop. This is also what finally lets irrational exponents make sense, since $e^{x\\ln b}$ is defined for every real $x$.\n\nReverse it and $\\log_bx$ is the inverse of $b^x$. In the Maple terminal you still never write `e^x`: you write the motor as `exp(x)`, and a different base as the bracketed `log[b](x)`, like `log[2](x)` for a binary scale.",
+    visualDirective:
+      "Drag the base selector $b$ up and down. Watch a single $\\exp$ curve stay fixed while a gear-ratio dial of $\\ln b$ stretches or compresses its horizontal scale to produce every other-base curve.",
     workedExampleTitle: "Rewrite an irrational power",
     promptMarkdown: "Rewrite $2^{\\sqrt3}$ using $e$ and $\\ln$.",
     stepsMarkdown: [
@@ -142,7 +131,7 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$2^{\\sqrt3}=e^{\\sqrt3\\ln2}$."
   }),
 
-  "C9.4-H#319": overlay({
+  "C9.4-H#312": overlay({
     lessonTitle: "C9.4 Change Of Base And Derivative Rules",
     lessonBodyLatex:
       "\\log_bx=\\frac{\\ln x}{\\ln b},\\qquad \\frac{d}{dx}b^x=(\\ln b)b^x",
@@ -158,7 +147,7 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{d}{dx}2^x=(\\ln2)2^x$."
   }),
 
-  "C9.4-C#320": overlay({
+  "C9.4-C#313": overlay({
     lessonTitle: "C9.4 Other-Base Worked Examples",
     lessonBodyLatex: "\\frac{d}{dx}\\log_2x=\\frac1{x\\ln2}",
     lessonBodyMarkdown:
@@ -173,11 +162,13 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{d}{dx}\\log_3x=\\frac1{x\\ln3}$."
   }),
 
-  "C9.5-C#321": overlay({
+  "C9.5-C#314": overlay({
     lessonTitle: "C9.5 Integration Leading To $\\ln|u|$",
     lessonBodyLatex: "\\int\\frac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C",
     lessonBodyMarkdown:
-      "The logarithmic integral rule is\n\n$$\\int\\frac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C,$$\n\nprovided $f$ is not zero on the interval. The absolute value matters because $d(\\ln|x|)/dx=1/x$ on any interval not containing zero. The notes use this to compute $\\int\\tan x\\,dx=-\\ln|\\cos x|+C$ and $\\int\\sec x\\,dx=\\ln|\\sec x+\\tan x|+C$.",
+      "Whenever you accumulate a rate that is itself a fraction of the current level, the natural log shows up as the answer. That single pattern is the logarithmic integral rule:\n\n$$\\int\\frac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C,$$\n\nvalid as long as $f$ never hits zero on the interval. The trigger to recognise is simple. If the numerator is exactly the derivative of the denominator, the integral collapses straight to a log.\n\nThe absolute value bars are not optional. They exist because $\\ln$ only accepts positive inputs, while $d(\\ln|x|)/dx=1/x$ holds on either side of zero, so $\\ln|f(x)|$ keeps the rule alive even where $f$ runs negative.\n\nThe notes squeeze two classic results out of this: $\\int\\tan x\\,dx=-\\ln|\\cos x|+C$ and $\\int\\sec x\\,dx=\\ln|\\sec x+\\tan x|+C$. In the Maple terminal you confirm these with `int(tan(x), x)`, and the engine returns the same log form.",
+    visualDirective:
+      "Highlight the numerator and denominator of the integrand. Watch the system flash a match when the numerator equals the denominator's derivative, then collapse the whole fraction into a single $\\ln|f|$ accumulator track.",
     workedExampleTitle: "Integrate tangent",
     promptMarkdown: "Find $\\int\\tan x\\,dx$.",
     stepsMarkdown: [
@@ -188,11 +179,13 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\int\\tan x\\,dx=-\\ln|\\cos x|+C$."
   }),
 
-  "C9.6-C#322": overlay({
+  "C9.6-C#315": overlay({
     lessonTitle: "C9.6 Logarithmic Differentiation",
     lessonBodyLatex: "\\ln y\\text{ turns products into sums and powers into products}",
     lessonBodyMarkdown:
-      "Logarithmic differentiation is used when $y$ is a product, quotient, power, or variable-base expression. The method is: assume $y>0$, take $\\ln$ of both sides, simplify using log laws, differentiate implicitly, then multiply by $y$. The positivity condition matters because logarithms are only defined for positive inputs.",
+      "When a system is crushed under the weight of massive nested products and exponents, a standard derivative will fail or take forever. Logarithmic differentiation is a structural wrecking ball.\n\nThe move is to swing the `ln` hammer at the whole equation first. Taking $\\ln$ of both sides violently shatters the multiplication gears into simple addition strings, and drops every exponent down into a plain multiplier. Only then do you differentiate.\n\nThe routine is fixed. Assume $y>0$, take $\\ln y$, flatten it with the log laws, differentiate implicitly, and remember the left side becomes $\\frac1y\\frac{dy}{dx}$. Finally multiply through by $y$ to free $\\frac{dy}{dx}$.\n\nThe positivity assumption matters because $\\ln$ rejects negative inputs. In the Maple terminal you mirror it: form `ln(y(x))`, run `diff(..., x)`, and keep track of that $1/y$ factor the chain rule produces.",
+    visualDirective:
+      "Engage the 'ln' hammer tool on the massive nested equation. Watch the complex multiplication brackets instantly shatter and unfold into a clean, flat line of simple addition components.",
     workedExampleTitle: "Differentiate $10^x$ logarithmically",
     promptMarkdown: "Use logarithmic differentiation to find $d(10^x)/dx$.",
     stepsMarkdown: [
@@ -203,11 +196,13 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{d}{dx}10^x=(\\ln10)10^x$."
   }),
 
-  "C9.7-A#323": overlay({
+  "C9.7-A#316": overlay({
     lessonTitle: "C9.7 Indeterminate Powers",
     lessonBodyLatex: "\\lim a(x)^{b(x)}=\\exp\\left(\\lim b(x)\\ln a(x)\\right)",
     lessonBodyMarkdown:
-      "Power limits of type $0^0$, $1^\\infty$, and $\\infty^0$ are indeterminate. The standard move is to take logs:\n\n$$a(x)^{b(x)}=\\exp(b(x)\\ln a(x)).$$\n\nThen evaluate the exponent limit, often using algebra or L'Hopital's rule, and finally exponentiate the result.",
+      "Indeterminate powers are mechanical paradoxes. In a $0^0$, $1^\\infty$, or $\\infty^0$ form, the base is trying to crush the system to zero while the exponent is trying to blow it up to infinity. You cannot call that drag race mid-air.\n\nSo you use the natural log as a physical winch. Taking logs hauls the floating exponent down to ground level, where it becomes an ordinary multiplier:\n\n$$a(x)^{b(x)}=\\exp(b(x)\\ln a(x)).$$\n\nNow $b(x)\\ln a(x)$ is a standard product limit. Rearrange it into a $0/0$ or $\\infty/\\infty$ fraction and L'Hopital's rule applies. Critically, the winch only moved the exponent for inspection. The exponent's limit is not the answer. You must re-exponentiate at the end, wrapping the result back in $\\exp$.\n\nIn the Maple terminal the whole winch-and-rehoist sequence is `limit(exp(ln(f(x))), x = a)`.",
+    visualDirective:
+      "Activate the log-winch. Watch the floating infinite exponent get physically dragged down to the baseline level, transforming the paradox into a standard fractional drag race that L'Hopital's scanner can resolve.",
     workedExampleTitle: "Transform a power limit",
     promptMarkdown: "Set up $\\lim_{x\\to0^+}x^{2x}$ using logs.",
     stepsMarkdown: [
@@ -218,7 +213,7 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\lim_{x\\to0^+}x^{2x}=\\exp(\\lim_{x\\to0^+}2x\\ln x)$."
   }),
 
-  "C9.7-C#324": overlay({
+  "C9.7-C#317": overlay({
     lessonTitle: "C9.7 Indeterminate Power Examples",
     lessonBodyLatex: "\\lim_{x\\to0^+}x^{2x}=1",
     lessonBodyMarkdown:
@@ -233,12 +228,14 @@ export const C9_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The limit is $e^0=1$."
   }),
 
-  "C9.P-Q#325": overlay({
+  "C9.P-Q#318": overlay({
     lessonTitle: "C9 Problems Log-Exp Review",
     lessonBodyLatex:
       "\\text{laws}\\to\\ln\\text{ and }e^x\\to\\text{other bases}\\to\\text{log differentiation}\\to\\text{power limits}",
     lessonBodyMarkdown:
-      "The Chapter 9 problem set mixes log laws, rigorous $\\ln$ and $\\exp$ definitions, derivatives and integrals involving logs/exponentials, other bases, logarithmic differentiation, and indeterminate power limits. The main exam habit is to convert everything back to $\\ln$ and $e^x$ when the base or exponent structure becomes complicated.",
+      "This is the master transcendental diagnostics terminal. The Chapter 9 problem set wires every system together: log laws, the rigorous $\\ln$ and $\\exp$ definitions, derivatives and integrals of logs and exponentials, other bases, logarithmic differentiation, and indeterminate power limits.\n\nThe terminal engine is unforgiving with transcendental syntax, so three habits keep the algebraic state clean. Always deploy the `exp()` command and never the broken `e^x`. Swing the `ln` wrecking ball to dismantle any product, quotient, or nested power before differentiating. And winch indeterminate powers down with `limit(exp(ln(...)))`, remembering to re-exponentiate.\n\nThe exam reflex underneath all of it is one rewrite: whenever a base or exponent gets complicated, convert everything back to `ln` and `exp` first. Once a problem is in those two functions, it becomes a standard differentiate, integrate, or limit task.",
+    visualDirective:
+      "Use the interactive console macro chart below to verify your `exp(x)` versus `e^x` syntax, and practice the `limit(exp(ln(...)))` sequence before pushing the final system check.",
     workedExampleTitle: "Choose a C9 method",
     promptMarkdown: "Give a decision order for a mixed logarithm/exponential problem.",
     stepsMarkdown: [
@@ -704,7 +701,7 @@ const C9_QUESTION_SCENARIOS = {
         steps: [
           {
             acceptedLatex: ["\\exp(\\lim_{x\\to0^+}2x\\ln x)"],
-            hintMarkdown: "Rewrite $x^{2x}$ using $\\exp(\\ln(\cdot))$.",
+            hintMarkdown: "Rewrite $x^{2x}$ using $\\exp(\\ln(\\cdot))$.",
             promptMarkdown: "Transformed limit."
           },
           {

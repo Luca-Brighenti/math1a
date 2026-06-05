@@ -28,10 +28,13 @@ describe("QuestionRunner", () => {
     await user.type(screen.getByLabelText("Numeric answer"), "5");
     await user.click(screen.getByRole("button", { name: /submit/i }));
 
-    expect(await screen.findByText(/Correct\. \+10 XP/)).toBeInTheDocument();
-    expect(useProgressStore.getState().progress.totalXp).toBe(10);
+    expect(
+      await screen.findByText(/Nice - that is the right idea\. \+12 XP/)
+    ).toBeInTheDocument();
+    expect(useProgressStore.getState().progress.totalXp).toBe(12);
     expect(Object.keys(useGameStore.getState().xpEventsById)).toHaveLength(1);
     expect(Object.keys(useProgressStore.getState().srsCardsById)).toHaveLength(1);
+    expect(screen.getByRole("button", { name: /submit/i })).toBeDisabled();
   });
 
   it("renders step-derivation inputs and validates the answer map", async () => {
@@ -56,6 +59,7 @@ describe("QuestionRunner", () => {
         ]
       },
       hints: ["Use the power rule."],
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x).",
       solutionMarkdown: "The derivative is 2x.",
       sourceRefs: [{ sourceId: "test", sourceFile: "test" }],
       tags: ["step-test"],
@@ -67,7 +71,9 @@ describe("QuestionRunner", () => {
     await user.type(screen.getByLabelText("Derivation step 1"), "2x");
     await user.click(screen.getByRole("button", { name: /submit/i }));
 
-    expect(await screen.findByText(/Correct\. \+20 XP/)).toBeInTheDocument();
+    expect(
+      await screen.findByText(/Nice - that is the right idea\. \+24 XP/)
+    ).toBeInTheDocument();
   });
 
   it("reveals step-specific hints after two misses", async () => {
@@ -93,6 +99,7 @@ describe("QuestionRunner", () => {
         ]
       },
       hints: [],
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x).",
       solutionMarkdown: "The derivative is 2x.",
       sourceRefs: [{ sourceId: "test", sourceFile: "test" }],
       tags: ["step-test"],
@@ -103,6 +110,7 @@ describe("QuestionRunner", () => {
 
     await user.type(screen.getByLabelText("Derivation step 1"), "x");
     await user.click(screen.getByRole("button", { name: /submit/i }));
+    await screen.findByText(/At least one derivation step needs revision/);
     await user.click(screen.getByRole("button", { name: /submit/i }));
 
     expect(await screen.findByText(/Hint after 2 misses/)).toBeInTheDocument();

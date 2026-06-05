@@ -13,15 +13,6 @@ Tag schema: `{ contentType: "definition" | "theorem" | "proof" | "computation" |
 
 ## Algebra
 
-### A0. Algebra Source Logistics and Back Matter
-
-#### A0.1 Preface, syllabus, and problem schedule
-- [ ] A0.1-A Application: algebra preface guidance on pacing, lecture/tutorial use, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, Maple expectations, and the Moodle syllabus caveat. { contentType: "application", interactivityCandidate: "none", priority: 2 }
-- [ ] A0.1-A Application: algebra problem schedule and problem-marker system, including [R] recommended/basic problems, [H] harder problems, [X] MATH1141-only problems, [V] video solution markers, and [M] Maple-required problems. { contentType: "application", interactivityCandidate: "none", priority: 2 }
-
-#### A0.2 Algebra selected answers
-- [ ] A0.2-C Worked examples: selected-answer back matter for Algebra Chapters 1-5 as validation data for generated practice questions and solution checking. { contentType: "computation", interactivityCandidate: "none", priority: 2 }
-
 ### A1. Introduction to Vectors
 
 #### A1.1 Vector quantities
@@ -267,16 +258,6 @@ Tag schema: `{ contentType: "definition" | "theorem" | "proof" | "computation" |
 - [ ] A5.P-Q Practice categories: matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. { contentType: "computation", interactivityCandidate: "compute", priority: 2 }
 
 ## Calculus
-
-### C0. Calculus Source Logistics and Back Matter
-
-#### C0.1 Preface, syllabus, and problem guidance
-- [ ] C0.1-A Application: calculus preface guidance on pacing, lecture/tutorial use, online tutorials, representative problem selection, [H] harder material, [X] MATH1141 material, [V] video-solution markers, and Maple expectations. { contentType: "application", interactivityCandidate: "none", priority: 2 }
-- [ ] C0.1-A Application: calculus syllabus and problem-marker system, including [R] basic problems, [H] harder problems, [X] MATH1141-only problems, and [V] video solution markers. { contentType: "application", interactivityCandidate: "none", priority: 2 }
-
-#### C0.2 Calculus selected answers and index
-- [ ] C0.2-C Worked examples: selected-answer back matter for Calculus Chapters 1-10 as validation data for generated practice questions and solution checking. { contentType: "computation", interactivityCandidate: "none", priority: 2 }
-- [ ] C0.2-A Application: calculus index terms as search metadata and coverage cross-check anchors for the app's content library. { contentType: "application", interactivityCandidate: "none", priority: 2 }
 
 ### C1. Sets, Inequalities and Functions
 
@@ -668,18 +649,43 @@ Tag schema: `{ contentType: "definition" | "theorem" | "proof" | "computation" |
 
 ## Revision Problem Sheet
 
-### R1. Prerequisite algebra and calculus revision
+### R1. Prerequisite Algebra and Calculus Revision
+
+#### R1.1 Inequalities and Absolute Values
 - [ ] R1-Q Inequalities and absolute values: sketch regions, solve polynomial/rational/absolute inequalities. { contentType: "computation", interactivityCandidate: "plot", priority: 1 }
+
+#### R1.2 Trigonometry
 - [ ] R2-Q Trigonometry: exact values, compound/double-angle formulae, amplitude/period, single-sine form. { contentType: "computation", interactivityCandidate: "compute", priority: 1 }
+
+#### R1.3 Functions
 - [ ] R3-Q Functions: domain/range, graph sketching, split functions, tangent identity. { contentType: "computation", interactivityCandidate: "plot", priority: 1 }
+
+#### R1.4 Rational Function Limits
 - [ ] R4-Q Limits of rational functions: evaluate finite and infinite rational limits. { contentType: "computation", interactivityCandidate: "plot", priority: 1 }
+
+#### R1.5 Simple Differentiation
 - [ ] R5-Q Simple differentiation: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. { contentType: "computation", interactivityCandidate: "plot", priority: 1 }
+
+#### R1.6 Tangents and Normals
 - [ ] R6-Q Tangents and normals: compute tangent/normal equations from derivatives. { contentType: "computation", interactivityCandidate: "plot", priority: 1 }
+
+#### R1.7 Stationary Points
 - [ ] R7-Q Stationary points: locate and classify stationary points. { contentType: "computation", interactivityCandidate: "compute", priority: 1 }
+
+#### R1.8 Integration
 - [ ] R8-Q Integration: basic antiderivatives and definite integrals. { contentType: "computation", interactivityCandidate: "plot", priority: 1 }
+
+#### R1.9 Integration by Substitution
 - [ ] R9-Q Integration by substitution: choose substitutions and evaluate. { contentType: "computation", interactivityCandidate: "step-fill", priority: 1 }
+
+#### R1.10 Area and Volume
 - [ ] R10-Q Area and volume: areas under/between curves and volumes where included. { contentType: "computation", interactivityCandidate: "plot", priority: 1 }
+
+#### R1.11 Logarithms
 - [ ] R11-Q Logarithms: simplify and solve logarithmic expressions/equations. { contentType: "computation", interactivityCandidate: "plot", priority: 1 }
+
+#### R1.12 Remainder Theorem and Polynomial Division
 - [ ] R12-Q Remainder theorem: use polynomial division/remainders. { contentType: "theorem", interactivityCandidate: "step-fill", priority: 2 }
+
+#### R1.13 Binomial Theorem
 - [ ] R13-Q Binomial theorem: expand and identify binomial coefficients/terms. { contentType: "theorem", interactivityCandidate: "step-fill", priority: 2 }
-- [ ] R14-C Answers for Revision Questions: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. { contentType: "computation", interactivityCandidate: "none", priority: 2 }

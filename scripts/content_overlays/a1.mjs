@@ -1,32 +1,20 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "A1 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("A1 manual authored exam-quality pass");
 
 export const A1_AUTHORED_OVERLAYS = {
-  "A1.1-T#004": overlay({
+  "A1.1-T#001": overlay({
     lessonTitle: "A1.1 Scalar and Vector Quantities",
     lessonBodyLatex: "\\|\\mathbf{a}\\|",
     lessonBodyMarkdown:
-      "A scalar quantity is described by size only, such as mass, temperature, or distance. A vector quantity needs both size and direction, such as displacement, velocity, force, or an electric field. In MATH1A the notation $\\mathbf{a}$ represents the vector and $\\|\\mathbf{a}\\|$ represents its magnitude.\n\nThe exam habit is to separate the object from its size: $\\mathbf{a}$ is not the same thing as $\\|\\mathbf{a}\\|$. A displacement of 5 metres east and a displacement of 5 metres north have the same magnitude but are different vectors.",
+      "A scalar tells you only 'how much' — mass, temperature, speed.\n\n" +
+      "A vector adds 'which way': it carries both a size and a direction.\n\nA vector is portable — it does not care where you start. It only specifies a distance to move and a direction to move in.\n\n" +
+      "So always separate the object from its size:\n\n" +
+      "$$\\mathbf{a}\\ \\text{is the vector},\\qquad \\|\\mathbf{a}\\|\\ \\text{is only its magnitude}.$$\n\n" +
+      "Five metres east and five metres north share a magnitude but are different vectors.\n\n" +
+      "This is why a vector is the natural way to describe any movement or push: it pins down both how much and which way.",
+    visualDirective:
+      "Drag the vector arrow across the sandbox. Notice that as long as you do not change its length or tilt angle, its coordinate value elements stay completely identical, proving a vector is independent of its starting origin point.",
     workedExampleTitle: "Classify and compute a displacement vector",
     promptMarkdown:
       "A student walks 3 metres east and then 4 metres north. Identify the vector quantity and its magnitude.",
@@ -40,7 +28,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "The exam move is to write the vector first, then compute its magnitude. Do not replace the vector by its magnitude too early."
   }),
 
-  "A1.1-T#005": overlay({
+  "A1.1-T#002": overlay({
     lessonTitle: "A1.1 Geometric Vectors",
     lessonBodyLatex: "\\overrightarrow{AB}=\\overrightarrow{CD}",
     lessonBodyMarkdown:
@@ -58,7 +46,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "For geometric vector proofs, cite direction and magnitude, not where the arrow happens to be drawn."
   }),
 
-  "A1.1-T#006": overlay({
+  "A1.1-T#003": overlay({
     lessonTitle: "A1.1 Two-Dimensional Displacement and Bearings",
     lessonBodyLatex: "d(\\sin\\theta\\,\\mathbf{i}+\\cos\\theta\\,\\mathbf{j})",
     lessonBodyMarkdown:
@@ -76,7 +64,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "The common trap is using the usual $x$-axis angle formula when the problem gives a bearing."
   }),
 
-  "A1.1-D#007": overlay({
+  "A1.1-D#004": overlay({
     lessonTitle: "A1.1 Basic Vector Operations",
     lessonBodyLatex: "\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})",
     lessonBodyMarkdown:
@@ -93,7 +81,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "Treat vector symbols algebraically, but keep the geometric meaning of signs and scalar multiples in mind."
   }),
 
-  "A1.1-C#008": overlay({
+  "A1.1-C#005": overlay({
     lessonTitle: "A1.1 Geometric Vector Proof Patterns",
     lessonBodyLatex: "\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}",
     lessonBodyMarkdown:
@@ -111,11 +99,19 @@ export const A1_AUTHORED_OVERLAYS = {
       "The centroid has position vector $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$, and the vector calculation proves concurrence."
   }),
 
-  "A1.2-T#009": overlay({
+  "A1.2-T#006": overlay({
     lessonTitle: "A1.2 Coordinate Vectors in $\\mathbb{R}^2$ and $\\mathbb{R}^n$",
     lessonBodyLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
     lessonBodyMarkdown:
-      "A coordinate vector records a vector by its components. In $\\mathbb{R}^n$, write $\\mathbf{u}=(u_1,u_2,\\ldots,u_n)$, usually as a column when doing linear algebra. Algebraic operations happen component by component:\n\n$$\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)$$\n\nand\n\n$$\\lambda\\mathbf{u}=(\\lambda u_1,\\ldots,\\lambda u_n).$$",
+      "Component notation in $\\mathbb{R}^n$ records a vector as its steps along each coordinate axis.\n\n" +
+      "Adding two vectors head-to-tail is just running those journeys back-to-back.\n\n" +
+      "The landing zone of the first leg becomes the active launchpad for the second:\n\n" +
+      "$$\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n).$$\n\n" +
+      "Scalar multiplication stretches or shrinks the vector by a factor, keeping its direction (or reversing it for a negative factor).\n\n" +
+      "$$\\lambda\\mathbf{u}=(\\lambda u_1,\\ldots,\\lambda u_n).$$\n\n" +
+      "Adding components is the everyday way to combine two movements or two forces into one.",
+    visualDirective:
+      "Modify the component sliders for Vector A and Vector B. Watch how the engine automatically snaps the tail of Vector B to the nose of Vector A, illustrating how the resultant vector forms a perfect geometric bypass shortcut from start to finish.",
     workedExampleTitle: "Add coordinate vectors",
     promptMarkdown:
       "Let $\\mathbf{u}=(2,-1,4)$ and $\\mathbf{v}=(-3,5,0)$. Find $\\mathbf{u}+\\mathbf{v}$ and $2\\mathbf{u}$.",
@@ -128,7 +124,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "Coordinate vector arithmetic is valid only between vectors of the same dimension."
   }),
 
-  "A1.2-T#010": overlay({
+  "A1.2-T#007": overlay({
     lessonTitle: "A1.2 Agreement Between Geometry and Coordinates",
     lessonBodyLatex: "(a,b)+(\\alpha,\\beta)=(a+\\alpha,b+\\beta)",
     lessonBodyMarkdown:
@@ -146,7 +142,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "The coordinate calculation is the algebraic version of the geometric head-to-tail rule."
   }),
 
-  "A1.2-T#011": overlay({
+  "A1.2-T#008": overlay({
     lessonTitle: "A1.2 Vectors in $\\mathbb{R}^n$",
     lessonBodyLatex: "\\mathbb{R}^n=\\{(x_1,\\ldots,x_n):x_i\\in\\mathbb{R}\\}",
     lessonBodyMarkdown:
@@ -164,7 +160,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "Always check the dimension before performing component arithmetic."
   }),
 
-  "A1.2-D#012": overlay({
+  "A1.2-D#009": overlay({
     lessonTitle: "A1.2 Definitions in $\\mathbb{R}^n$",
     lessonBodyLatex: "\\mathbf{u}=\\mathbf{v}\\iff u_i=v_i\\text{ for all }i",
     lessonBodyMarkdown:
@@ -181,7 +177,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "Component equality is one of the fastest ways to turn vector notation into solvable equations."
   }),
 
-  "A1.2-H#013": overlay({
+  "A1.2-H#010": overlay({
     lessonTitle: "A1.2 Algebraic Laws for Vector Operations",
     lessonBodyLatex:
       "\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}",
@@ -200,7 +196,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "Since all corresponding components match, the two vectors are equal."
   }),
 
-  "A1.2-C#014": overlay({
+  "A1.2-C#011": overlay({
     lessonTitle: "A1.2 Component Arithmetic Examples",
     lessonBodyLatex: "3\\mathbf{u}-2\\mathbf{v}",
     lessonBodyMarkdown:
@@ -218,11 +214,13 @@ export const A1_AUTHORED_OVERLAYS = {
       "Most mistakes in these examples are alignment mistakes, so write intermediate vectors explicitly."
   }),
 
-  "A1.3-T#015": overlay({
+  "A1.3-T#012": overlay({
     lessonTitle: "A1.3 Position Vectors and Displacement",
     lessonBodyLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
     lessonBodyMarkdown:
-      "Analytic geometry represents points by coordinates and uses vectors to describe displacement between points. If point $P$ has position vector $\\mathbf{p}$ and point $Q$ has position vector $\\mathbf{q}$, then\n\n$$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}.$$\n\nThe order matters: $\\overrightarrow{PQ}$ starts at $P$ and ends at $Q$.",
+      "A point $P$ in $\\mathbb{R}^n$ has a position vector $\\mathbf{p}$: the arrow from the origin out to $P$. Its components are just the coordinates of $P$.\n\nThe displacement from $P$ to $Q$ is the arrow joining them, and you find it by subtracting position vectors:\n\n$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}.$\n\nThe order matters: it is always endpoint minus start point. This single rule turns every 'where is it' and 'how do I get from here to there' question into coordinate subtraction.",
+    visualDirective:
+      "Rotate Vector A relative to Vector B using the tracking wheel. Watch the scalar readout on the console HUD. Notice how it hits zero when the vectors form a perfect perpendicular right-angle joint, and instantly flips negative the moment they begin to oppose each other.",
     workedExampleTitle: "Find a coordinate displacement",
     promptMarkdown: "Let $P=(1,-2,3)$ and $Q=(4,0,-1)$. Find $\\overrightarrow{PQ}$.",
     stepsMarkdown: [
@@ -235,7 +233,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "Endpoint minus start point is the key convention for displacement."
   }),
 
-  "A1.3-T#016": overlay({
+  "A1.3-T#013": overlay({
     lessonTitle: "A1.3 Analytic Geometry in Two Dimensions",
     lessonBodyLatex: "\\overrightarrow{AB}=(x_B-x_A,y_B-y_A)",
     lessonBodyMarkdown:
@@ -251,7 +249,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "The vector points 5 units in the positive $x$ direction and 4 units down."
   }),
 
-  "A1.3-T#017": overlay({
+  "A1.3-T#014": overlay({
     lessonTitle: "A1.3 Analytic Geometry in Three Dimensions",
     lessonBodyLatex: "\\mathbf{p}=(x,y,z)",
     lessonBodyMarkdown:
@@ -269,7 +267,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "Adding a displacement vector to a start point gives the endpoint."
   }),
 
-  "A1.3-T#018": overlay({
+  "A1.3-T#015": overlay({
     lessonTitle: "A1.3 $\\mathbb{R}^n$, Basis Vectors, Length, and Distance",
     lessonBodyLatex: "\\|\\mathbf{x}\\|=\\sqrt{x_1^2+\\cdots+x_n^2}",
     lessonBodyMarkdown:
@@ -285,7 +283,7 @@ export const A1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The same length formula works in every dimension."
   }),
 
-  "A1.3-D#019": overlay({
+  "A1.3-D#016": overlay({
     lessonTitle: "A1.3 Parallelism, Basis, Norm, and Distance Definitions",
     lessonBodyLatex: "\\mathbf{u}=\\lambda\\mathbf{v}",
     lessonBodyMarkdown:
@@ -302,7 +300,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "A single scalar must explain every component; matching only one component is not enough."
   }),
 
-  "A1.3-C#020": overlay({
+  "A1.3-C#017": overlay({
     lessonTitle: "A1.3 Analytic Geometry Computations",
     lessonBodyLatex: "d(P,Q)=\\sqrt{(q_1-p_1)^2+\\cdots+(q_n-p_n)^2}",
     lessonBodyMarkdown:
@@ -319,11 +317,15 @@ export const A1_AUTHORED_OVERLAYS = {
       "Distance is a scalar; the displacement vector keeps the direction information."
   }),
 
-  "A1.4-T#021": overlay({
+  "A1.4-T#018": overlay({
     lessonTitle: "A1.4 Lines Through the Origin and Translated Lines",
     lessonBodyLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
     lessonBodyMarkdown:
-      "A line through the origin in direction $\\mathbf{d}\\ne\\mathbf{0}$ is the set of all scalar multiples of $\\mathbf{d}$. A translated line uses a point $\\mathbf{a}$ on the line:\n\n$$\\mathbf{x}=\\mathbf{a}+t\\mathbf{d},\\quad t\\in\\mathbb{R}.$$\n\nHere $\\mathbf{d}$ is a direction vector, not a normal vector.",
+      "A vector line goes beyond the high-school $y=mx+c$ form: it describes a straight path in any number of dimensions.\n\nThe equation $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$ has three parts. The point $\\mathbf{a}$ is a known position on the line, the vector $\\mathbf{d}$ is the direction it runs, and the scalar $\\lambda$ slides you forward or backward along it:\n\n" +
+      "$$\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d},\\quad \\lambda\\in\\mathbb{R}.$$\n\n" +
+      "Changing $\\lambda$ traces out every point on the line, which is exactly how a straight path through space is described.",
+    visualDirective:
+      "Slide the parameter handle back and forth on the timeline deck. Watch how the tracking coordinate node is driven perfectly along the vector line rail, tracing its path through three-dimensional space based on the steering anchor vector.",
     workedExampleTitle: "Write a translated line",
     promptMarkdown: "Write the line through $(1,2,0)$ with direction $(3,-1,4)$.",
     stepsMarkdown: [
@@ -336,7 +338,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "A valid vector equation for a line always includes one point and one non-zero direction vector."
   }),
 
-  "A1.4-T#022": overlay({
+  "A1.4-T#019": overlay({
     lessonTitle: "A1.4 Lines in $\\mathbb{R}^2$",
     lessonBodyLatex: "(x,y)=\\mathbf{a}+t(d_1,d_2)",
     lessonBodyMarkdown:
@@ -353,7 +355,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "Eliminating the parameter turns the vector description into a Cartesian equation."
   }),
 
-  "A1.4-T#023": overlay({
+  "A1.4-T#020": overlay({
     lessonTitle: "A1.4 Lines in $\\mathbb{R}^3$",
     lessonBodyLatex: "\\frac{x-a_1}{d_1}=\\frac{y-a_2}{d_2}=\\frac{z-a_3}{d_3}",
     lessonBodyMarkdown:
@@ -368,7 +370,7 @@ export const A1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The common trap is writing a symmetric denominator of 0."
   }),
 
-  "A1.4-T#024": overlay({
+  "A1.4-T#021": overlay({
     lessonTitle: "A1.4 Lines Through Two Points in $\\mathbb{R}^n$",
     lessonBodyLatex: "\\mathbf{x}=\\mathbf{p}+t(\\mathbf{q}-\\mathbf{p})",
     lessonBodyMarkdown:
@@ -385,7 +387,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "The formula point plus parameter times point-difference is the safest line-through-two-points method."
   }),
 
-  "A1.4-D#025": overlay({
+  "A1.4-D#022": overlay({
     lessonTitle: "A1.4 Span and the Definition of a Line",
     lessonBodyLatex:
       "\\operatorname{span}\\{\\mathbf{d}\\}=\\{t\\mathbf{d}:t\\in\\mathbb{R}\\}",
@@ -404,7 +406,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "A one-vector span is a line through the origin when the vector is non-zero."
   }),
 
-  "A1.4-C#026": overlay({
+  "A1.4-C#023": overlay({
     lessonTitle: "A1.4 Line Computation Examples",
     lessonBodyLatex: "\\mathbf{a}+s\\mathbf{d}_1=\\mathbf{b}+t\\mathbf{d}_2",
     lessonBodyMarkdown:
@@ -422,11 +424,17 @@ export const A1_AUTHORED_OVERLAYS = {
       "The lines intersect because the same parameter values satisfy both component equations."
   }),
 
-  "A1.5-T#027": overlay({
+  "A1.5-T#024": overlay({
     lessonTitle: "A1.5 Planes Through the Origin and Translated Planes",
     lessonBodyLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
     lessonBodyMarkdown:
-      "A plane is built from two non-zero, non-parallel direction vectors. Through the origin it is all combinations $s\\mathbf{u}+t\\mathbf{v}$. Through a point $\\mathbf{a}$ it is\n\n$$\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v},\\quad s,t\\in\\mathbb{R}.$$\n\nThe two spanning vectors must not be parallel, otherwise the set is only a line.",
+      "A plane equation in $\\mathbb{R}^3$ looks like abstract scalar math, but geometrically it is incredibly simple.\n\n" +
+      "One way to pin down a plane is with a single perpendicular vector, the normal $\\mathbf{n}$.\n\nThe plane is every point $\\mathbf{x}$ whose step $\\mathbf{x}-\\mathbf{a}$ from a known point $\\mathbf{a}$ meets that normal at a right angle.\n\n" +
+      "$$\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0.$$\n\n" +
+      "Tilt the rod and the whole surface tilts with it; the rod alone fixes the plane's orientation.\n\n" +
+      "Tilting the normal tilts the whole plane, so one perpendicular vector fixes the entire flat surface.",
+    visualDirective:
+      "Rotate the normal vector handle on the canvas. Watch how the shaded flat plane asset instantly tilts and pivots, staying completely locked at a perpendicular angle relative to the normal anchor rod.",
     workedExampleTitle: "Write a parametric plane",
     promptMarkdown:
       "Write a plane through $(1,0,2)$ with spanning directions $(1,1,0)$ and $(0,2,-1)$.",
@@ -439,7 +447,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "A plane's parametric vector form needs two parameters, not one."
   }),
 
-  "A1.5-T#028": overlay({
+  "A1.5-T#025": overlay({
     lessonTitle: "A1.5 Linear Combinations and Span",
     lessonBodyLatex:
       "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}=\\{s\\mathbf{u}+t\\mathbf{v}:s,t\\in\\mathbb{R}\\}",
@@ -458,7 +466,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "Span membership is a system of scalar equations for the combination coefficients."
   }),
 
-  "A1.5-T#029": overlay({
+  "A1.5-T#026": overlay({
     lessonTitle: "A1.5 Parametric Vector Form of a Plane",
     lessonBodyLatex: "(x,y,z)=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
     lessonBodyMarkdown:
@@ -476,7 +484,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "The point is not on the plane because all component equations must hold at the same parameter values."
   }),
 
-  "A1.5-T#030": overlay({
+  "A1.5-T#027": overlay({
     lessonTitle: "A1.5 Cartesian Plane Form in $\\mathbb{R}^3$",
     lessonBodyLatex: "ax+by+cz=d",
     lessonBodyMarkdown:
@@ -493,7 +501,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "Parameter elimination is a reliable A1 method for Cartesian plane equations."
   }),
 
-  "A1.5-D#031": overlay({
+  "A1.5-D#028": overlay({
     lessonTitle: "A1.5 Plane Definitions",
     lessonBodyLatex: "s\\mathbf{u}+t\\mathbf{v}",
     lessonBodyMarkdown:
@@ -510,7 +518,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "To form a plane from two vectors, they must be non-zero and non-parallel."
   }),
 
-  "A1.5-H#032": overlay({
+  "A1.5-H#029": overlay({
     lessonTitle: "A1.5 Span of Two Non-Parallel Vectors",
     lessonBodyLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
     lessonBodyMarkdown:
@@ -527,7 +535,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "State the non-zero and non-parallel hypotheses before applying the plane theorem."
   }),
 
-  "A1.5-C#033": overlay({
+  "A1.5-C#030": overlay({
     lessonTitle: "A1.5 Plane Computation Examples",
     lessonBodyLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
     lessonBodyMarkdown:
@@ -545,11 +553,17 @@ export const A1_AUTHORED_OVERLAYS = {
       "Three non-collinear points define a plane by supplying one point and two independent directions."
   }),
 
-  "A1.6-A#034": overlay({
+  "A1.6-A#031": overlay({
     lessonTitle: "A1.6 Maple-Style Vector Workflow",
     lessonBodyLatex: "\\mathbf{u}+\\mathbf{v}",
     lessonBodyMarkdown:
-      "The notes use Maple to support vector calculations. In this local app, Maple-style practice means translating the mathematical operation into a structured command and checking the result against the rendered mathematics. For example, create vectors, add them, multiply by scalars, and use line or plane data as point-plus-direction objects.\n\nThe mathematics remains the same: compute $\\mathbf{u}+\\mathbf{v}$ componentwise, and use software only to reduce arithmetic errors.",
+      "Maple is a computer algebra system: it treats vectors as structured data and runs exactly what you type.\n\n" +
+      "Commas specify columns; vertical bars specify rows.\n\n" +
+      "Precise inputs are mandatory to map linear-algebra theory into automated calculation routines:\n\n" +
+      "$$\\texttt{<1,2,3>}\\ \\text{builds a column},\\qquad \\texttt{<<1,2>|<3,4>>}\\ \\text{builds rows of columns}.$$\n\n" +
+      "Getting the syntax exactly right is what lets Maple check your hand calculations reliably.",
+    visualDirective:
+      "Review the syntax macro chart below. Practice formatting rows versus columns inside the interactive code validation console box before pushing the script update to the terminal evaluator.",
     workedExampleTitle: "Check vector arithmetic with a Maple-style command",
     promptMarkdown: "Use a Maple-style workflow to verify $(1,2,3)+2(0,-1,4)$.",
     stepsMarkdown: [
@@ -562,7 +576,7 @@ export const A1_AUTHORED_OVERLAYS = {
       "The expected result is $(1,0,11)$, and the command workflow should match the component calculation."
   }),
 
-  "A1.6-C#035": overlay({
+  "A1.6-C#032": overlay({
     lessonTitle: "A1.6 Maple-Assisted Geometry Examples",
     lessonBodyLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
     lessonBodyMarkdown:
@@ -580,11 +594,16 @@ export const A1_AUTHORED_OVERLAYS = {
       "Software checks arithmetic; the exam marks come from choosing the correct point and direction."
   }),
 
-  "A1.P-Q#036": overlay({
+  "A1.P-Q#033": overlay({
     lessonTitle: "A1 Practice Strategy",
     lessonBodyLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
     lessonBodyMarkdown:
-      "Chapter 1 practice mixes vector arithmetic, geometric proofs, $\\mathbb{R}^n$ operations, line equations, plane equations, and Maple-assisted checks. Treat each problem by first naming its type. Arithmetic problems need component alignment; proof problems need vector identities; line problems need one point and one direction; plane problems need one point and two independent directions.\n\nA strong A1 solution shows setup, not just a final vector.",
+      "Chapter 1 practice mixes every skill at once: coordinates, lines, planes, and Maple all appear together in a single problem.\n\n" +
+      "Name the object first — a line carries one direction, a plane carries two:\n\n" +
+      "$$\\text{line: }\\mathbf{x}=\\mathbf{a}+t\\mathbf{d},\\qquad \\text{plane: }\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}.$$\n\n" +
+      "Naming the object first is the habit that tells you which method to use on any mixed question.",
+    visualDirective:
+      "Utilize the master telemetry canvas below to cross-examine how the vector tracks, interception lines, and normal planes intersect on the HUD to resolve the core engineering design variables.",
     workedExampleTitle: "Choose the correct A1 method",
     promptMarkdown:
       "A problem asks for the plane through three points. What is the first method choice?",

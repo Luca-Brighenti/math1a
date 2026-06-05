@@ -1,5 +1,7 @@
 *.pdf
 .next/
+out/
+.vercel/
 node_modules/
 dist/
 coverage/
@@ -9,5 +11,6 @@ test-results/
 .codex-next-*.log
 .lighthouse-*.json
 .tmp*/
+.verify-*/
 .env*
 !.env.example

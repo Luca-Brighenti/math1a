@@ -1,32 +1,21 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "C2 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("C2 manual authored exam-quality pass");
 
 export const C2_AUTHORED_OVERLAYS = {
-  "C2.1-D#173": overlay({
+  "C2.1-D#166": overlay({
     lessonTitle: "C2.1 Limits at Infinity and Large-x Behaviour",
     lessonBodyLatex: "\\lim_{x\\to\\infty}f(x)=L",
     lessonBodyMarkdown:
-      "A limit at infinity describes the value approached by $f(x)$ when $x$ becomes arbitrarily large. It does not ask what happens at a particular input. It asks whether the graph eventually settles near one horizontal level.\n\n$$\\lim_{x\\to\\infty}f(x)=L$$\n\nmeans that the values of $f(x)$ can be forced as close as desired to $L$ by taking $x$ sufficiently large. Graphically, $y=L$ is a right-hand horizontal asymptote when the limit exists.",
+      "A limit at infinity is not about reaching a destination.\n\n" +
+      "It is about finding a system's permanent steady state.\n\n" +
+      "As the input $x$ grows large, the small, fast-changing parts of $f(x)$ fade out, and only the dominant term that controls its long-run value is left.\n\n" +
+      "$$\\lim_{x\\to\\infty}f(x)=L$$\n\n" +
+      "means the values of $f(x)$ settle as close as you like to the steady-state level $L$.\n\n" +
+      "To evaluate an unbounded limit, type the target as `infinity` or `-infinity` with absolutely no spaces.\n\n" +
+      "This is how engineers read the long-run behaviour of a system once its start-up transients have decayed away.",
+    visualDirective:
+      "Drag the tracking node far out along the horizontal timeline. Watch the HUD auto-scale, showing how the chaotic initial oscillations flatten out as the system locks onto its permanent steady-state cruise altitude.",
     workedExampleTitle: "Read a horizontal asymptote from a formula",
     promptMarkdown: "Find $\\lim_{x\\to\\infty}\\frac{3x+1}{x+5}$.",
     stepsMarkdown: [
@@ -38,7 +27,7 @@ export const C2_AUTHORED_OVERLAYS = {
       "The limit is $3$, so $y=3$ is the right-hand horizontal asymptote."
   }),
 
-  "C2.1-T#174": overlay({
+  "C2.1-T#167": overlay({
     lessonTitle: "C2.1 Basic Rules for Limits at Infinity",
     lessonBodyLatex:
       "\\lim_{x\\to\\infty}(f(x)+g(x))=\\lim_{x\\to\\infty}f(x)+\\lim_{x\\to\\infty}g(x)",
@@ -55,7 +44,7 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The limit is $7$."
   }),
 
-  "C2.1-T#175": overlay({
+  "C2.1-T#168": overlay({
     lessonTitle: "C2.1 Pinching Theorem at Infinity",
     lessonBodyLatex:
       "g(x)\\le f(x)\\le h(x),\\quad \\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L",
@@ -72,7 +61,7 @@ export const C2_AUTHORED_OVERLAYS = {
       "By the pinching theorem, $\\lim_{x\\to\\infty}\\frac{\\sin x}{x}=0$."
   }),
 
-  "C2.1-T#176": overlay({
+  "C2.1-T#169": overlay({
     lessonTitle: "C2.1 Rational Growth Comparisons",
     lessonBodyLatex: "\\lim_{x\\to\\infty}\\frac{a_nx^n+\\cdots}{b_mx^m+\\cdots}",
     lessonBodyMarkdown:
@@ -87,7 +76,7 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The limit is $\\frac25$."
   }),
 
-  "C2.1-T#177": overlay({
+  "C2.1-T#170": overlay({
     lessonTitle: "C2.1 Difference Forms and Rationalisation",
     lessonBodyLatex: "\\sqrt{x^2+x}-x",
     lessonBodyMarkdown:
@@ -103,12 +92,12 @@ export const C2_AUTHORED_OVERLAYS = {
       "The expression becomes $\\frac{1}{\\sqrt{1+1/x}+1}$, so the limit is $\\frac12$."
   }),
 
-  "C2.1-T#178": overlay({
+  "C2.1-T#171": overlay({
     lessonTitle: "C2.1 Indeterminate Forms",
     lessonBodyLatex:
       "\\frac{\\infty}{\\infty},\\quad \\infty-\\infty,\\quad \\frac{0}{0}",
     lessonBodyMarkdown:
-      "An indeterminate form is a warning that the limit laws do not yet decide the answer. Common forms in C2 include\n\n$$\\frac{\\infty}{\\infty},\\qquad \\infty-\\infty,\qquad \\frac00.$$\n\nThey do not all mean the same answer. They mean the expression must be simplified, compared, rationalised, factored, or squeezed before evaluation.",
+      "An indeterminate form is a warning that the limit laws do not yet decide the answer. Common forms in C2 include\n\n$$\\frac{\\infty}{\\infty},\\qquad \\infty-\\infty,\\qquad \\frac00.$$\n\nThey do not all mean the same answer. They mean the expression must be simplified, compared, rationalised, factored, or squeezed before evaluation.",
     workedExampleTitle: "Recognise before evaluating",
     promptMarkdown:
       "Explain why $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+1}-x\\right)$ should not be evaluated by saying $\\infty-\\infty=0$.",
@@ -121,7 +110,7 @@ export const C2_AUTHORED_OVERLAYS = {
       "The expression equals $\\frac{1}{\\sqrt{x^2+1}+x}$ and tends to $0$."
   }),
 
-  "C2.1-H#179": overlay({
+  "C2.1-H#172": overlay({
     lessonTitle: "C2.1 Theorem Family for Infinity Limits",
     lessonBodyLatex: "\\lim_{x\\to\\infty}f(x)=L,\\quad \\lim_{x\\to\\infty}g(x)=M",
     lessonBodyMarkdown:
@@ -137,7 +126,7 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The limit is $0$ by the pinching theorem."
   }),
 
-  "C2.1-C#180": overlay({
+  "C2.1-C#173": overlay({
     lessonTitle: "C2.1 Worked Limit Patterns at Infinity",
     lessonBodyLatex:
       "\\text{dominant terms}\\quad\\text{rationalisation}\\quad\\text{pinching}",
@@ -153,12 +142,21 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The limit is $0$ by pinching."
   }),
 
-  "C2.2-D#181": overlay({
+  "C2.2-D#174": overlay({
     lessonTitle: "C2.2 Epsilon-M Definition of a Limit at Infinity",
     lessonBodyLatex:
       "\\forall\\epsilon>0\\ \\exists M\\ \\forall x>M:\\ |f(x)-L|<\\epsilon",
     lessonBodyMarkdown:
-      "The formal definition says that $f(x)$ tends to $L$ as $x\\to\\infty$ when every requested vertical tolerance can be met by going far enough to the right:\n\n$$\\forall\\epsilon>0\\ \\exists M\\ \\text{such that}\\ x>M\\Rightarrow |f(x)-L|<\\epsilon.$$\n\nThe number $M$ may depend on $\\epsilon$. Smaller $\\epsilon$ usually requires larger $M$.",
+      "Formal limit proofs are just manufacturing tolerance contracts.\n\n" +
+      "Epsilon is the strict error margin your customer demands on the final product.\n\n" +
+      "The threshold $M$ is the input cut-off you calibrate to: pick it far enough out and every later input stays in spec.\n\n" +
+      "Calibrate it correctly and the system can never breach the customer's accepted error threshold.\n\n" +
+      "$$\\forall\\epsilon>0\\ \\exists M\\ \\text{such that}\\ x>M\\Rightarrow|f(x)-L|<\\epsilon.$$\n\n" +
+      "The contract reads in that order — the customer names $\\epsilon$ first, then you find a threshold that honours it.\n\n" +
+      "When you type the conditions, use the exact comparison operators `<`, `>`, `<=`, `>=`, and wrap distances in `abs(...)` for absolute-value boundaries.\n\n" +
+      "This is the same discipline as holding a machined part inside its quality-control tolerance band.",
+    visualDirective:
+      "Adjust the epsilon error-margin slider on the vertical axis to shrink the target output band. Watch the delta safety-zone automatically tighten on the horizontal axis to guarantee the signal stays within specification.",
     workedExampleTitle: "Decode the quantifiers",
     promptMarkdown:
       "In the definition of $\\lim_{x\\to\\infty}f(x)=L$, what must be true after $x>M$?",
@@ -170,7 +168,7 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The required inequality is $|f(x)-L|<\\epsilon$."
   }),
 
-  "C2.2-C#182": overlay({
+  "C2.2-C#175": overlay({
     lessonTitle: "C2.2 Geometric Meaning of Epsilon Bands",
     lessonBodyLatex: "L-\\epsilon<f(x)<L+\\epsilon",
     lessonBodyMarkdown:
@@ -186,11 +184,20 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "A valid threshold is $M=100$."
   }),
 
-  "C2.3-P#183": overlay({
+  "C2.3-P#176": overlay({
     lessonTitle: "C2.3 Proving Limits from the Definition",
     lessonBodyLatex: "|f(x)-L|<\\epsilon",
     lessonBodyMarkdown:
-      "An epsilon-M proof works backwards first and then presents the argument forwards. Begin with $|f(x)-L|<\\epsilon$, manipulate it until it is guaranteed by a condition of the form $x>M$, then choose such an $M$. The final proof starts: let $\\epsilon>0$ be given.",
+      "A limit proof is you signing the tolerance contract and proving you can meet it.\n\n" +
+      "Epsilon is the error margin the customer hands you; you do not get to choose it.\n\n" +
+      "Your job is to calibrate the input safety-zone — the threshold — that guarantees the output never breaches that margin.\n\n" +
+      "$$|f(x)-L|<\\epsilon.$$\n\n" +
+      "Work it backwards first: start from the demanded inequality and reduce it to a plain condition on the input.\n\n" +
+      "Then present it forwards — let $\\epsilon>0$ be given, name the threshold, and show the margin always holds.\n\n" +
+      "Type every comparison with the exact operators `<`, `>`, `<=`, `>=`, and format distance bounds as `abs(...)`.\n\n" +
+      "That is precisely how an engineer certifies a process will stay inside spec for every part it produces.",
+    visualDirective:
+      "Adjust the epsilon error-margin slider on the vertical axis to shrink the target output band. Watch the delta safety-zone automatically tighten on the horizontal axis to guarantee the signal stays within specification.",
     workedExampleTitle: "Prove a reciprocal limit",
     promptMarkdown: "Prove $\\lim_{x\\to\\infty}\\frac1x=0$.",
     stepsMarkdown: [
@@ -201,7 +208,7 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Choose $M=1/\\epsilon$. If $x>M$, then $|1/x-0|<\\epsilon$."
   }),
 
-  "C2.3-C#184": overlay({
+  "C2.3-C#177": overlay({
     lessonTitle: "C2.3 Constructing Epsilon-M Proofs",
     lessonBodyLatex: "M=\\max\\{1,1/\\epsilon\\}",
     lessonBodyMarkdown:
@@ -216,11 +223,21 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "If $x>M$, then $\\left|\\frac{2}{x+1}-0\\right|<\\epsilon$."
   }),
 
-  "C2.4-P#185": overlay({
+  "C2.4-P#178": overlay({
     lessonTitle: "C2.4 Proofs of Basic Limit Laws",
     lessonBodyLatex: "\\frac{\\epsilon}{2}+\\frac{\\epsilon}{2}=\\epsilon",
     lessonBodyMarkdown:
-      "The MATH1141 proof version of the limit laws is mostly about splitting the requested error. For a sum, make each part smaller than $\\epsilon/2$:\n\n$$|f(x)+g(x)-(L+M)|\\le |f(x)-L|+|g(x)-M|.$$\n\nThen choose a threshold large enough for both estimates to hold.",
+      "Picture tracking a chaotic, highly erratic signal wave through a narrow canyon.\n\n" +
+      "The squeeze theorem traps that unpredictable signal between two unyielding guide rails.\n\n" +
+      "A rigid concrete ceiling function sits above it, and a solid floor function sits below it.\n\n" +
+      "When those two outer boundaries compress together and pinch at a single doorway, the trapped signal has no structural choice.\n\n" +
+      "It is forced through that exact same coordinate gate.\n\n" +
+      "$$g(x)\\le f(x)\\le h(x),\\quad \\lim g=\\lim h=L\\ \\Rightarrow\\ \\lim f=L.$$\n\n" +
+      "When you type a squeezed expression, keep the algebra parser-safe — use an explicit `*` for every multiplication and write square roots as `sqrt(...)`.\n\n" +
+      "Format the bounding constraints cleanly with `<=` and `>=` so the inequality chain reads correctly.\n\n" +
+      "This trapping idea is useful whenever a quantity is hard to compute directly but easy to bound above and below by two simpler quantities that meet at the same value.",
+    visualDirective:
+      "Drag the domain selector forward along the timeline. Watch how the golden ceiling function and the dark blue floor function aggressively pinch inward. See how the chaotic, oscillating wave is completely starved of space until it is physically crushed into the target coordinate gate.",
     workedExampleTitle: "Prove the sum law structure",
     promptMarkdown:
       "If $f(x)\\to L$ and $g(x)\\to M$ as $x\\to\\infty$, outline why $f(x)+g(x)\\to L+M$.",
@@ -233,7 +250,7 @@ export const C2_AUTHORED_OVERLAYS = {
       "The total error is less than $\\epsilon/2+\\epsilon/2=\\epsilon$."
   }),
 
-  "C2.4-H#186": overlay({
+  "C2.4-H#179": overlay({
     lessonTitle: "C2.4 Algebraic Limit Laws and Order Law",
     lessonBodyLatex:
       "\\lim(f\\pm g)=L\\pm M,\\quad \\lim(fg)=LM,\\quad \\lim\\frac fg=\\frac LM",
@@ -250,12 +267,21 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "More information is needed; the quotient law alone is invalid."
   }),
 
-  "C2.5-D#187": overlay({
+  "C2.5-D#180": overlay({
     lessonTitle: "C2.5 One-Sided, Two-Sided, and Continuity Limits",
     lessonBodyLatex:
       "\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)",
     lessonBodyMarkdown:
-      "A right-hand limit approaches $a$ through values $x>a$, and a left-hand limit approaches through values $x<a$. A two-sided limit exists exactly when both one-sided limits exist and are equal:\n\n$$\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x).$$\n\nContinuity adds the actual function value: the limit must equal $f(a)$.",
+      "An indeterminate form like 0/0 is an unresolved drag race.\n\n" +
+      "The numerator is trying to collapse the system to zero while the denominator is trying to blow it wide open.\n\n" +
+      "To resolve it, you inspect the bridge joints of the function.\n\n" +
+      "The path approaching from the left hemisphere and the path approaching from the right hemisphere must target the exact same height.\n\n" +
+      "$$\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x).$$\n\n" +
+      "If the two approaches miss each other, the bridge snaps — a step-discontinuity opens at the joint.\n\n" +
+      "Declare the directional approach explicitly, and output the raw word `undefined` when the left and right trajectories fail to match.\n\n" +
+      "This is exactly how engineers test a structural joint or a switching circuit for a clean, continuous connection.",
+    visualDirective:
+      "Activate the left-hand and right-hand approach sliders independently. Notice how the left track and the right track target completely mismatched coordinate heights at the joint boundary, causing the structural connection to fail.",
     workedExampleTitle: "Compare one-sided limits",
     promptMarkdown:
       "For $f(x)=\\begin{cases}1,&x<0\\\\2,&x\\ge0\\end{cases}$, decide whether $\\lim_{x\\to0}f(x)$ exists.",
@@ -267,7 +293,7 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The two-sided limit does not exist."
   }),
 
-  "C2.5-T#188": overlay({
+  "C2.5-T#181": overlay({
     lessonTitle: "C2.5 Left-Hand, Right-Hand, and Two-Sided Limits",
     lessonBodyLatex: "\\lim_{x\\to a^-}f(x),\\quad \\lim_{x\\to a^+}f(x)",
     lessonBodyMarkdown:
@@ -283,7 +309,7 @@ export const C2_AUTHORED_OVERLAYS = {
       "$\\lim_{x\\to0^+}|x|/x=1$, $\\lim_{x\\to0^-}|x|/x=-1$, so the two-sided limit does not exist."
   }),
 
-  "C2.5-T#189": overlay({
+  "C2.5-T#182": overlay({
     lessonTitle: "C2.5 Limits and Continuous Functions",
     lessonBodyLatex: "\\lim_{x\\to a}f(x)=f(a)",
     lessonBodyMarkdown:
@@ -298,7 +324,7 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The limit is $10$."
   }),
 
-  "C2.5-T#190": overlay({
+  "C2.5-T#183": overlay({
     lessonTitle: "C2.5 Rules for Limits at a Point",
     lessonBodyLatex:
       "\\lim_{x\\to a}(f(x)g(x))=\\left(\\lim_{x\\to a}f(x)\\right)\\left(\\lim_{x\\to a}g(x)\\right)",
@@ -315,7 +341,7 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The limit is $\\frac{4-2}{2}=1$."
   }),
 
-  "C2.5-H#191": overlay({
+  "C2.5-H#184": overlay({
     lessonTitle: "C2.5 Composition, Substitution, and Pinching at a Point",
     lessonBodyLatex:
       "g(x)\\le f(x)\\le h(x),\\quad \\lim_{x\\to a}g(x)=\\lim_{x\\to a}h(x)=L",
@@ -331,7 +357,7 @@ export const C2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The limit is $0$ by the pinching theorem."
   }),
 
-  "C2.5-C#192": overlay({
+  "C2.5-C#185": overlay({
     lessonTitle: "C2.5 Worked Point-Limit Examples",
     lessonBodyLatex: "\\frac{x^2-1}{x-1}=x+1\\quad(x\\ne1)",
     lessonBodyMarkdown:
@@ -347,11 +373,20 @@ export const C2_AUTHORED_OVERLAYS = {
       "The limit is $2$, even though the original expression is undefined at $x=1$."
   }),
 
-  "C2.6-A#193": overlay({
+  "C2.6-A#186": overlay({
     lessonTitle: "C2.6 Maple Syntax for Limit Exploration",
     lessonBodyLatex: "\\texttt{limit}(f(x),x=a)",
     lessonBodyMarkdown:
-      "Maple-style limit work supports the hand method. Use commands such as\n\n$$\\texttt{limit}(1/x,x=\\texttt{infinity})$$\n\nand one-sided commands such as\n\n$$\\texttt{limit}(f(x),x=a,\\texttt{left}).$$\n\nA graph can suggest the answer, but the exam solution still needs the correct limit law, one-sided check, simplification, or theorem.",
+      "The Maple limit engine is a rigid execution terminal.\n\n" +
+      "It does not guess your intent.\n\n" +
+      "You must explicitly tell the engine which variable is moving.\n\n" +
+      "You must state where that variable is targeting.\n\n" +
+      "And you must say whether the approach is restricted to one directional hemisphere.\n\n" +
+      "$$\\texttt{limit}(f(x),x=a)\\quad\\text{and}\\quad \\texttt{limit}(f(x),x=a,\\texttt{left}).$$\n\n" +
+      "Type the target as `infinity` for an unbounded limit, and add `left` or `right` to lock the approach to one side.\n\n" +
+      "This is the same precision that lets engineers automate limit and stability checks inside symbolic scripting tools.",
+    visualDirective:
+      "Review the syntax macro chart below. Practice formatting directional limits and indeterminate fractions inside the interactive code console before pushing the script to the evaluator.",
     workedExampleTitle: "Pair software output with reasoning",
     promptMarkdown:
       "What should you check after software reports a two-sided limit for a piecewise expression?",
@@ -364,12 +399,21 @@ export const C2_AUTHORED_OVERLAYS = {
       "For C2, software is useful only when paired with one-sided and domain reasoning."
   }),
 
-  "C2.P-Q#194": overlay({
+  "C2.P-Q#187": overlay({
     lessonTitle: "C2.P Chapter 2 Exam Practice Checklist",
     lessonBodyLatex:
       "\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}",
     lessonBodyMarkdown:
-      "A reliable C2 practice workflow is\n\n$$\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}.$$\n\nFirst identify the form: infinity limit, point limit, one-sided limit, indeterminate form, or proof. Then choose the method: dominant terms, rationalisation, cancellation, pinching, limit law, continuity, or epsilon-M proof. Finally check theorem hypotheses before writing the final value.",
+      "Real engineering limits do not happen in isolation.\n\n" +
+      "Chapter 2 practice is a capstone synthesis space.\n\n" +
+      "Steady-state asymptotes, structural tolerance proofs, and piecewise bridge joints all collide here.\n\n" +
+      "Together they evaluate the absolute stability of a complex system.\n\n" +
+      "$$\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}.$$\n\n" +
+      "Name the form first — infinity limit, point limit, one-sided limit, indeterminate form, or proof — then pick the matching method.\n\n" +
+      "Keep your terminal entries exact: `infinity` with no spaces, `abs(...)` for distances, `<=` and `>=` for bounds, and `undefined` when a limit genuinely breaks.\n\n" +
+      "This is how an engineer maps the full operational envelope of a system before signing off on it.",
+    visualDirective:
+      "Utilize the master telemetry canvas below to cross-examine how the limits at infinity and the local point discontinuities interact to map the entire operational envelope of the function.",
     workedExampleTitle: "Classify a mixed limit problem",
     promptMarkdown:
       "Describe the method for $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+x}-x\\right)$.",

@@ -40,13 +40,11 @@ VALID_TAG_PATTERN = re.compile(
 )
 
 EXPECTED_CHAPTER_CODES = {
-    "A0",
     "A1",
     "A2",
     "A3",
     "A4",
     "A5",
-    "C0",
     "C1",
     "C2",
     "C3",
@@ -78,7 +76,7 @@ EXPECTED_REVISION_HEADINGS = {
     "Answers for Revision Questions",
 }
 
-EXPECTED_REVISION_CODES = {f"R{index}" for index in range(1, 15)}
+EXPECTED_REVISION_CODES = {f"R{index}" for index in range(1, 14)}
 
 STRUCTURE_MARKER_MINIMUMS = {
     "Algebra notes": {

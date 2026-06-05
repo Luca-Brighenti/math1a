@@ -44,7 +44,7 @@ export function ImplicitDifferentiationWidget() {
         <p>
           Implicit differentiation treats <InlineMath latex="y" /> as a function of{" "}
           <InlineMath latex="x" />. That is why{" "}
-          <InlineMath latex="\\frac{d}{dx}(y^2)=2yy'" />.
+          <InlineMath latex={"\\frac{d}{dx}(y^2)=2yy'"} />.
         </p>
       }
       onAwardXp={widgetXp.award}

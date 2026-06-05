@@ -2,14 +2,14 @@ import type { ChapterContentBundle } from "../types";
 
 export const chapterContentBundle: ChapterContentBundle = {
   chapter: {
-    id: "00000001-0000-4000-8000-000000000008",
+    id: "00000001-0000-4000-8000-000000000006",
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     code: "C1",
     strand: "calculus",
     title: "Sets, Inequalities and Functions",
-    order: 8,
-    topicIds: ["00000002-0000-4000-8000-000000000008"],
+    order: 6,
+    topicIds: ["00000002-0000-4000-8000-000000000006"],
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -21,7 +21,7 @@ export const chapterContentBundle: ChapterContentBundle = {
     summary: "Full-course study track for Sets, Inequalities and Functions."
   },
   topic: {
-    id: "00000002-0000-4000-8000-000000000008",
+    id: "00000002-0000-4000-8000-000000000006",
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     code: "C1",
@@ -30,9 +30,16 @@ export const chapterContentBundle: ChapterContentBundle = {
     title: "Sets, Inequalities and Functions",
     summary:
       "natural, integer, rational, real intervals and set notation; subset relation. classify numbers; use interval and set-builder notation. algebraic inequalities, sign charts, rational inequalities, and interval solutions.",
-    order: 8,
-    prerequisiteTopicIds: ["00000002-0000-4000-8000-000000000007"],
+    order: 6,
+    prerequisiteTopicIds: [],
     subTopicIds: [
+      "00000003-0000-4000-8000-000000000145",
+      "00000003-0000-4000-8000-000000000146",
+      "00000003-0000-4000-8000-000000000147",
+      "00000003-0000-4000-8000-000000000148",
+      "00000003-0000-4000-8000-000000000149",
+      "00000003-0000-4000-8000-000000000150",
+      "00000003-0000-4000-8000-000000000151",
       "00000003-0000-4000-8000-000000000152",
       "00000003-0000-4000-8000-000000000153",
       "00000003-0000-4000-8000-000000000154",
@@ -46,14 +53,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       "00000003-0000-4000-8000-000000000162",
       "00000003-0000-4000-8000-000000000163",
       "00000003-0000-4000-8000-000000000164",
-      "00000003-0000-4000-8000-000000000165",
-      "00000003-0000-4000-8000-000000000166",
-      "00000003-0000-4000-8000-000000000167",
-      "00000003-0000-4000-8000-000000000168",
-      "00000003-0000-4000-8000-000000000169",
-      "00000003-0000-4000-8000-000000000170",
-      "00000003-0000-4000-8000-000000000171",
-      "00000003-0000-4000-8000-000000000172"
+      "00000003-0000-4000-8000-000000000165"
     ],
     sourceRefs: [
       {
@@ -66,15 +66,330 @@ export const chapterContentBundle: ChapterContentBundle = {
     masteryUnlockThreshold: 70,
     isExtension: false
   },
+  subLessons: [
+    {
+      id: "00000016-0000-4000-8000-000000000046",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.1",
+      title: "Sets of numbers",
+      summary:
+        "natural, integer, rational, real intervals and set notation; subset relation.",
+      order: 1,
+      lessonBlockIds: [
+        "00000004-0000-4000-8000-000000000145",
+        "00000004-0000-4000-8000-000000000146"
+      ],
+      workedExampleIds: [
+        "00000005-0000-4000-8000-000000000145",
+        "00000005-0000-4000-8000-000000000146"
+      ],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001441",
+        "00000007-0000-4000-8000-000000001442",
+        "00000007-0000-4000-8000-000000001443",
+        "00000007-0000-4000-8000-000000001444",
+        "00000007-0000-4000-8000-000000001445",
+        "00000007-0000-4000-8000-000000001451",
+        "00000007-0000-4000-8000-000000001452",
+        "00000007-0000-4000-8000-000000001453",
+        "00000007-0000-4000-8000-000000001454",
+        "00000007-0000-4000-8000-000000001455"
+      ],
+      quickCheckCount: 10
+    },
+    {
+      id: "00000016-0000-4000-8000-000000000047",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.2",
+      title: "Solving inequalities",
+      summary:
+        "algebraic inequalities, sign charts, rational inequalities, and interval solutions.",
+      order: 2,
+      lessonBlockIds: [
+        "00000004-0000-4000-8000-000000000147",
+        "00000004-0000-4000-8000-000000000148"
+      ],
+      workedExampleIds: [
+        "00000005-0000-4000-8000-000000000147",
+        "00000005-0000-4000-8000-000000000148"
+      ],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001461",
+        "00000007-0000-4000-8000-000000001462",
+        "00000007-0000-4000-8000-000000001463",
+        "00000007-0000-4000-8000-000000001464",
+        "00000007-0000-4000-8000-000000001465",
+        "00000007-0000-4000-8000-000000001471",
+        "00000007-0000-4000-8000-000000001472",
+        "00000007-0000-4000-8000-000000001473",
+        "00000007-0000-4000-8000-000000001474",
+        "00000007-0000-4000-8000-000000001475"
+      ],
+      quickCheckCount: 10
+    },
+    {
+      id: "00000016-0000-4000-8000-000000000048",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.3",
+      title: "Absolute values",
+      summary: "absolute value as distance and piecewise rule.",
+      order: 3,
+      lessonBlockIds: [
+        "00000004-0000-4000-8000-000000000149",
+        "00000004-0000-4000-8000-000000000150",
+        "00000004-0000-4000-8000-000000000151"
+      ],
+      workedExampleIds: [
+        "00000005-0000-4000-8000-000000000149",
+        "00000005-0000-4000-8000-000000000150",
+        "00000005-0000-4000-8000-000000000151"
+      ],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001481",
+        "00000007-0000-4000-8000-000000001482",
+        "00000007-0000-4000-8000-000000001483",
+        "00000007-0000-4000-8000-000000001484",
+        "00000007-0000-4000-8000-000000001485",
+        "00000007-0000-4000-8000-000000001491",
+        "00000007-0000-4000-8000-000000001492",
+        "00000007-0000-4000-8000-000000001493",
+        "00000007-0000-4000-8000-000000001494",
+        "00000007-0000-4000-8000-000000001495",
+        "00000007-0000-4000-8000-000000001501",
+        "00000007-0000-4000-8000-000000001502",
+        "00000007-0000-4000-8000-000000001503",
+        "00000007-0000-4000-8000-000000001504",
+        "00000007-0000-4000-8000-000000001505"
+      ],
+      quickCheckCount: 15
+    },
+    {
+      id: "00000016-0000-4000-8000-000000000049",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.4",
+      title: "Functions",
+      summary: "function, domain, codomain, range, real-valued function, composition.",
+      order: 4,
+      lessonBlockIds: [
+        "00000004-0000-4000-8000-000000000152",
+        "00000004-0000-4000-8000-000000000153"
+      ],
+      workedExampleIds: [
+        "00000005-0000-4000-8000-000000000152",
+        "00000005-0000-4000-8000-000000000153"
+      ],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001511",
+        "00000007-0000-4000-8000-000000001512",
+        "00000007-0000-4000-8000-000000001513",
+        "00000007-0000-4000-8000-000000001514",
+        "00000007-0000-4000-8000-000000001515",
+        "00000007-0000-4000-8000-000000001521",
+        "00000007-0000-4000-8000-000000001522",
+        "00000007-0000-4000-8000-000000001523",
+        "00000007-0000-4000-8000-000000001524",
+        "00000007-0000-4000-8000-000000001525"
+      ],
+      quickCheckCount: 10
+    },
+    {
+      id: "00000016-0000-4000-8000-000000000050",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.5",
+      title: "Polynomials and rational functions",
+      summary: "polynomial function; rational function.",
+      order: 5,
+      lessonBlockIds: [
+        "00000004-0000-4000-8000-000000000154",
+        "00000004-0000-4000-8000-000000000155"
+      ],
+      workedExampleIds: [
+        "00000005-0000-4000-8000-000000000154",
+        "00000005-0000-4000-8000-000000000155"
+      ],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001531",
+        "00000007-0000-4000-8000-000000001532",
+        "00000007-0000-4000-8000-000000001533",
+        "00000007-0000-4000-8000-000000001534",
+        "00000007-0000-4000-8000-000000001535",
+        "00000007-0000-4000-8000-000000001541",
+        "00000007-0000-4000-8000-000000001542",
+        "00000007-0000-4000-8000-000000001543",
+        "00000007-0000-4000-8000-000000001544",
+        "00000007-0000-4000-8000-000000001545"
+      ],
+      quickCheckCount: 10
+    },
+    {
+      id: "00000016-0000-4000-8000-000000000051",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.6",
+      title: "Trigonometric functions",
+      summary:
+        "sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values.",
+      order: 6,
+      lessonBlockIds: [
+        "00000004-0000-4000-8000-000000000156",
+        "00000004-0000-4000-8000-000000000157",
+        "00000004-0000-4000-8000-000000000158"
+      ],
+      workedExampleIds: [
+        "00000005-0000-4000-8000-000000000156",
+        "00000005-0000-4000-8000-000000000157",
+        "00000005-0000-4000-8000-000000000158"
+      ],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001551",
+        "00000007-0000-4000-8000-000000001552",
+        "00000007-0000-4000-8000-000000001553",
+        "00000007-0000-4000-8000-000000001554",
+        "00000007-0000-4000-8000-000000001555",
+        "00000007-0000-4000-8000-000000001561",
+        "00000007-0000-4000-8000-000000001562",
+        "00000007-0000-4000-8000-000000001563",
+        "00000007-0000-4000-8000-000000001564",
+        "00000007-0000-4000-8000-000000001565",
+        "00000007-0000-4000-8000-000000001571",
+        "00000007-0000-4000-8000-000000001572",
+        "00000007-0000-4000-8000-000000001573",
+        "00000007-0000-4000-8000-000000001574",
+        "00000007-0000-4000-8000-000000001575"
+      ],
+      quickCheckCount: 15
+    },
+    {
+      id: "00000016-0000-4000-8000-000000000052",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.7",
+      title: "Elementary functions",
+      summary:
+        "algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions.",
+      order: 7,
+      lessonBlockIds: ["00000004-0000-4000-8000-000000000159"],
+      workedExampleIds: ["00000005-0000-4000-8000-000000000159"],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001581",
+        "00000007-0000-4000-8000-000000001582",
+        "00000007-0000-4000-8000-000000001583",
+        "00000007-0000-4000-8000-000000001584",
+        "00000007-0000-4000-8000-000000001585"
+      ],
+      quickCheckCount: 5
+    },
+    {
+      id: "00000016-0000-4000-8000-000000000053",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.8",
+      title: "Implicitly defined functions",
+      summary: "implicit relation and implicitly defined function.",
+      order: 8,
+      lessonBlockIds: [
+        "00000004-0000-4000-8000-000000000160",
+        "00000004-0000-4000-8000-000000000161"
+      ],
+      workedExampleIds: [
+        "00000005-0000-4000-8000-000000000160",
+        "00000005-0000-4000-8000-000000000161"
+      ],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001591",
+        "00000007-0000-4000-8000-000000001592",
+        "00000007-0000-4000-8000-000000001593",
+        "00000007-0000-4000-8000-000000001594",
+        "00000007-0000-4000-8000-000000001595",
+        "00000007-0000-4000-8000-000000001601",
+        "00000007-0000-4000-8000-000000001602",
+        "00000007-0000-4000-8000-000000001603",
+        "00000007-0000-4000-8000-000000001604",
+        "00000007-0000-4000-8000-000000001605"
+      ],
+      quickCheckCount: 10
+    },
+    {
+      id: "00000016-0000-4000-8000-000000000054",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.9",
+      title: "Continuous functions",
+      summary: "intuitive and formal continuity at a point and on a domain.",
+      order: 9,
+      lessonBlockIds: [
+        "00000004-0000-4000-8000-000000000162",
+        "00000004-0000-4000-8000-000000000163"
+      ],
+      workedExampleIds: [
+        "00000005-0000-4000-8000-000000000162",
+        "00000005-0000-4000-8000-000000000163"
+      ],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001611",
+        "00000007-0000-4000-8000-000000001612",
+        "00000007-0000-4000-8000-000000001613",
+        "00000007-0000-4000-8000-000000001614",
+        "00000007-0000-4000-8000-000000001615",
+        "00000007-0000-4000-8000-000000001621",
+        "00000007-0000-4000-8000-000000001622",
+        "00000007-0000-4000-8000-000000001623",
+        "00000007-0000-4000-8000-000000001624",
+        "00000007-0000-4000-8000-000000001625"
+      ],
+      quickCheckCount: 10
+    },
+    {
+      id: "00000016-0000-4000-8000-000000000055",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.10",
+      title: "Maple notes",
+      summary:
+        "Maple syntax for functions, inequalities, plotting, and symbolic manipulation.",
+      order: 10,
+      lessonBlockIds: ["00000004-0000-4000-8000-000000000164"],
+      workedExampleIds: ["00000005-0000-4000-8000-000000000164"],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001631",
+        "00000007-0000-4000-8000-000000001632",
+        "00000007-0000-4000-8000-000000001633"
+      ],
+      quickCheckCount: 3
+    },
+    {
+      id: "00000016-0000-4000-8000-000000000056",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      code: "C1.P",
+      title: "Problems for Chapter 1",
+      summary:
+        "sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple.",
+      order: 11,
+      lessonBlockIds: ["00000004-0000-4000-8000-000000000165"],
+      workedExampleIds: ["00000005-0000-4000-8000-000000000165"],
+      questionIds: [
+        "00000007-0000-4000-8000-000000001641",
+        "00000007-0000-4000-8000-000000001642",
+        "00000007-0000-4000-8000-000000001643"
+      ],
+      quickCheckCount: 3
+    }
+  ],
   subTopics: [
     {
-      id: "00000003-0000-4000-8000-000000000152",
+      id: "00000003-0000-4000-8000-000000000145",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.1-D",
       title: "Definitions: natural, integer, rational, real intervals and set notation",
-      order: 152,
+      order: 145,
       contentType: "definition",
       interactivityCandidate: "match",
       priority: 1,
@@ -87,23 +402,23 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001511",
-        "00000007-0000-4000-8000-000000001512",
-        "00000007-0000-4000-8000-000000001513",
-        "00000007-0000-4000-8000-000000001514",
-        "00000007-0000-4000-8000-000000001515"
+        "00000007-0000-4000-8000-000000001441",
+        "00000007-0000-4000-8000-000000001442",
+        "00000007-0000-4000-8000-000000001443",
+        "00000007-0000-4000-8000-000000001444",
+        "00000007-0000-4000-8000-000000001445"
       ],
       lessonMarkdown:
-        "What this means:\nCalculus works on real numbers, so Chapter 1 starts with set notation. The usual number systems are nested as\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}.$$\n\nIntervals describe parts of the real line. Parentheses exclude endpoints, brackets include endpoints, and rays use $\\infty$ only as a direction symbol, never as an endpoint that belongs to the set.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
+        "What this means:\nA set is simply a collection of objects that meet a strict membership rule.\n\nThink of it as a security clearance group or a network membership roster.\n\nA union is an inclusive guest list — if you are on roster A OR roster B, you pass through the gate.\n\nAn intersection is a dual-factor authentication check — you must simultaneously exist on BOTH lists to clear security.\n\n$$A\\cup B\\ \\text{means OR},\\qquad A\\cap B\\ \\text{means AND}.$$\n\nIf the intersection is empty, the two sets have no elements in common.\n\nWhen you type a solution, write a union with a capital 'U', and keep interval brackets exact — parentheses exclude an endpoint and square brackets include it.\n\nA typed answer for two separated regions looks like `(-infinity, 0) U (1, infinity)`.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000153",
+      id: "00000003-0000-4000-8000-000000000146",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.1-C",
       title: "Worked examples: classify numbers",
-      order: 153,
+      order: 146,
       contentType: "computation",
       interactivityCandidate: "compute",
       priority: 1,
@@ -116,24 +431,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001521",
-        "00000007-0000-4000-8000-000000001522",
-        "00000007-0000-4000-8000-000000001523",
-        "00000007-0000-4000-8000-000000001524",
-        "00000007-0000-4000-8000-000000001525"
+        "00000007-0000-4000-8000-000000001451",
+        "00000007-0000-4000-8000-000000001452",
+        "00000007-0000-4000-8000-000000001453",
+        "00000007-0000-4000-8000-000000001454",
+        "00000007-0000-4000-8000-000000001455"
       ],
       lessonMarkdown:
         "What this means:\nA subset relation $A\\subseteq B$ means every element of $A$ is also an element of $B$. For interval and set-builder questions, translate both directions: from inequalities to intervals and from intervals back to inequalities.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000154",
+      id: "00000003-0000-4000-8000-000000000147",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.2-T",
       title:
         "Topic: algebraic inequalities, sign charts, rational inequalities, and interval solutions",
-      order: 154,
+      order: 147,
       contentType: "definition",
       interactivityCandidate: "match",
       priority: 1,
@@ -146,23 +461,23 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001531",
-        "00000007-0000-4000-8000-000000001532",
-        "00000007-0000-4000-8000-000000001533",
-        "00000007-0000-4000-8000-000000001534",
-        "00000007-0000-4000-8000-000000001535"
+        "00000007-0000-4000-8000-000000001461",
+        "00000007-0000-4000-8000-000000001462",
+        "00000007-0000-4000-8000-000000001463",
+        "00000007-0000-4000-8000-000000001464",
+        "00000007-0000-4000-8000-000000001465"
       ],
       lessonMarkdown:
-        "What this means:\nTo solve polynomial or rational inequalities, move all terms to one side, factor, mark critical points, and test signs on the intervals. For rational inequalities, zeros of the denominator are break points but are never included in the solution set.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
+        "What this means:\nTo solve an inequality like $\\frac{x-3}{x+1}\\ge0$, you find where the expression is positive, negative, or zero. The key fact: a fraction is positive when the top and bottom share the same sign, and negative when their signs differ.\n\nA sign chart is an engineering sensor array.\n\nIt tracks exactly where your system crosses from a stable positive state into a negative failure zone.\n\n$$\\frac{x-3}{x+1}\\ge0.$$\n\nWhen you type the answer, write infinities with no spaces as `infinity` and `-infinity`.\n\nUse an open parenthesis at any denominator-zero boundary so the error point is excluded, like `(-infinity, -1) U [3, infinity)`.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000155",
+      id: "00000003-0000-4000-8000-000000000148",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.2-C",
       title: "Worked examples: solve polynomial and rational inequalities",
-      order: 155,
+      order: 148,
       contentType: "computation",
       interactivityCandidate: "compute",
       priority: 1,
@@ -175,23 +490,23 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001541",
-        "00000007-0000-4000-8000-000000001542",
-        "00000007-0000-4000-8000-000000001543",
-        "00000007-0000-4000-8000-000000001544",
-        "00000007-0000-4000-8000-000000001545"
+        "00000007-0000-4000-8000-000000001471",
+        "00000007-0000-4000-8000-000000001472",
+        "00000007-0000-4000-8000-000000001473",
+        "00000007-0000-4000-8000-000000001474",
+        "00000007-0000-4000-8000-000000001475"
       ],
       lessonMarkdown:
         "What this means:\nA rational inequality combines zeros and exclusions. The numerator controls where the expression is zero; the denominator controls where the expression is undefined. Use a sign chart and include a critical point only if the expression is defined there and the inequality allows equality.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000156",
+      id: "00000003-0000-4000-8000-000000000149",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.3-D",
       title: "Definitions: absolute value as distance and piecewise rule",
-      order: 156,
+      order: 149,
       contentType: "definition",
       interactivityCandidate: "match",
       priority: 1,
@@ -204,24 +519,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001551",
-        "00000007-0000-4000-8000-000000001552",
-        "00000007-0000-4000-8000-000000001553",
-        "00000007-0000-4000-8000-000000001554",
-        "00000007-0000-4000-8000-000000001555"
+        "00000007-0000-4000-8000-000000001481",
+        "00000007-0000-4000-8000-000000001482",
+        "00000007-0000-4000-8000-000000001483",
+        "00000007-0000-4000-8000-000000001484",
+        "00000007-0000-4000-8000-000000001485"
       ],
       lessonMarkdown:
         "What this means:\nThe absolute value $|x|$ is the distance from $x$ to $0$ on the real line. Algebraically,\n\n$$|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0.\\end{cases}$$\n\nFor $|x-a|$, read it as the distance from $x$ to $a$.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000157",
+      id: "00000003-0000-4000-8000-000000000150",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.3-H",
       title:
         "Theorem/proposition family: absolute-value algebra and inequality properties used to solve absolute-value pro...",
-      order: 157,
+      order: 150,
       contentType: "theorem",
       interactivityCandidate: "match",
       priority: 1,
@@ -234,23 +549,23 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001561",
-        "00000007-0000-4000-8000-000000001562",
-        "00000007-0000-4000-8000-000000001563",
-        "00000007-0000-4000-8000-000000001564",
-        "00000007-0000-4000-8000-000000001565"
+        "00000007-0000-4000-8000-000000001491",
+        "00000007-0000-4000-8000-000000001492",
+        "00000007-0000-4000-8000-000000001493",
+        "00000007-0000-4000-8000-000000001494",
+        "00000007-0000-4000-8000-000000001495"
       ],
       lessonMarkdown:
         "What this means:\nUseful absolute-value facts include\n\n$$|xy|=|x||y|,\\qquad |x/y|=|x|/|y|\\ (y\\neq0),\\qquad |x|<a\\iff -a<x<a\\quad(a>0).$$\n\nFor $|x|>a$, the solution splits into two rays.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000158",
+      id: "00000003-0000-4000-8000-000000000151",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.3-C",
       title: "Worked examples: solve absolute-value inequalities and equations",
-      order: 158,
+      order: 151,
       contentType: "computation",
       interactivityCandidate: "compute",
       priority: 1,
@@ -263,24 +578,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001571",
-        "00000007-0000-4000-8000-000000001572",
-        "00000007-0000-4000-8000-000000001573",
-        "00000007-0000-4000-8000-000000001574",
-        "00000007-0000-4000-8000-000000001575"
+        "00000007-0000-4000-8000-000000001501",
+        "00000007-0000-4000-8000-000000001502",
+        "00000007-0000-4000-8000-000000001503",
+        "00000007-0000-4000-8000-000000001504",
+        "00000007-0000-4000-8000-000000001505"
       ],
       lessonMarkdown:
         "What this means:\nFor absolute-value equations, first check that the right side is non-negative. Then split $|f(x)|=a$ into $f(x)=a$ or $f(x)=-a$. For inequalities, decide whether the answer is an interval around the centre or two outer intervals.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000159",
+      id: "00000003-0000-4000-8000-000000000152",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.4-D",
       title:
         "Definitions: function, domain, codomain, range, real-valued function, composition",
-      order: 159,
+      order: 152,
       contentType: "definition",
       interactivityCandidate: "match",
       priority: 1,
@@ -293,23 +608,23 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001581",
-        "00000007-0000-4000-8000-000000001582",
-        "00000007-0000-4000-8000-000000001583",
-        "00000007-0000-4000-8000-000000001584",
-        "00000007-0000-4000-8000-000000001585"
+        "00000007-0000-4000-8000-000000001511",
+        "00000007-0000-4000-8000-000000001512",
+        "00000007-0000-4000-8000-000000001513",
+        "00000007-0000-4000-8000-000000001514",
+        "00000007-0000-4000-8000-000000001515"
       ],
       lessonMarkdown:
-        "What this means:\nA function $f:A\\to B$ assigns every input in the domain $A$ exactly one output in the codomain $B$. The range is the set of outputs actually attained. A formula alone is not the whole function: the domain matters. Composition $f\\circ g$ is defined by $(f\\circ g)(x)=f(g(x))$ where the output of $g$ is allowed as an input to $f$.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
+        "What this means:\nA function is a hardcoded data-processing factory — a deterministic assembly line.\n\nThe domain is the complete set of raw materials the factory can safely ingest at the intake valve.\n\nSome inputs jam the machines — no negative numbers into a square-root line, no zeros into a division press.\n\nThe range is the catalog of completed products — the vertical coordinate heights that actually roll out of the exit gate.\n\n$$f:A\\to B,\\qquad \\text{domain }A,\\quad \\text{range}\\subseteq B.$$\n\nWhen you type a function, make every operator explicit — use `*` for multiplication and `^` for powers.\n\nWrite roots cleanly as `sqrt(...)` so the parser reads them correctly.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000160",
+      id: "00000003-0000-4000-8000-000000000153",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.4-C",
       title: "Worked examples: determine domains/ranges",
-      order: 160,
+      order: 153,
       contentType: "computation",
       interactivityCandidate: "plot",
       priority: 1,
@@ -322,23 +637,23 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001591",
-        "00000007-0000-4000-8000-000000001592",
-        "00000007-0000-4000-8000-000000001593",
-        "00000007-0000-4000-8000-000000001594",
-        "00000007-0000-4000-8000-000000001595"
+        "00000007-0000-4000-8000-000000001521",
+        "00000007-0000-4000-8000-000000001522",
+        "00000007-0000-4000-8000-000000001523",
+        "00000007-0000-4000-8000-000000001524",
+        "00000007-0000-4000-8000-000000001525"
       ],
       lessonMarkdown:
         "What this means:\nDomain questions ask where a formula makes real-valued sense. Denominators cannot be zero, even roots need non-negative radicands, logarithms need positive arguments, and compositions inherit restrictions from both functions.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000161",
+      id: "00000003-0000-4000-8000-000000000154",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.5-D",
       title: "Definitions: polynomial function",
-      order: 161,
+      order: 154,
       contentType: "definition",
       interactivityCandidate: "match",
       priority: 1,
@@ -351,24 +666,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001601",
-        "00000007-0000-4000-8000-000000001602",
-        "00000007-0000-4000-8000-000000001603",
-        "00000007-0000-4000-8000-000000001604",
-        "00000007-0000-4000-8000-000000001605"
+        "00000007-0000-4000-8000-000000001531",
+        "00000007-0000-4000-8000-000000001532",
+        "00000007-0000-4000-8000-000000001533",
+        "00000007-0000-4000-8000-000000001534",
+        "00000007-0000-4000-8000-000000001535"
       ],
       lessonMarkdown:
         "What this means:\nA polynomial function is built from non-negative integer powers of $x$. A rational function is a quotient of polynomials,\n\n$$f(x)=\\frac{p(x)}{q(x)},$$\n\nwith domain restricted by $q(x)\\neq0$. Polynomial domains are usually all real numbers; rational-function domains must exclude denominator zeros.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000162",
+      id: "00000003-0000-4000-8000-000000000155",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.5-C",
       title:
         "Worked examples: identify domains, zeros, asymptotic restrictions, and basic graph features",
-      order: 162,
+      order: 155,
       contentType: "computation",
       interactivityCandidate: "plot",
       priority: 1,
@@ -381,24 +696,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001611",
-        "00000007-0000-4000-8000-000000001612",
-        "00000007-0000-4000-8000-000000001613",
-        "00000007-0000-4000-8000-000000001614",
-        "00000007-0000-4000-8000-000000001615"
+        "00000007-0000-4000-8000-000000001541",
+        "00000007-0000-4000-8000-000000001542",
+        "00000007-0000-4000-8000-000000001543",
+        "00000007-0000-4000-8000-000000001544",
+        "00000007-0000-4000-8000-000000001545"
       ],
       lessonMarkdown:
         "What this means:\nFor a rational function, zeros usually come from the numerator and restrictions come from the denominator. In this chapter the main goal is not full curve sketching; it is to identify the algebraic features that later affect limits, continuity, and graph behaviour.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000163",
+      id: "00000003-0000-4000-8000-000000000156",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.6-T",
       title:
         "Topic: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and e...",
-      order: 163,
+      order: 156,
       contentType: "definition",
       interactivityCandidate: "plot",
       priority: 1,
@@ -411,24 +726,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001621",
-        "00000007-0000-4000-8000-000000001622",
-        "00000007-0000-4000-8000-000000001623",
-        "00000007-0000-4000-8000-000000001624",
-        "00000007-0000-4000-8000-000000001625"
+        "00000007-0000-4000-8000-000000001551",
+        "00000007-0000-4000-8000-000000001552",
+        "00000007-0000-4000-8000-000000001553",
+        "00000007-0000-4000-8000-000000001554",
+        "00000007-0000-4000-8000-000000001555"
       ],
       lessonMarkdown:
         "What this means:\nCalculus uses radians. Sine and cosine are defined on all real numbers and have period $2\\pi$. Tangent has period $\\pi$ and is undefined where $\\cos x=0$. Core identities such as\n\n$$\\sin^2x+\\cos^2x=1$$\n\nare used constantly for simplification.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000164",
+      id: "00000003-0000-4000-8000-000000000157",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.6-H",
       title:
         "Theorem/formula family: standard trig identities and transformations, with angles measured in radians for...",
-      order: 164,
+      order: 157,
       contentType: "theorem",
       interactivityCandidate: "step-fill",
       priority: 1,
@@ -441,23 +756,23 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001631",
-        "00000007-0000-4000-8000-000000001632",
-        "00000007-0000-4000-8000-000000001633",
-        "00000007-0000-4000-8000-000000001634",
-        "00000007-0000-4000-8000-000000001635"
+        "00000007-0000-4000-8000-000000001561",
+        "00000007-0000-4000-8000-000000001562",
+        "00000007-0000-4000-8000-000000001563",
+        "00000007-0000-4000-8000-000000001564",
+        "00000007-0000-4000-8000-000000001565"
       ],
       lessonMarkdown:
         "What this means:\nThe reciprocal and quotient identities connect the six trigonometric functions:\n\n$$\\tan x=\\frac{\\sin x}{\\cos x},\\qquad \\sec x=\\frac{1}{\\cos x},\\qquad \\csc x=\\frac{1}{\\sin x},\\qquad \\cot x=\\frac{1}{\\tan x}.$$\n\nAlways track domains when dividing by a trig function.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000165",
+      id: "00000003-0000-4000-8000-000000000158",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.6-C",
       title: "Worked examples: compute exact trig values",
-      order: 165,
+      order: 158,
       contentType: "computation",
       interactivityCandidate: "compute",
       priority: 1,
@@ -470,24 +785,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001641",
-        "00000007-0000-4000-8000-000000001642",
-        "00000007-0000-4000-8000-000000001643",
-        "00000007-0000-4000-8000-000000001644",
-        "00000007-0000-4000-8000-000000001645"
+        "00000007-0000-4000-8000-000000001571",
+        "00000007-0000-4000-8000-000000001572",
+        "00000007-0000-4000-8000-000000001573",
+        "00000007-0000-4000-8000-000000001574",
+        "00000007-0000-4000-8000-000000001575"
       ],
       lessonMarkdown:
         "What this means:\nTrig equation solving starts with exact values and period. On a bounded interval, list the angles in the interval only. On the real line, add the correct period family.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000166",
+      id: "00000003-0000-4000-8000-000000000159",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.7-T",
       title:
         "Topic: algebraic, trigonometric, exponential/logarithmic preview, and combinations of el...",
-      order: 166,
+      order: 159,
       contentType: "definition",
       interactivityCandidate: "plot",
       priority: 1,
@@ -500,23 +815,23 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001651",
-        "00000007-0000-4000-8000-000000001652",
-        "00000007-0000-4000-8000-000000001653",
-        "00000007-0000-4000-8000-000000001654",
-        "00000007-0000-4000-8000-000000001655"
+        "00000007-0000-4000-8000-000000001581",
+        "00000007-0000-4000-8000-000000001582",
+        "00000007-0000-4000-8000-000000001583",
+        "00000007-0000-4000-8000-000000001584",
+        "00000007-0000-4000-8000-000000001585"
       ],
       lessonMarkdown:
         "What this means:\nElementary functions are built from polynomials, rational functions, roots, trigonometric functions, exponential and logarithmic functions, inverse trigonometric functions, and finite combinations and compositions of these. This chapter treats them as the standard function library used throughout first-year calculus.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000167",
+      id: "00000003-0000-4000-8000-000000000160",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.8-D",
       title: "Definitions: implicit relation and implicitly defined function",
-      order: 167,
+      order: 160,
       contentType: "definition",
       interactivityCandidate: "match",
       priority: 1,
@@ -529,23 +844,23 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001661",
-        "00000007-0000-4000-8000-000000001662",
-        "00000007-0000-4000-8000-000000001663",
-        "00000007-0000-4000-8000-000000001664",
-        "00000007-0000-4000-8000-000000001665"
+        "00000007-0000-4000-8000-000000001591",
+        "00000007-0000-4000-8000-000000001592",
+        "00000007-0000-4000-8000-000000001593",
+        "00000007-0000-4000-8000-000000001594",
+        "00000007-0000-4000-8000-000000001595"
       ],
       lessonMarkdown:
         "What this means:\nAn implicit relation is often written as $F(x,y)=0$. It may define $y$ as a function of $x$ on some parts of the curve, but not always globally. The vertical-line idea still matters: one $x$ value cannot correspond to two different $y$ values for a single-valued function.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000168",
+      id: "00000003-0000-4000-8000-000000000161",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.8-C",
       title: "Worked examples: interpret curves defined by equations",
-      order: 168,
+      order: 161,
       contentType: "computation",
       interactivityCandidate: "plot",
       priority: 1,
@@ -558,23 +873,23 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001671",
-        "00000007-0000-4000-8000-000000001672",
-        "00000007-0000-4000-8000-000000001673",
-        "00000007-0000-4000-8000-000000001674",
-        "00000007-0000-4000-8000-000000001675"
+        "00000007-0000-4000-8000-000000001601",
+        "00000007-0000-4000-8000-000000001602",
+        "00000007-0000-4000-8000-000000001603",
+        "00000007-0000-4000-8000-000000001604",
+        "00000007-0000-4000-8000-000000001605"
       ],
       lessonMarkdown:
         "What this means:\nTo understand an implicit curve, solve locally where possible and note branches. The circle $x^2+y^2=1$ splits into upper and lower branches\n\n$$y=\\sqrt{1-x^2}\\quad\\text{and}\\quad y=-\\sqrt{1-x^2}.$$\n\nEach branch can be a function on a suitable interval.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000169",
+      id: "00000003-0000-4000-8000-000000000162",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.9-D",
       title: "Definitions: intuitive and formal continuity at a point and on a domain",
-      order: 169,
+      order: 162,
       contentType: "definition",
       interactivityCandidate: "match",
       priority: 1,
@@ -587,24 +902,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001681",
-        "00000007-0000-4000-8000-000000001682",
-        "00000007-0000-4000-8000-000000001683",
-        "00000007-0000-4000-8000-000000001684",
-        "00000007-0000-4000-8000-000000001685"
+        "00000007-0000-4000-8000-000000001611",
+        "00000007-0000-4000-8000-000000001612",
+        "00000007-0000-4000-8000-000000001613",
+        "00000007-0000-4000-8000-000000001614",
+        "00000007-0000-4000-8000-000000001615"
       ],
       lessonMarkdown:
         "What this means:\nA function is continuous at $a$ when the value exists, the limit exists, and they agree:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nContinuity on a domain means continuity at each point of the domain, with the appropriate one-sided interpretation at endpoints.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000170",
+      id: "00000003-0000-4000-8000-000000000163",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.9-C",
       title:
         "Worked examples: determine continuity of elementary and piecewise functions",
-      order: 170,
+      order: 163,
       contentType: "computation",
       interactivityCandidate: "compute",
       priority: 1,
@@ -617,24 +932,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001691",
-        "00000007-0000-4000-8000-000000001692",
-        "00000007-0000-4000-8000-000000001693",
-        "00000007-0000-4000-8000-000000001694",
-        "00000007-0000-4000-8000-000000001695"
+        "00000007-0000-4000-8000-000000001621",
+        "00000007-0000-4000-8000-000000001622",
+        "00000007-0000-4000-8000-000000001623",
+        "00000007-0000-4000-8000-000000001624",
+        "00000007-0000-4000-8000-000000001625"
       ],
       lessonMarkdown:
         "What this means:\nElementary functions are continuous where their formulas are defined. Piecewise functions require checking the join points: left-hand value, right-hand value, and the actual function value must agree.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000171",
+      id: "00000003-0000-4000-8000-000000000164",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.10-A",
       title:
         "Application: Maple syntax for functions, inequalities, plotting, and symbolic manipulation",
-      order: 171,
+      order: 164,
       contentType: "application",
       interactivityCandidate: "compute",
       priority: 2,
@@ -647,22 +962,22 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001701",
-        "00000007-0000-4000-8000-000000001702",
-        "00000007-0000-4000-8000-000000001703"
+        "00000007-0000-4000-8000-000000001631",
+        "00000007-0000-4000-8000-000000001632",
+        "00000007-0000-4000-8000-000000001633"
       ],
       lessonMarkdown:
         "What this means:\nMaple support in Chapter 1 focuses on functions, inequalities, plotting, and symbolic checks. The important student habit is to understand what the command is checking: a domain restriction, a sign chart, a graph, or a simplification. Maple output should confirm the mathematics, not replace it.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
     },
     {
-      id: "00000003-0000-4000-8000-000000000172",
+      id: "00000003-0000-4000-8000-000000000165",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       code: "C1.P-Q",
       title:
         "Practice categories: sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple",
-      order: 172,
+      order: 165,
       contentType: "computation",
       interactivityCandidate: "plot",
       priority: 2,
@@ -675,9 +990,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       questionIds: [
-        "00000007-0000-4000-8000-000000001711",
-        "00000007-0000-4000-8000-000000001712",
-        "00000007-0000-4000-8000-000000001713"
+        "00000007-0000-4000-8000-000000001641",
+        "00000007-0000-4000-8000-000000001642",
+        "00000007-0000-4000-8000-000000001643"
       ],
       lessonMarkdown:
         "What this means:\nChapter 1 practice prepares the rest of calculus. The checklist is\n\n$$\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}.$$\n\nBefore applying later limit or derivative rules, make sure the function is defined on the relevant inputs and that any algebraic transformation preserves the domain.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps."
@@ -685,18 +1000,22 @@ export const chapterContentBundle: ChapterContentBundle = {
   ],
   lessonBlocks: [
     {
-      id: "00000004-0000-4000-8000-000000000152",
+      id: "00000004-0000-4000-8000-000000000145",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000152",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000145",
       inventoryCode: "C1.1-D",
       kind: "definition",
       title: "C1.1 Sets of Numbers, Intervals, and Subsets",
       bodyMarkdown:
-        "What this means:\nCalculus works on real numbers, so Chapter 1 starts with set notation. The usual number systems are nested as\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}.$$\n\nIntervals describe parts of the real line. Parentheses exclude endpoints, brackets include endpoints, and rays use $\\infty$ only as a direction symbol, never as an endpoint that belongs to the set.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+        "What this means:\nA set is simply a collection of objects that meet a strict membership rule.\n\nThink of it as a security clearance group or a network membership roster.\n\nA union is an inclusive guest list — if you are on roster A OR roster B, you pass through the gate.\n\nAn intersection is a dual-factor authentication check — you must simultaneously exist on BOTH lists to clear security.\n\n$$A\\cup B\\ \\text{means OR},\\qquad A\\cap B\\ \\text{means AND}.$$\n\nIf the intersection is empty, the two sets have no elements in common.\n\nWhen you type a solution, write a union with a capital 'U', and keep interval brackets exact — parentheses exclude an endpoint and square brackets include it.\n\nA typed answer for two separated regions looks like `(-infinity, 0) U (1, infinity)`.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nA set is just a collection of things that pass one membership rule, like a guest list. Two operations combine lists: a union $A\\cup B$ is 'on list A OR list B', and an intersection $A\\cap B$ is 'on BOTH lists'. The standard number sets nest inside each other, $\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}$ (counting numbers, then integers, then fractions, then all real numbers). When you write an answer as intervals, a square bracket includes the endpoint and a parenthesis excludes it, so a typed answer might be $(-\\infty,0)\\cup(1,\\infty)$.\n\nWhy this matters:\nThis is the precise language for describing exactly which numbers count as solutions, which you'll use to write down answers for inequalities and domains next.",
       bodyLatex: "\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}",
+      visualDirective:
+        "Manipulate the boundary rings of Set A and Set B on the interactive Venn deck. Watch how the overlapping region representing the intersection dynamically highlights or starves on your HUD as you separate the nodes.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -706,7 +1025,247 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "active-recall",
+      widgetKey: "c1-intervals",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001441",
+        "00000007-0000-4000-8000-000000001442",
+        "00000007-0000-4000-8000-000000001443",
+        "00000007-0000-4000-8000-000000001444",
+        "00000007-0000-4000-8000-000000001445"
+      ]
+    },
+    {
+      id: "00000004-0000-4000-8000-000000000146",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000146",
+      inventoryCode: "C1.1-C",
+      kind: "computation",
+      title: "C1.1 Working with Set and Interval Notation",
+      bodyMarkdown:
+        "What this means:\nA subset relation $A\\subseteq B$ means every element of $A$ is also an element of $B$. For interval and set-builder questions, translate both directions: from inequalities to intervals and from intervals back to inequalities.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nA set is just a collection of things that pass one membership rule, like a guest list. Two operations combine lists: a union $A\\cup B$ is 'on list A OR list B', and an intersection $A\\cap B$ is 'on BOTH lists'. The standard number sets nest inside each other, $\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}$ (counting numbers, then integers, then fractions, then all real numbers). When you write an answer as intervals, a square bracket includes the endpoint and a parenthesis excludes it, so a typed answer might be $(-\\infty,0)\\cup(1,\\infty)$.\n\nWhy this matters:\nThis is the precise language for describing exactly which numbers count as solutions, which you'll use to write down answers for inequalities and domains next.",
+      bodyLatex: "A\\subseteq B",
+      visualDirective: "",
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.1",
+          note: "C1.1-C"
+        }
+      ],
+      coverageStatus: "covered",
+      widgetKey: "c1-intervals",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001451",
+        "00000007-0000-4000-8000-000000001452",
+        "00000007-0000-4000-8000-000000001453",
+        "00000007-0000-4000-8000-000000001454",
+        "00000007-0000-4000-8000-000000001455"
+      ]
+    },
+    {
+      id: "00000004-0000-4000-8000-000000000147",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000147",
+      inventoryCode: "C1.2-T",
+      kind: "definition",
+      title: "C1.2 Inequalities and Sign Charts",
+      bodyMarkdown:
+        "What this means:\nTo solve an inequality like $\\frac{x-3}{x+1}\\ge0$, you find where the expression is positive, negative, or zero. The key fact: a fraction is positive when the top and bottom share the same sign, and negative when their signs differ.\n\nA sign chart is an engineering sensor array.\n\nIt tracks exactly where your system crosses from a stable positive state into a negative failure zone.\n\n$$\\frac{x-3}{x+1}\\ge0.$$\n\nWhen you type the answer, write infinities with no spaces as `infinity` and `-infinity`.\n\nUse an open parenthesis at any denominator-zero boundary so the error point is excluded, like `(-infinity, -1) U [3, infinity)`.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nTo solve an inequality like $\\frac{x-3}{x+1}\\ge0$ you don't need a value; you need to know where the expression is positive, negative, or zero. The trick: a fraction is positive when top and bottom have the same sign, negative when their signs differ. Mark the spots where each part is zero ($x=3$ and $x=-1$) on a number line, then test the sign in each gap; here the answer is $(-\\infty,-1)\\cup[3,\\infty)$. Note $x=-1$ is excluded because the denominator can't be zero, so it gets a parenthesis, not a bracket.\n\nWhy this matters:\nIt tells you the full range of inputs that keep a quantity within a safe limit, which is exactly how you set conditions and constraints throughout calculus.",
+      bodyLatex: "f(x)>0",
+      visualDirective:
+        "Hover your cursor over the interactive sign chart. Notice how the vertical asymptote at the denominator's zero (x = -1) acts like a physical barrier, throwing an error or cutting a permanent hole completely out of your continuous valid interval domain.",
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-T"
+        }
+      ],
+      coverageStatus: "covered",
+      widgetKey: "c1-inequalities",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001461",
+        "00000007-0000-4000-8000-000000001462",
+        "00000007-0000-4000-8000-000000001463",
+        "00000007-0000-4000-8000-000000001464",
+        "00000007-0000-4000-8000-000000001465"
+      ]
+    },
+    {
+      id: "00000004-0000-4000-8000-000000000148",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000148",
+      inventoryCode: "C1.2-C",
+      kind: "computation",
+      title: "C1.2 Solving Rational Inequalities",
+      bodyMarkdown:
+        "What this means:\nA rational inequality combines zeros and exclusions. The numerator controls where the expression is zero; the denominator controls where the expression is undefined. Use a sign chart and include a critical point only if the expression is defined there and the inequality allows equality.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nTo solve an inequality like $\\frac{x-3}{x+1}\\ge0$ you don't need a value; you need to know where the expression is positive, negative, or zero. The trick: a fraction is positive when top and bottom have the same sign, negative when their signs differ. Mark the spots where each part is zero ($x=3$ and $x=-1$) on a number line, then test the sign in each gap; here the answer is $(-\\infty,-1)\\cup[3,\\infty)$. Note $x=-1$ is excluded because the denominator can't be zero, so it gets a parenthesis, not a bracket.\n\nWhy this matters:\nIt tells you the full range of inputs that keep a quantity within a safe limit, which is exactly how you set conditions and constraints throughout calculus.",
+      bodyLatex: "\\frac{x-1}{x+2}\\geq0",
+      visualDirective: "",
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-C"
+        }
+      ],
+      coverageStatus: "covered",
+      widgetKey: "c1-inequalities",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001471",
+        "00000007-0000-4000-8000-000000001472",
+        "00000007-0000-4000-8000-000000001473",
+        "00000007-0000-4000-8000-000000001474",
+        "00000007-0000-4000-8000-000000001475"
+      ]
+    },
+    {
+      id: "00000004-0000-4000-8000-000000000149",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000149",
+      inventoryCode: "C1.3-D",
+      kind: "definition",
+      title: "C1.3 Absolute Value as Distance and Piecewise Rule",
+      bodyMarkdown:
+        "What this means:\nThe absolute value $|x|$ is the distance from $x$ to $0$ on the real line. Algebraically,\n\n$$|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0.\\end{cases}$$\n\nFor $|x-a|$, read it as the distance from $x$ to $a$.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nAbsolute value just means distance, and distance is never negative. So $|x|$ is how far $x$ sits from $0$ on the number line: $|{-2}|=2$ and $|7|=7$. The rule is $|x|=x$ when $x\\ge0$ and $|x|=-x$ when $x<0$ (the second case flips a negative into a positive). More usefully, read $|x-a|$ as 'the distance from $x$ to $a$', so $|x-3|=4$ means $x$ is $4$ steps away from $3$.\n\nWhy this matters:\nReading absolute value as distance turns messy equations and inequalities into simple 'how far apart' questions, which is the key to handling them and, later, defining limits.",
+      bodyLatex: "|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0\\end{cases}",
+      visualDirective: "",
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-D"
+        }
+      ],
+      coverageStatus: "covered",
+      widgetKey: "c1-absolute-value",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001481",
+        "00000007-0000-4000-8000-000000001482",
+        "00000007-0000-4000-8000-000000001483",
+        "00000007-0000-4000-8000-000000001484",
+        "00000007-0000-4000-8000-000000001485"
+      ]
+    },
+    {
+      id: "00000004-0000-4000-8000-000000000150",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000150",
+      inventoryCode: "C1.3-H",
+      kind: "theorem",
+      title: "C1.3 Absolute-Value Properties",
+      bodyMarkdown:
+        "What this means:\nUseful absolute-value facts include\n\n$$|xy|=|x||y|,\\qquad |x/y|=|x|/|y|\\ (y\\neq0),\\qquad |x|<a\\iff -a<x<a\\quad(a>0).$$\n\nFor $|x|>a$, the solution splits into two rays.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nAbsolute value just means distance, and distance is never negative. So $|x|$ is how far $x$ sits from $0$ on the number line: $|{-2}|=2$ and $|7|=7$. The rule is $|x|=x$ when $x\\ge0$ and $|x|=-x$ when $x<0$ (the second case flips a negative into a positive). More usefully, read $|x-a|$ as 'the distance from $x$ to $a$', so $|x-3|=4$ means $x$ is $4$ steps away from $3$.\n\nWhy this matters:\nReading absolute value as distance turns messy equations and inequalities into simple 'how far apart' questions, which is the key to handling them and, later, defining limits.",
+      bodyLatex: "|xy|=|x||y|",
+      visualDirective: "",
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-H"
+        }
+      ],
+      coverageStatus: "covered",
+      widgetKey: "c1-absolute-value",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001491",
+        "00000007-0000-4000-8000-000000001492",
+        "00000007-0000-4000-8000-000000001493",
+        "00000007-0000-4000-8000-000000001494",
+        "00000007-0000-4000-8000-000000001495"
+      ]
+    },
+    {
+      id: "00000004-0000-4000-8000-000000000151",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000151",
+      inventoryCode: "C1.3-C",
+      kind: "computation",
+      title: "C1.3 Absolute-Value Equations and Inequalities",
+      bodyMarkdown:
+        "What this means:\nFor absolute-value equations, first check that the right side is non-negative. Then split $|f(x)|=a$ into $f(x)=a$ or $f(x)=-a$. For inequalities, decide whether the answer is an interval around the centre or two outer intervals.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nAbsolute value just means distance, and distance is never negative. So $|x|$ is how far $x$ sits from $0$ on the number line: $|{-2}|=2$ and $|7|=7$. The rule is $|x|=x$ when $x\\ge0$ and $|x|=-x$ when $x<0$ (the second case flips a negative into a positive). More usefully, read $|x-a|$ as 'the distance from $x$ to $a$', so $|x-3|=4$ means $x$ is $4$ steps away from $3$.\n\nWhy this matters:\nReading absolute value as distance turns messy equations and inequalities into simple 'how far apart' questions, which is the key to handling them and, later, defining limits.",
+      bodyLatex: "|f(x)|=a",
+      visualDirective: "",
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-C"
+        }
+      ],
+      coverageStatus: "covered",
+      widgetKey: "c1-absolute-value",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001501",
+        "00000007-0000-4000-8000-000000001502",
+        "00000007-0000-4000-8000-000000001503",
+        "00000007-0000-4000-8000-000000001504",
+        "00000007-0000-4000-8000-000000001505"
+      ]
+    },
+    {
+      id: "00000004-0000-4000-8000-000000000152",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000152",
+      inventoryCode: "C1.4-D",
+      kind: "definition",
+      title: "C1.4 Functions, Domain, Codomain, Range, and Composition",
+      bodyMarkdown:
+        "What this means:\nA function is a hardcoded data-processing factory — a deterministic assembly line.\n\nThe domain is the complete set of raw materials the factory can safely ingest at the intake valve.\n\nSome inputs jam the machines — no negative numbers into a square-root line, no zeros into a division press.\n\nThe range is the catalog of completed products — the vertical coordinate heights that actually roll out of the exit gate.\n\n$$f:A\\to B,\\qquad \\text{domain }A,\\quad \\text{range}\\subseteq B.$$\n\nWhen you type a function, make every operator explicit — use `*` for multiplication and `^` for powers.\n\nWrite roots cleanly as `sqrt(...)` so the parser reads them correctly.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nA function is a vending machine: you put one thing in, you get exactly one thing out, every time. We write $f:A\\to B$. The inputs it will accept are the domain (you can't feed a square-root machine a negative number, or a divide machine a zero), and the outputs that actually come out are the range. The one rule that matters: each input gives exactly one output, never two.\n\nWhy this matters:\nKnowing the domain tells you where a function is even allowed to live, which is the first check before doing any calculus on it.",
+      bodyLatex: "f:A\\to B",
+      visualDirective:
+        "Fire test inputs into the processing engine slider. Watch the vertical range terminal on the right side of the screen illuminate. Notice how certain input thresholds are structurally blocked at the intake valve because they violate the machine's domain permissions.",
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.4",
+          note: "C1.4-D"
+        }
+      ],
+      coverageStatus: "covered",
+      widgetKey: "c1-function-test",
       questionIds: [
         "00000007-0000-4000-8000-000000001511",
         "00000007-0000-4000-8000-000000001512",
@@ -719,25 +1278,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000153",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000153",
-      inventoryCode: "C1.1-C",
+      inventoryCode: "C1.4-C",
       kind: "computation",
-      title: "C1.1 Working with Set and Interval Notation",
+      title: "C1.4 Domains, Ranges, Composition, and Sketching",
       bodyMarkdown:
-        "What this means:\nA subset relation $A\\subseteq B$ means every element of $A$ is also an element of $B$. For interval and set-builder questions, translate both directions: from inequalities to intervals and from intervals back to inequalities.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "A\\subseteq B",
+        "What this means:\nDomain questions ask where a formula makes real-valued sense. Denominators cannot be zero, even roots need non-negative radicands, logarithms need positive arguments, and compositions inherit restrictions from both functions.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nA function is a vending machine: you put one thing in, you get exactly one thing out, every time. We write $f:A\\to B$. The inputs it will accept are the domain (you can't feed a square-root machine a negative number, or a divide machine a zero), and the outputs that actually come out are the range. The one rule that matters: each input gives exactly one output, never two.\n\nWhy this matters:\nKnowing the domain tells you where a function is even allowed to live, which is the first check before doing any calculus on it.",
+      bodyLatex: "\\operatorname{Dom}(f)",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.1",
-          note: "C1.1-C"
+          sectionCode: "C1.4",
+          note: "C1.4-C"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "active-recall",
+      widgetKey: "c1-function-test",
       questionIds: [
         "00000007-0000-4000-8000-000000001521",
         "00000007-0000-4000-8000-000000001522",
@@ -750,25 +1312,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000154",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000154",
-      inventoryCode: "C1.2-T",
+      inventoryCode: "C1.5-D",
       kind: "definition",
-      title: "C1.2 Inequalities and Sign Charts",
+      title: "C1.5 Polynomial and Rational Functions",
       bodyMarkdown:
-        "What this means:\nTo solve polynomial or rational inequalities, move all terms to one side, factor, mark critical points, and test signs on the intervals. For rational inequalities, zeros of the denominator are break points but are never included in the solution set.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "f(x)>0",
+        "What this means:\nA polynomial function is built from non-negative integer powers of $x$. A rational function is a quotient of polynomials,\n\n$$f(x)=\\frac{p(x)}{q(x)},$$\n\nwith domain restricted by $q(x)\\neq0$. Polynomial domains are usually all real numbers; rational-function domains must exclude denominator zeros.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nA polynomial is the friendly, well-behaved kind of function: just whole-number powers of $x$ added up, like $x^2-4x+1$, defined for every real number. A rational function is one polynomial divided by another, $f(x)=\\frac{p(x)}{q(x)}$, like a recipe where you divide by something. The catch is the same as in real life: you can never divide by zero, so you must throw out any $x$ that makes the bottom zero. For $\\frac{x+2}{x-3}$ you must exclude $x=3$.\n\nWhy this matters:\nSpotting where the denominator hits zero tells you exactly where the graph breaks or blows up, before you study its behaviour.",
+      bodyLatex: "f(x)=\\frac{p(x)}{q(x)}",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-T"
+          sectionCode: "C1.5",
+          note: "C1.5-D"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-rational",
       questionIds: [
         "00000007-0000-4000-8000-000000001531",
         "00000007-0000-4000-8000-000000001532",
@@ -781,25 +1346,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000155",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000155",
-      inventoryCode: "C1.2-C",
+      inventoryCode: "C1.5-C",
       kind: "computation",
-      title: "C1.2 Solving Rational Inequalities",
+      title: "C1.5 Basic Graph Features of Rational Functions",
       bodyMarkdown:
-        "What this means:\nA rational inequality combines zeros and exclusions. The numerator controls where the expression is zero; the denominator controls where the expression is undefined. Use a sign chart and include a critical point only if the expression is defined there and the inequality allows equality.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "\\frac{x-1}{x+2}\\geq0",
+        "What this means:\nFor a rational function, zeros usually come from the numerator and restrictions come from the denominator. In this chapter the main goal is not full curve sketching; it is to identify the algebraic features that later affect limits, continuity, and graph behaviour.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nA polynomial is the friendly, well-behaved kind of function: just whole-number powers of $x$ added up, like $x^2-4x+1$, defined for every real number. A rational function is one polynomial divided by another, $f(x)=\\frac{p(x)}{q(x)}$, like a recipe where you divide by something. The catch is the same as in real life: you can never divide by zero, so you must throw out any $x$ that makes the bottom zero. For $\\frac{x+2}{x-3}$ you must exclude $x=3$.\n\nWhy this matters:\nSpotting where the denominator hits zero tells you exactly where the graph breaks or blows up, before you study its behaviour.",
+      bodyLatex: "q(x)\\neq0",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-C"
+          sectionCode: "C1.5",
+          note: "C1.5-C"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-rational",
       questionIds: [
         "00000007-0000-4000-8000-000000001541",
         "00000007-0000-4000-8000-000000001542",
@@ -812,25 +1380,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000156",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000156",
-      inventoryCode: "C1.3-D",
+      inventoryCode: "C1.6-T",
       kind: "definition",
-      title: "C1.3 Absolute Value as Distance and Piecewise Rule",
+      title: "C1.6 Trigonometric Functions and Radian Measure",
       bodyMarkdown:
-        "What this means:\nThe absolute value $|x|$ is the distance from $x$ to $0$ on the real line. Algebraically,\n\n$$|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0.\\end{cases}$$\n\nFor $|x-a|$, read it as the distance from $x$ to $a$.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0\\end{cases}",
+        "What this means:\nCalculus uses radians. Sine and cosine are defined on all real numbers and have period $2\\pi$. Tangent has period $\\pi$ and is undefined where $\\cos x=0$. Core identities such as\n\n$$\\sin^2x+\\cos^2x=1$$\n\nare used constantly for simplification.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nPicture a dot riding around a circle forever: its height traces $\\sin x$ and its sideways position traces $\\cos x$, so both just repeat every full loop, a period of $2\\pi$. In calculus we always measure the angle in radians, not degrees. The one identity to keep in your pocket is $\\sin^2 x+\\cos^2 x=1$ (it's just Pythagoras on that circle). Tangent, $\\tan x=\\frac{\\sin x}{\\cos x}$, repeats twice as fast and breaks wherever $\\cos x=0$.\n\nWhy this matters:\nThese repeating waves model anything that cycles, and the identity lets you simplify messy expressions before differentiating or integrating them.",
+      bodyLatex: "\\sin^2x+\\cos^2x=1",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-D"
+          sectionCode: "C1.6",
+          note: "C1.6-T"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-trig",
       questionIds: [
         "00000007-0000-4000-8000-000000001551",
         "00000007-0000-4000-8000-000000001552",
@@ -843,25 +1414,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000157",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000157",
-      inventoryCode: "C1.3-H",
+      inventoryCode: "C1.6-H",
       kind: "theorem",
-      title: "C1.3 Absolute-Value Properties",
+      title: "C1.6 Trigonometric Identities",
       bodyMarkdown:
-        "What this means:\nUseful absolute-value facts include\n\n$$|xy|=|x||y|,\\qquad |x/y|=|x|/|y|\\ (y\\neq0),\\qquad |x|<a\\iff -a<x<a\\quad(a>0).$$\n\nFor $|x|>a$, the solution splits into two rays.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "|xy|=|x||y|",
+        "What this means:\nThe reciprocal and quotient identities connect the six trigonometric functions:\n\n$$\\tan x=\\frac{\\sin x}{\\cos x},\\qquad \\sec x=\\frac{1}{\\cos x},\\qquad \\csc x=\\frac{1}{\\sin x},\\qquad \\cot x=\\frac{1}{\\tan x}.$$\n\nAlways track domains when dividing by a trig function.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nPicture a dot riding around a circle forever: its height traces $\\sin x$ and its sideways position traces $\\cos x$, so both just repeat every full loop, a period of $2\\pi$. In calculus we always measure the angle in radians, not degrees. The one identity to keep in your pocket is $\\sin^2 x+\\cos^2 x=1$ (it's just Pythagoras on that circle). Tangent, $\\tan x=\\frac{\\sin x}{\\cos x}$, repeats twice as fast and breaks wherever $\\cos x=0$.\n\nWhy this matters:\nThese repeating waves model anything that cycles, and the identity lets you simplify messy expressions before differentiating or integrating them.",
+      bodyLatex: "\\tan x=\\frac{\\sin x}{\\cos x}",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-H"
+          sectionCode: "C1.6",
+          note: "C1.6-H"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-trig",
       questionIds: [
         "00000007-0000-4000-8000-000000001561",
         "00000007-0000-4000-8000-000000001562",
@@ -874,25 +1448,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000158",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000158",
-      inventoryCode: "C1.3-C",
+      inventoryCode: "C1.6-C",
       kind: "computation",
-      title: "C1.3 Absolute-Value Equations and Inequalities",
+      title: "C1.6 Trigonometric Computation Practice",
       bodyMarkdown:
-        "What this means:\nFor absolute-value equations, first check that the right side is non-negative. Then split $|f(x)|=a$ into $f(x)=a$ or $f(x)=-a$. For inequalities, decide whether the answer is an interval around the centre or two outer intervals.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "|f(x)|=a",
+        "What this means:\nTrig equation solving starts with exact values and period. On a bounded interval, list the angles in the interval only. On the real line, add the correct period family.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nPicture a dot riding around a circle forever: its height traces $\\sin x$ and its sideways position traces $\\cos x$, so both just repeat every full loop, a period of $2\\pi$. In calculus we always measure the angle in radians, not degrees. The one identity to keep in your pocket is $\\sin^2 x+\\cos^2 x=1$ (it's just Pythagoras on that circle). Tangent, $\\tan x=\\frac{\\sin x}{\\cos x}$, repeats twice as fast and breaks wherever $\\cos x=0$.\n\nWhy this matters:\nThese repeating waves model anything that cycles, and the identity lets you simplify messy expressions before differentiating or integrating them.",
+      bodyLatex: "\\sin x=\\frac{1}{2}",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-C"
+          sectionCode: "C1.6",
+          note: "C1.6-C"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-trig",
       questionIds: [
         "00000007-0000-4000-8000-000000001571",
         "00000007-0000-4000-8000-000000001572",
@@ -905,25 +1482,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000159",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000159",
-      inventoryCode: "C1.4-D",
+      inventoryCode: "C1.7-T",
       kind: "definition",
-      title: "C1.4 Functions, Domain, Codomain, Range, and Composition",
+      title: "C1.7 Elementary Functions",
       bodyMarkdown:
-        "What this means:\nA function $f:A\\to B$ assigns every input in the domain $A$ exactly one output in the codomain $B$. The range is the set of outputs actually attained. A formula alone is not the whole function: the domain matters. Composition $f\\circ g$ is defined by $(f\\circ g)(x)=f(g(x))$ where the output of $g$ is allowed as an input to $f$.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "f:A\\to B",
+        "What this means:\nElementary functions are built from polynomials, rational functions, roots, trigonometric functions, exponential and logarithmic functions, inverse trigonometric functions, and finite combinations and compositions of these. This chapter treats them as the standard function library used throughout first-year calculus.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nThink of a toolbox of standard parts: polynomials, fractions of them, roots, the sine/cosine waves, exponentials $e^x$, logarithms, and inverse trig functions. Elementary functions are just these basic parts snapped together by adding, multiplying, dividing, or feeding one into another. Almost every function you meet in first-year calculus is built from this one toolbox.\n\nWhy this matters:\nOnce you recognise a function as a combination of familiar parts, you already know its rules and can differentiate or integrate it piece by piece.",
+      bodyLatex: "\\text{elementary functions}",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-D"
+          sectionCode: "C1.7",
+          note: "C1.7-T"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-transform",
       questionIds: [
         "00000007-0000-4000-8000-000000001581",
         "00000007-0000-4000-8000-000000001582",
@@ -936,25 +1516,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000160",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000160",
-      inventoryCode: "C1.4-C",
-      kind: "computation",
-      title: "C1.4 Domains, Ranges, Composition, and Sketching",
+      inventoryCode: "C1.8-D",
+      kind: "definition",
+      title: "C1.8 Implicit Relations and Implicitly Defined Functions",
       bodyMarkdown:
-        "What this means:\nDomain questions ask where a formula makes real-valued sense. Denominators cannot be zero, even roots need non-negative radicands, logarithms need positive arguments, and compositions inherit restrictions from both functions.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "\\operatorname{Dom}(f)",
+        "What this means:\nAn implicit relation is often written as $F(x,y)=0$. It may define $y$ as a function of $x$ on some parts of the curve, but not always globally. The vertical-line idea still matters: one $x$ value cannot correspond to two different $y$ values for a single-valued function.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nUsually a function hands you $y$ directly, like a label that says 'I'm at this height'. An implicit relation instead just gives a rule both $x$ and $y$ must obey together, written $F(x,y)=0$ — for example a circle $x^2+y^2-1=0$. It draws a curve, but that curve isn't always a single function: at most $x$ values the circle has two heights, a top and a bottom. The vertical-line test still rules: for a true function, one $x$ can give only one $y$.\n\nWhy this matters:\nMany real curves can only be written this tangled way, and recognising when they do (or don't) define $y$ as a function sets up implicit differentiation later.",
+      bodyLatex: "F(x,y)=0",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-C"
+          sectionCode: "C1.8",
+          note: "C1.8-D"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-implicit",
       questionIds: [
         "00000007-0000-4000-8000-000000001591",
         "00000007-0000-4000-8000-000000001592",
@@ -967,25 +1550,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000161",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000161",
-      inventoryCode: "C1.5-D",
-      kind: "definition",
-      title: "C1.5 Polynomial and Rational Functions",
+      inventoryCode: "C1.8-C",
+      kind: "computation",
+      title: "C1.8 Interpreting Implicit Curves",
       bodyMarkdown:
-        "What this means:\nA polynomial function is built from non-negative integer powers of $x$. A rational function is a quotient of polynomials,\n\n$$f(x)=\\frac{p(x)}{q(x)},$$\n\nwith domain restricted by $q(x)\\neq0$. Polynomial domains are usually all real numbers; rational-function domains must exclude denominator zeros.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "f(x)=\\frac{p(x)}{q(x)}",
+        "What this means:\nTo understand an implicit curve, solve locally where possible and note branches. The circle $x^2+y^2=1$ splits into upper and lower branches\n\n$$y=\\sqrt{1-x^2}\\quad\\text{and}\\quad y=-\\sqrt{1-x^2}.$$\n\nEach branch can be a function on a suitable interval.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nUsually a function hands you $y$ directly, like a label that says 'I'm at this height'. An implicit relation instead just gives a rule both $x$ and $y$ must obey together, written $F(x,y)=0$ — for example a circle $x^2+y^2-1=0$. It draws a curve, but that curve isn't always a single function: at most $x$ values the circle has two heights, a top and a bottom. The vertical-line test still rules: for a true function, one $x$ can give only one $y$.\n\nWhy this matters:\nMany real curves can only be written this tangled way, and recognising when they do (or don't) define $y$ as a function sets up implicit differentiation later.",
+      bodyLatex: "y=\\pm\\sqrt{1-x^2}",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-D"
+          sectionCode: "C1.8",
+          note: "C1.8-C"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-implicit",
       questionIds: [
         "00000007-0000-4000-8000-000000001601",
         "00000007-0000-4000-8000-000000001602",
@@ -998,25 +1584,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000162",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000162",
-      inventoryCode: "C1.5-C",
-      kind: "computation",
-      title: "C1.5 Basic Graph Features of Rational Functions",
+      inventoryCode: "C1.9-D",
+      kind: "definition",
+      title: "C1.9 Continuity at a Point and on a Domain",
       bodyMarkdown:
-        "What this means:\nFor a rational function, zeros usually come from the numerator and restrictions come from the denominator. In this chapter the main goal is not full curve sketching; it is to identify the algebraic features that later affect limits, continuity, and graph behaviour.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "q(x)\\neq0",
+        "What this means:\nA function is continuous at $a$ when the value exists, the limit exists, and they agree:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nContinuity on a domain means continuity at each point of the domain, with the appropriate one-sided interpretation at endpoints.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nContinuous means you can draw the graph without lifting your pen — no holes, no jumps, no sudden teleports. Formally, at a point $a$ three things must all agree: the function actually has a value there, the graph is heading toward a single height as you approach, and that height is the value: $\\lim_{x\\to a}f(x)=f(a)$. If the spot you're walking toward matches the spot you land on, it's continuous there.\n\nWhy this matters:\nContinuity is the safety check that lets limits, the Intermediate Value Theorem, and later derivatives behave the way you expect.",
+      bodyLatex: "\\lim_{x\\to a}f(x)=f(a)",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-C"
+          sectionCode: "C1.9",
+          note: "C1.9-D"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-continuity",
       questionIds: [
         "00000007-0000-4000-8000-000000001611",
         "00000007-0000-4000-8000-000000001612",
@@ -1029,25 +1618,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000163",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000163",
-      inventoryCode: "C1.6-T",
-      kind: "definition",
-      title: "C1.6 Trigonometric Functions and Radian Measure",
+      inventoryCode: "C1.9-C",
+      kind: "computation",
+      title: "C1.9 Classifying Continuity of Elementary and Piecewise Functions",
       bodyMarkdown:
-        "What this means:\nCalculus uses radians. Sine and cosine are defined on all real numbers and have period $2\\pi$. Tangent has period $\\pi$ and is undefined where $\\cos x=0$. Core identities such as\n\n$$\\sin^2x+\\cos^2x=1$$\n\nare used constantly for simplification.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "\\sin^2x+\\cos^2x=1",
+        "What this means:\nElementary functions are continuous where their formulas are defined. Piecewise functions require checking the join points: left-hand value, right-hand value, and the actual function value must agree.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nContinuous means you can draw the graph without lifting your pen — no holes, no jumps, no sudden teleports. Formally, at a point $a$ three things must all agree: the function actually has a value there, the graph is heading toward a single height as you approach, and that height is the value: $\\lim_{x\\to a}f(x)=f(a)$. If the spot you're walking toward matches the spot you land on, it's continuous there.\n\nWhy this matters:\nContinuity is the safety check that lets limits, the Intermediate Value Theorem, and later derivatives behave the way you expect.",
+      bodyLatex: "f(a)=\\lim_{x\\to a}f(x)",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-T"
+          sectionCode: "C1.9",
+          note: "C1.9-C"
         }
       ],
       coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-continuity",
       questionIds: [
         "00000007-0000-4000-8000-000000001621",
         "00000007-0000-4000-8000-000000001622",
@@ -1060,232 +1652,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       id: "00000004-0000-4000-8000-000000000164",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
       subTopicId: "00000003-0000-4000-8000-000000000164",
-      inventoryCode: "C1.6-H",
-      kind: "theorem",
-      title: "C1.6 Trigonometric Identities",
-      bodyMarkdown:
-        "What this means:\nThe reciprocal and quotient identities connect the six trigonometric functions:\n\n$$\\tan x=\\frac{\\sin x}{\\cos x},\\qquad \\sec x=\\frac{1}{\\cos x},\\qquad \\csc x=\\frac{1}{\\sin x},\\qquad \\cot x=\\frac{1}{\\tan x}.$$\n\nAlways track domains when dividing by a trig function.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nSeparate the hypotheses from the conclusion. In an exam answer, name the theorem only after the hypotheses have been verified. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "\\tan x=\\frac{\\sin x}{\\cos x}",
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-H"
-        }
-      ],
-      coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001631",
-        "00000007-0000-4000-8000-000000001632",
-        "00000007-0000-4000-8000-000000001633",
-        "00000007-0000-4000-8000-000000001634",
-        "00000007-0000-4000-8000-000000001635"
-      ]
-    },
-    {
-      id: "00000004-0000-4000-8000-000000000165",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000165",
-      inventoryCode: "C1.6-C",
-      kind: "computation",
-      title: "C1.6 Trigonometric Computation Practice",
-      bodyMarkdown:
-        "What this means:\nTrig equation solving starts with exact values and period. On a bounded interval, list the angles in the interval only. On the real line, add the correct period family.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "\\sin x=\\frac{1}{2}",
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-C"
-        }
-      ],
-      coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001641",
-        "00000007-0000-4000-8000-000000001642",
-        "00000007-0000-4000-8000-000000001643",
-        "00000007-0000-4000-8000-000000001644",
-        "00000007-0000-4000-8000-000000001645"
-      ]
-    },
-    {
-      id: "00000004-0000-4000-8000-000000000166",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000166",
-      inventoryCode: "C1.7-T",
-      kind: "definition",
-      title: "C1.7 Elementary Functions",
-      bodyMarkdown:
-        "What this means:\nElementary functions are built from polynomials, rational functions, roots, trigonometric functions, exponential and logarithmic functions, inverse trigonometric functions, and finite combinations and compositions of these. This chapter treats them as the standard function library used throughout first-year calculus.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "\\text{elementary functions}",
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.7",
-          note: "C1.7-T"
-        }
-      ],
-      coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001651",
-        "00000007-0000-4000-8000-000000001652",
-        "00000007-0000-4000-8000-000000001653",
-        "00000007-0000-4000-8000-000000001654",
-        "00000007-0000-4000-8000-000000001655"
-      ]
-    },
-    {
-      id: "00000004-0000-4000-8000-000000000167",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000167",
-      inventoryCode: "C1.8-D",
-      kind: "definition",
-      title: "C1.8 Implicit Relations and Implicitly Defined Functions",
-      bodyMarkdown:
-        "What this means:\nAn implicit relation is often written as $F(x,y)=0$. It may define $y$ as a function of $x$ on some parts of the curve, but not always globally. The vertical-line idea still matters: one $x$ value cannot correspond to two different $y$ values for a single-valued function.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "F(x,y)=0",
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-D"
-        }
-      ],
-      coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001661",
-        "00000007-0000-4000-8000-000000001662",
-        "00000007-0000-4000-8000-000000001663",
-        "00000007-0000-4000-8000-000000001664",
-        "00000007-0000-4000-8000-000000001665"
-      ]
-    },
-    {
-      id: "00000004-0000-4000-8000-000000000168",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000168",
-      inventoryCode: "C1.8-C",
-      kind: "computation",
-      title: "C1.8 Interpreting Implicit Curves",
-      bodyMarkdown:
-        "What this means:\nTo understand an implicit curve, solve locally where possible and note branches. The circle $x^2+y^2=1$ splits into upper and lower branches\n\n$$y=\\sqrt{1-x^2}\\quad\\text{and}\\quad y=-\\sqrt{1-x^2}.$$\n\nEach branch can be a function on a suitable interval.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "y=\\pm\\sqrt{1-x^2}",
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-C"
-        }
-      ],
-      coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001671",
-        "00000007-0000-4000-8000-000000001672",
-        "00000007-0000-4000-8000-000000001673",
-        "00000007-0000-4000-8000-000000001674",
-        "00000007-0000-4000-8000-000000001675"
-      ]
-    },
-    {
-      id: "00000004-0000-4000-8000-000000000169",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000169",
-      inventoryCode: "C1.9-D",
-      kind: "definition",
-      title: "C1.9 Continuity at a Point and on a Domain",
-      bodyMarkdown:
-        "What this means:\nA function is continuous at $a$ when the value exists, the limit exists, and they agree:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nContinuity on a domain means continuity at each point of the domain, with the appropriate one-sided interpretation at endpoints.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nFirst identify each object in the definition, then check every condition before using the word. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "\\lim_{x\\to a}f(x)=f(a)",
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-D"
-        }
-      ],
-      coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001681",
-        "00000007-0000-4000-8000-000000001682",
-        "00000007-0000-4000-8000-000000001683",
-        "00000007-0000-4000-8000-000000001684",
-        "00000007-0000-4000-8000-000000001685"
-      ]
-    },
-    {
-      id: "00000004-0000-4000-8000-000000000170",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000170",
-      inventoryCode: "C1.9-C",
-      kind: "computation",
-      title: "C1.9 Classifying Continuity of Elementary and Piecewise Functions",
-      bodyMarkdown:
-        "What this means:\nElementary functions are continuous where their formulas are defined. Piecewise functions require checking the join points: left-hand value, right-hand value, and the actual function value must agree.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
-      bodyLatex: "f(a)=\\lim_{x\\to a}f(x)",
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-C"
-        }
-      ],
-      coverageStatus: "covered",
-      widgetKey: "function-inequality-refresher",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001691",
-        "00000007-0000-4000-8000-000000001692",
-        "00000007-0000-4000-8000-000000001693",
-        "00000007-0000-4000-8000-000000001694",
-        "00000007-0000-4000-8000-000000001695"
-      ]
-    },
-    {
-      id: "00000004-0000-4000-8000-000000000171",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000171",
       inventoryCode: "C1.10-A",
       kind: "application",
       title: "C1.10 Maple Syntax for Chapter 1",
       bodyMarkdown:
         "What this means:\nMaple support in Chapter 1 focuses on functions, inequalities, plotting, and symbolic checks. The important student habit is to understand what the command is checking: a domain restriction, a sign chart, a graph, or a simplification. Maple output should confirm the mathematics, not replace it.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nTranslate the situation into variables, equations, vectors, or a graph before trying to calculate. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nMaple is a calculator on steroids — a computer that does algebra and draws graphs for you. In this chapter you'd use it to do the chapter's own jobs faster: type something like `solve(x-3 > 0)` to check an inequality, or `plot(f(x))` to see a graph. The key habit is knowing what you asked it: a domain, a sign chart, a picture, or a simplification. Maple confirms your maths; it doesn't think for you.\n\nWhy this matters:\nLetting the computer check your by-hand work catches arithmetic slips and builds confidence that your reasoning is right.",
       bodyLatex: "\\texttt{solve},\\quad\\texttt{plot}",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1297,25 +1675,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       coverageStatus: "covered",
       widgetKey: "maple-sandbox",
       questionIds: [
-        "00000007-0000-4000-8000-000000001701",
-        "00000007-0000-4000-8000-000000001702",
-        "00000007-0000-4000-8000-000000001703"
+        "00000007-0000-4000-8000-000000001631",
+        "00000007-0000-4000-8000-000000001632",
+        "00000007-0000-4000-8000-000000001633"
       ]
     },
     {
-      id: "00000004-0000-4000-8000-000000000172",
+      id: "00000004-0000-4000-8000-000000000165",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000172",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000165",
       inventoryCode: "C1.P-Q",
       kind: "computation",
       title: "C1.P Chapter 1 Practice Strategy",
       bodyMarkdown:
         "What this means:\nChapter 1 practice prepares the rest of calculus. The checklist is\n\n$$\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}.$$\n\nBefore applying later limit or derivative rules, make sure the function is defined on the relevant inputs and that any algebraic transformation preserves the domain.\n\nWhy this matters:\nFunctions, domains, inequalities, and trigonometry are the grammar of calculus. Most later errors come from skipping these prerequisites.\n\nHow to use it:\nWrite the target quantity, substitute cleanly, and simplify only after the setup is correct. Identify the domain, algebraic restrictions, signs, and elementary-function rules.\n\nSmall example to anchor it:\nFor $f(x)=\\sqrt{x-2}$, the domain starts from the condition $x-2\\ge0$, so $x\\ge2$.\n\nCommon trap:\nSolving an inequality without checking interval signs.\n\nBefore you practise:\nSay the idea back in plain English, write the formal anchor $f:D\\to\\mathbb{R}$, then try the worked example without looking at the solution steps.",
+      eli5Markdown:
+        "What this means:\nThis is the mixed-bag practice set — exam-style questions pulled from across all of Chapter 1, with no label telling you which method to use. The trick is to run a checklist in order: first find the domain (where is the function even defined?), then do the algebra, then picture the graph, then check continuity. Asking 'what kind of thing is this?' before diving in tells you which tool to grab.\n\nWhy this matters:\nReal exams never announce the method, so practising the pick-the-right-tool decision is what makes the later calculus chapters click.",
       bodyLatex:
         "\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}",
+      visualDirective: "",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1327,33 +1708,28 @@ export const chapterContentBundle: ChapterContentBundle = {
       coverageStatus: "covered",
       widgetKey: "maple-sandbox",
       questionIds: [
-        "00000007-0000-4000-8000-000000001711",
-        "00000007-0000-4000-8000-000000001712",
-        "00000007-0000-4000-8000-000000001713"
+        "00000007-0000-4000-8000-000000001641",
+        "00000007-0000-4000-8000-000000001642",
+        "00000007-0000-4000-8000-000000001643"
       ]
     }
   ],
   workedExamples: [
     {
-      id: "00000005-0000-4000-8000-000000000152",
+      id: "00000005-0000-4000-8000-000000000145",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000152",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000145",
       inventoryCode: "C1.1-D",
       title: "Translate an interval",
       promptMarkdown:
-        "Goal: Write the set $\\{x\\in\\mathbb{R}: -2<x\\leq3\\}$ in interval notation. Read the question for the target object first, then use the steps to see how the method is built.",
+        "Write the set $\\{x\\in\\mathbb{R}: -2<x\\leq3\\}$ in interval notation.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: natural, integer, rational, real intervals and set notation; subset relation.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The lower endpoint $-2$ is excluded, so use a parenthesis.",
         "The upper endpoint $3$ is included, so use a bracket.",
-        "The interval is $(-2,3]$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "The interval is $(-2,3]$."
       ],
       conclusionMarkdown:
         "The exam move is to match each inequality sign to the correct endpoint symbol.",
@@ -1367,25 +1743,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000153",
+      id: "00000005-0000-4000-8000-000000000146",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000153",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000146",
       inventoryCode: "C1.1-C",
       title: "Use union notation",
-      promptMarkdown:
-        "Goal: Write $x<-1$ or $x\\geq2$ in interval notation. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Write $x<-1$ or $x\\geq2$ in interval notation.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: classify numbers; use interval and set-builder notation.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$x<-1$ becomes $(-\\infty,-1)$.",
         "$x\\geq2$ becomes $[2,\\infty)$.",
-        "The word 'or' becomes a union.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "The word 'or' becomes a union."
       ],
       conclusionMarkdown: "The solution set is $(-\\infty,-1)\\cup[2,\\infty)$.",
       sourceRefs: [
@@ -1398,25 +1768,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000154",
+      id: "00000005-0000-4000-8000-000000000147",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000154",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000147",
       inventoryCode: "C1.2-T",
       title: "Solve a quadratic inequality",
-      promptMarkdown:
-        "Goal: Solve $(x-1)(x+2)>0$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Solve $(x-1)(x+2)>0$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: algebraic inequalities, sign charts, rational inequalities, and interval solutions.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The critical points are $x=-2$ and $x=1$.",
         "The product is positive when both factors have the same sign.",
-        "This occurs on $(-\\infty,-2)$ and $(1,\\infty)$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "This occurs on $(-\\infty,-2)$ and $(1,\\infty)$."
       ],
       conclusionMarkdown: "The solution is $(-\\infty,-2)\\cup(1,\\infty)$.",
       sourceRefs: [
@@ -1429,25 +1793,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000155",
+      id: "00000005-0000-4000-8000-000000000148",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000155",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000148",
       inventoryCode: "C1.2-C",
       title: "Solve a rational inequality",
-      promptMarkdown:
-        "Goal: Solve $\\frac{x-1}{x+2}\\geq0$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Solve $\\frac{x-1}{x+2}\\geq0$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: solve polynomial and rational inequalities; express solution sets.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Critical points are $x=-2$ and $x=1$.",
         "$x=-2$ is excluded because the denominator is zero.",
-        "Testing intervals gives positive signs on $(-\\infty,-2)$ and $[1,\\infty)$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "Testing intervals gives positive signs on $(-\\infty,-2)$ and $[1,\\infty)$."
       ],
       conclusionMarkdown: "The solution is $(-\\infty,-2)\\cup[1,\\infty)$.",
       sourceRefs: [
@@ -1460,25 +1818,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000156",
+      id: "00000005-0000-4000-8000-000000000149",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000156",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000149",
       inventoryCode: "C1.3-D",
       title: "Interpret an absolute-value inequality",
-      promptMarkdown:
-        "Goal: Solve $|x-3|<2$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Solve $|x-3|<2$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: absolute value as distance and piecewise rule.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$|x-3|<2$ means $x$ is within distance $2$ of $3$.",
         "Write $-2<x-3<2$.",
-        "Add $3$ throughout.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "Add $3$ throughout."
       ],
       conclusionMarkdown: "The solution is $(1,5)$.",
       sourceRefs: [
@@ -1491,25 +1843,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000157",
+      id: "00000005-0000-4000-8000-000000000150",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000157",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000150",
       inventoryCode: "C1.3-H",
       title: "Use the two-ray rule",
-      promptMarkdown:
-        "Goal: Solve $|2x-1|\\geq3$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Solve $|2x-1|\\geq3$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: absolute-value algebra and inequality properties used to solve absolute-value problems.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Split into $2x-1\\geq3$ or $2x-1\\leq-3$.",
         "The first inequality gives $x\\geq2$.",
-        "The second gives $x\\leq-1$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "The second gives $x\\leq-1$."
       ],
       conclusionMarkdown: "The solution is $(-\\infty,-1]\\cup[2,\\infty)$.",
       sourceRefs: [
@@ -1522,25 +1868,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000158",
+      id: "00000005-0000-4000-8000-000000000151",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000158",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000151",
       inventoryCode: "C1.3-C",
       title: "Solve an absolute-value equation",
-      promptMarkdown:
-        "Goal: Solve $|x+2|=5$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Solve $|x+2|=5$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: solve absolute-value inequalities and equations.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Split into $x+2=5$ or $x+2=-5$.",
         "The first gives $x=3$.",
-        "The second gives $x=-7$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "The second gives $x=-7$."
       ],
       conclusionMarkdown: "The solutions are $x=-7$ and $x=3$.",
       sourceRefs: [
@@ -1553,25 +1893,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000159",
+      id: "00000005-0000-4000-8000-000000000152",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000159",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000152",
       inventoryCode: "C1.4-D",
       title: "Compute a composition",
-      promptMarkdown:
-        "Goal: Let $f(x)=x^2$ and $g(x)=x+1$. Find $(f\\circ g)(x)$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Let $f(x)=x^2$ and $g(x)=x+1$. Find $(f\\circ g)(x)$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: function, domain, codomain, range, real-valued function, composition.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Composition means substitute $g(x)$ into $f$.",
         "$(f\\circ g)(x)=f(x+1)$.",
-        "Since $f(u)=u^2$, the result is $(x+1)^2$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "Since $f(u)=u^2$, the result is $(x+1)^2$."
       ],
       conclusionMarkdown: "$(f\\circ g)(x)=(x+1)^2$.",
       sourceRefs: [
@@ -1584,25 +1918,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000160",
+      id: "00000005-0000-4000-8000-000000000153",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000160",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000153",
       inventoryCode: "C1.4-C",
       title: "Find a domain",
-      promptMarkdown:
-        "Goal: Find the domain of $f(x)=\\sqrt{x-1}/(x-3)$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Find the domain of $f(x)=\\sqrt{x-1}/(x-3)$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: determine domains/ranges; compose functions; evaluate and sketch functions.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The square root needs $x-1\\geq0$, so $x\\geq1$.",
         "The denominator needs $x-3\\neq0$.",
-        "Combine these restrictions.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "Combine these restrictions."
       ],
       conclusionMarkdown: "The domain is $[1,3)\\cup(3,\\infty)$.",
       sourceRefs: [
@@ -1615,25 +1943,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000161",
+      id: "00000005-0000-4000-8000-000000000154",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000161",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000154",
       inventoryCode: "C1.5-D",
       title: "Find a rational-function domain",
-      promptMarkdown:
-        "Goal: Find the domain of $f(x)=\\frac{x+1}{x^2-4}$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Find the domain of $f(x)=\\frac{x+1}{x^2-4}$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: polynomial function; rational function.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Factor the denominator: $x^2-4=(x-2)(x+2)$.",
         "Exclude $x=2$ and $x=-2$.",
-        "All other real numbers are allowed.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "All other real numbers are allowed."
       ],
       conclusionMarkdown: "The domain is $\\mathbb{R}\\setminus\\{-2,2\\}$.",
       sourceRefs: [
@@ -1646,25 +1968,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000162",
+      id: "00000005-0000-4000-8000-000000000155",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000162",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000155",
       inventoryCode: "C1.5-C",
       title: "Find zeros and excluded points",
       promptMarkdown:
-        "Goal: For $f(x)=\\frac{x-1}{x+2}$, find the zero and the excluded point. Read the question for the target object first, then use the steps to see how the method is built.",
+        "For $f(x)=\\frac{x-1}{x+2}$, find the zero and the excluded point.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: identify domains, zeros, asymptotic restrictions, and basic graph features.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The zero comes from $x-1=0$, so $x=1$.",
         "The excluded point comes from $x+2=0$, so $x=-2$.",
-        "The function is not defined at $x=-2$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "The function is not defined at $x=-2$."
       ],
       conclusionMarkdown: "The zero is $1$ and the excluded point is $-2$.",
       sourceRefs: [
@@ -1677,25 +1994,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000163",
+      id: "00000005-0000-4000-8000-000000000156",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000163",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000156",
       inventoryCode: "C1.6-T",
       title: "Use exact trig values",
-      promptMarkdown:
-        "Goal: Compute $\\sin(\\pi/6)$ and $\\cos(\\pi/3)$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Compute $\\sin(\\pi/6)$ and $\\cos(\\pi/3)$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use the standard exact-value table.",
         "$\\sin(\\pi/6)=1/2$.",
-        "$\\cos(\\pi/3)=1/2$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "$\\cos(\\pi/3)=1/2$."
       ],
       conclusionMarkdown: "Both values are $1/2$.",
       sourceRefs: [
@@ -1708,25 +2019,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000164",
+      id: "00000005-0000-4000-8000-000000000157",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000164",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000157",
       inventoryCode: "C1.6-H",
       title: "Simplify a trig expression",
-      promptMarkdown:
-        "Goal: Simplify $\\frac{1-\\cos^2x}{\\sin x}$ where $\\sin x\\neq0$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Simplify $\\frac{1-\\cos^2x}{\\sin x}$ where $\\sin x\\neq0$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: standard trig identities and transformations, with angles measured in radians for calculus.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Use $1-\\cos^2x=\\sin^2x$.",
         "Then $\\frac{1-\\cos^2x}{\\sin x}=\\frac{\\sin^2x}{\\sin x}$.",
-        "Since $\\sin x\\neq0$, cancel one factor.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "Since $\\sin x\\neq0$, cancel one factor."
       ],
       conclusionMarkdown: "The simplified expression is $\\sin x$.",
       sourceRefs: [
@@ -1739,25 +2044,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000165",
+      id: "00000005-0000-4000-8000-000000000158",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000165",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000158",
       inventoryCode: "C1.6-C",
       title: "Solve a basic trig equation",
-      promptMarkdown:
-        "Goal: Solve $\\sin x=\\frac12$ for $0\\leq x\\leq2\\pi$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Solve $\\sin x=\\frac12$ for $0\\leq x\\leq2\\pi$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: compute exact trig values; transform trig expressions; solve basic trig equations.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The reference angle is $\\pi/6$.",
         "Sine is positive in quadrants I and II.",
-        "The angles are $\\pi/6$ and $5\\pi/6$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "The angles are $\\pi/6$ and $5\\pi/6$."
       ],
       conclusionMarkdown: "The solutions are $x=\\pi/6,5\\pi/6$.",
       sourceRefs: [
@@ -1770,25 +2069,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000166",
+      id: "00000005-0000-4000-8000-000000000159",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000166",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000159",
       inventoryCode: "C1.7-T",
       title: "Recognise an elementary function",
-      promptMarkdown:
-        "Goal: Decide whether $f(x)=\\sqrt{x^2+1}+\\sin x$ is elementary. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Decide whether $f(x)=\\sqrt{x^2+1}+\\sin x$ is elementary.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "$x^2+1$ is polynomial.",
         "The square root and sine functions are elementary.",
-        "A finite sum of elementary functions is elementary.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "A finite sum of elementary functions is elementary."
       ],
       conclusionMarkdown: "The function is elementary.",
       sourceRefs: [
@@ -1801,25 +2094,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000167",
+      id: "00000005-0000-4000-8000-000000000160",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000167",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000160",
       inventoryCode: "C1.8-D",
       title: "Check whether a relation is a function",
       promptMarkdown:
-        "Goal: Does $x^2+y^2=1$ define $y$ as a single function of $x$ on $[-1,1]$? Read the question for the target object first, then use the steps to see how the method is built.",
+        "Does $x^2+y^2=1$ define $y$ as a single function of $x$ on $[-1,1]$?",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: implicit relation and implicitly defined function.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "For many $x$ values, there are two possible $y$ values.",
         "For example, at $x=0$, $y=1$ or $y=-1$.",
-        "This fails the single-output requirement.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "This fails the single-output requirement."
       ],
       conclusionMarkdown: "The full circle does not define one function $y=f(x)$.",
       sourceRefs: [
@@ -1832,25 +2120,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000168",
+      id: "00000005-0000-4000-8000-000000000161",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000168",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000161",
       inventoryCode: "C1.8-C",
       title: "Find branches of a circle",
-      promptMarkdown:
-        "Goal: Solve $x^2+y^2=1$ for $y$. Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Solve $x^2+y^2=1$ for $y$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: interpret curves defined by equations; identify when a relation locally acts as a function.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Move $x^2$ to the right: $y^2=1-x^2$.",
         "Take square roots with both signs.",
-        "Require $1-x^2\\geq0$, so $-1\\leq x\\leq1$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "Require $1-x^2\\geq0$, so $-1\\leq x\\leq1$."
       ],
       conclusionMarkdown: "The branches are $y=\\pm\\sqrt{1-x^2}$ for $x\\in[-1,1]$.",
       sourceRefs: [
@@ -1863,25 +2145,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000169",
+      id: "00000005-0000-4000-8000-000000000162",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000169",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000162",
       inventoryCode: "C1.9-D",
       title: "Identify a removable discontinuity",
-      promptMarkdown:
-        "Goal: Is $f(x)=\\frac{x^2-1}{x-1}$ continuous at $x=1$? Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Is $f(x)=\\frac{x^2-1}{x-1}$ continuous at $x=1$?",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: intuitive and formal continuity at a point and on a domain.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The formula is undefined at $x=1$ because the denominator is zero.",
         "Even though it simplifies to $x+1$ for $x\\neq1$, $f(1)$ does not exist.",
-        "Continuity requires the function value to exist.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "Continuity requires the function value to exist."
       ],
       conclusionMarkdown: "The function is not continuous at $x=1$.",
       sourceRefs: [
@@ -1894,25 +2170,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000170",
+      id: "00000005-0000-4000-8000-000000000163",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000170",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000163",
       inventoryCode: "C1.9-C",
       title: "Choose a parameter for continuity",
       promptMarkdown:
-        "Goal: Find $k$ so that $f(x)=x^2$ for $x<1$ and $f(x)=kx$ for $x\\geq1$ is continuous at $x=1$. Read the question for the target object first, then use the steps to see how the method is built.",
+        "Find $k$ so that $f(x)=x^2$ for $x<1$ and $f(x)=kx$ for $x\\geq1$ is continuous at $x=1$.",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: determine continuity of elementary and piecewise functions.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The left-hand limit at $1$ is $1^2=1$.",
         "The value from the right-hand formula is $k\\cdot1=k$.",
-        "Set $k=1$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "Set $k=1$."
       ],
       conclusionMarkdown: "Continuity at the join requires $k=1$.",
       sourceRefs: [
@@ -1925,25 +2196,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000171",
+      id: "00000005-0000-4000-8000-000000000164",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000171",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000164",
       inventoryCode: "C1.10-A",
       title: "Choose a Maple command",
-      promptMarkdown:
-        "Goal: Which Maple-style command would you use to graph $y=x^2-1$? Read the question for the target object first, then use the steps to see how the method is built.",
+      promptMarkdown: "Which Maple-style command would you use to graph $y=x^2-1$?",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: Maple syntax for functions, inequalities, plotting, and symbolic manipulation.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "The task is graphing, not solving.",
         "Use the plotting command.",
-        "A typical command is `plot(x^2-1,x=-3..3)`.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "A typical command is `plot(x^2-1,x=-3..3)`."
       ],
       conclusionMarkdown: "Use a plot command with an explicit $x$ range.",
       sourceRefs: [
@@ -1956,25 +2221,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000005-0000-4000-8000-000000000172",
+      id: "00000005-0000-4000-8000-000000000165",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000172",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000165",
       inventoryCode: "C1.P-Q",
       title: "Run the C1 checklist",
       promptMarkdown:
-        "Goal: What should you check before simplifying $\\frac{x^2-1}{x-1}$ to $x+1$? Read the question for the target object first, then use the steps to see how the method is built.",
+        "What should you check before simplifying $\\frac{x^2-1}{x-1}$ to $x+1$?",
       stepsMarkdown: [
-        "Read the problem and identify the chapter idea: sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple.",
-        "Write the formal anchor before calculating: $f:D\\to\\mathbb{R}$.",
-        "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
         "Factor the numerator: $(x-1)(x+1)$.",
         "The original expression excludes $x=1$.",
-        "The simplified formula has the same values only for $x\\neq1$.",
-        "Explain the result in one sentence so the calculation is tied back to the original question.",
-        "Check the final line against the common trap: Solving an inequality without checking interval signs."
+        "The simplified formula has the same values only for $x\\neq1$."
       ],
       conclusionMarkdown: "The domain restriction must be kept after simplification.",
       sourceRefs: [
@@ -1989,20 +2249,20 @@ export const chapterContentBundle: ChapterContentBundle = {
   ],
   practiceSets: [
     {
-      id: "00000006-0000-4000-8000-000000000152",
+      id: "00000006-0000-4000-8000-000000000145",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000152",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000145",
       inventoryCode: "C1.1-D",
       title: "Practice set: C1.1-D",
       questionIds: [
-        "00000007-0000-4000-8000-000000001511",
-        "00000007-0000-4000-8000-000000001512",
-        "00000007-0000-4000-8000-000000001513",
-        "00000007-0000-4000-8000-000000001514",
-        "00000007-0000-4000-8000-000000001515"
+        "00000007-0000-4000-8000-000000001441",
+        "00000007-0000-4000-8000-000000001442",
+        "00000007-0000-4000-8000-000000001443",
+        "00000007-0000-4000-8000-000000001444",
+        "00000007-0000-4000-8000-000000001445"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2015,20 +2275,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000153",
+      id: "00000006-0000-4000-8000-000000000146",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000153",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000146",
       inventoryCode: "C1.1-C",
       title: "Practice set: C1.1-C",
       questionIds: [
-        "00000007-0000-4000-8000-000000001521",
-        "00000007-0000-4000-8000-000000001522",
-        "00000007-0000-4000-8000-000000001523",
-        "00000007-0000-4000-8000-000000001524",
-        "00000007-0000-4000-8000-000000001525"
+        "00000007-0000-4000-8000-000000001451",
+        "00000007-0000-4000-8000-000000001452",
+        "00000007-0000-4000-8000-000000001453",
+        "00000007-0000-4000-8000-000000001454",
+        "00000007-0000-4000-8000-000000001455"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2041,20 +2301,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000154",
+      id: "00000006-0000-4000-8000-000000000147",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000154",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000147",
       inventoryCode: "C1.2-T",
       title: "Practice set: C1.2-T",
       questionIds: [
-        "00000007-0000-4000-8000-000000001531",
-        "00000007-0000-4000-8000-000000001532",
-        "00000007-0000-4000-8000-000000001533",
-        "00000007-0000-4000-8000-000000001534",
-        "00000007-0000-4000-8000-000000001535"
+        "00000007-0000-4000-8000-000000001461",
+        "00000007-0000-4000-8000-000000001462",
+        "00000007-0000-4000-8000-000000001463",
+        "00000007-0000-4000-8000-000000001464",
+        "00000007-0000-4000-8000-000000001465"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2067,20 +2327,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000155",
+      id: "00000006-0000-4000-8000-000000000148",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000155",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000148",
       inventoryCode: "C1.2-C",
       title: "Practice set: C1.2-C",
       questionIds: [
-        "00000007-0000-4000-8000-000000001541",
-        "00000007-0000-4000-8000-000000001542",
-        "00000007-0000-4000-8000-000000001543",
-        "00000007-0000-4000-8000-000000001544",
-        "00000007-0000-4000-8000-000000001545"
+        "00000007-0000-4000-8000-000000001471",
+        "00000007-0000-4000-8000-000000001472",
+        "00000007-0000-4000-8000-000000001473",
+        "00000007-0000-4000-8000-000000001474",
+        "00000007-0000-4000-8000-000000001475"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2093,20 +2353,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000156",
+      id: "00000006-0000-4000-8000-000000000149",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000156",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000149",
       inventoryCode: "C1.3-D",
       title: "Practice set: C1.3-D",
       questionIds: [
-        "00000007-0000-4000-8000-000000001551",
-        "00000007-0000-4000-8000-000000001552",
-        "00000007-0000-4000-8000-000000001553",
-        "00000007-0000-4000-8000-000000001554",
-        "00000007-0000-4000-8000-000000001555"
+        "00000007-0000-4000-8000-000000001481",
+        "00000007-0000-4000-8000-000000001482",
+        "00000007-0000-4000-8000-000000001483",
+        "00000007-0000-4000-8000-000000001484",
+        "00000007-0000-4000-8000-000000001485"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2119,20 +2379,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000157",
+      id: "00000006-0000-4000-8000-000000000150",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000157",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000150",
       inventoryCode: "C1.3-H",
       title: "Practice set: C1.3-H",
       questionIds: [
-        "00000007-0000-4000-8000-000000001561",
-        "00000007-0000-4000-8000-000000001562",
-        "00000007-0000-4000-8000-000000001563",
-        "00000007-0000-4000-8000-000000001564",
-        "00000007-0000-4000-8000-000000001565"
+        "00000007-0000-4000-8000-000000001491",
+        "00000007-0000-4000-8000-000000001492",
+        "00000007-0000-4000-8000-000000001493",
+        "00000007-0000-4000-8000-000000001494",
+        "00000007-0000-4000-8000-000000001495"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2145,20 +2405,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000158",
+      id: "00000006-0000-4000-8000-000000000151",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000158",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000151",
       inventoryCode: "C1.3-C",
       title: "Practice set: C1.3-C",
       questionIds: [
-        "00000007-0000-4000-8000-000000001571",
-        "00000007-0000-4000-8000-000000001572",
-        "00000007-0000-4000-8000-000000001573",
-        "00000007-0000-4000-8000-000000001574",
-        "00000007-0000-4000-8000-000000001575"
+        "00000007-0000-4000-8000-000000001501",
+        "00000007-0000-4000-8000-000000001502",
+        "00000007-0000-4000-8000-000000001503",
+        "00000007-0000-4000-8000-000000001504",
+        "00000007-0000-4000-8000-000000001505"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2171,20 +2431,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000159",
+      id: "00000006-0000-4000-8000-000000000152",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000159",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000152",
       inventoryCode: "C1.4-D",
       title: "Practice set: C1.4-D",
       questionIds: [
-        "00000007-0000-4000-8000-000000001581",
-        "00000007-0000-4000-8000-000000001582",
-        "00000007-0000-4000-8000-000000001583",
-        "00000007-0000-4000-8000-000000001584",
-        "00000007-0000-4000-8000-000000001585"
+        "00000007-0000-4000-8000-000000001511",
+        "00000007-0000-4000-8000-000000001512",
+        "00000007-0000-4000-8000-000000001513",
+        "00000007-0000-4000-8000-000000001514",
+        "00000007-0000-4000-8000-000000001515"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2197,20 +2457,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000160",
+      id: "00000006-0000-4000-8000-000000000153",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000160",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000153",
       inventoryCode: "C1.4-C",
       title: "Practice set: C1.4-C",
       questionIds: [
-        "00000007-0000-4000-8000-000000001591",
-        "00000007-0000-4000-8000-000000001592",
-        "00000007-0000-4000-8000-000000001593",
-        "00000007-0000-4000-8000-000000001594",
-        "00000007-0000-4000-8000-000000001595"
+        "00000007-0000-4000-8000-000000001521",
+        "00000007-0000-4000-8000-000000001522",
+        "00000007-0000-4000-8000-000000001523",
+        "00000007-0000-4000-8000-000000001524",
+        "00000007-0000-4000-8000-000000001525"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2223,20 +2483,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000161",
+      id: "00000006-0000-4000-8000-000000000154",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000161",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000154",
       inventoryCode: "C1.5-D",
       title: "Practice set: C1.5-D",
       questionIds: [
-        "00000007-0000-4000-8000-000000001601",
-        "00000007-0000-4000-8000-000000001602",
-        "00000007-0000-4000-8000-000000001603",
-        "00000007-0000-4000-8000-000000001604",
-        "00000007-0000-4000-8000-000000001605"
+        "00000007-0000-4000-8000-000000001531",
+        "00000007-0000-4000-8000-000000001532",
+        "00000007-0000-4000-8000-000000001533",
+        "00000007-0000-4000-8000-000000001534",
+        "00000007-0000-4000-8000-000000001535"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2249,20 +2509,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000162",
+      id: "00000006-0000-4000-8000-000000000155",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000162",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000155",
       inventoryCode: "C1.5-C",
       title: "Practice set: C1.5-C",
       questionIds: [
-        "00000007-0000-4000-8000-000000001611",
-        "00000007-0000-4000-8000-000000001612",
-        "00000007-0000-4000-8000-000000001613",
-        "00000007-0000-4000-8000-000000001614",
-        "00000007-0000-4000-8000-000000001615"
+        "00000007-0000-4000-8000-000000001541",
+        "00000007-0000-4000-8000-000000001542",
+        "00000007-0000-4000-8000-000000001543",
+        "00000007-0000-4000-8000-000000001544",
+        "00000007-0000-4000-8000-000000001545"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2275,20 +2535,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000163",
+      id: "00000006-0000-4000-8000-000000000156",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000163",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000156",
       inventoryCode: "C1.6-T",
       title: "Practice set: C1.6-T",
       questionIds: [
-        "00000007-0000-4000-8000-000000001621",
-        "00000007-0000-4000-8000-000000001622",
-        "00000007-0000-4000-8000-000000001623",
-        "00000007-0000-4000-8000-000000001624",
-        "00000007-0000-4000-8000-000000001625"
+        "00000007-0000-4000-8000-000000001551",
+        "00000007-0000-4000-8000-000000001552",
+        "00000007-0000-4000-8000-000000001553",
+        "00000007-0000-4000-8000-000000001554",
+        "00000007-0000-4000-8000-000000001555"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2301,20 +2561,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000164",
+      id: "00000006-0000-4000-8000-000000000157",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000164",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000157",
       inventoryCode: "C1.6-H",
       title: "Practice set: C1.6-H",
       questionIds: [
-        "00000007-0000-4000-8000-000000001631",
-        "00000007-0000-4000-8000-000000001632",
-        "00000007-0000-4000-8000-000000001633",
-        "00000007-0000-4000-8000-000000001634",
-        "00000007-0000-4000-8000-000000001635"
+        "00000007-0000-4000-8000-000000001561",
+        "00000007-0000-4000-8000-000000001562",
+        "00000007-0000-4000-8000-000000001563",
+        "00000007-0000-4000-8000-000000001564",
+        "00000007-0000-4000-8000-000000001565"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2327,20 +2587,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000165",
+      id: "00000006-0000-4000-8000-000000000158",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000165",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000158",
       inventoryCode: "C1.6-C",
       title: "Practice set: C1.6-C",
       questionIds: [
-        "00000007-0000-4000-8000-000000001641",
-        "00000007-0000-4000-8000-000000001642",
-        "00000007-0000-4000-8000-000000001643",
-        "00000007-0000-4000-8000-000000001644",
-        "00000007-0000-4000-8000-000000001645"
+        "00000007-0000-4000-8000-000000001571",
+        "00000007-0000-4000-8000-000000001572",
+        "00000007-0000-4000-8000-000000001573",
+        "00000007-0000-4000-8000-000000001574",
+        "00000007-0000-4000-8000-000000001575"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2353,20 +2613,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000166",
+      id: "00000006-0000-4000-8000-000000000159",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000166",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000159",
       inventoryCode: "C1.7-T",
       title: "Practice set: C1.7-T",
       questionIds: [
-        "00000007-0000-4000-8000-000000001651",
-        "00000007-0000-4000-8000-000000001652",
-        "00000007-0000-4000-8000-000000001653",
-        "00000007-0000-4000-8000-000000001654",
-        "00000007-0000-4000-8000-000000001655"
+        "00000007-0000-4000-8000-000000001581",
+        "00000007-0000-4000-8000-000000001582",
+        "00000007-0000-4000-8000-000000001583",
+        "00000007-0000-4000-8000-000000001584",
+        "00000007-0000-4000-8000-000000001585"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2379,20 +2639,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000167",
+      id: "00000006-0000-4000-8000-000000000160",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000167",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000160",
       inventoryCode: "C1.8-D",
       title: "Practice set: C1.8-D",
       questionIds: [
-        "00000007-0000-4000-8000-000000001661",
-        "00000007-0000-4000-8000-000000001662",
-        "00000007-0000-4000-8000-000000001663",
-        "00000007-0000-4000-8000-000000001664",
-        "00000007-0000-4000-8000-000000001665"
+        "00000007-0000-4000-8000-000000001591",
+        "00000007-0000-4000-8000-000000001592",
+        "00000007-0000-4000-8000-000000001593",
+        "00000007-0000-4000-8000-000000001594",
+        "00000007-0000-4000-8000-000000001595"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2405,20 +2665,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000168",
+      id: "00000006-0000-4000-8000-000000000161",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000168",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000161",
       inventoryCode: "C1.8-C",
       title: "Practice set: C1.8-C",
       questionIds: [
-        "00000007-0000-4000-8000-000000001671",
-        "00000007-0000-4000-8000-000000001672",
-        "00000007-0000-4000-8000-000000001673",
-        "00000007-0000-4000-8000-000000001674",
-        "00000007-0000-4000-8000-000000001675"
+        "00000007-0000-4000-8000-000000001601",
+        "00000007-0000-4000-8000-000000001602",
+        "00000007-0000-4000-8000-000000001603",
+        "00000007-0000-4000-8000-000000001604",
+        "00000007-0000-4000-8000-000000001605"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2431,20 +2691,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000169",
+      id: "00000006-0000-4000-8000-000000000162",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000169",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000162",
       inventoryCode: "C1.9-D",
       title: "Practice set: C1.9-D",
       questionIds: [
-        "00000007-0000-4000-8000-000000001681",
-        "00000007-0000-4000-8000-000000001682",
-        "00000007-0000-4000-8000-000000001683",
-        "00000007-0000-4000-8000-000000001684",
-        "00000007-0000-4000-8000-000000001685"
+        "00000007-0000-4000-8000-000000001611",
+        "00000007-0000-4000-8000-000000001612",
+        "00000007-0000-4000-8000-000000001613",
+        "00000007-0000-4000-8000-000000001614",
+        "00000007-0000-4000-8000-000000001615"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2457,20 +2717,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000170",
+      id: "00000006-0000-4000-8000-000000000163",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000170",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000163",
       inventoryCode: "C1.9-C",
       title: "Practice set: C1.9-C",
       questionIds: [
-        "00000007-0000-4000-8000-000000001691",
-        "00000007-0000-4000-8000-000000001692",
-        "00000007-0000-4000-8000-000000001693",
-        "00000007-0000-4000-8000-000000001694",
-        "00000007-0000-4000-8000-000000001695"
+        "00000007-0000-4000-8000-000000001621",
+        "00000007-0000-4000-8000-000000001622",
+        "00000007-0000-4000-8000-000000001623",
+        "00000007-0000-4000-8000-000000001624",
+        "00000007-0000-4000-8000-000000001625"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2483,18 +2743,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000171",
+      id: "00000006-0000-4000-8000-000000000164",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000171",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000164",
       inventoryCode: "C1.10-A",
       title: "Practice set: C1.10-A",
       questionIds: [
-        "00000007-0000-4000-8000-000000001701",
-        "00000007-0000-4000-8000-000000001702",
-        "00000007-0000-4000-8000-000000001703"
+        "00000007-0000-4000-8000-000000001631",
+        "00000007-0000-4000-8000-000000001632",
+        "00000007-0000-4000-8000-000000001633"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2507,18 +2767,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000006-0000-4000-8000-000000000172",
+      id: "00000006-0000-4000-8000-000000000165",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      chapterId: "00000001-0000-4000-8000-000000000008",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000172",
+      chapterId: "00000001-0000-4000-8000-000000000006",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000165",
       inventoryCode: "C1.P-Q",
       title: "Practice set: C1.P-Q",
       questionIds: [
-        "00000007-0000-4000-8000-000000001711",
-        "00000007-0000-4000-8000-000000001712",
-        "00000007-0000-4000-8000-000000001713"
+        "00000007-0000-4000-8000-000000001641",
+        "00000007-0000-4000-8000-000000001642",
+        "00000007-0000-4000-8000-000000001643"
       ],
       srsEligible: true,
       sourceRefs: [
@@ -2533,11 +2793,11 @@ export const chapterContentBundle: ChapterContentBundle = {
   ],
   questions: [
     {
-      id: "00000007-0000-4000-8000-000000001511",
+      id: "00000007-0000-4000-8000-000000001441",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000152",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000145",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -2549,8 +2809,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.1 Sets of numbers is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "The lower endpoint is excluded and the upper endpoint is included.",
@@ -2571,14 +2832,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001512",
+      id: "00000007-0000-4000-8000-000000001442",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000152",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000145",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.1-D: Write $x<-1$ or $x\\geq2$ in interval notation.",
@@ -2589,8 +2852,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.1 Sets of numbers is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The word 'or' becomes union; $\\infty$ is never included.",
       solutionLatex: "(-\\infty,-1)\\cup[2,\\infty)",
@@ -2610,42 +2874,45 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001513",
+      id: "00000007-0000-4000-8000-000000001443",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000152",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000145",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.1-D: Choose the correct interval-notation statement.",
       promptLatex: "[a,b]",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001513-a",
+          id: "00000007-0000-4000-8000-000000001443-a",
           label: "A",
           bodyMarkdown: "$[a,b]$ contains both endpoints."
         },
         {
-          id: "00000007-0000-4000-8000-000000001513-b",
+          id: "00000007-0000-4000-8000-000000001443-b",
           label: "B",
           bodyMarkdown: "$(a,b)$ contains both endpoints."
         },
         {
-          id: "00000007-0000-4000-8000-000000001513-c",
+          id: "00000007-0000-4000-8000-000000001443-c",
           label: "C",
           bodyMarkdown: "$[a,b)$ excludes $a$ and includes $b$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001513-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001443-a"]
       },
       hints: [
-        "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.1 Sets of numbers is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Square brackets mean the endpoint is included.",
       solutionLatex: "a\\leq x\\leq b",
@@ -2665,14 +2932,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001514",
+      id: "00000007-0000-4000-8000-000000001444",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000152",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000145",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown: "C1.1-D: Enter 1 if $2\\in[1,3]$ is true and 0 if it is false.",
@@ -2683,8 +2951,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.1 Sets of numbers is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "$2$ lies between $1$ and $3$, inclusive.",
       solutionLatex: "1",
@@ -2704,14 +2973,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001515",
+      id: "00000007-0000-4000-8000-000000001445",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000152",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000145",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -2723,8 +2993,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.1 Sets of numbers is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "$\\frac35$ is rational.",
       solutionLatex: "\\mathbb{Q}",
@@ -2744,14 +3015,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001521",
+      id: "00000007-0000-4000-8000-000000001451",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000153",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000146",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -2763,8 +3036,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.1 Sets of numbers is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "The lower endpoint is excluded and the upper endpoint is included.",
@@ -2785,14 +3059,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001522",
+      id: "00000007-0000-4000-8000-000000001452",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000153",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000146",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.1-C: Write $x<-1$ or $x\\geq2$ in interval notation.",
@@ -2803,8 +3079,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.1 Sets of numbers is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The word 'or' becomes union; $\\infty$ is never included.",
       solutionLatex: "(-\\infty,-1)\\cup[2,\\infty)",
@@ -2824,42 +3101,45 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001523",
+      id: "00000007-0000-4000-8000-000000001453",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000153",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000146",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.1-C: Choose the correct interval-notation statement.",
       promptLatex: "[a,b]",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001523-a",
+          id: "00000007-0000-4000-8000-000000001453-a",
           label: "A",
           bodyMarkdown: "$[a,b]$ contains both endpoints."
         },
         {
-          id: "00000007-0000-4000-8000-000000001523-b",
+          id: "00000007-0000-4000-8000-000000001453-b",
           label: "B",
           bodyMarkdown: "$(a,b)$ contains both endpoints."
         },
         {
-          id: "00000007-0000-4000-8000-000000001523-c",
+          id: "00000007-0000-4000-8000-000000001453-c",
           label: "C",
           bodyMarkdown: "$[a,b)$ excludes $a$ and includes $b$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001523-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001453-a"]
       },
       hints: [
-        "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.1 Sets of numbers is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Square brackets mean the endpoint is included.",
       solutionLatex: "a\\leq x\\leq b",
@@ -2879,14 +3159,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001524",
+      id: "00000007-0000-4000-8000-000000001454",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000153",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000146",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown: "C1.1-C: Enter 1 if $2\\in[1,3]$ is true and 0 if it is false.",
@@ -2897,8 +3178,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.1 Sets of numbers is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "$2$ lies between $1$ and $3$, inclusive.",
       solutionLatex: "1",
@@ -2918,14 +3200,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001525",
+      id: "00000007-0000-4000-8000-000000001455",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000153",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000146",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -2937,8 +3220,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.1 Sets of numbers is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "$\\frac35$ is rational.",
       solutionLatex: "\\mathbb{Q}",
@@ -2958,14 +3242,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001531",
+      id: "00000007-0000-4000-8000-000000001461",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000154",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000147",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.2-T: Solve $(x-1)(x+2)>0$.",
@@ -2976,8 +3262,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.2 Solving inequalities is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "The factors have the same sign outside the roots $-2$ and $1$.",
@@ -2998,14 +3285,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001532",
+      id: "00000007-0000-4000-8000-000000001462",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000154",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000147",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.2-T: Solve $\\frac{x-1}{x+2}\\geq0$.",
@@ -3016,8 +3305,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.2 Solving inequalities is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "$x=-2$ is excluded and $x=1$ is included because equality is allowed.",
@@ -3038,44 +3328,47 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001533",
+      id: "00000007-0000-4000-8000-000000001463",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000154",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000147",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.2-T: Choose the correct rational-inequality rule.",
       promptLatex: "\\frac{p(x)}{q(x)}\\geq0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001533-a",
+          id: "00000007-0000-4000-8000-000000001463-a",
           label: "A",
           bodyMarkdown:
             "Zeros of the denominator are sign-chart break points but cannot be included."
         },
         {
-          id: "00000007-0000-4000-8000-000000001533-b",
+          id: "00000007-0000-4000-8000-000000001463-b",
           label: "B",
           bodyMarkdown:
             "Zeros of the denominator are included whenever the inequality has $\\geq$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001533-c",
+          id: "00000007-0000-4000-8000-000000001463-c",
           label: "C",
           bodyMarkdown: "Only numerator zeros matter in rational inequalities."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001533-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001463-a"]
       },
       hints: [
-        "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.2 Solving inequalities is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The denominator controls where the expression is undefined.",
       solutionLatex: "q(x)\\neq0",
@@ -3095,14 +3388,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001534",
+      id: "00000007-0000-4000-8000-000000001464",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000154",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000147",
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown: "C1.2-T: Fill the sign-chart setup for $(x-1)(x+2)>0$.",
@@ -3111,13 +3405,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000015491",
+            id: "00000012-0000-4000-8000-000000014791",
             promptMarkdown: "Critical points.",
             acceptedLatex: ["-2,1", "1,-2"],
             hintMarkdown: "Set each factor equal to zero."
           },
           {
-            id: "00000012-0000-4000-8000-000000015492",
+            id: "00000012-0000-4000-8000-000000014792",
             promptMarkdown: "Solution interval.",
             acceptedLatex: ["(-\\infty,-2)\\cup(1,\\infty)"],
             hintMarkdown: "The product is positive outside the two simple roots."
@@ -3125,8 +3419,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         ]
       },
       hints: [
-        "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.2 Solving inequalities is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "A sign chart separates the real line at the critical points.",
       solutionLatex: "(-\\infty,-2)\\cup(1,\\infty)",
@@ -3146,14 +3441,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x)."
     },
     {
-      id: "00000007-0000-4000-8000-000000001535",
+      id: "00000007-0000-4000-8000-000000001465",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000154",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000147",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.2-T: Solve $x^2\\leq9$.",
@@ -3164,8 +3460,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.2 Solving inequalities is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "$x^2\\leq9$ is equivalent to $-3\\leq x\\leq3$.",
       solutionLatex: "[-3,3]",
@@ -3185,14 +3482,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001541",
+      id: "00000007-0000-4000-8000-000000001471",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000155",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000148",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.2-C: Solve $(x-1)(x+2)>0$.",
@@ -3203,8 +3502,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.2 Solving inequalities is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "The factors have the same sign outside the roots $-2$ and $1$.",
@@ -3225,14 +3525,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001542",
+      id: "00000007-0000-4000-8000-000000001472",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000155",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000148",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.2-C: Solve $\\frac{x-1}{x+2}\\geq0$.",
@@ -3243,8 +3545,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.2 Solving inequalities is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "$x=-2$ is excluded and $x=1$ is included because equality is allowed.",
@@ -3265,44 +3568,47 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001543",
+      id: "00000007-0000-4000-8000-000000001473",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000155",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000148",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.2-C: Choose the correct rational-inequality rule.",
       promptLatex: "\\frac{p(x)}{q(x)}\\geq0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001543-a",
+          id: "00000007-0000-4000-8000-000000001473-a",
           label: "A",
           bodyMarkdown:
             "Zeros of the denominator are sign-chart break points but cannot be included."
         },
         {
-          id: "00000007-0000-4000-8000-000000001543-b",
+          id: "00000007-0000-4000-8000-000000001473-b",
           label: "B",
           bodyMarkdown:
             "Zeros of the denominator are included whenever the inequality has $\\geq$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001543-c",
+          id: "00000007-0000-4000-8000-000000001473-c",
           label: "C",
           bodyMarkdown: "Only numerator zeros matter in rational inequalities."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001543-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001473-a"]
       },
       hints: [
-        "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.2 Solving inequalities is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The denominator controls where the expression is undefined.",
       solutionLatex: "q(x)\\neq0",
@@ -3322,14 +3628,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001544",
+      id: "00000007-0000-4000-8000-000000001474",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000155",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000148",
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown: "C1.2-C: Fill the sign-chart setup for $(x-1)(x+2)>0$.",
@@ -3338,13 +3645,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000015591",
+            id: "00000012-0000-4000-8000-000000014891",
             promptMarkdown: "Critical points.",
             acceptedLatex: ["-2,1", "1,-2"],
             hintMarkdown: "Set each factor equal to zero."
           },
           {
-            id: "00000012-0000-4000-8000-000000015592",
+            id: "00000012-0000-4000-8000-000000014892",
             promptMarkdown: "Solution interval.",
             acceptedLatex: ["(-\\infty,-2)\\cup(1,\\infty)"],
             hintMarkdown: "The product is positive outside the two simple roots."
@@ -3352,8 +3659,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         ]
       },
       hints: [
-        "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.2 Solving inequalities is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "A sign chart separates the real line at the critical points.",
       solutionLatex: "(-\\infty,-2)\\cup(1,\\infty)",
@@ -3373,14 +3681,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x)."
     },
     {
-      id: "00000007-0000-4000-8000-000000001545",
+      id: "00000007-0000-4000-8000-000000001475",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000155",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000148",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.2-C: Solve $x^2\\leq9$.",
@@ -3391,8 +3700,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.2 Solving inequalities is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "$x^2\\leq9$ is equivalent to $-3\\leq x\\leq3$.",
       solutionLatex: "[-3,3]",
@@ -3412,14 +3722,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001551",
+      id: "00000007-0000-4000-8000-000000001481",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000156",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000149",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.3-D: Solve $|x-3|<2$.",
@@ -3430,8 +3742,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The expression means $x$ is within distance $2$ of $3$.",
       solutionLatex: "(1,5)",
@@ -3451,14 +3764,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001552",
+      id: "00000007-0000-4000-8000-000000001482",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000156",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000149",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.3-D: Solve $|2x-1|\\geq3$.",
@@ -3469,8 +3784,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Split into $2x-1\\leq-3$ or $2x-1\\geq3$.",
       solutionLatex: "(-\\infty,-1]\\cup[2,\\infty)",
@@ -3490,42 +3806,45 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001553",
+      id: "00000007-0000-4000-8000-000000001483",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000156",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000149",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.3-D: Choose the correct absolute-value interpretation.",
       promptLatex: "|x-a|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001553-a",
+          id: "00000007-0000-4000-8000-000000001483-a",
           label: "A",
           bodyMarkdown: "$|x-a|$ is the distance between $x$ and $a$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001553-b",
+          id: "00000007-0000-4000-8000-000000001483-b",
           label: "B",
           bodyMarkdown: "$|x-a|$ is always equal to $x-a$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001553-c",
+          id: "00000007-0000-4000-8000-000000001483-c",
           label: "C",
           bodyMarkdown: "$|x|<a$ with $a>0$ gives two outer rays."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001553-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001483-a"]
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "Distance is the safest interpretation for absolute-value inequalities.",
@@ -3546,14 +3865,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001554",
+      id: "00000007-0000-4000-8000-000000001484",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000156",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000149",
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown: "C1.3-D: Fill the split for $|2x-1|\\geq3$.",
@@ -3562,13 +3882,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000015691",
+            id: "00000012-0000-4000-8000-000000014991",
             promptMarkdown: "First branch.",
             acceptedLatex: ["2x-1\\geq3"],
             hintMarkdown: "Use the right-hand outer inequality."
           },
           {
-            id: "00000012-0000-4000-8000-000000015692",
+            id: "00000012-0000-4000-8000-000000014992",
             promptMarkdown: "Second branch.",
             acceptedLatex: ["2x-1\\leq-3"],
             hintMarkdown: "Use the left-hand outer inequality."
@@ -3576,8 +3896,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         ]
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "Greater-than absolute-value inequalities split into two outer cases.",
@@ -3598,14 +3919,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x)."
     },
     {
-      id: "00000007-0000-4000-8000-000000001555",
+      id: "00000007-0000-4000-8000-000000001485",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000156",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000149",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -3617,8 +3939,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Split into $x+2=5$ and $x+2=-5$.",
       solutionLatex: "-7,3",
@@ -3638,14 +3961,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001561",
+      id: "00000007-0000-4000-8000-000000001491",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000157",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000150",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.3-H: Solve $|x-3|<2$.",
@@ -3656,8 +3981,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The expression means $x$ is within distance $2$ of $3$.",
       solutionLatex: "(1,5)",
@@ -3670,14 +3996,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       tags: ["C1", "C1.3", "theorem", "C1.3-H", "exam-style", "authored-c1-practice"],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001562",
+      id: "00000007-0000-4000-8000-000000001492",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000157",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000150",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.3-H: Solve $|2x-1|\\geq3$.",
@@ -3688,8 +4016,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Split into $2x-1\\leq-3$ or $2x-1\\geq3$.",
       solutionLatex: "(-\\infty,-1]\\cup[2,\\infty)",
@@ -3702,42 +4031,45 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       tags: ["C1", "C1.3", "theorem", "C1.3-H", "exam-style", "authored-c1-practice"],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001563",
+      id: "00000007-0000-4000-8000-000000001493",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000157",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000150",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.3-H: Choose the correct absolute-value interpretation.",
       promptLatex: "|x-a|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001563-a",
+          id: "00000007-0000-4000-8000-000000001493-a",
           label: "A",
           bodyMarkdown: "$|x-a|$ is the distance between $x$ and $a$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001563-b",
+          id: "00000007-0000-4000-8000-000000001493-b",
           label: "B",
           bodyMarkdown: "$|x-a|$ is always equal to $x-a$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001563-c",
+          id: "00000007-0000-4000-8000-000000001493-c",
           label: "C",
           bodyMarkdown: "$|x|<a$ with $a>0$ gives two outer rays."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001563-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001493-a"]
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "Distance is the safest interpretation for absolute-value inequalities.",
@@ -3751,14 +4083,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       tags: ["C1", "C1.3", "theorem", "C1.3-H", "exam-style", "authored-c1-practice"],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001564",
+      id: "00000007-0000-4000-8000-000000001494",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000157",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000150",
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown: "C1.3-H: Fill the split for $|2x-1|\\geq3$.",
@@ -3767,13 +4100,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000015791",
+            id: "00000012-0000-4000-8000-000000015091",
             promptMarkdown: "First branch.",
             acceptedLatex: ["2x-1\\geq3"],
             hintMarkdown: "Use the right-hand outer inequality."
           },
           {
-            id: "00000012-0000-4000-8000-000000015792",
+            id: "00000012-0000-4000-8000-000000015092",
             promptMarkdown: "Second branch.",
             acceptedLatex: ["2x-1\\leq-3"],
             hintMarkdown: "Use the left-hand outer inequality."
@@ -3781,8 +4114,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         ]
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "Greater-than absolute-value inequalities split into two outer cases.",
@@ -3796,14 +4130,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       tags: ["C1", "C1.3", "theorem", "C1.3-H", "exam-style", "authored-c1-practice"],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x)."
     },
     {
-      id: "00000007-0000-4000-8000-000000001565",
+      id: "00000007-0000-4000-8000-000000001495",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000157",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000150",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -3815,8 +4150,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Split into $x+2=5$ and $x+2=-5$.",
       solutionLatex: "-7,3",
@@ -3829,14 +4165,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       tags: ["C1", "C1.3", "theorem", "C1.3-H", "exam-style", "authored-c1-practice"],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001571",
+      id: "00000007-0000-4000-8000-000000001501",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000158",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000151",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.3-C: Solve $|x-3|<2$.",
@@ -3847,8 +4185,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The expression means $x$ is within distance $2$ of $3$.",
       solutionLatex: "(1,5)",
@@ -3868,14 +4207,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001572",
+      id: "00000007-0000-4000-8000-000000001502",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000158",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000151",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.3-C: Solve $|2x-1|\\geq3$.",
@@ -3886,8 +4227,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Split into $2x-1\\leq-3$ or $2x-1\\geq3$.",
       solutionLatex: "(-\\infty,-1]\\cup[2,\\infty)",
@@ -3907,42 +4249,45 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001573",
+      id: "00000007-0000-4000-8000-000000001503",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000158",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000151",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.3-C: Choose the correct absolute-value interpretation.",
       promptLatex: "|x-a|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001573-a",
+          id: "00000007-0000-4000-8000-000000001503-a",
           label: "A",
           bodyMarkdown: "$|x-a|$ is the distance between $x$ and $a$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001573-b",
+          id: "00000007-0000-4000-8000-000000001503-b",
           label: "B",
           bodyMarkdown: "$|x-a|$ is always equal to $x-a$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001573-c",
+          id: "00000007-0000-4000-8000-000000001503-c",
           label: "C",
           bodyMarkdown: "$|x|<a$ with $a>0$ gives two outer rays."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001573-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001503-a"]
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "Distance is the safest interpretation for absolute-value inequalities.",
@@ -3963,14 +4308,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001574",
+      id: "00000007-0000-4000-8000-000000001504",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000158",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000151",
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown: "C1.3-C: Fill the split for $|2x-1|\\geq3$.",
@@ -3979,13 +4325,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000015891",
+            id: "00000012-0000-4000-8000-000000015191",
             promptMarkdown: "First branch.",
             acceptedLatex: ["2x-1\\geq3"],
             hintMarkdown: "Use the right-hand outer inequality."
           },
           {
-            id: "00000012-0000-4000-8000-000000015892",
+            id: "00000012-0000-4000-8000-000000015192",
             promptMarkdown: "Second branch.",
             acceptedLatex: ["2x-1\\leq-3"],
             hintMarkdown: "Use the left-hand outer inequality."
@@ -3993,8 +4339,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         ]
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "Greater-than absolute-value inequalities split into two outer cases.",
@@ -4015,14 +4362,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x)."
     },
     {
-      id: "00000007-0000-4000-8000-000000001575",
+      id: "00000007-0000-4000-8000-000000001505",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000158",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000151",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -4034,8 +4382,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.3 Absolute values is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Split into $x+2=5$ and $x+2=-5$.",
       solutionLatex: "-7,3",
@@ -4055,14 +4404,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001581",
+      id: "00000007-0000-4000-8000-000000001511",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000159",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000152",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.4-D: Find $(f\\circ g)(x)$.",
@@ -4073,8 +4424,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.4 Functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Substitute $g(x)$ into $f$.",
       solutionLatex: "(x+1)^2",
@@ -4094,14 +4446,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001582",
+      id: "00000007-0000-4000-8000-000000001512",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000159",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000152",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.4-D: Find the domain of $f(x)=\\frac{\\sqrt{x-1}}{x-3}$.",
@@ -4112,8 +4466,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.4 Functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Require $x\\geq1$ and exclude $x=3$.",
       solutionLatex: "[1,3)\\cup(3,\\infty)",
@@ -4133,44 +4488,47 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001583",
+      id: "00000007-0000-4000-8000-000000001513",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000159",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000152",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.4-D: Choose the correct definition of a function.",
       promptLatex: "f:A\\to B",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001583-a",
+          id: "00000007-0000-4000-8000-000000001513-a",
           label: "A",
           bodyMarkdown:
             "A function assigns exactly one output to each input in its domain."
         },
         {
-          id: "00000007-0000-4000-8000-000000001583-b",
+          id: "00000007-0000-4000-8000-000000001513-b",
           label: "B",
           bodyMarkdown:
             "A function can assign two outputs to one input if both outputs are real."
         },
         {
-          id: "00000007-0000-4000-8000-000000001583-c",
+          id: "00000007-0000-4000-8000-000000001513-c",
           label: "C",
           bodyMarkdown: "The codomain must equal the range."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001583-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001513-a"]
       },
       hints: [
-        "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.4 Functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Single-valuedness is part of the definition.",
       solutionLatex: "x\\mapsto f(x)",
@@ -4190,14 +4548,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001584",
+      id: "00000007-0000-4000-8000-000000001514",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000159",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000152",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown: "C1.4-D: Compute $(f\\circ g)(4)$.",
@@ -4208,8 +4567,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.4 Functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "$g(4)=5$ and $f(5)=25$.",
       solutionLatex: "25",
@@ -4229,14 +4589,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001585",
+      id: "00000007-0000-4000-8000-000000001515",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000159",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000152",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -4248,8 +4609,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.4 Functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "Squares are non-negative and every non-negative value is attained.",
@@ -4270,14 +4632,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001591",
+      id: "00000007-0000-4000-8000-000000001521",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000160",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000153",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.4-C: Find $(f\\circ g)(x)$.",
@@ -4288,8 +4652,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.4 Functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Substitute $g(x)$ into $f$.",
       solutionLatex: "(x+1)^2",
@@ -4309,14 +4674,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001592",
+      id: "00000007-0000-4000-8000-000000001522",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000160",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000153",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.4-C: Find the domain of $f(x)=\\frac{\\sqrt{x-1}}{x-3}$.",
@@ -4327,8 +4694,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.4 Functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Require $x\\geq1$ and exclude $x=3$.",
       solutionLatex: "[1,3)\\cup(3,\\infty)",
@@ -4348,44 +4716,47 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001593",
+      id: "00000007-0000-4000-8000-000000001523",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000160",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000153",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.4-C: Choose the correct definition of a function.",
       promptLatex: "f:A\\to B",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001593-a",
+          id: "00000007-0000-4000-8000-000000001523-a",
           label: "A",
           bodyMarkdown:
             "A function assigns exactly one output to each input in its domain."
         },
         {
-          id: "00000007-0000-4000-8000-000000001593-b",
+          id: "00000007-0000-4000-8000-000000001523-b",
           label: "B",
           bodyMarkdown:
             "A function can assign two outputs to one input if both outputs are real."
         },
         {
-          id: "00000007-0000-4000-8000-000000001593-c",
+          id: "00000007-0000-4000-8000-000000001523-c",
           label: "C",
           bodyMarkdown: "The codomain must equal the range."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001593-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001523-a"]
       },
       hints: [
-        "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.4 Functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Single-valuedness is part of the definition.",
       solutionLatex: "x\\mapsto f(x)",
@@ -4405,14 +4776,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001594",
+      id: "00000007-0000-4000-8000-000000001524",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000160",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000153",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown: "C1.4-C: Compute $(f\\circ g)(4)$.",
@@ -4423,8 +4795,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.4 Functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "$g(4)=5$ and $f(5)=25$.",
       solutionLatex: "25",
@@ -4444,14 +4817,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001595",
+      id: "00000007-0000-4000-8000-000000001525",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000160",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000153",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -4463,8 +4837,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.4 Functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "Squares are non-negative and every non-negative value is attained.",
@@ -4485,14 +4860,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001601",
+      id: "00000007-0000-4000-8000-000000001531",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000161",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000154",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.5-D: Find the domain of $f(x)=\\frac{x+1}{x^2-4}$.",
@@ -4503,8 +4880,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.5 Polynomials and rational functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Exclude the zeros of $x^2-4=(x-2)(x+2)$.",
       solutionLatex: "\\mathbb{R}\\setminus\\{-2,2\\}",
@@ -4524,14 +4902,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001602",
+      id: "00000007-0000-4000-8000-000000001532",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000161",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000154",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown: "C1.5-D: Enter the zero of $f(x)=\\frac{x-1}{x+2}$.",
@@ -4542,8 +4922,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.5 Polynomials and rational functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The zero comes from the numerator equation $x-1=0$.",
       solutionLatex: "1",
@@ -4563,44 +4944,46 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001603",
+      id: "00000007-0000-4000-8000-000000001533",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000161",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000154",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.5-D: Choose the correct rational-function statement.",
       promptLatex: "\\frac{p(x)}{q(x)}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001603-a",
+          id: "00000007-0000-4000-8000-000000001533-a",
           label: "A",
           bodyMarkdown:
             "A rational function has the form $p(x)/q(x)$ with $q(x)\\neq0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001603-b",
+          id: "00000007-0000-4000-8000-000000001533-b",
           label: "B",
           bodyMarkdown:
             "A rational function allows the denominator to be zero at isolated points."
         },
         {
-          id: "00000007-0000-4000-8000-000000001603-c",
+          id: "00000007-0000-4000-8000-000000001533-c",
           label: "C",
           bodyMarkdown: "Every function involving a square root is rational."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001603-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001533-a"]
       },
       hints: [
-        "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.5 Polynomials and rational functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Denominator restrictions are part of the domain.",
       solutionLatex: "q(x)\\neq0",
@@ -4620,14 +5003,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001604",
+      id: "00000007-0000-4000-8000-000000001534",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000161",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000154",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -4639,8 +5023,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.5 Polynomials and rational functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The denominator is zero at $x=-2$.",
       solutionLatex: "-2",
@@ -4660,14 +5045,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001605",
+      id: "00000007-0000-4000-8000-000000001535",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000161",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000154",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown: "C1.5-D: Enter the degree of $p(x)=2x^3-x+1$.",
@@ -4678,8 +5065,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.5 Polynomials and rational functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The highest power of $x$ with non-zero coefficient is $3$.",
       solutionLatex: "3",
@@ -4699,14 +5087,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001611",
+      id: "00000007-0000-4000-8000-000000001541",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000162",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000155",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.5-C: Find the domain of $f(x)=\\frac{x+1}{x^2-4}$.",
@@ -4717,8 +5106,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.5 Polynomials and rational functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Exclude the zeros of $x^2-4=(x-2)(x+2)$.",
       solutionLatex: "\\mathbb{R}\\setminus\\{-2,2\\}",
@@ -4738,14 +5128,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001612",
+      id: "00000007-0000-4000-8000-000000001542",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000162",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000155",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown: "C1.5-C: Enter the zero of $f(x)=\\frac{x-1}{x+2}$.",
@@ -4756,8 +5148,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.5 Polynomials and rational functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The zero comes from the numerator equation $x-1=0$.",
       solutionLatex: "1",
@@ -4777,44 +5170,46 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001613",
+      id: "00000007-0000-4000-8000-000000001543",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000162",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000155",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.5-C: Choose the correct rational-function statement.",
       promptLatex: "\\frac{p(x)}{q(x)}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001613-a",
+          id: "00000007-0000-4000-8000-000000001543-a",
           label: "A",
           bodyMarkdown:
             "A rational function has the form $p(x)/q(x)$ with $q(x)\\neq0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001613-b",
+          id: "00000007-0000-4000-8000-000000001543-b",
           label: "B",
           bodyMarkdown:
             "A rational function allows the denominator to be zero at isolated points."
         },
         {
-          id: "00000007-0000-4000-8000-000000001613-c",
+          id: "00000007-0000-4000-8000-000000001543-c",
           label: "C",
           bodyMarkdown: "Every function involving a square root is rational."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001613-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001543-a"]
       },
       hints: [
-        "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.5 Polynomials and rational functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Denominator restrictions are part of the domain.",
       solutionLatex: "q(x)\\neq0",
@@ -4834,14 +5229,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001614",
+      id: "00000007-0000-4000-8000-000000001544",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000162",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000155",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -4853,8 +5249,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.5 Polynomials and rational functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The denominator is zero at $x=-2$.",
       solutionLatex: "-2",
@@ -4874,14 +5271,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001615",
+      id: "00000007-0000-4000-8000-000000001545",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000162",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000155",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown: "C1.5-C: Enter the degree of $p(x)=2x^3-x+1$.",
@@ -4892,8 +5291,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.5 Polynomials and rational functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The highest power of $x$ with non-zero coefficient is $3$.",
       solutionLatex: "3",
@@ -4913,14 +5313,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001621",
+      id: "00000007-0000-4000-8000-000000001551",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000163",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000156",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.6-T: Compute $\\sin(\\pi/6)$.",
@@ -4931,8 +5332,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "This is a standard exact trig value.",
       solutionLatex: "\\frac{1}{2}",
@@ -4952,14 +5354,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001622",
+      id: "00000007-0000-4000-8000-000000001552",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000163",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000156",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.6-T: Solve $\\sin x=\\frac12$ on $0\\leq x\\leq2\\pi$.",
@@ -4973,8 +5377,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Sine is positive in quadrants I and II.",
       solutionLatex: "\\frac{\\pi}{6},\\frac{5\\pi}{6}",
@@ -4994,43 +5399,46 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001623",
+      id: "00000007-0000-4000-8000-000000001553",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000163",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000156",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.6-T: Choose the correct period statement.",
       promptLatex: "\\sin x,\\cos x,\\tan x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001623-a",
+          id: "00000007-0000-4000-8000-000000001553-a",
           label: "A",
           bodyMarkdown:
             "Sine and cosine have period $2\\pi$; tangent has period $\\pi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001623-b",
+          id: "00000007-0000-4000-8000-000000001553-b",
           label: "B",
           bodyMarkdown: "Sine, cosine, and tangent all have period $2\\pi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001623-c",
+          id: "00000007-0000-4000-8000-000000001553-c",
           label: "C",
           bodyMarkdown: "Tangent has period $2\\pi$ and cosine has period $\\pi$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001623-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001553-a"]
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "This period distinction matters when solving trig equations.",
       solutionLatex: "2\\pi,2\\pi,\\pi",
@@ -5050,14 +5458,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001624",
+      id: "00000007-0000-4000-8000-000000001554",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000163",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000156",
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
@@ -5067,13 +5476,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000016391",
+            id: "00000012-0000-4000-8000-000000015691",
             promptMarkdown: "Replacement for $1-\\cos^2x$.",
             acceptedLatex: ["\\sin^2x"],
             hintMarkdown: "Use $\\sin^2x+\\cos^2x=1$."
           },
           {
-            id: "00000012-0000-4000-8000-000000016392",
+            id: "00000012-0000-4000-8000-000000015692",
             promptMarkdown: "Simplified expression.",
             acceptedLatex: ["\\sin x"],
             hintMarkdown: "Cancel one factor of $\\sin x$ when $\\sin x\\neq0$."
@@ -5081,8 +5490,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         ]
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The identity reduces the expression before cancellation.",
       solutionLatex: "\\sin x",
@@ -5102,14 +5512,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x)."
     },
     {
-      id: "00000007-0000-4000-8000-000000001625",
+      id: "00000007-0000-4000-8000-000000001555",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000163",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000156",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.6-T: Type $\\tan x$ in terms of sine and cosine.",
@@ -5120,8 +5531,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The quotient identity is $\\tan x=\\sin x/\\cos x$.",
       solutionLatex: "\\frac{\\sin x}{\\cos x}",
@@ -5141,14 +5553,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001631",
+      id: "00000007-0000-4000-8000-000000001561",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000164",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000157",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.6-H: Compute $\\sin(\\pi/6)$.",
@@ -5159,8 +5573,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "This is a standard exact trig value.",
       solutionLatex: "\\frac{1}{2}",
@@ -5173,14 +5588,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       tags: ["C1", "C1.6", "theorem", "C1.6-H", "exam-style", "authored-c1-practice"],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001632",
+      id: "00000007-0000-4000-8000-000000001562",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000164",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000157",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.6-H: Solve $\\sin x=\\frac12$ on $0\\leq x\\leq2\\pi$.",
@@ -5194,8 +5611,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Sine is positive in quadrants I and II.",
       solutionLatex: "\\frac{\\pi}{6},\\frac{5\\pi}{6}",
@@ -5208,43 +5626,46 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       tags: ["C1", "C1.6", "theorem", "C1.6-H", "exam-style", "authored-c1-practice"],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001633",
+      id: "00000007-0000-4000-8000-000000001563",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000164",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000157",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.6-H: Choose the correct period statement.",
       promptLatex: "\\sin x,\\cos x,\\tan x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001633-a",
+          id: "00000007-0000-4000-8000-000000001563-a",
           label: "A",
           bodyMarkdown:
             "Sine and cosine have period $2\\pi$; tangent has period $\\pi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001633-b",
+          id: "00000007-0000-4000-8000-000000001563-b",
           label: "B",
           bodyMarkdown: "Sine, cosine, and tangent all have period $2\\pi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001633-c",
+          id: "00000007-0000-4000-8000-000000001563-c",
           label: "C",
           bodyMarkdown: "Tangent has period $2\\pi$ and cosine has period $\\pi$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001633-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001563-a"]
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "This period distinction matters when solving trig equations.",
       solutionLatex: "2\\pi,2\\pi,\\pi",
@@ -5257,14 +5678,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       tags: ["C1", "C1.6", "theorem", "C1.6-H", "exam-style", "authored-c1-practice"],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001634",
+      id: "00000007-0000-4000-8000-000000001564",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000164",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000157",
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
@@ -5274,13 +5696,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000016491",
+            id: "00000012-0000-4000-8000-000000015791",
             promptMarkdown: "Replacement for $1-\\cos^2x$.",
             acceptedLatex: ["\\sin^2x"],
             hintMarkdown: "Use $\\sin^2x+\\cos^2x=1$."
           },
           {
-            id: "00000012-0000-4000-8000-000000016492",
+            id: "00000012-0000-4000-8000-000000015792",
             promptMarkdown: "Simplified expression.",
             acceptedLatex: ["\\sin x"],
             hintMarkdown: "Cancel one factor of $\\sin x$ when $\\sin x\\neq0$."
@@ -5288,8 +5710,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         ]
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The identity reduces the expression before cancellation.",
       solutionLatex: "\\sin x",
@@ -5302,14 +5725,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       tags: ["C1", "C1.6", "theorem", "C1.6-H", "exam-style", "authored-c1-practice"],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x)."
     },
     {
-      id: "00000007-0000-4000-8000-000000001635",
+      id: "00000007-0000-4000-8000-000000001565",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000164",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000157",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.6-H: Type $\\tan x$ in terms of sine and cosine.",
@@ -5320,8 +5744,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The quotient identity is $\\tan x=\\sin x/\\cos x$.",
       solutionLatex: "\\frac{\\sin x}{\\cos x}",
@@ -5334,14 +5759,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         }
       ],
       tags: ["C1", "C1.6", "theorem", "C1.6-H", "exam-style", "authored-c1-practice"],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001641",
+      id: "00000007-0000-4000-8000-000000001571",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000165",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000158",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.6-C: Compute $\\sin(\\pi/6)$.",
@@ -5352,8 +5779,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "This is a standard exact trig value.",
       solutionLatex: "\\frac{1}{2}",
@@ -5373,14 +5801,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001642",
+      id: "00000007-0000-4000-8000-000000001572",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000165",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000158",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.6-C: Solve $\\sin x=\\frac12$ on $0\\leq x\\leq2\\pi$.",
@@ -5394,8 +5824,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Sine is positive in quadrants I and II.",
       solutionLatex: "\\frac{\\pi}{6},\\frac{5\\pi}{6}",
@@ -5415,43 +5846,46 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001643",
+      id: "00000007-0000-4000-8000-000000001573",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000165",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000158",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.6-C: Choose the correct period statement.",
       promptLatex: "\\sin x,\\cos x,\\tan x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001643-a",
+          id: "00000007-0000-4000-8000-000000001573-a",
           label: "A",
           bodyMarkdown:
             "Sine and cosine have period $2\\pi$; tangent has period $\\pi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001643-b",
+          id: "00000007-0000-4000-8000-000000001573-b",
           label: "B",
           bodyMarkdown: "Sine, cosine, and tangent all have period $2\\pi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001643-c",
+          id: "00000007-0000-4000-8000-000000001573-c",
           label: "C",
           bodyMarkdown: "Tangent has period $2\\pi$ and cosine has period $\\pi$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001643-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001573-a"]
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "This period distinction matters when solving trig equations.",
       solutionLatex: "2\\pi,2\\pi,\\pi",
@@ -5471,14 +5905,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001644",
+      id: "00000007-0000-4000-8000-000000001574",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000165",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000158",
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
@@ -5488,13 +5923,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000016591",
+            id: "00000012-0000-4000-8000-000000015891",
             promptMarkdown: "Replacement for $1-\\cos^2x$.",
             acceptedLatex: ["\\sin^2x"],
             hintMarkdown: "Use $\\sin^2x+\\cos^2x=1$."
           },
           {
-            id: "00000012-0000-4000-8000-000000016592",
+            id: "00000012-0000-4000-8000-000000015892",
             promptMarkdown: "Simplified expression.",
             acceptedLatex: ["\\sin x"],
             hintMarkdown: "Cancel one factor of $\\sin x$ when $\\sin x\\neq0$."
@@ -5502,8 +5937,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         ]
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The identity reduces the expression before cancellation.",
       solutionLatex: "\\sin x",
@@ -5523,14 +5959,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x)."
     },
     {
-      id: "00000007-0000-4000-8000-000000001645",
+      id: "00000007-0000-4000-8000-000000001575",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000165",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000158",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.6-C: Type $\\tan x$ in terms of sine and cosine.",
@@ -5541,8 +5978,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.6 Trigonometric functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The quotient identity is $\\tan x=\\sin x/\\cos x$.",
       solutionLatex: "\\frac{\\sin x}{\\cos x}",
@@ -5562,14 +6000,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001651",
+      id: "00000007-0000-4000-8000-000000001581",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000166",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000159",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -5581,8 +6021,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.7 Elementary functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.7 Elementary functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "It is built from polynomials, roots, trig functions, and addition.",
@@ -5603,14 +6044,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001652",
+      id: "00000007-0000-4000-8000-000000001582",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000166",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000159",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.7-T: Type $x^{1/2}$ using root notation.",
@@ -5621,8 +6064,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.7 Elementary functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.7 Elementary functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The square-root function is an elementary function.",
       solutionLatex: "\\sqrt{x}",
@@ -5642,43 +6086,46 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using explicit calculator operators: use * for multiplication and sqrt() for roots, e.g., sqrt(25 - x^2)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001653",
+      id: "00000007-0000-4000-8000-000000001583",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000166",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000159",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.7-T: Choose the correct elementary-function description.",
       promptLatex: "\\text{elementary functions}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001653-a",
+          id: "00000007-0000-4000-8000-000000001583-a",
           label: "A",
           bodyMarkdown:
             "Elementary functions are built by finite combinations and compositions of the standard function library."
         },
         {
-          id: "00000007-0000-4000-8000-000000001653-b",
+          id: "00000007-0000-4000-8000-000000001583-b",
           label: "B",
           bodyMarkdown: "Only polynomial functions are elementary."
         },
         {
-          id: "00000007-0000-4000-8000-000000001653-c",
+          id: "00000007-0000-4000-8000-000000001583-c",
           label: "C",
           bodyMarkdown: "A quotient of polynomials is not elementary."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001653-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001583-a"]
       },
       hints: [
-        "Use the C1 method from C1.7 Elementary functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.7 Elementary functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "Rational, trig, exponential, logarithmic, root, and inverse trig functions are in the standard library.",
@@ -5699,14 +6146,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001654",
+      id: "00000007-0000-4000-8000-000000001584",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000166",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000159",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
@@ -5718,8 +6166,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.7 Elementary functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.7 Elementary functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Absolute value composed with a polynomial is elementary.",
       solutionLatex: "1",
@@ -5739,14 +6188,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001655",
+      id: "00000007-0000-4000-8000-000000001585",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000166",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000159",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.7-T: Type $\\exp x$ in standard exponential notation.",
@@ -5757,8 +6207,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.7 Elementary functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.7 Elementary functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "The exponential function is studied in detail later but belongs to the elementary family.",
@@ -5779,14 +6230,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001661",
+      id: "00000007-0000-4000-8000-000000001591",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000167",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000160",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.8-D: Solve $x^2+y^2=1$ for $y$.",
@@ -5797,8 +6250,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.8 Implicitly defined functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Move $x^2$ to the right and take both square-root branches.",
       solutionLatex: "y=\\pm\\sqrt{1-x^2}",
@@ -5818,14 +6272,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using explicit calculator operators: use * for multiplication and sqrt() for roots, e.g., sqrt(25 - x^2)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001662",
+      id: "00000007-0000-4000-8000-000000001592",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000167",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000160",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
@@ -5837,8 +6293,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.8 Implicitly defined functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "For many $x$ values there are two possible $y$ values.",
       solutionLatex: "0",
@@ -5858,43 +6315,45 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001663",
+      id: "00000007-0000-4000-8000-000000001593",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000167",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000160",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.8-D: Choose the correct implicit-function statement.",
       promptLatex: "F(x,y)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001663-a",
+          id: "00000007-0000-4000-8000-000000001593-a",
           label: "A",
           bodyMarkdown:
             "An implicit relation may define local branches even when it is not one global function."
         },
         {
-          id: "00000007-0000-4000-8000-000000001663-b",
+          id: "00000007-0000-4000-8000-000000001593-b",
           label: "B",
           bodyMarkdown: "Every equation $F(x,y)=0$ defines a single function $y=f(x)$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001663-c",
+          id: "00000007-0000-4000-8000-000000001593-c",
           label: "C",
           bodyMarkdown: "Implicit relations cannot be graphed."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001663-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001593-a"]
       },
       hints: [
-        "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.8 Implicitly defined functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "The circle is the standard example: upper and lower branches are separate functions.",
@@ -5915,14 +6374,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001664",
+      id: "00000007-0000-4000-8000-000000001594",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000167",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000160",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.8-D: Type the upper branch of the unit circle.",
@@ -5933,8 +6393,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.8 Implicitly defined functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The upper branch uses the positive square root.",
       solutionLatex: "\\sqrt{1-x^2}",
@@ -5954,14 +6415,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using explicit calculator operators: use * for multiplication and sqrt() for roots, e.g., sqrt(25 - x^2)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001665",
+      id: "00000007-0000-4000-8000-000000001595",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000167",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000160",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.8-D: Type the domain of the upper unit-circle branch.",
@@ -5972,8 +6435,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.8 Implicitly defined functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Require $1-x^2\\geq0$.",
       solutionLatex: "[-1,1]",
@@ -5993,14 +6457,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001671",
+      id: "00000007-0000-4000-8000-000000001601",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000168",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000161",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.8-C: Solve $x^2+y^2=1$ for $y$.",
@@ -6011,8 +6477,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.8 Implicitly defined functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Move $x^2$ to the right and take both square-root branches.",
       solutionLatex: "y=\\pm\\sqrt{1-x^2}",
@@ -6032,14 +6499,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using explicit calculator operators: use * for multiplication and sqrt() for roots, e.g., sqrt(25 - x^2)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001672",
+      id: "00000007-0000-4000-8000-000000001602",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000168",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000161",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
@@ -6051,8 +6520,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.8 Implicitly defined functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "For many $x$ values there are two possible $y$ values.",
       solutionLatex: "0",
@@ -6072,43 +6542,45 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001673",
+      id: "00000007-0000-4000-8000-000000001603",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000168",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000161",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.8-C: Choose the correct implicit-function statement.",
       promptLatex: "F(x,y)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001673-a",
+          id: "00000007-0000-4000-8000-000000001603-a",
           label: "A",
           bodyMarkdown:
             "An implicit relation may define local branches even when it is not one global function."
         },
         {
-          id: "00000007-0000-4000-8000-000000001673-b",
+          id: "00000007-0000-4000-8000-000000001603-b",
           label: "B",
           bodyMarkdown: "Every equation $F(x,y)=0$ defines a single function $y=f(x)$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001673-c",
+          id: "00000007-0000-4000-8000-000000001603-c",
           label: "C",
           bodyMarkdown: "Implicit relations cannot be graphed."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001673-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001603-a"]
       },
       hints: [
-        "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.8 Implicitly defined functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "The circle is the standard example: upper and lower branches are separate functions.",
@@ -6129,14 +6601,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001674",
+      id: "00000007-0000-4000-8000-000000001604",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000168",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000161",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.8-C: Type the upper branch of the unit circle.",
@@ -6147,8 +6620,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.8 Implicitly defined functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The upper branch uses the positive square root.",
       solutionLatex: "\\sqrt{1-x^2}",
@@ -6168,14 +6642,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using explicit calculator operators: use * for multiplication and sqrt() for roots, e.g., sqrt(25 - x^2)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001675",
+      id: "00000007-0000-4000-8000-000000001605",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000168",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000161",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.8-C: Type the domain of the upper unit-circle branch.",
@@ -6186,8 +6662,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.8 Implicitly defined functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Require $1-x^2\\geq0$.",
       solutionLatex: "[-1,1]",
@@ -6207,14 +6684,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)"
     },
     {
-      id: "00000007-0000-4000-8000-000000001681",
+      id: "00000007-0000-4000-8000-000000001611",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000169",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000162",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.9-D: Type the equality required for continuity at $a$.",
@@ -6225,8 +6704,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.9 Continuous functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The value and the limiting value must both exist and agree.",
       solutionLatex: "\\lim_{x\\to a}f(x)=f(a)",
@@ -6246,14 +6726,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001682",
+      id: "00000007-0000-4000-8000-000000001612",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000169",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000162",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
@@ -6265,8 +6747,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.9 Continuous functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The formula is undefined at $x=1$.",
       solutionLatex: "0",
@@ -6286,44 +6769,46 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001683",
+      id: "00000007-0000-4000-8000-000000001613",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000169",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000162",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.9-D: Choose the correct piecewise-continuity check.",
       promptLatex: "x=a",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001683-a",
+          id: "00000007-0000-4000-8000-000000001613-a",
           label: "A",
           bodyMarkdown:
             "A piecewise function is continuous at a join when the left limit, right limit, and function value agree."
         },
         {
-          id: "00000007-0000-4000-8000-000000001683-b",
+          id: "00000007-0000-4000-8000-000000001613-b",
           label: "B",
           bodyMarkdown:
             "A piecewise function is continuous at every join automatically."
         },
         {
-          id: "00000007-0000-4000-8000-000000001683-c",
+          id: "00000007-0000-4000-8000-000000001613-c",
           label: "C",
           bodyMarkdown: "Continuity requires only that the function value exists."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001683-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001613-a"]
       },
       hints: [
-        "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.9 Continuous functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Both one-sided behaviours and the actual value matter.",
       solutionLatex: "\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x)",
@@ -6343,14 +6828,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001684",
+      id: "00000007-0000-4000-8000-000000001614",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000169",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000162",
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
@@ -6360,13 +6846,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000016991",
+            id: "00000012-0000-4000-8000-000000016291",
             promptMarkdown: "Left-hand limit.",
             acceptedLatex: ["1"],
             hintMarkdown: "Evaluate the left rule $x^2$ at $1$."
           },
           {
-            id: "00000012-0000-4000-8000-000000016992",
+            id: "00000012-0000-4000-8000-000000016292",
             promptMarkdown: "Condition on $k$.",
             acceptedLatex: ["k=1", "1"],
             hintMarkdown: "Set the right-hand value $k$ equal to the left limit."
@@ -6374,8 +6860,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         ]
       },
       hints: [
-        "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.9 Continuous functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The two pieces meet continuously only when $k=1$.",
       solutionLatex: "k=1",
@@ -6395,14 +6882,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x)."
     },
     {
-      id: "00000007-0000-4000-8000-000000001685",
+      id: "00000007-0000-4000-8000-000000001615",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000169",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000162",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -6414,8 +6902,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.9 Continuous functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "A rational function is continuous where its denominator is non-zero.",
@@ -6436,14 +6925,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001691",
+      id: "00000007-0000-4000-8000-000000001621",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000170",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000163",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown: "C1.9-C: Type the equality required for continuity at $a$.",
@@ -6454,8 +6945,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.9 Continuous functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The value and the limiting value must both exist and agree.",
       solutionLatex: "\\lim_{x\\to a}f(x)=f(a)",
@@ -6475,14 +6967,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001692",
+      id: "00000007-0000-4000-8000-000000001622",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000170",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000163",
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
@@ -6494,8 +6988,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.9 Continuous functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The formula is undefined at $x=1$.",
       solutionLatex: "0",
@@ -6515,44 +7010,46 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001693",
+      id: "00000007-0000-4000-8000-000000001623",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000170",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000163",
       kind: "mcq",
       difficulty: 1,
       promptMarkdown: "C1.9-C: Choose the correct piecewise-continuity check.",
       promptLatex: "x=a",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001693-a",
+          id: "00000007-0000-4000-8000-000000001623-a",
           label: "A",
           bodyMarkdown:
             "A piecewise function is continuous at a join when the left limit, right limit, and function value agree."
         },
         {
-          id: "00000007-0000-4000-8000-000000001693-b",
+          id: "00000007-0000-4000-8000-000000001623-b",
           label: "B",
           bodyMarkdown:
             "A piecewise function is continuous at every join automatically."
         },
         {
-          id: "00000007-0000-4000-8000-000000001693-c",
+          id: "00000007-0000-4000-8000-000000001623-c",
           label: "C",
           bodyMarkdown: "Continuity requires only that the function value exists."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001693-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001623-a"]
       },
       hints: [
-        "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.9 Continuous functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Both one-sided behaviours and the actual value matter.",
       solutionLatex: "\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x)",
@@ -6572,14 +7069,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001694",
+      id: "00000007-0000-4000-8000-000000001624",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000170",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000163",
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
@@ -6589,13 +7087,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000017091",
+            id: "00000012-0000-4000-8000-000000016391",
             promptMarkdown: "Left-hand limit.",
             acceptedLatex: ["1"],
             hintMarkdown: "Evaluate the left rule $x^2$ at $1$."
           },
           {
-            id: "00000012-0000-4000-8000-000000017092",
+            id: "00000012-0000-4000-8000-000000016392",
             promptMarkdown: "Condition on $k$.",
             acceptedLatex: ["k=1", "1"],
             hintMarkdown: "Set the right-hand value $k$ equal to the left limit."
@@ -6603,8 +7101,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         ]
       },
       hints: [
-        "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.9 Continuous functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "The two pieces meet continuously only when $k=1$.",
       solutionLatex: "k=1",
@@ -6624,14 +7123,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x)."
     },
     {
-      id: "00000007-0000-4000-8000-000000001695",
+      id: "00000007-0000-4000-8000-000000001625",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000170",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000163",
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
@@ -6643,8 +7143,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.9 Continuous functions is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "A rational function is continuous where its denominator is non-zero.",
@@ -6665,14 +7166,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001701",
+      id: "00000007-0000-4000-8000-000000001631",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000171",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000164",
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
@@ -6684,8 +7187,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.10 Maple notes: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.10 Maple notes is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "A plot command should include the expression and an $x$ range.",
@@ -6706,14 +7210,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001702",
+      id: "00000007-0000-4000-8000-000000001632",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000171",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000164",
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown: "C1.10-A: Type a Maple-style command to solve $x^2-1=0$ for $x$.",
@@ -6724,8 +7230,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.10 Maple notes: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.10 Maple notes is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Use `solve` for algebraic equations.",
       solutionLatex: "\\texttt{solve}(x^2-1=0,x)",
@@ -6745,43 +7252,46 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001703",
+      id: "00000007-0000-4000-8000-000000001633",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000171",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000164",
       kind: "mcq",
       difficulty: 2,
       promptMarkdown: "C1.10-A: Choose the correct Maple habit for C1.",
       promptLatex: "\\texttt{solve},\\ \\texttt{plot}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001703-a",
+          id: "00000007-0000-4000-8000-000000001633-a",
           label: "A",
           bodyMarkdown:
             "Maple output should be checked against domains, restrictions, and graph behaviour."
         },
         {
-          id: "00000007-0000-4000-8000-000000001703-b",
+          id: "00000007-0000-4000-8000-000000001633-b",
           label: "B",
           bodyMarkdown: "Maple output replaces the need to state domain restrictions."
         },
         {
-          id: "00000007-0000-4000-8000-000000001703-c",
+          id: "00000007-0000-4000-8000-000000001633-c",
           label: "C",
           bodyMarkdown: "Plotting is only useful after derivatives are introduced."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001703-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001633-a"]
       },
       hints: [
-        "Use the C1 method from C1.10 Maple notes: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.10 Maple notes is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "C1 Maple work supports, but does not replace, domain and inequality reasoning.",
@@ -6802,14 +7312,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     },
     {
-      id: "00000007-0000-4000-8000-000000001711",
+      id: "00000007-0000-4000-8000-000000001641",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000172",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000165",
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown: "C1.P-Q: Type the C1 practice checklist.",
@@ -6822,8 +7333,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         requireEquivalentExpression: false
       },
       hints: [
-        "Use the C1 method from C1.P Problems for Chapter 1: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.P Problems for Chapter 1 is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "This is the order that prevents hidden domain mistakes.",
       solutionLatex:
@@ -6844,14 +7356,16 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint:
+        "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions."
     },
     {
-      id: "00000007-0000-4000-8000-000000001712",
+      id: "00000007-0000-4000-8000-000000001642",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000172",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000165",
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
@@ -6863,8 +7377,9 @@ export const chapterContentBundle: ChapterContentBundle = {
         tolerance: 0.001
       },
       hints: [
-        "Use the C1 method from C1.P Problems for Chapter 1: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.P Problems for Chapter 1 is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown: "Cancelling factors does not restore excluded inputs.",
       solutionLatex: "1",
@@ -6884,33 +7399,34 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: "Enter a plain number. Decimals are allowed; do not type units."
     },
     {
-      id: "00000007-0000-4000-8000-000000001713",
+      id: "00000007-0000-4000-8000-000000001643",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      topicId: "00000002-0000-4000-8000-000000000008",
-      subTopicId: "00000003-0000-4000-8000-000000000172",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      subTopicId: "00000003-0000-4000-8000-000000000165",
       kind: "mcq",
       difficulty: 2,
       promptMarkdown: "C1.P-Q: Choose the safest C1 exam habit.",
       promptLatex: "\\operatorname{Dom}(f)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001713-a",
+          id: "00000007-0000-4000-8000-000000001643-a",
           label: "A",
           bodyMarkdown:
             "Before using a formula in calculus, check the domain and any excluded points."
         },
         {
-          id: "00000007-0000-4000-8000-000000001713-b",
+          id: "00000007-0000-4000-8000-000000001643-b",
           label: "B",
           bodyMarkdown:
             "After simplifying an expression, old domain restrictions can always be discarded."
         },
         {
-          id: "00000007-0000-4000-8000-000000001713-c",
+          id: "00000007-0000-4000-8000-000000001643-c",
           label: "C",
           bodyMarkdown:
             "Continuity can be checked without knowing where a function is defined."
@@ -6918,11 +7434,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001713-a"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001643-a"]
       },
       hints: [
-        "Use the C1 method from C1.P Problems for Chapter 1: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Identify what C1.P Problems for Chapter 1 is testing: set/interval notation, an inequality, or a function's domain and range.",
+        "Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.",
+        "Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview."
       ],
       solutionMarkdown:
         "Domain awareness carries into limits, derivatives, and integrals.",
@@ -6943,7 +7460,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         "exam-style",
         "authored-c1-practice"
       ],
-      isExtension: false
+      isExtension: false,
+      syntaxHint: ""
     }
   ],
   questionGroups: [
@@ -6952,17 +7470,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       chapterCode: "C1",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       title: "C1 mixed exam set",
       descriptionMarkdown:
         "A multi-part exam-style set mixing typed answers, computation, and concept checks from this chapter.",
       questionIds: [
-        "00000007-0000-4000-8000-000000001511",
-        "00000007-0000-4000-8000-000000001512",
-        "00000007-0000-4000-8000-000000001513",
-        "00000007-0000-4000-8000-000000001514",
-        "00000007-0000-4000-8000-000000001515",
-        "00000007-0000-4000-8000-000000001521"
+        "00000007-0000-4000-8000-000000001441",
+        "00000007-0000-4000-8000-000000001442",
+        "00000007-0000-4000-8000-000000001443",
+        "00000007-0000-4000-8000-000000001444",
+        "00000007-0000-4000-8000-000000001445",
+        "00000007-0000-4000-8000-000000001451"
       ],
       sourceRefs: [
         {
@@ -6977,11 +7495,11 @@ export const chapterContentBundle: ChapterContentBundle = {
   ],
   widgetChallenges: [
     {
-      id: "00000014-0000-4000-8000-000000000028",
+      id: "00000014-0000-4000-8000-000000000049",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       chapterCode: "C1",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
       widgetKey: "function-inequality-refresher",
       title: "C1: Functions and Inequality Refresher",
       promptMarkdown:
@@ -6999,11 +7517,209 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000014-0000-4000-8000-000000000029",
+      id: "00000014-0000-4000-8000-000000000050",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       chapterCode: "C1",
-      topicId: "00000002-0000-4000-8000-000000000008",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      widgetKey: "c1-intervals",
+      title: "C1: c1 intervals",
+      promptMarkdown:
+        "Use the c1 intervals to connect the visual model to the formal course technique.",
+      successConditionMarkdown:
+        "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
+      xp: 15,
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1",
+          note: "C1"
+        }
+      ]
+    },
+    {
+      id: "00000014-0000-4000-8000-000000000051",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      widgetKey: "c1-inequalities",
+      title: "C1: c1 inequalities",
+      promptMarkdown:
+        "Use the c1 inequalities to connect the visual model to the formal course technique.",
+      successConditionMarkdown:
+        "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
+      xp: 15,
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1",
+          note: "C1"
+        }
+      ]
+    },
+    {
+      id: "00000014-0000-4000-8000-000000000052",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      widgetKey: "c1-absolute-value",
+      title: "C1: c1 absolute value",
+      promptMarkdown:
+        "Use the c1 absolute value to connect the visual model to the formal course technique.",
+      successConditionMarkdown:
+        "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
+      xp: 15,
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1",
+          note: "C1"
+        }
+      ]
+    },
+    {
+      id: "00000014-0000-4000-8000-000000000053",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      widgetKey: "c1-function-test",
+      title: "C1: c1 function test",
+      promptMarkdown:
+        "Use the c1 function test to connect the visual model to the formal course technique.",
+      successConditionMarkdown:
+        "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
+      xp: 15,
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1",
+          note: "C1"
+        }
+      ]
+    },
+    {
+      id: "00000014-0000-4000-8000-000000000054",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      widgetKey: "c1-rational",
+      title: "C1: c1 rational",
+      promptMarkdown:
+        "Use the c1 rational to connect the visual model to the formal course technique.",
+      successConditionMarkdown:
+        "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
+      xp: 15,
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1",
+          note: "C1"
+        }
+      ]
+    },
+    {
+      id: "00000014-0000-4000-8000-000000000055",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      widgetKey: "c1-trig",
+      title: "C1: c1 trig",
+      promptMarkdown:
+        "Use the c1 trig to connect the visual model to the formal course technique.",
+      successConditionMarkdown:
+        "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
+      xp: 15,
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1",
+          note: "C1"
+        }
+      ]
+    },
+    {
+      id: "00000014-0000-4000-8000-000000000056",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      widgetKey: "c1-transform",
+      title: "C1: c1 transform",
+      promptMarkdown:
+        "Use the c1 transform to connect the visual model to the formal course technique.",
+      successConditionMarkdown:
+        "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
+      xp: 15,
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1",
+          note: "C1"
+        }
+      ]
+    },
+    {
+      id: "00000014-0000-4000-8000-000000000057",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      widgetKey: "c1-implicit",
+      title: "C1: c1 implicit",
+      promptMarkdown:
+        "Use the c1 implicit to connect the visual model to the formal course technique.",
+      successConditionMarkdown:
+        "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
+      xp: 15,
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1",
+          note: "C1"
+        }
+      ]
+    },
+    {
+      id: "00000014-0000-4000-8000-000000000058",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
+      widgetKey: "c1-continuity",
+      title: "C1: c1 continuity",
+      promptMarkdown:
+        "Use the c1 continuity to connect the visual model to the formal course technique.",
+      successConditionMarkdown:
+        "Complete the widget checkpoint, explain the formal condition, and answer a linked practice question correctly.",
+      xp: 15,
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1",
+          note: "C1"
+        }
+      ]
+    },
+    {
+      id: "00000014-0000-4000-8000-000000000059",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      chapterCode: "C1",
+      topicId: "00000002-0000-4000-8000-000000000006",
       widgetKey: "maple-sandbox",
       title: "C1: Maple-Style Command Sandbox",
       promptMarkdown:
@@ -7023,10 +7739,10 @@ export const chapterContentBundle: ChapterContentBundle = {
   ],
   answerHelp: [
     {
-      id: "00000010-0000-4000-8000-000000001511",
+      id: "00000010-0000-4000-8000-000000001441",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001511",
+      questionId: "00000007-0000-4000-8000-000000001441",
       title: "C1.1-D C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
@@ -7040,6 +7756,727 @@ export const chapterContentBundle: ChapterContentBundle = {
           sourceFile: "content/raw/math1a-course-notes.md",
           sectionCode: "C1.1",
           note: "C1.1-D"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001442",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001442",
+      title: "C1.1-D C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.1",
+          note: "C1.1-D"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001443",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001443",
+      title: "C1.1-D C1 answer help",
+      examples: ["Choose one option only."],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.1",
+          note: "C1.1-D"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001444",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001444",
+      title: "C1.1-D C1 answer help",
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.1",
+          note: "C1.1-D"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001445",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001445",
+      title: "C1.1-D C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.1",
+          note: "C1.1-D"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001451",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001451",
+      title: "C1.1-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.1",
+          note: "C1.1-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001452",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001452",
+      title: "C1.1-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.1",
+          note: "C1.1-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001453",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001453",
+      title: "C1.1-C C1 answer help",
+      examples: ["Choose one option only."],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.1",
+          note: "C1.1-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001454",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001454",
+      title: "C1.1-C C1 answer help",
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.1",
+          note: "C1.1-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001455",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001455",
+      title: "C1.1-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.1",
+          note: "C1.1-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001461",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001461",
+      title: "C1.2-T C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-T"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001462",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001462",
+      title: "C1.2-T C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-T"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001463",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001463",
+      title: "C1.2-T C1 answer help",
+      examples: ["Choose one option only."],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-T"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001464",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001464",
+      title: "C1.2-T C1 answer help",
+      examples: ["condition then result", "P then Q"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-T"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001465",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001465",
+      title: "C1.2-T C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-T"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001471",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001471",
+      title: "C1.2-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001472",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001472",
+      title: "C1.2-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001473",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001473",
+      title: "C1.2-C C1 answer help",
+      examples: ["Choose one option only."],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001474",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001474",
+      title: "C1.2-C C1 answer help",
+      examples: ["condition then result", "P then Q"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001475",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001475",
+      title: "C1.2-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.2",
+          note: "C1.2-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001481",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001481",
+      title: "C1.3-D C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-D"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001482",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001482",
+      title: "C1.3-D C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-D"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001483",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001483",
+      title: "C1.3-D C1 answer help",
+      examples: ["Choose one option only."],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-D"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001484",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001484",
+      title: "C1.3-D C1 answer help",
+      examples: ["condition then result", "P then Q"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-D"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001485",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001485",
+      title: "C1.3-D C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-D"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001491",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001491",
+      title: "C1.3-H C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-H"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001492",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001492",
+      title: "C1.3-H C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-H"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001493",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001493",
+      title: "C1.3-H C1 answer help",
+      examples: ["Choose one option only."],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-H"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001494",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001494",
+      title: "C1.3-H C1 answer help",
+      examples: ["condition then result", "P then Q"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-H"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001495",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001495",
+      title: "C1.3-H C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-H"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001501",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001501",
+      title: "C1.3-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001502",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001502",
+      title: "C1.3-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001503",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001503",
+      title: "C1.3-C C1 answer help",
+      examples: ["Choose one option only."],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001504",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001504",
+      title: "C1.3-C C1 answer help",
+      examples: ["condition then result", "P then Q"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001505",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001505",
+      title: "C1.3-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.3",
+          note: "C1.3-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000001511",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000001511",
+      title: "C1.4-D C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "C1.4",
+          note: "C1.4-D"
         }
       ]
     },
@@ -7048,7 +8485,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001512",
-      title: "C1.1-D C1 answer help",
+      title: "C1.4-D C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7059,8 +8496,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.1",
-          note: "C1.1-D"
+          sectionCode: "C1.4",
+          note: "C1.4-D"
         }
       ]
     },
@@ -7069,7 +8506,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001513",
-      title: "C1.1-D C1 answer help",
+      title: "C1.4-D C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7079,8 +8516,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.1",
-          note: "C1.1-D"
+          sectionCode: "C1.4",
+          note: "C1.4-D"
         }
       ]
     },
@@ -7089,7 +8526,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001514",
-      title: "C1.1-D C1 answer help",
+      title: "C1.4-D C1 answer help",
       examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7099,8 +8536,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.1",
-          note: "C1.1-D"
+          sectionCode: "C1.4",
+          note: "C1.4-D"
         }
       ]
     },
@@ -7109,7 +8546,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001515",
-      title: "C1.1-D C1 answer help",
+      title: "C1.4-D C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7120,8 +8557,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.1",
-          note: "C1.1-D"
+          sectionCode: "C1.4",
+          note: "C1.4-D"
         }
       ]
     },
@@ -7130,7 +8567,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001521",
-      title: "C1.1-C C1 answer help",
+      title: "C1.4-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7141,8 +8578,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.1",
-          note: "C1.1-C"
+          sectionCode: "C1.4",
+          note: "C1.4-C"
         }
       ]
     },
@@ -7151,7 +8588,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001522",
-      title: "C1.1-C C1 answer help",
+      title: "C1.4-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7162,8 +8599,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.1",
-          note: "C1.1-C"
+          sectionCode: "C1.4",
+          note: "C1.4-C"
         }
       ]
     },
@@ -7172,7 +8609,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001523",
-      title: "C1.1-C C1 answer help",
+      title: "C1.4-C C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7182,8 +8619,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.1",
-          note: "C1.1-C"
+          sectionCode: "C1.4",
+          note: "C1.4-C"
         }
       ]
     },
@@ -7192,7 +8629,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001524",
-      title: "C1.1-C C1 answer help",
+      title: "C1.4-C C1 answer help",
       examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7202,8 +8639,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.1",
-          note: "C1.1-C"
+          sectionCode: "C1.4",
+          note: "C1.4-C"
         }
       ]
     },
@@ -7212,7 +8649,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001525",
-      title: "C1.1-C C1 answer help",
+      title: "C1.4-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7223,8 +8660,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.1",
-          note: "C1.1-C"
+          sectionCode: "C1.4",
+          note: "C1.4-C"
         }
       ]
     },
@@ -7233,7 +8670,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001531",
-      title: "C1.2-T C1 answer help",
+      title: "C1.5-D C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7244,8 +8681,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-T"
+          sectionCode: "C1.5",
+          note: "C1.5-D"
         }
       ]
     },
@@ -7254,19 +8691,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001532",
-      title: "C1.2-T C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      title: "C1.5-D C1 answer help",
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-T"
+          sectionCode: "C1.5",
+          note: "C1.5-D"
         }
       ]
     },
@@ -7275,7 +8711,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001533",
-      title: "C1.2-T C1 answer help",
+      title: "C1.5-D C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7285,8 +8721,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-T"
+          sectionCode: "C1.5",
+          note: "C1.5-D"
         }
       ]
     },
@@ -7295,18 +8731,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001534",
-      title: "C1.2-T C1 answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C1.5-D C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-T"
+          sectionCode: "C1.5",
+          note: "C1.5-D"
         }
       ]
     },
@@ -7315,19 +8752,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001535",
-      title: "C1.2-T C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      title: "C1.5-D C1 answer help",
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-T"
+          sectionCode: "C1.5",
+          note: "C1.5-D"
         }
       ]
     },
@@ -7336,7 +8772,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001541",
-      title: "C1.2-C C1 answer help",
+      title: "C1.5-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7347,8 +8783,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-C"
+          sectionCode: "C1.5",
+          note: "C1.5-C"
         }
       ]
     },
@@ -7357,19 +8793,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001542",
-      title: "C1.2-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      title: "C1.5-C C1 answer help",
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-C"
+          sectionCode: "C1.5",
+          note: "C1.5-C"
         }
       ]
     },
@@ -7378,7 +8813,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001543",
-      title: "C1.2-C C1 answer help",
+      title: "C1.5-C C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7388,8 +8823,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-C"
+          sectionCode: "C1.5",
+          note: "C1.5-C"
         }
       ]
     },
@@ -7398,18 +8833,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001544",
-      title: "C1.2-C C1 answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C1.5-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-C"
+          sectionCode: "C1.5",
+          note: "C1.5-C"
         }
       ]
     },
@@ -7418,19 +8854,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001545",
-      title: "C1.2-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      title: "C1.5-C C1 answer help",
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.2",
-          note: "C1.2-C"
+          sectionCode: "C1.5",
+          note: "C1.5-C"
         }
       ]
     },
@@ -7439,7 +8874,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001551",
-      title: "C1.3-D C1 answer help",
+      title: "C1.6-T C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7450,8 +8885,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-D"
+          sectionCode: "C1.6",
+          note: "C1.6-T"
         }
       ]
     },
@@ -7460,7 +8895,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001552",
-      title: "C1.3-D C1 answer help",
+      title: "C1.6-T C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7471,8 +8906,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-D"
+          sectionCode: "C1.6",
+          note: "C1.6-T"
         }
       ]
     },
@@ -7481,7 +8916,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001553",
-      title: "C1.3-D C1 answer help",
+      title: "C1.6-T C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7491,8 +8926,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-D"
+          sectionCode: "C1.6",
+          note: "C1.6-T"
         }
       ]
     },
@@ -7501,7 +8936,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001554",
-      title: "C1.3-D C1 answer help",
+      title: "C1.6-T C1 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7511,8 +8946,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-D"
+          sectionCode: "C1.6",
+          note: "C1.6-T"
         }
       ]
     },
@@ -7521,7 +8956,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001555",
-      title: "C1.3-D C1 answer help",
+      title: "C1.6-T C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7532,8 +8967,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-D"
+          sectionCode: "C1.6",
+          note: "C1.6-T"
         }
       ]
     },
@@ -7542,7 +8977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001561",
-      title: "C1.3-H C1 answer help",
+      title: "C1.6-H C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7553,8 +8988,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-H"
+          sectionCode: "C1.6",
+          note: "C1.6-H"
         }
       ]
     },
@@ -7563,7 +8998,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001562",
-      title: "C1.3-H C1 answer help",
+      title: "C1.6-H C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7574,8 +9009,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-H"
+          sectionCode: "C1.6",
+          note: "C1.6-H"
         }
       ]
     },
@@ -7584,7 +9019,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001563",
-      title: "C1.3-H C1 answer help",
+      title: "C1.6-H C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7594,8 +9029,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-H"
+          sectionCode: "C1.6",
+          note: "C1.6-H"
         }
       ]
     },
@@ -7604,7 +9039,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001564",
-      title: "C1.3-H C1 answer help",
+      title: "C1.6-H C1 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7614,8 +9049,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-H"
+          sectionCode: "C1.6",
+          note: "C1.6-H"
         }
       ]
     },
@@ -7624,7 +9059,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001565",
-      title: "C1.3-H C1 answer help",
+      title: "C1.6-H C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7635,8 +9070,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-H"
+          sectionCode: "C1.6",
+          note: "C1.6-H"
         }
       ]
     },
@@ -7645,7 +9080,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001571",
-      title: "C1.3-C C1 answer help",
+      title: "C1.6-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7656,8 +9091,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-C"
+          sectionCode: "C1.6",
+          note: "C1.6-C"
         }
       ]
     },
@@ -7666,7 +9101,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001572",
-      title: "C1.3-C C1 answer help",
+      title: "C1.6-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7677,8 +9112,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-C"
+          sectionCode: "C1.6",
+          note: "C1.6-C"
         }
       ]
     },
@@ -7687,7 +9122,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001573",
-      title: "C1.3-C C1 answer help",
+      title: "C1.6-C C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7697,8 +9132,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-C"
+          sectionCode: "C1.6",
+          note: "C1.6-C"
         }
       ]
     },
@@ -7707,7 +9142,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001574",
-      title: "C1.3-C C1 answer help",
+      title: "C1.6-C C1 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7717,8 +9152,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-C"
+          sectionCode: "C1.6",
+          note: "C1.6-C"
         }
       ]
     },
@@ -7727,7 +9162,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001575",
-      title: "C1.3-C C1 answer help",
+      title: "C1.6-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7738,8 +9173,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.3",
-          note: "C1.3-C"
+          sectionCode: "C1.6",
+          note: "C1.6-C"
         }
       ]
     },
@@ -7748,7 +9183,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001581",
-      title: "C1.4-D C1 answer help",
+      title: "C1.7-T C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7759,8 +9194,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-D"
+          sectionCode: "C1.7",
+          note: "C1.7-T"
         }
       ]
     },
@@ -7769,7 +9204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001582",
-      title: "C1.4-D C1 answer help",
+      title: "C1.7-T C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7780,8 +9215,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-D"
+          sectionCode: "C1.7",
+          note: "C1.7-T"
         }
       ]
     },
@@ -7790,7 +9225,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001583",
-      title: "C1.4-D C1 answer help",
+      title: "C1.7-T C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7800,8 +9235,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-D"
+          sectionCode: "C1.7",
+          note: "C1.7-T"
         }
       ]
     },
@@ -7810,7 +9245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001584",
-      title: "C1.4-D C1 answer help",
+      title: "C1.7-T C1 answer help",
       examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7820,8 +9255,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-D"
+          sectionCode: "C1.7",
+          note: "C1.7-T"
         }
       ]
     },
@@ -7830,7 +9265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001585",
-      title: "C1.4-D C1 answer help",
+      title: "C1.7-T C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7841,8 +9276,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-D"
+          sectionCode: "C1.7",
+          note: "C1.7-T"
         }
       ]
     },
@@ -7851,7 +9286,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001591",
-      title: "C1.4-C C1 answer help",
+      title: "C1.8-D C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7862,8 +9297,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-C"
+          sectionCode: "C1.8",
+          note: "C1.8-D"
         }
       ]
     },
@@ -7872,19 +9307,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001592",
-      title: "C1.4-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      title: "C1.8-D C1 answer help",
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-C"
+          sectionCode: "C1.8",
+          note: "C1.8-D"
         }
       ]
     },
@@ -7893,7 +9327,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001593",
-      title: "C1.4-C C1 answer help",
+      title: "C1.8-D C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7903,8 +9337,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-C"
+          sectionCode: "C1.8",
+          note: "C1.8-D"
         }
       ]
     },
@@ -7913,18 +9347,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001594",
-      title: "C1.4-C C1 answer help",
-      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
+      title: "C1.8-D C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-C"
+          sectionCode: "C1.8",
+          note: "C1.8-D"
         }
       ]
     },
@@ -7933,7 +9368,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001595",
-      title: "C1.4-C C1 answer help",
+      title: "C1.8-D C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7944,8 +9379,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.4",
-          note: "C1.4-C"
+          sectionCode: "C1.8",
+          note: "C1.8-D"
         }
       ]
     },
@@ -7954,7 +9389,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001601",
-      title: "C1.5-D C1 answer help",
+      title: "C1.8-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7965,8 +9400,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-D"
+          sectionCode: "C1.8",
+          note: "C1.8-C"
         }
       ]
     },
@@ -7975,7 +9410,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001602",
-      title: "C1.5-D C1 answer help",
+      title: "C1.8-C C1 answer help",
       examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7985,8 +9420,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-D"
+          sectionCode: "C1.8",
+          note: "C1.8-C"
         }
       ]
     },
@@ -7995,7 +9430,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001603",
-      title: "C1.5-D C1 answer help",
+      title: "C1.8-C C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8005,8 +9440,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-D"
+          sectionCode: "C1.8",
+          note: "C1.8-C"
         }
       ]
     },
@@ -8015,7 +9450,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001604",
-      title: "C1.5-D C1 answer help",
+      title: "C1.8-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8026,8 +9461,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-D"
+          sectionCode: "C1.8",
+          note: "C1.8-C"
         }
       ]
     },
@@ -8036,18 +9471,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001605",
-      title: "C1.5-D C1 answer help",
-      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
+      title: "C1.8-C C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-D"
+          sectionCode: "C1.8",
+          note: "C1.8-C"
         }
       ]
     },
@@ -8056,7 +9492,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001611",
-      title: "C1.5-C C1 answer help",
+      title: "C1.9-D C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8067,8 +9503,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-C"
+          sectionCode: "C1.9",
+          note: "C1.9-D"
         }
       ]
     },
@@ -8077,7 +9513,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001612",
-      title: "C1.5-C C1 answer help",
+      title: "C1.9-D C1 answer help",
       examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8087,8 +9523,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-C"
+          sectionCode: "C1.9",
+          note: "C1.9-D"
         }
       ]
     },
@@ -8097,7 +9533,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001613",
-      title: "C1.5-C C1 answer help",
+      title: "C1.9-D C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8107,8 +9543,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-C"
+          sectionCode: "C1.9",
+          note: "C1.9-D"
         }
       ]
     },
@@ -8117,19 +9553,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001614",
-      title: "C1.5-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      title: "C1.9-D C1 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-C"
+          sectionCode: "C1.9",
+          note: "C1.9-D"
         }
       ]
     },
@@ -8138,18 +9573,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001615",
-      title: "C1.5-C C1 answer help",
-      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
+      title: "C1.9-D C1 answer help",
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.5",
-          note: "C1.5-C"
+          sectionCode: "C1.9",
+          note: "C1.9-D"
         }
       ]
     },
@@ -8158,7 +9594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001621",
-      title: "C1.6-T C1 answer help",
+      title: "C1.9-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8169,8 +9605,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-T"
+          sectionCode: "C1.9",
+          note: "C1.9-C"
         }
       ]
     },
@@ -8179,19 +9615,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001622",
-      title: "C1.6-T C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      title: "C1.9-C C1 answer help",
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-T"
+          sectionCode: "C1.9",
+          note: "C1.9-C"
         }
       ]
     },
@@ -8200,7 +9635,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001623",
-      title: "C1.6-T C1 answer help",
+      title: "C1.9-C C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8210,8 +9645,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-T"
+          sectionCode: "C1.9",
+          note: "C1.9-C"
         }
       ]
     },
@@ -8220,7 +9655,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001624",
-      title: "C1.6-T C1 answer help",
+      title: "C1.9-C C1 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8230,8 +9665,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-T"
+          sectionCode: "C1.9",
+          note: "C1.9-C"
         }
       ]
     },
@@ -8240,7 +9675,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001625",
-      title: "C1.6-T C1 answer help",
+      title: "C1.9-C C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8251,8 +9686,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-T"
+          sectionCode: "C1.9",
+          note: "C1.9-C"
         }
       ]
     },
@@ -8261,7 +9696,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001631",
-      title: "C1.6-H C1 answer help",
+      title: "C1.10-A C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8272,8 +9707,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-H"
+          sectionCode: "C1.10",
+          note: "C1.10-A"
         }
       ]
     },
@@ -8282,7 +9717,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001632",
-      title: "C1.6-H C1 answer help",
+      title: "C1.10-A C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8293,8 +9728,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-H"
+          sectionCode: "C1.10",
+          note: "C1.10-A"
         }
       ]
     },
@@ -8303,7 +9738,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001633",
-      title: "C1.6-H C1 answer help",
+      title: "C1.10-A C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8313,49 +9748,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-H"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001634",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001634",
-      title: "C1.6-H C1 answer help",
-      examples: ["condition then result", "P then Q"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-H"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001635",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001635",
-      title: "C1.6-H C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-H"
+          sectionCode: "C1.10",
+          note: "C1.10-A"
         }
       ]
     },
@@ -8364,7 +9758,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001641",
-      title: "C1.6-C C1 answer help",
+      title: "C1.P-Q C1 answer help",
       examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8375,8 +9769,8 @@ export const chapterContentBundle: ChapterContentBundle = {
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-C"
+          sectionCode: "C1.P",
+          note: "C1.P-Q"
         }
       ]
     },
@@ -8385,19 +9779,18 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001642",
-      title: "C1.6-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
+      title: "C1.P-Q C1 answer help",
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
           sourceId: "math1a-notes",
           sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-C"
+          sectionCode: "C1.P",
+          note: "C1.P-Q"
         }
       ]
     },
@@ -8406,683 +9799,6 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001643",
-      title: "C1.6-C C1 answer help",
-      examples: ["Choose one option only."],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001644",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001644",
-      title: "C1.6-C C1 answer help",
-      examples: ["condition then result", "P then Q"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001645",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001645",
-      title: "C1.6-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.6",
-          note: "C1.6-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001651",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001651",
-      title: "C1.7-T C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.7",
-          note: "C1.7-T"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001652",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001652",
-      title: "C1.7-T C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.7",
-          note: "C1.7-T"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001653",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001653",
-      title: "C1.7-T C1 answer help",
-      examples: ["Choose one option only."],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.7",
-          note: "C1.7-T"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001654",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001654",
-      title: "C1.7-T C1 answer help",
-      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.7",
-          note: "C1.7-T"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001655",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001655",
-      title: "C1.7-T C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.7",
-          note: "C1.7-T"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001661",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001661",
-      title: "C1.8-D C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-D"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001662",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001662",
-      title: "C1.8-D C1 answer help",
-      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-D"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001663",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001663",
-      title: "C1.8-D C1 answer help",
-      examples: ["Choose one option only."],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-D"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001664",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001664",
-      title: "C1.8-D C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-D"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001665",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001665",
-      title: "C1.8-D C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-D"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001671",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001671",
-      title: "C1.8-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001672",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001672",
-      title: "C1.8-C C1 answer help",
-      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001673",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001673",
-      title: "C1.8-C C1 answer help",
-      examples: ["Choose one option only."],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001674",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001674",
-      title: "C1.8-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001675",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001675",
-      title: "C1.8-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.8",
-          note: "C1.8-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001681",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001681",
-      title: "C1.9-D C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-D"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001682",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001682",
-      title: "C1.9-D C1 answer help",
-      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-D"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001683",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001683",
-      title: "C1.9-D C1 answer help",
-      examples: ["Choose one option only."],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-D"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001684",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001684",
-      title: "C1.9-D C1 answer help",
-      examples: ["condition then result", "P then Q"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-D"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001685",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001685",
-      title: "C1.9-D C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-D"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001691",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001691",
-      title: "C1.9-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001692",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001692",
-      title: "C1.9-C C1 answer help",
-      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001693",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001693",
-      title: "C1.9-C C1 answer help",
-      examples: ["Choose one option only."],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001694",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001694",
-      title: "C1.9-C C1 answer help",
-      examples: ["condition then result", "P then Q"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001695",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001695",
-      title: "C1.9-C C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.9",
-          note: "C1.9-C"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001701",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001701",
-      title: "C1.10-A C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.10",
-          note: "C1.10-A"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001702",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001702",
-      title: "C1.10-A C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.10",
-          note: "C1.10-A"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001703",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001703",
-      title: "C1.10-A C1 answer help",
-      examples: ["Choose one option only."],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.10",
-          note: "C1.10-A"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001711",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001711",
-      title: "C1.P-Q C1 answer help",
-      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using backslash commands instead of Maple-style input."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.P",
-          note: "C1.P-Q"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001712",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001712",
-      title: "C1.P-Q C1 answer help",
-      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "C1.P",
-          note: "C1.P-Q"
-        }
-      ]
-    },
-    {
-      id: "00000010-0000-4000-8000-000000001713",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000001713",
       title: "C1.P-Q C1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
@@ -9192,28 +9908,28 @@ export const chapterContentBundle: ChapterContentBundle = {
     }
   ],
   bossFight: {
-    id: "00000008-0000-4000-8000-000000000008",
+    id: "00000008-0000-4000-8000-000000000006",
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     key: "c1-boss",
     title: "C1 Boss Fight: Sets, Inequalities and Functions",
     description: "Ten no-hint exam-style checks drawn from the chapter practice bank.",
-    topicId: "00000002-0000-4000-8000-000000000008",
+    topicId: "00000002-0000-4000-8000-000000000006",
     questionIds: [
-      "00000007-0000-4000-8000-000000001511",
-      "00000007-0000-4000-8000-000000001512",
-      "00000007-0000-4000-8000-000000001513",
-      "00000007-0000-4000-8000-000000001514",
-      "00000007-0000-4000-8000-000000001515",
-      "00000007-0000-4000-8000-000000001521",
-      "00000007-0000-4000-8000-000000001522",
-      "00000007-0000-4000-8000-000000001523",
-      "00000007-0000-4000-8000-000000001524",
-      "00000007-0000-4000-8000-000000001525"
+      "00000007-0000-4000-8000-000000001441",
+      "00000007-0000-4000-8000-000000001442",
+      "00000007-0000-4000-8000-000000001443",
+      "00000007-0000-4000-8000-000000001444",
+      "00000007-0000-4000-8000-000000001445",
+      "00000007-0000-4000-8000-000000001451",
+      "00000007-0000-4000-8000-000000001452",
+      "00000007-0000-4000-8000-000000001453",
+      "00000007-0000-4000-8000-000000001454",
+      "00000007-0000-4000-8000-000000001455"
     ],
     timeLimitSeconds: 600,
     passingScorePercent: 70,
-    unlockTopicIds: ["00000002-0000-4000-8000-000000000009"],
+    unlockTopicIds: ["00000002-0000-4000-8000-000000000007"],
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -9225,12 +9941,252 @@ export const chapterContentBundle: ChapterContentBundle = {
   },
   qualityEntries: [
     {
-      leafKey: "C1.1-D#152",
+      leafKey: "C1.1-D#145",
       code: "C1.1-D",
       chapterCode: "C1",
       sectionCode: "C1.1",
       status: "exam-ready",
       questionIds: [
+        "00000007-0000-4000-8000-000000001441",
+        "00000007-0000-4000-8000-000000001442",
+        "00000007-0000-4000-8000-000000001443",
+        "00000007-0000-4000-8000-000000001444",
+        "00000007-0000-4000-8000-000000001445"
+      ],
+      questionKinds: [
+        "free-form-latex",
+        "free-form-latex",
+        "mcq",
+        "numeric",
+        "free-form-latex"
+      ],
+      questionCount: 5,
+      widgetKey: "c1-intervals",
+      authoredOverlay: true,
+      authoredReview: "C1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
+      nonMcqCount: 4,
+      requiredNonMcqCount: 3,
+      bossEligibleQuestionIds: [
+        "00000007-0000-4000-8000-000000001441",
+        "00000007-0000-4000-8000-000000001442",
+        "00000007-0000-4000-8000-000000001443",
+        "00000007-0000-4000-8000-000000001444",
+        "00000007-0000-4000-8000-000000001445"
+      ]
+    },
+    {
+      leafKey: "C1.1-C#146",
+      code: "C1.1-C",
+      chapterCode: "C1",
+      sectionCode: "C1.1",
+      status: "exam-ready",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001451",
+        "00000007-0000-4000-8000-000000001452",
+        "00000007-0000-4000-8000-000000001453",
+        "00000007-0000-4000-8000-000000001454",
+        "00000007-0000-4000-8000-000000001455"
+      ],
+      questionKinds: [
+        "free-form-latex",
+        "free-form-latex",
+        "mcq",
+        "numeric",
+        "free-form-latex"
+      ],
+      questionCount: 5,
+      widgetKey: "c1-intervals",
+      authoredOverlay: true,
+      authoredReview: "C1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
+      nonMcqCount: 4,
+      requiredNonMcqCount: 3,
+      bossEligibleQuestionIds: [
+        "00000007-0000-4000-8000-000000001451",
+        "00000007-0000-4000-8000-000000001452",
+        "00000007-0000-4000-8000-000000001453",
+        "00000007-0000-4000-8000-000000001454",
+        "00000007-0000-4000-8000-000000001455"
+      ]
+    },
+    {
+      leafKey: "C1.2-T#147",
+      code: "C1.2-T",
+      chapterCode: "C1",
+      sectionCode: "C1.2",
+      status: "exam-ready",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001461",
+        "00000007-0000-4000-8000-000000001462",
+        "00000007-0000-4000-8000-000000001463",
+        "00000007-0000-4000-8000-000000001464",
+        "00000007-0000-4000-8000-000000001465"
+      ],
+      questionKinds: [
+        "free-form-latex",
+        "free-form-latex",
+        "mcq",
+        "step-derivation",
+        "free-form-latex"
+      ],
+      questionCount: 5,
+      widgetKey: "c1-inequalities",
+      authoredOverlay: true,
+      authoredReview: "C1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
+      nonMcqCount: 4,
+      requiredNonMcqCount: 3,
+      bossEligibleQuestionIds: [
+        "00000007-0000-4000-8000-000000001461",
+        "00000007-0000-4000-8000-000000001462",
+        "00000007-0000-4000-8000-000000001463",
+        "00000007-0000-4000-8000-000000001465"
+      ]
+    },
+    {
+      leafKey: "C1.2-C#148",
+      code: "C1.2-C",
+      chapterCode: "C1",
+      sectionCode: "C1.2",
+      status: "exam-ready",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001471",
+        "00000007-0000-4000-8000-000000001472",
+        "00000007-0000-4000-8000-000000001473",
+        "00000007-0000-4000-8000-000000001474",
+        "00000007-0000-4000-8000-000000001475"
+      ],
+      questionKinds: [
+        "free-form-latex",
+        "free-form-latex",
+        "mcq",
+        "step-derivation",
+        "free-form-latex"
+      ],
+      questionCount: 5,
+      widgetKey: "c1-inequalities",
+      authoredOverlay: true,
+      authoredReview: "C1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
+      nonMcqCount: 4,
+      requiredNonMcqCount: 3,
+      bossEligibleQuestionIds: [
+        "00000007-0000-4000-8000-000000001471",
+        "00000007-0000-4000-8000-000000001472",
+        "00000007-0000-4000-8000-000000001473",
+        "00000007-0000-4000-8000-000000001475"
+      ]
+    },
+    {
+      leafKey: "C1.3-D#149",
+      code: "C1.3-D",
+      chapterCode: "C1",
+      sectionCode: "C1.3",
+      status: "exam-ready",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001481",
+        "00000007-0000-4000-8000-000000001482",
+        "00000007-0000-4000-8000-000000001483",
+        "00000007-0000-4000-8000-000000001484",
+        "00000007-0000-4000-8000-000000001485"
+      ],
+      questionKinds: [
+        "free-form-latex",
+        "free-form-latex",
+        "mcq",
+        "step-derivation",
+        "free-form-latex"
+      ],
+      questionCount: 5,
+      widgetKey: "c1-absolute-value",
+      authoredOverlay: true,
+      authoredReview: "C1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
+      nonMcqCount: 4,
+      requiredNonMcqCount: 3,
+      bossEligibleQuestionIds: [
+        "00000007-0000-4000-8000-000000001481",
+        "00000007-0000-4000-8000-000000001482",
+        "00000007-0000-4000-8000-000000001483",
+        "00000007-0000-4000-8000-000000001485"
+      ]
+    },
+    {
+      leafKey: "C1.3-H#150",
+      code: "C1.3-H",
+      chapterCode: "C1",
+      sectionCode: "C1.3",
+      status: "exam-ready",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001491",
+        "00000007-0000-4000-8000-000000001492",
+        "00000007-0000-4000-8000-000000001493",
+        "00000007-0000-4000-8000-000000001494",
+        "00000007-0000-4000-8000-000000001495"
+      ],
+      questionKinds: [
+        "free-form-latex",
+        "free-form-latex",
+        "mcq",
+        "step-derivation",
+        "free-form-latex"
+      ],
+      questionCount: 5,
+      widgetKey: "c1-absolute-value",
+      authoredOverlay: true,
+      authoredReview: "C1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
+      nonMcqCount: 4,
+      requiredNonMcqCount: 3,
+      bossEligibleQuestionIds: [
+        "00000007-0000-4000-8000-000000001491",
+        "00000007-0000-4000-8000-000000001492",
+        "00000007-0000-4000-8000-000000001493",
+        "00000007-0000-4000-8000-000000001495"
+      ]
+    },
+    {
+      leafKey: "C1.3-C#151",
+      code: "C1.3-C",
+      chapterCode: "C1",
+      sectionCode: "C1.3",
+      status: "exam-ready",
+      questionIds: [
+        "00000007-0000-4000-8000-000000001501",
+        "00000007-0000-4000-8000-000000001502",
+        "00000007-0000-4000-8000-000000001503",
+        "00000007-0000-4000-8000-000000001504",
+        "00000007-0000-4000-8000-000000001505"
+      ],
+      questionKinds: [
+        "free-form-latex",
+        "free-form-latex",
+        "mcq",
+        "step-derivation",
+        "free-form-latex"
+      ],
+      questionCount: 5,
+      widgetKey: "c1-absolute-value",
+      authoredOverlay: true,
+      authoredReview: "C1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
+      nonMcqCount: 4,
+      requiredNonMcqCount: 3,
+      bossEligibleQuestionIds: [
+        "00000007-0000-4000-8000-000000001501",
+        "00000007-0000-4000-8000-000000001502",
+        "00000007-0000-4000-8000-000000001503",
+        "00000007-0000-4000-8000-000000001505"
+      ]
+    },
+    {
+      leafKey: "C1.4-D#152",
+      code: "C1.4-D",
+      chapterCode: "C1",
+      sectionCode: "C1.4",
+      status: "exam-ready",
+      questionIds: [
         "00000007-0000-4000-8000-000000001511",
         "00000007-0000-4000-8000-000000001512",
         "00000007-0000-4000-8000-000000001513",
@@ -9245,7 +10201,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex"
       ],
       questionCount: 5,
-      widgetKey: "active-recall",
+      widgetKey: "c1-function-test",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9260,10 +10216,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      leafKey: "C1.1-C#153",
-      code: "C1.1-C",
+      leafKey: "C1.4-C#153",
+      code: "C1.4-C",
       chapterCode: "C1",
-      sectionCode: "C1.1",
+      sectionCode: "C1.4",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001521",
@@ -9280,7 +10236,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex"
       ],
       questionCount: 5,
-      widgetKey: "active-recall",
+      widgetKey: "c1-function-test",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9295,10 +10251,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      leafKey: "C1.2-T#154",
-      code: "C1.2-T",
+      leafKey: "C1.5-D#154",
+      code: "C1.5-D",
       chapterCode: "C1",
-      sectionCode: "C1.2",
+      sectionCode: "C1.5",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001531",
@@ -9309,13 +10265,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "free-form-latex",
+        "numeric",
         "mcq",
-        "step-derivation",
-        "free-form-latex"
+        "free-form-latex",
+        "numeric"
       ],
       questionCount: 5,
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-rational",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9325,14 +10281,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001531",
         "00000007-0000-4000-8000-000000001532",
         "00000007-0000-4000-8000-000000001533",
+        "00000007-0000-4000-8000-000000001534",
         "00000007-0000-4000-8000-000000001535"
       ]
     },
     {
-      leafKey: "C1.2-C#155",
-      code: "C1.2-C",
+      leafKey: "C1.5-C#155",
+      code: "C1.5-C",
       chapterCode: "C1",
-      sectionCode: "C1.2",
+      sectionCode: "C1.5",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001541",
@@ -9343,13 +10300,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "free-form-latex",
+        "numeric",
         "mcq",
-        "step-derivation",
-        "free-form-latex"
+        "free-form-latex",
+        "numeric"
       ],
       questionCount: 5,
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-rational",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9359,14 +10316,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001541",
         "00000007-0000-4000-8000-000000001542",
         "00000007-0000-4000-8000-000000001543",
+        "00000007-0000-4000-8000-000000001544",
         "00000007-0000-4000-8000-000000001545"
       ]
     },
     {
-      leafKey: "C1.3-D#156",
-      code: "C1.3-D",
+      leafKey: "C1.6-T#156",
+      code: "C1.6-T",
       chapterCode: "C1",
-      sectionCode: "C1.3",
+      sectionCode: "C1.6",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001551",
@@ -9383,7 +10341,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex"
       ],
       questionCount: 5,
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-trig",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9397,10 +10355,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      leafKey: "C1.3-H#157",
-      code: "C1.3-H",
+      leafKey: "C1.6-H#157",
+      code: "C1.6-H",
       chapterCode: "C1",
-      sectionCode: "C1.3",
+      sectionCode: "C1.6",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001561",
@@ -9417,7 +10375,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex"
       ],
       questionCount: 5,
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-trig",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9431,10 +10389,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      leafKey: "C1.3-C#158",
-      code: "C1.3-C",
+      leafKey: "C1.6-C#158",
+      code: "C1.6-C",
       chapterCode: "C1",
-      sectionCode: "C1.3",
+      sectionCode: "C1.6",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001571",
@@ -9451,7 +10409,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex"
       ],
       questionCount: 5,
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-trig",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9465,10 +10423,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      leafKey: "C1.4-D#159",
-      code: "C1.4-D",
+      leafKey: "C1.7-T#159",
+      code: "C1.7-T",
       chapterCode: "C1",
-      sectionCode: "C1.4",
+      sectionCode: "C1.7",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001581",
@@ -9485,7 +10443,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex"
       ],
       questionCount: 5,
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-transform",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9500,10 +10458,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      leafKey: "C1.4-C#160",
-      code: "C1.4-C",
+      leafKey: "C1.8-D#160",
+      code: "C1.8-D",
       chapterCode: "C1",
-      sectionCode: "C1.4",
+      sectionCode: "C1.8",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001591",
@@ -9514,13 +10472,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "free-form-latex",
-        "mcq",
         "numeric",
+        "mcq",
+        "free-form-latex",
         "free-form-latex"
       ],
       questionCount: 5,
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-implicit",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9535,10 +10493,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      leafKey: "C1.5-D#161",
-      code: "C1.5-D",
+      leafKey: "C1.8-C#161",
+      code: "C1.8-C",
       chapterCode: "C1",
-      sectionCode: "C1.5",
+      sectionCode: "C1.8",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001601",
@@ -9552,10 +10510,10 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "free-form-latex",
-        "numeric"
+        "free-form-latex"
       ],
       questionCount: 5,
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-implicit",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9570,10 +10528,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      leafKey: "C1.5-C#162",
-      code: "C1.5-C",
+      leafKey: "C1.9-D#162",
+      code: "C1.9-D",
       chapterCode: "C1",
-      sectionCode: "C1.5",
+      sectionCode: "C1.9",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001611",
@@ -9586,11 +10544,11 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
-        "numeric"
+        "step-derivation",
+        "free-form-latex"
       ],
       questionCount: 5,
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-continuity",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9600,15 +10558,14 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001611",
         "00000007-0000-4000-8000-000000001612",
         "00000007-0000-4000-8000-000000001613",
-        "00000007-0000-4000-8000-000000001614",
         "00000007-0000-4000-8000-000000001615"
       ]
     },
     {
-      leafKey: "C1.6-T#163",
-      code: "C1.6-T",
+      leafKey: "C1.9-C#163",
+      code: "C1.9-C",
       chapterCode: "C1",
-      sectionCode: "C1.6",
+      sectionCode: "C1.9",
       status: "exam-ready",
       questionIds: [
         "00000007-0000-4000-8000-000000001621",
@@ -9619,13 +10576,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "free-form-latex",
+        "numeric",
         "mcq",
         "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
-      widgetKey: "function-inequality-refresher",
+      widgetKey: "c1-continuity",
       authoredOverlay: true,
       authoredReview: "C1 manual authored exam-quality pass",
       authoredQuestionCount: 5,
@@ -9639,256 +10596,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      leafKey: "C1.6-H#164",
-      code: "C1.6-H",
-      chapterCode: "C1",
-      sectionCode: "C1.6",
-      status: "exam-ready",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001631",
-        "00000007-0000-4000-8000-000000001632",
-        "00000007-0000-4000-8000-000000001633",
-        "00000007-0000-4000-8000-000000001634",
-        "00000007-0000-4000-8000-000000001635"
-      ],
-      questionKinds: [
-        "free-form-latex",
-        "free-form-latex",
-        "mcq",
-        "step-derivation",
-        "free-form-latex"
-      ],
-      questionCount: 5,
-      widgetKey: "function-inequality-refresher",
-      authoredOverlay: true,
-      authoredReview: "C1 manual authored exam-quality pass",
-      authoredQuestionCount: 5,
-      nonMcqCount: 4,
-      requiredNonMcqCount: 3,
-      bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000001631",
-        "00000007-0000-4000-8000-000000001632",
-        "00000007-0000-4000-8000-000000001633",
-        "00000007-0000-4000-8000-000000001635"
-      ]
-    },
-    {
-      leafKey: "C1.6-C#165",
-      code: "C1.6-C",
-      chapterCode: "C1",
-      sectionCode: "C1.6",
-      status: "exam-ready",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001641",
-        "00000007-0000-4000-8000-000000001642",
-        "00000007-0000-4000-8000-000000001643",
-        "00000007-0000-4000-8000-000000001644",
-        "00000007-0000-4000-8000-000000001645"
-      ],
-      questionKinds: [
-        "free-form-latex",
-        "free-form-latex",
-        "mcq",
-        "step-derivation",
-        "free-form-latex"
-      ],
-      questionCount: 5,
-      widgetKey: "function-inequality-refresher",
-      authoredOverlay: true,
-      authoredReview: "C1 manual authored exam-quality pass",
-      authoredQuestionCount: 5,
-      nonMcqCount: 4,
-      requiredNonMcqCount: 3,
-      bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000001641",
-        "00000007-0000-4000-8000-000000001642",
-        "00000007-0000-4000-8000-000000001643",
-        "00000007-0000-4000-8000-000000001645"
-      ]
-    },
-    {
-      leafKey: "C1.7-T#166",
-      code: "C1.7-T",
-      chapterCode: "C1",
-      sectionCode: "C1.7",
-      status: "exam-ready",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001651",
-        "00000007-0000-4000-8000-000000001652",
-        "00000007-0000-4000-8000-000000001653",
-        "00000007-0000-4000-8000-000000001654",
-        "00000007-0000-4000-8000-000000001655"
-      ],
-      questionKinds: [
-        "free-form-latex",
-        "free-form-latex",
-        "mcq",
-        "numeric",
-        "free-form-latex"
-      ],
-      questionCount: 5,
-      widgetKey: "function-inequality-refresher",
-      authoredOverlay: true,
-      authoredReview: "C1 manual authored exam-quality pass",
-      authoredQuestionCount: 5,
-      nonMcqCount: 4,
-      requiredNonMcqCount: 3,
-      bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000001651",
-        "00000007-0000-4000-8000-000000001652",
-        "00000007-0000-4000-8000-000000001653",
-        "00000007-0000-4000-8000-000000001654",
-        "00000007-0000-4000-8000-000000001655"
-      ]
-    },
-    {
-      leafKey: "C1.8-D#167",
-      code: "C1.8-D",
-      chapterCode: "C1",
-      sectionCode: "C1.8",
-      status: "exam-ready",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001661",
-        "00000007-0000-4000-8000-000000001662",
-        "00000007-0000-4000-8000-000000001663",
-        "00000007-0000-4000-8000-000000001664",
-        "00000007-0000-4000-8000-000000001665"
-      ],
-      questionKinds: [
-        "free-form-latex",
-        "numeric",
-        "mcq",
-        "free-form-latex",
-        "free-form-latex"
-      ],
-      questionCount: 5,
-      widgetKey: "function-inequality-refresher",
-      authoredOverlay: true,
-      authoredReview: "C1 manual authored exam-quality pass",
-      authoredQuestionCount: 5,
-      nonMcqCount: 4,
-      requiredNonMcqCount: 3,
-      bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000001661",
-        "00000007-0000-4000-8000-000000001662",
-        "00000007-0000-4000-8000-000000001663",
-        "00000007-0000-4000-8000-000000001664",
-        "00000007-0000-4000-8000-000000001665"
-      ]
-    },
-    {
-      leafKey: "C1.8-C#168",
-      code: "C1.8-C",
-      chapterCode: "C1",
-      sectionCode: "C1.8",
-      status: "exam-ready",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001671",
-        "00000007-0000-4000-8000-000000001672",
-        "00000007-0000-4000-8000-000000001673",
-        "00000007-0000-4000-8000-000000001674",
-        "00000007-0000-4000-8000-000000001675"
-      ],
-      questionKinds: [
-        "free-form-latex",
-        "numeric",
-        "mcq",
-        "free-form-latex",
-        "free-form-latex"
-      ],
-      questionCount: 5,
-      widgetKey: "function-inequality-refresher",
-      authoredOverlay: true,
-      authoredReview: "C1 manual authored exam-quality pass",
-      authoredQuestionCount: 5,
-      nonMcqCount: 4,
-      requiredNonMcqCount: 3,
-      bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000001671",
-        "00000007-0000-4000-8000-000000001672",
-        "00000007-0000-4000-8000-000000001673",
-        "00000007-0000-4000-8000-000000001674",
-        "00000007-0000-4000-8000-000000001675"
-      ]
-    },
-    {
-      leafKey: "C1.9-D#169",
-      code: "C1.9-D",
-      chapterCode: "C1",
-      sectionCode: "C1.9",
-      status: "exam-ready",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001681",
-        "00000007-0000-4000-8000-000000001682",
-        "00000007-0000-4000-8000-000000001683",
-        "00000007-0000-4000-8000-000000001684",
-        "00000007-0000-4000-8000-000000001685"
-      ],
-      questionKinds: [
-        "free-form-latex",
-        "numeric",
-        "mcq",
-        "step-derivation",
-        "free-form-latex"
-      ],
-      questionCount: 5,
-      widgetKey: "function-inequality-refresher",
-      authoredOverlay: true,
-      authoredReview: "C1 manual authored exam-quality pass",
-      authoredQuestionCount: 5,
-      nonMcqCount: 4,
-      requiredNonMcqCount: 3,
-      bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000001681",
-        "00000007-0000-4000-8000-000000001682",
-        "00000007-0000-4000-8000-000000001683",
-        "00000007-0000-4000-8000-000000001685"
-      ]
-    },
-    {
-      leafKey: "C1.9-C#170",
-      code: "C1.9-C",
-      chapterCode: "C1",
-      sectionCode: "C1.9",
-      status: "exam-ready",
-      questionIds: [
-        "00000007-0000-4000-8000-000000001691",
-        "00000007-0000-4000-8000-000000001692",
-        "00000007-0000-4000-8000-000000001693",
-        "00000007-0000-4000-8000-000000001694",
-        "00000007-0000-4000-8000-000000001695"
-      ],
-      questionKinds: [
-        "free-form-latex",
-        "numeric",
-        "mcq",
-        "step-derivation",
-        "free-form-latex"
-      ],
-      questionCount: 5,
-      widgetKey: "function-inequality-refresher",
-      authoredOverlay: true,
-      authoredReview: "C1 manual authored exam-quality pass",
-      authoredQuestionCount: 5,
-      nonMcqCount: 4,
-      requiredNonMcqCount: 3,
-      bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000001691",
-        "00000007-0000-4000-8000-000000001692",
-        "00000007-0000-4000-8000-000000001693",
-        "00000007-0000-4000-8000-000000001695"
-      ]
-    },
-    {
-      leafKey: "C1.10-A#171",
+      leafKey: "C1.10-A#164",
       code: "C1.10-A",
       chapterCode: "C1",
       sectionCode: "C1.10",
       status: "exam-ready",
       questionIds: [
-        "00000007-0000-4000-8000-000000001701",
-        "00000007-0000-4000-8000-000000001702",
-        "00000007-0000-4000-8000-000000001703"
+        "00000007-0000-4000-8000-000000001631",
+        "00000007-0000-4000-8000-000000001632",
+        "00000007-0000-4000-8000-000000001633"
       ],
       questionKinds: ["free-form-latex", "free-form-latex", "mcq"],
       questionCount: 3,
@@ -9899,21 +10615,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000001701",
-        "00000007-0000-4000-8000-000000001702",
-        "00000007-0000-4000-8000-000000001703"
+        "00000007-0000-4000-8000-000000001631",
+        "00000007-0000-4000-8000-000000001632",
+        "00000007-0000-4000-8000-000000001633"
       ]
     },
     {
-      leafKey: "C1.P-Q#172",
+      leafKey: "C1.P-Q#165",
       code: "C1.P-Q",
       chapterCode: "C1",
       sectionCode: "C1.P",
       status: "exam-ready",
       questionIds: [
-        "00000007-0000-4000-8000-000000001711",
-        "00000007-0000-4000-8000-000000001712",
-        "00000007-0000-4000-8000-000000001713"
+        "00000007-0000-4000-8000-000000001641",
+        "00000007-0000-4000-8000-000000001642",
+        "00000007-0000-4000-8000-000000001643"
       ],
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
@@ -9924,9 +10640,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000001711",
-        "00000007-0000-4000-8000-000000001712",
-        "00000007-0000-4000-8000-000000001713"
+        "00000007-0000-4000-8000-000000001641",
+        "00000007-0000-4000-8000-000000001642",
+        "00000007-0000-4000-8000-000000001643"
       ]
     }
   ]

@@ -1,0 +1,15 @@
+# Heavy / generated dirs the build re-creates or never needs (guarantees a lean upload)
+node_modules
+.next
+.git
+out
+
+# Dev & verification artifacts — not part of the shipped app
+.verify-sim
+.claude
+playwright-report
+test-results
+coverage
+*.log
+*.py
+*.tsbuildinfo

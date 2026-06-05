@@ -199,6 +199,7 @@ function numericSeries(
       tolerance: 0.01
     },
     hints: [],
+    syntaxHint: "Enter a plain number. Decimals are allowed; do not type units.",
     solutionMarkdown: `Expected value: ${answer}`,
     sourceRefs: [
       {

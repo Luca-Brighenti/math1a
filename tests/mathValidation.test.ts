@@ -39,6 +39,16 @@ describe("math validation", () => {
       normalizedAnswer: [5, -1, -5]
     });
     expect(parseVectorInput("<5,-1,-5>")).toEqual([5, -1, -5]);
+    await expect(
+      validateAgainstRule(
+        {
+          kind: "latex",
+          acceptedLatex: ["(5,-1,-5)"],
+          requireEquivalentExpression: false
+        },
+        "<5,-1,-5>"
+      )
+    ).resolves.toMatchObject({ correct: true });
   });
 
   it("checks matrix answers in row and Maple column notation", async () => {
@@ -61,6 +71,16 @@ describe("math validation", () => {
     await expect(validateAgainstRule(rule, "<<1,0>|<0,1>>")).resolves.toMatchObject({
       correct: true
     });
+    await expect(
+      validateAgainstRule(
+        {
+          kind: "latex",
+          acceptedLatex: ["\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}"],
+          requireEquivalentExpression: false
+        },
+        "<<1,0>|<0,1>>"
+      )
+    ).resolves.toMatchObject({ correct: true });
   });
 
   it("accepts exact and equivalent Maple-style forms", async () => {
@@ -142,6 +162,30 @@ describe("math validation", () => {
           requireEquivalentExpression: false
         },
         "3+4i"
+      )
+    ).resolves.toMatchObject({ correct: true });
+
+    await expect(
+      validateAgainstRule(
+        {
+          kind: "latex",
+          acceptedLatex: ["i"],
+          answerFormat: "complex",
+          requireEquivalentExpression: false
+        },
+        "exp(i*pi/2)"
+      )
+    ).resolves.toMatchObject({ correct: true });
+
+    await expect(
+      validateAgainstRule(
+        {
+          kind: "latex",
+          acceptedLatex: ["3+i"],
+          answerFormat: "complex",
+          requireEquivalentExpression: false
+        },
+        "3+1i"
       )
     ).resolves.toMatchObject({ correct: true });
   });

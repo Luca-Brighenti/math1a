@@ -26,7 +26,7 @@ export function RiemannSumWidget() {
       completed={challengeComplete}
       explain={
         <p>
-          A Riemann sum approximates <InlineMath latex="\\int_0^1 x^2\\,dx" /> by
+          A Riemann sum approximates <InlineMath latex={"\\int_0^1 x^2\\,dx"} /> by
           summing rectangle areas. The true value is <InlineMath latex="1/3" />.
         </p>
       }

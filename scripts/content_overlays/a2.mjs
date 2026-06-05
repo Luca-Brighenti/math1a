@@ -1,32 +1,21 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "A2 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("A2 manual authored exam-quality pass");
 
 export const A2_AUTHORED_OVERLAYS = {
-  "A2.1-T#037": overlay({
+  "A2.1-T#034": overlay({
     lessonTitle: "A2.1 Lengths and Distance",
     lessonBodyLatex: "\\|\\mathbf{u}\\|=\\sqrt{\\mathbf{u}\\cdot\\mathbf{u}}",
     lessonBodyMarkdown:
-      "The length, or norm, of a vector is the geometric size of the vector. In $\\mathbb{R}^n$, use the square-root-of-squares rule:\n\n$$\\|\\mathbf{u}\\|=\\sqrt{u_1^2+\\cdots+u_n^2}.$$\n\nDistance between points is the length of the displacement vector. If $P$ and $Q$ have position vectors $\\mathbf{p}$ and $\\mathbf{q}$, then $d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|$.",
+      "The length of a 3D vector is just pulling a physical tape measure diagonally across a room.\n\n" +
+      "It is simply the straight-line distance from the tail of the vector to its tip.\n\n" +
+      "You get it from the square-root-of-squares rule — the 3D Pythagorean theorem:\n\n" +
+      "$$\\|\\mathbf{u}\\|=\\sqrt{u_1^2+u_2^2+u_3^2}.$$\n\n" +
+      "Distance between two points is just the length of the displacement vector joining them.\n\n" +
+      "In a Maple-style terminal, type `norm(v)` to measure the length of a vector.\n\n" +
+      "This is how you measure real distances in space, such as the length of a cable run or the gap between two points.",
+    visualDirective:
+      "Drag the vector tip around the 3D sandbox. Watch the norm readout on the HUD stretch and shrink like a tape measure as the diagonal span changes, independent of which direction it points.",
     workedExampleTitle: "Compute a vector length",
     promptMarkdown: "Find the length of $\\mathbf{u}=(2,-3,6)$.",
     stepsMarkdown: [
@@ -38,7 +27,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "Length is a scalar. Keep it separate from the vector whose size it measures."
   }),
 
-  "A2.1-C#038": overlay({
+  "A2.1-C#035": overlay({
     lessonTitle: "A2.1 Length Computations",
     lessonBodyLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
     lessonBodyMarkdown:
@@ -54,12 +43,20 @@ export const A2_AUTHORED_OVERLAYS = {
       "Distance is the norm of endpoint minus start point, so the order only affects the displacement direction, not the distance."
   }),
 
-  "A2.2-T#039": overlay({
+  "A2.2-T#036": overlay({
     lessonTitle: "A2.2 Dot Product, Laws, and Angles",
     lessonBodyLatex:
       "\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta",
     lessonBodyMarkdown:
-      "The dot product combines two vectors into a scalar. Algebraically,\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=u_1v_1+\\cdots+u_nv_n.$$\n\nGeometrically, for non-zero vectors it satisfies\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta.$$\n\nThat formula is how the dot product detects angles, perpendicularity, and projection lengths.",
+      "The dot product takes two vectors and measures how much they point in the same direction.\n\n" +
+      "It answers one question — how much of Vector A's force is actively helping Vector B?\n\n" +
+      "Algebraically it is just the sum of the matched-up component products.\n\n" +
+      "$$\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\,\\|\\mathbf{v}\\|\\cos\\theta.$$\n\n" +
+      "If the two vectors are perpendicular they share no common direction, so the dot product is zero.\n\n" +
+      "In a Maple-style terminal, type `dot(u, v)` to compute the dot product.\n\n" +
+      "This is the maths behind work in physics: force times distance is a dot product.",
+    visualDirective:
+      "Rotate the applied force vector on the HUD. Watch the scalar dot-product readout max out when the vectors align perfectly, and zero out when they snap to a rigid 90-degree joint.",
     workedExampleTitle: "Find an angle using the dot product",
     promptMarkdown:
       "Find the angle between $\\mathbf{u}=(1,2,2)$ and $\\mathbf{v}=(2,0,1)$.",
@@ -73,7 +70,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "The dot product gives the cosine of the angle only after dividing by both vector lengths."
   }),
 
-  "A2.2-D#040": overlay({
+  "A2.2-D#037": overlay({
     lessonTitle: "A2.2 Dot Product and Angle Definitions",
     lessonBodyLatex: "\\mathbf{u}\\cdot\\mathbf{v}=\\sum_{i=1}^n u_iv_i",
     lessonBodyMarkdown:
@@ -88,7 +85,7 @@ export const A2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The dot product is a scalar, not a vector."
   }),
 
-  "A2.2-H#041": overlay({
+  "A2.2-H#038": overlay({
     lessonTitle: "A2.2 Dot Product Theorems and Inequalities",
     lessonBodyLatex:
       "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
@@ -106,7 +103,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "When proving or using inequalities, keep the absolute value on the dot product."
   }),
 
-  "A2.2-C#042": overlay({
+  "A2.2-C#039": overlay({
     lessonTitle: "A2.2 Dot Product Computations",
     lessonBodyLatex:
       "\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}",
@@ -123,12 +120,20 @@ export const A2_AUTHORED_OVERLAYS = {
       "Orthogonality is a dot product test: non-zero vectors are perpendicular exactly when their dot product is zero."
   }),
 
-  "A2.3-T#043": overlay({
+  "A2.3-T#040": overlay({
     lessonTitle: "A2.3 Orthogonality, Projections, and Line Distance",
     lessonBodyLatex:
       "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
     lessonBodyMarkdown:
-      "Orthogonality means a zero dot product. Projection resolves a vector into a part parallel to a direction and a perpendicular remainder:\n\n$$\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}.$$\n\nDistance from a point to a line is the length of the perpendicular component from the line point to the external point.",
+      "Projection strips away all the irrelevant cross-winds.\n\n" +
+      "It isolates exactly how much of a vector is acting along one specific rigid track.\n\n" +
+      "Picture shining a light straight down and measuring the length of the shadow cast onto a reference pipe.\n\n" +
+      "$$\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\|\\mathbf{b}\\|^2}\\,\\mathbf{b}.$$\n\n" +
+      "Orthogonality is the opposite extreme — a zero dot product, a vector that casts no shadow on the track at all.\n\n" +
+      "In a Maple-style terminal, build the projection as `(dot(u,v) / norm(v)^2) * v`, keeping the scalar multiplier in its own parentheses.\n\n" +
+      "This is how you split a velocity or force into a useful part along one direction and a leftover part across it.",
+    visualDirective:
+      "Adjust the incoming velocity vector. Notice how the projection shadow dynamically shrinks and stretches along the base rail, completely ignoring any lateral drift.",
     workedExampleTitle: "Project one vector onto another",
     promptMarkdown: "Find $\\operatorname{proj}_{(1,2,0)}(3,0,1)$.",
     stepsMarkdown: [
@@ -141,7 +146,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "The denominator is $\\mathbf{b}\\cdot\\mathbf{b}$, not $\\|\\mathbf{b}\\|$."
   }),
 
-  "A2.3-T#044": overlay({
+  "A2.3-T#041": overlay({
     lessonTitle: "A2.3 Projection as a Dot Product Application",
     lessonBodyLatex:
       "\\mathbf{a}=\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}+\\mathbf{a}_{\\perp}",
@@ -160,7 +165,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "Check the result by confirming $\\mathbf{a}_{\\perp}\\cdot\\mathbf{b}=0$."
   }),
 
-  "A2.3-T#045": overlay({
+  "A2.3-T#042": overlay({
     lessonTitle: "A2.3 Orthogonal Vectors and Basis Directions",
     lessonBodyLatex: "\\mathbf{u}\\perp\\mathbf{v}\\iff\\mathbf{u}\\cdot\\mathbf{v}=0",
     lessonBodyMarkdown:
@@ -176,7 +181,7 @@ export const A2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Orthogonality problems often become one scalar equation."
   }),
 
-  "A2.3-T#046": overlay({
+  "A2.3-T#043": overlay({
     lessonTitle: "A2.3 Distance from a Point to a Line",
     lessonBodyLatex:
       "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
@@ -195,7 +200,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "Use the vector from the line to the point, then remove the parallel part."
   }),
 
-  "A2.3-D#047": overlay({
+  "A2.3-D#044": overlay({
     lessonTitle: "A2.3 Projection Definitions",
     lessonBodyLatex:
       "\\operatorname{scal}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\|\\mathbf{b}\\|}",
@@ -212,7 +217,7 @@ export const A2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Scalar projection is a number; vector projection is a vector."
   }),
 
-  "A2.3-H#048": overlay({
+  "A2.3-H#045": overlay({
     lessonTitle: "A2.3 Projection Uniqueness",
     lessonBodyLatex: "(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0",
     lessonBodyMarkdown:
@@ -229,7 +234,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "Projection is not a memorised trick; it is the unique parallel vector whose error is perpendicular."
   }),
 
-  "A2.3-C#049": overlay({
+  "A2.3-C#046": overlay({
     lessonTitle: "A2.3 Projection and Distance Computations",
     lessonBodyLatex:
       "\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
@@ -247,11 +252,20 @@ export const A2_AUTHORED_OVERLAYS = {
       "A projection answer is incomplete unless you know which part is parallel and which part is perpendicular."
   }),
 
-  "A2.4-T#050": overlay({
+  "A2.4-T#047": overlay({
     lessonTitle: "A2.4 Cross Product Definition and Meaning",
     lessonBodyLatex: "\\mathbf{u}\\times\\mathbf{v}",
     lessonBodyMarkdown:
-      "The cross product is defined for vectors in $\\mathbb{R}^3$. The vector $\\mathbf{u}\\times\\mathbf{v}$ is perpendicular to both $\\mathbf{u}$ and $\\mathbf{v}$, with direction chosen by the right-hand rule. Its magnitude is\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nThat magnitude is the area of the parallelogram spanned by the two vectors.",
+      "The dot product gives you a scalar alignment score, but the cross product does something completely different.\n\n" +
+      "It produces a brand-new 3D vector.\n\n" +
+      "Take two structural beams lying flat on a plane.\n\n" +
+      "The cross product generates a third, perfectly rigid beam that shoots straight up, absolutely perpendicular to both base beams.\n\n" +
+      "$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\,\\|\\mathbf{v}\\|\\sin\\theta.$$\n\n" +
+      "That magnitude is the swept area of the parallelogram the two base beams span.\n\n" +
+      "In a Maple-style terminal, type `cross(u, v)`, and format every 3D vector with angle brackets as `<x, y, z>`.\n\n" +
+      "This perpendicular direction is exactly what you need to describe rotation, torque, and the normal to a surface.",
+    visualDirective:
+      "Drag the two base vectors apart. Watch the resulting cross-product vector on the HUD maintain a perfect 90-degree orthogonal lock to the base plane, growing taller as the base vectors increase their swept area.",
     workedExampleTitle: "Compute a cross product",
     promptMarkdown: "Find $(1,2,3)\\times(0,1,4)$.",
     stepsMarkdown: [
@@ -263,7 +277,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "Check a cross product by dotting it with both original vectors; both dot products should be zero."
   }),
 
-  "A2.4-T#051": overlay({
+  "A2.4-T#048": overlay({
     lessonTitle: "A2.4 Cross Product Arithmetic Properties",
     lessonBodyLatex: "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
     lessonBodyMarkdown:
@@ -279,7 +293,7 @@ export const A2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Changing the order changes the sign of the cross product."
   }),
 
-  "A2.4-T#052": overlay({
+  "A2.4-T#049": overlay({
     lessonTitle: "A2.4 Cross Product Geometry",
     lessonBodyLatex:
       "\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta",
@@ -296,7 +310,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "A zero cross product for non-zero vectors means the vectors are parallel."
   }),
 
-  "A2.4-T#053": overlay({
+  "A2.4-T#050": overlay({
     lessonTitle: "A2.4 Areas from Cross Products",
     lessonBodyLatex: "A_{\\triangle}=\\frac12\\|\\mathbf{u}\\times\\mathbf{v}\\|",
     lessonBodyMarkdown:
@@ -313,7 +327,7 @@ export const A2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Use half the cross-product magnitude for a triangle."
   }),
 
-  "A2.4-D#054": overlay({
+  "A2.4-D#051": overlay({
     lessonTitle: "A2.4 Cross Product Definitions",
     lessonBodyLatex: "\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k}",
     lessonBodyMarkdown:
@@ -329,7 +343,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "Right-hand orientation is part of the definition, not a diagram-only convention."
   }),
 
-  "A2.4-H#055": overlay({
+  "A2.4-H#052": overlay({
     lessonTitle: "A2.4 Cross Product Theorem Family",
     lessonBodyLatex: "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0",
     lessonBodyMarkdown:
@@ -346,7 +360,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "Dot-product checks are a fast way to catch cross-product arithmetic errors."
   }),
 
-  "A2.4-C#056": overlay({
+  "A2.4-C#053": overlay({
     lessonTitle: "A2.4 Cross Product Computations",
     lessonBodyLatex: "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
     lessonBodyMarkdown:
@@ -362,12 +376,20 @@ export const A2_AUTHORED_OVERLAYS = {
       "Any non-zero scalar multiple of the cross product is also a valid perpendicular vector."
   }),
 
-  "A2.5-T#057": overlay({
+  "A2.5-T#054": overlay({
     lessonTitle: "A2.5 Scalar Triple Product and Volume",
     lessonBodyLatex:
       "[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})",
     lessonBodyMarkdown:
-      "The scalar triple product is\n\n$$[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c}).$$\n\nIt is a signed volume. The absolute value is the volume of the parallelepiped spanned by the three vectors. A zero scalar triple product means the three vectors are coplanar.",
+      "The scalar triple product calculates the exact physical volume of a parallelepiped.\n\n" +
+      "Picture a slanted shipping container built by three vectors.\n\n" +
+      "$$[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c}).$$\n\n" +
+      "Flatten any one of the three vectors completely onto the floor and the internal volume collapses to absolute zero.\n\n" +
+      "A zero result proves the three vectors are completely coplanar — the container has no carrying capacity.\n\n" +
+      "In a Maple-style terminal, nest the operators carefully as `dot(u, cross(v, w))`, and remember it evaluates to a single scalar number.\n\n" +
+      "Engineers use it for fluid mass-flow rates through angled surfaces and for verifying coplanar structural dependencies in CAD assemblies.",
+    visualDirective:
+      "Adjust the three foundational vector anchors. Notice that pulling the vertical vector flat onto the ground plane instantly crushes the container's volume to zero on the telemetry readouts.",
     workedExampleTitle: "Compute a scalar triple product",
     promptMarkdown:
       "Compute $\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})$ for $\\mathbf{a}=(1,0,2)$, $\\mathbf{b}=(0,1,1)$, and $\\mathbf{c}=(2,1,0)$.",
@@ -379,7 +401,7 @@ export const A2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The parallelepiped volume is $|-5|=5$."
   }),
 
-  "A2.5-D#058": overlay({
+  "A2.5-D#055": overlay({
     lessonTitle: "A2.5 Volume Definitions",
     lessonBodyLatex: "V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
     lessonBodyMarkdown:
@@ -395,7 +417,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "A zero scalar triple product means zero volume, so the vectors are coplanar."
   }),
 
-  "A2.5-C#059": overlay({
+  "A2.5-C#056": overlay({
     lessonTitle: "A2.5 Triple Product Computations",
     lessonBodyLatex: "\\det[\\mathbf{a}\\ \\mathbf{b}\\ \\mathbf{c}]",
     lessonBodyMarkdown:
@@ -411,11 +433,19 @@ export const A2_AUTHORED_OVERLAYS = {
       "Do not report a negative ordinary volume; use the absolute value."
   }),
 
-  "A2.6-T#060": overlay({
+  "A2.6-T#057": overlay({
     lessonTitle: "A2.6 Normal Vectors, Planes, and Distances",
     lessonBodyLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
     lessonBodyMarkdown:
-      "A plane in $\\mathbb{R}^3$ can be described by a point $\\mathbf{a}$ and a normal vector $\\mathbf{n}$:\n\n$$\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0.$$\n\nThe normal vector is perpendicular to every direction vector in the plane. Point-plane distance is computed by projecting the point offset onto the normal direction.",
+      "A plane in 3D space is just a flat sheet of material.\n\n" +
+      "It is held perfectly rigid by a single perpendicular anchor rod called the normal vector $\\mathbf{n}$.\n\n" +
+      "Every direction lying in the sheet meets that rod at a clean right angle.\n\n" +
+      "$$\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0.$$\n\n" +
+      "The cross product is the ultimate tool for finding this normal rod when you are handed two flat directions in the sheet.\n\n" +
+      "In a Maple-style terminal, write the implicit plane equation with explicit operators and equality as `a*x + b*y + c*z = d`.\n\n" +
+      "Planes like this describe flat surfaces everywhere in 3D geometry, from walls to mounting faces.",
+    visualDirective:
+      "Rotate the normal vector handle. Watch how the shaded flat plane asset instantly tilts and pivots, staying completely locked at a perpendicular angle relative to the anchor rod.",
     workedExampleTitle: "Build a plane from a point and normal",
     promptMarkdown: "Find the plane through $(1,2,0)$ with normal $(3,-1,2)$.",
     stepsMarkdown: [
@@ -428,7 +458,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "A normal vector gives the coefficients of the Cartesian plane equation."
   }),
 
-  "A2.6-T#061": overlay({
+  "A2.6-T#058": overlay({
     lessonTitle: "A2.6 Plane Equations from Points and Directions",
     lessonBodyLatex: "\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}",
     lessonBodyMarkdown:
@@ -446,7 +476,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "The cross product turns two in-plane directions into a normal vector."
   }),
 
-  "A2.6-T#062": overlay({
+  "A2.6-T#059": overlay({
     lessonTitle: "A2.6 Distance from a Point to a Plane",
     lessonBodyLatex:
       "d=\\frac{|\\mathbf{n}\\cdot(\\mathbf{p}-\\mathbf{a})|}{\\|\\mathbf{n}\\|}",
@@ -463,7 +493,7 @@ export const A2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The absolute value makes distance non-negative."
   }),
 
-  "A2.6-D#063": overlay({
+  "A2.6-D#060": overlay({
     lessonTitle: "A2.6 Plane and Distance Definitions",
     lessonBodyLatex: "ax+by+cz=d",
     lessonBodyMarkdown:
@@ -478,7 +508,7 @@ export const A2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Plane coefficients are normal-vector components."
   }),
 
-  "A2.6-C#064": overlay({
+  "A2.6-C#061": overlay({
     lessonTitle: "A2.6 Plane and Distance Computations",
     lessonBodyLatex: "\\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}",
     lessonBodyMarkdown:
@@ -494,11 +524,17 @@ export const A2_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Use the normal length in the denominator."
   }),
 
-  "A2.7-A#065": overlay({
+  "A2.7-A#062": overlay({
     lessonTitle: "A2.7 Maple-Style Vector Geometry Commands",
     lessonBodyLatex: "\\mathbf{u}\\cdot\\mathbf{v}",
     lessonBodyMarkdown:
-      "Maple-style work in A2 supports dot products, cross products, projections, plane equations, and distances. The local app keeps this as a math.js-backed sandbox, so the mathematical setup still comes first. Use software to check arithmetic after writing the vector formula, such as $\\mathbf{u}\\cdot\\mathbf{v}$ or $\\mathbf{u}\\times\\mathbf{v}$.",
+      "Maple will not guess your syntax, so the vector commands must be typed exactly. The three you need combine dot products, cross products, and norms:\n\n" +
+      "$$\\texttt{dot(u,v)},\\quad \\texttt{cross(u,v)},\\quad \\texttt{norm(v)}.$$\n\n" +
+      "Format every 3D vector with angle brackets as `<x, y, z>`, and nest operators carefully so a triple product reads as `dot(u, cross(v, w))`.\n\n" +
+      "Set up the geometry by hand first, then let the terminal verify the arithmetic.\n\n" +
+      "This is the workflow that lets engineers script and check the full geometric bounds of a spatial system.",
+    visualDirective:
+      "Utilize the interactive console macro chart below to build and verify your nested vector operations before pushing the final payload to the evaluator.",
     workedExampleTitle: "Check a dot product with software",
     promptMarkdown: "Use a Maple-style workflow to check $(1,2,3)\\cdot(4,0,-1)$.",
     stepsMarkdown: [
@@ -510,7 +546,7 @@ export const A2_AUTHORED_OVERLAYS = {
       "For exam work, show the dot product expression before relying on a computed value."
   }),
 
-  "A2.7-C#066": overlay({
+  "A2.7-C#063": overlay({
     lessonTitle: "A2.7 Maple-Assisted Geometry Computations",
     lessonBodyLatex: "\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}",
     lessonBodyMarkdown:
@@ -527,11 +563,19 @@ export const A2_AUTHORED_OVERLAYS = {
       "A software normal is useful only after you know why a normal is needed."
   }),
 
-  "A2.P-Q#067": overlay({
+  "A2.P-Q#064": overlay({
     lessonTitle: "A2 Practice Strategy",
     lessonBodyLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
     lessonBodyMarkdown:
-      "Chapter 2 practice mixes lengths, dot products, projections, cross products, areas, scalar triple products, volumes, plane equations, point-line distances, point-plane distances, and Maple checks. The key exam decision is choosing the right product: dot product for angles and projections, cross product for perpendicular vectors and area, scalar triple product for volume, and a normal vector for planes.",
+      "Real spatial engineering never tests one vector operation in isolation.\n\n" +
+      "Chapter 2 practice is a final system-synthesis space.\n\n" +
+      "Lengths, dot products, projections, cross products, triple products, and plane normals all collide here.\n\n" +
+      "Together they evaluate the full geometric bounds of a structure.\n\n" +
+      "Choose the right product for the job — the dot product for angles and projections, the cross product for perpendicular vectors and area, the scalar triple product for volume, and a normal vector for planes.\n\n" +
+      "Keep terminal entries exact — `dot(u, v)`, `cross(u, v)`, `norm(v)`, and 3D vectors as `<x, y, z>`.\n\n" +
+      "This is how an engineer maps the complete spatial envelope of a design before signing it off.",
+    visualDirective:
+      "Utilize the interactive console macro chart below to build and verify your nested vector operations before pushing the final payload to the evaluator.",
     workedExampleTitle: "Choose the right A2 tool",
     promptMarkdown:
       "A problem asks for the area of a triangle in $\\mathbb{R}^3$. What product should you use first?",

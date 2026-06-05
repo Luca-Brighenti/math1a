@@ -36,16 +36,34 @@ export type ValidationFeedbackCode =
   | "complex-format"
   | "vector-format"
   | "matrix-format"
+  | "binomial-slip"
+  | "matrix-determinant"
+  | "interval-endpoint"
   | "step-field-error";
 
 type MathScope = Record<string, number>;
 
+// A wide spread of sample points. Four points cannot distinguish
+// polynomials of degree >= 4, so the equivalence check below requires a
+// larger number of agreeing evaluations before accepting an answer.
 const SAMPLE_SCOPES: MathScope[] = [
+  { x: -3.1, y: 3, t: -2 },
   { x: -2, y: 3, t: -1 },
-  { x: -1, y: 2, t: 0 },
+  { x: -1.3, y: 2, t: 0 },
+  { x: -0.4, y: 2, t: 1 },
   { x: 0.5, y: -1, t: 1 },
-  { x: 2, y: 0.25, t: 3 }
+  { x: 0.9, y: -1, t: 2 },
+  { x: 1.7, y: 0.25, t: 3 },
+  { x: 2, y: 0.25, t: 3 },
+  { x: 2.6, y: 1.5, t: 4 },
+  { x: 3.4, y: -2.5, t: 5 },
+  { x: 4.2, y: 0.75, t: 6 },
+  { x: 5.3, y: -0.5, t: 7 }
 ];
+
+// Minimum number of in-domain sample points that must agree before two
+// expressions are treated as equivalent by numeric sampling.
+const MIN_AGREEING_SAMPLES = 6;
 
 export async function validateQuestionAnswer(
   question: Question,
@@ -74,6 +92,38 @@ export async function validateAgainstRule(
   }
 }
 
+/**
+ * Validate a LaTeX / calculator-style answer string against a set of accepted
+ * forms, escalating from a cheap exact match to format-aware and numeric
+ * equivalence checks.
+ *
+ * The comparison runs in tiers so a correct answer is accepted as early — and
+ * as cheaply — as possible:
+ *  1. Exact match after {@link normalizeLatexForComparison} (absorbs cosmetic
+ *     differences such as `\dfrac` vs `\frac`, `\left(`, and stray spaces).
+ *  2. Format-specific structural equivalence for `interval`, `inequality`,
+ *     `complex`, and `expression` (vector / matrix) answers.
+ *  3. Numeric-sampling equivalence via mathjs — used when the rule requires it,
+ *     or as a final check for `expression` answers whose values still agree.
+ * If every tier fails, the most specific diagnosable misconception hint is
+ * returned (input-format slips, interval-endpoint slips, binomial-expansion
+ * slips); otherwise a generic `incorrect` outcome.
+ *
+ * @param submittedAnswer - The learner's raw answer. Anything that is not a
+ *   string is rejected immediately with the `invalid-format` feedback code.
+ * @param ruleOrAcceptedLatex - Either a full {@link LatexValidationRule} or a
+ *   bare `string[]` of accepted LaTeX forms. The array form is used by tests
+ *   and by step-derivation validation.
+ * @param requireEquivalentExpression - Only consulted when the array form is
+ *   passed; forces the numeric-equivalence tier. Ignored when a rule object is
+ *   supplied, since the rule carries its own `requireEquivalentExpression`.
+ * @param answerFormat - Only consulted when the array form is passed; the
+ *   expected answer shape, defaulting to `"expression"`. Ignored when a rule
+ *   object is supplied, since the rule carries its own `answerFormat`.
+ * @returns A {@link ValidationOutcome} whose `correct` flag and `feedbackCode`
+ *   describe the result, and whose `feedback` carries the most specific hint
+ *   available on failure.
+ */
 export async function validateLatexAnswer(
   submittedAnswer: JsonValue,
   ruleOrAcceptedLatex: LatexValidationRule | string[],
@@ -119,7 +169,14 @@ export async function validateLatexAnswer(
 
   if (
     expectedFormat === "complex" &&
-    isEquivalentComplex(submittedAnswer, acceptedLatex)
+    (await isEquivalentComplex(submittedAnswer, acceptedLatex))
+  ) {
+    return pass(submittedAnswer, "Correct.");
+  }
+
+  if (
+    expectedFormat === "expression" &&
+    isEquivalentStructuredAnswer(submittedAnswer, acceptedLatex)
   ) {
     return pass(submittedAnswer, "Correct.");
   }
@@ -145,6 +202,10 @@ export async function validateLatexAnswer(
   }
 
   if (expectedFormat === "interval") {
+    const endpointSlip = diagnoseIntervalEndpoints(submittedAnswer, acceptedLatex);
+    if (endpointSlip) {
+      return fail(submittedAnswer, endpointSlip, "interval-endpoint");
+    }
     return fail(
       submittedAnswer,
       "Use interval notation such as (-infinity,2] or [1,3) U (4,infinity).",
@@ -168,9 +229,38 @@ export async function validateLatexAnswer(
     );
   }
 
+  const binomialSlip = await diagnoseBinomialSlip(submittedAnswer, acceptedLatex);
+  if (binomialSlip) {
+    return fail(submittedAnswer, binomialSlip, "binomial-slip");
+  }
+
   return fail(submittedAnswer, "Not quite. Check the algebraic form.", "incorrect");
 }
 
+/**
+ * Collapse a LaTeX (or calculator-style) string to a canonical form so two
+ * answers that *render* identically also *compare* identically under `===`.
+ *
+ * This is a string-level normaliser, not a math parser: it strips cosmetic
+ * markup and unifies interchangeable spellings so the cheap exact-match tier in
+ * {@link validateLatexAnswer} does not reject a correct answer over formatting.
+ * Among the edge cases it absorbs:
+ *  - layout-only wrappers — `\displaystyle`, `\left` / `\right`, `\,` thin
+ *    spaces, and every run of whitespace;
+ *  - interchangeable fraction commands — `\dfrac` / `\tfrac` fold to `\frac`,
+ *    which {@link replaceLatexWrappers} then rewrites to `((a)/(b))`;
+ *  - font / styling wrappers — `\mathbf`, `\mathbb`, `\mathrm`, `\text`,
+ *    `\operatorname`, `\overrightarrow` are unwrapped to their contents;
+ *  - relation spellings — `\le` / `\leq` / `≤` all become `<=` (likewise `>=`),
+ *    and `\neq` becomes `!=`;
+ *  - symbol spellings — `\infty`, `infinity`, and `inf` all become `infty`;
+ *    `\cup` / `\cap` become `U` / `n`;
+ *  - leftover grouping braces, dropped last so `x^{2}` and `x^2` match.
+ *
+ * @param latex - The raw answer or accepted string to canonicalise.
+ * @returns A whitespace-free, markup-free string safe for a direct `===`
+ *   comparison against another string passed through this same function.
+ */
 export function normalizeLatexForComparison(latex: string) {
   return replaceLatexWrappers(latex)
     .trim()
@@ -183,10 +273,8 @@ export function normalizeLatexForComparison(latex: string) {
     .replace(/\\overrightarrow\{([^{}]+)\}/g, "$1")
     .replace(/\\leq?/g, "<=")
     .replace(/\u2264/g, "<=")
-    .replace(/≤/g, "<=")
     .replace(/\\geq?/g, ">=")
     .replace(/\u2265/g, ">=")
-    .replace(/≥/g, ">=")
     .replace(/\\neq/g, "!=")
     .replace(/\\infty/g, "infty")
     .replace(/\\cup/g, "U")
@@ -219,7 +307,6 @@ function normalizeIntervalAnswer(answer: string) {
     .replace(/\\-/g, "-")
     .replace(/infinity/g, "infty")
     .replace(/\u221e/g, "infty")
-    .replace(/,/g, ",")
     .replace(/\u222a/g, "U")
     .toLowerCase();
 }
@@ -240,7 +327,7 @@ function normalizeInequalityAnswer(answer: string) {
     .toLowerCase();
 }
 
-function isEquivalentComplex(candidate: string, acceptedLatex: string[]) {
+async function isEquivalentComplex(candidate: string, acceptedLatex: string[]) {
   const normalized = normalizeComplexAnswer(candidate);
   if (
     acceptedLatex.some((accepted) => normalized === normalizeComplexAnswer(accepted))
@@ -248,17 +335,62 @@ function isEquivalentComplex(candidate: string, acceptedLatex: string[]) {
     return true;
   }
 
-  const candidateCartesian = parseCartesianComplex(candidate);
+  const candidateCartesian =
+    (await evaluateComplexParts(candidate)) ?? parseCartesianComplex(candidate);
   if (!candidateCartesian) {
     return false;
   }
 
-  return acceptedLatex.some((accepted) => {
-    const expectedCartesian = parseCartesianComplex(accepted);
-    return (
+  for (const accepted of acceptedLatex) {
+    const expectedCartesian =
+      (await evaluateComplexParts(accepted)) ?? parseCartesianComplex(accepted);
+    if (
       expectedCartesian !== null &&
       closeNumber(candidateCartesian.re, expectedCartesian.re) &&
       closeNumber(candidateCartesian.im, expectedCartesian.im)
+    ) {
+      return true;
+    }
+  }
+
+  return false;
+}
+
+function isEquivalentStructuredAnswer(candidate: string, acceptedLatex: string[]) {
+  const candidateVector = parseVectorInput(candidate);
+  if (candidateVector) {
+    return acceptedLatex.some((accepted) => {
+      const acceptedVector = parseVectorInput(accepted);
+      return (
+        acceptedVector !== null &&
+        acceptedVector.length === candidateVector.length &&
+        acceptedVector.every((value, index) =>
+          closeNumber(candidateVector[index], value)
+        )
+      );
+    });
+  }
+
+  const candidateMatrix = parseMatrixInput(candidate);
+  if (!candidateMatrix) {
+    return false;
+  }
+
+  return acceptedLatex.some((accepted) => {
+    const acceptedMatrix = parseMatrixInput(accepted);
+    return (
+      acceptedMatrix !== null &&
+      acceptedMatrix.length === candidateMatrix.length &&
+      acceptedMatrix.every((row, rowIndex) => {
+        const candidateRow = candidateMatrix[rowIndex];
+        return (
+          candidateRow !== undefined &&
+          row.length === candidateRow.length &&
+          row.every((value, columnIndex) =>
+            closeNumber(candidateRow[columnIndex], value)
+          )
+        );
+      })
     );
   });
 }
@@ -275,7 +407,18 @@ function parseCartesianComplex(answer: string) {
   const normalized = normalizeComplexAnswer(answer)
     .replace(/\*/g, "")
     .replace(/\u2212/g, "-");
-  const match = normalized.match(/^([+-]?\d+(?:\.\d+)?)?([+-]\d+(?:\.\d+)?)\*?i$/);
+  if (normalized === "i" || normalized === "+i") {
+    return { re: 0, im: 1 };
+  }
+
+  if (normalized === "-i") {
+    return { re: 0, im: -1 };
+  }
+
+  const withExplicitUnit = normalized.replace(/([+-])i$/g, "$11i");
+  const match = withExplicitUnit.match(
+    /^([+-]?\d+(?:\.\d+)?)?([+-]\d+(?:\.\d+)?)\*?i$/
+  );
   if (match) {
     return {
       re: Number(match[1] ?? 0),
@@ -292,6 +435,43 @@ function parseCartesianComplex(answer: string) {
   return Number.isFinite(real) ? { re: real, im: 0 } : null;
 }
 
+async function evaluateComplexParts(answer: string) {
+  try {
+    const { evaluate } = await import("mathjs");
+    const result = evaluate(mathInputToMathExpression(normalizeComplexAnswer(answer)));
+    if (typeof result === "number") {
+      return Number.isFinite(result) ? { re: result, im: 0 } : null;
+    }
+
+    if (isComplexLike(result)) {
+      return { re: result.re, im: result.im };
+    }
+  } catch {
+    // mathjs throws on malformed or partial complex input; returning null
+    // signals "could not evaluate" so the caller safely falls back to the
+    // string-level and Cartesian comparisons instead.
+    return null;
+  }
+
+  return null;
+}
+
+/**
+ * Parse a learner-supplied vector into a plain numeric array.
+ *
+ * Accepts both an already-structured `number[]` (passed straight through) and
+ * the many textual spellings a student might type. Before splitting it strips:
+ *  - LaTeX angle brackets `\langle` / `\rangle`;
+ *  - every kind of surrounding bracket — `(` `)` `[` `]` `<` `>`;
+ *  - matrix / structured wrappers handled by {@link normalizeStructuredInput}.
+ * Components may be separated by commas, semicolons, or whitespace.
+ *
+ * @param value - A `number[]`, a vector string such as `"<1,2,3>"` or
+ *   `"(1, 2, 3)"`, or any other JSON value.
+ * @returns The parsed numeric components, or `null` when the input is not a
+ *   vector or contains a non-finite entry. Callers treat `null` as
+ *   "not a vector" rather than as a thrown error.
+ */
 export function parseVectorInput(value: JsonValue): number[] | null {
   if (Array.isArray(value) && value.every((entry) => typeof entry === "number")) {
     return value;
@@ -396,9 +576,16 @@ function validateMatrix(rule: MatrixValidationRule, submittedAnswer: JsonValue) 
       );
     });
 
-  return correct
-    ? pass(matrix, "Correct.")
-    : fail(matrix, "One or more matrix entries are off.", "incorrect");
+  if (correct) {
+    return pass(matrix, "Correct.");
+  }
+
+  const determinantSlip = diagnoseDeterminantDrop(matrix, rule.expected);
+  if (determinantSlip) {
+    return fail(matrix, determinantSlip, "matrix-determinant");
+  }
+
+  return fail(matrix, "One or more matrix entries are off.", "incorrect");
 }
 
 async function validateStepDerivation(
@@ -455,17 +642,46 @@ async function isEquivalentMathExpression(
         return true;
       }
 
-      const samplesMatch = SAMPLE_SCOPES.every((scope) => {
-        const candidateValue = evaluate(candidate, scope);
-        const expectedValue = evaluate(expected, scope);
-        return closeNumber(candidateValue, expectedValue);
-      });
+      let agreeingSamples = 0;
+      let mismatched = false;
 
-      if (samplesMatch) {
+      for (const scope of SAMPLE_SCOPES) {
+        let candidateValue: unknown;
+        let expectedValue: unknown;
+        try {
+          candidateValue = evaluate(candidate, scope);
+          expectedValue = evaluate(expected, scope);
+        } catch {
+          // Skip points the expression cannot be evaluated at (e.g. a
+          // variable that is not in scope).
+          continue;
+        }
+
+        const candidateFinite =
+          typeof candidateValue === "number" && Number.isFinite(candidateValue);
+        const expectedFinite =
+          typeof expectedValue === "number" && Number.isFinite(expectedValue);
+        if (!candidateFinite || !expectedFinite) {
+          // Skip points outside the domain of either expression.
+          continue;
+        }
+
+        if (closeNumber(candidateValue, expectedValue)) {
+          agreeingSamples += 1;
+        } else {
+          mismatched = true;
+          break;
+        }
+      }
+
+      if (!mismatched && agreeingSamples >= MIN_AGREEING_SAMPLES) {
         return true;
       }
     } catch {
-      return false;
+      // simplify() can throw on an unparseable candidate/accepted pair;
+      // skipping this accepted form (rather than failing) just means the
+      // next accepted form still gets a chance to match.
+      continue;
     }
   }
 
@@ -488,6 +704,9 @@ async function evaluateNumericInput(input: string) {
     const result = evaluate(mathInputToMathExpression(trimmed));
     return typeof result === "number" && Number.isFinite(result) ? result : Number.NaN;
   } catch {
+    // Incomplete or non-numeric input is expected while a learner is still
+    // typing; NaN is the documented "not a number" sentinel that
+    // validateNumeric already handles as an invalid-number outcome.
     return Number.NaN;
   }
 }
@@ -624,6 +843,103 @@ function mathInputMistakeFeedback(
   return null;
 }
 
+// Misconception detectors — run only on answers already judged incorrect, so
+// they never affect pass/fail logic, only the guidance string returned.
+
+async function diagnoseBinomialSlip(
+  candidateInput: string,
+  acceptedLatex: string[]
+): Promise<string | null> {
+  const candidate = mathInputToMathExpression(candidateInput);
+  const { simplify } = await import("mathjs");
+
+  for (const accepted of acceptedLatex) {
+    const expected = latexToMathExpression(accepted);
+    try {
+      const residual = simplify(`(${expected}) - (${candidate})`)
+        .toString()
+        .replace(/\s+/g, "");
+      if (/^[+-]?(\d+\*)?[a-z]\*[a-z]$/.test(residual)) {
+        return "Check your expansion of (x+h)^2 - don't forget the middle 2xh term!";
+      }
+      if (/^[+-]?(\d+\*)?[a-z]\^2$/.test(residual)) {
+        return "Check your expansion - a squared term (such as h^2) has been dropped.";
+      }
+    } catch {
+      // This is a best-effort hint detector run only on already-incorrect
+      // answers; an unparseable form simply yields no diagnosis, so move on
+      // to the next accepted answer without affecting pass/fail.
+      continue;
+    }
+  }
+
+  return null;
+}
+
+function diagnoseDeterminantDrop(
+  submitted: number[][],
+  expected: number[][]
+): string | null {
+  if (submitted.length !== expected.length || submitted.length === 0) {
+    return null;
+  }
+
+  let ratio: number | null = null;
+  for (let rowIndex = 0; rowIndex < expected.length; rowIndex += 1) {
+    const expectedRow = expected[rowIndex];
+    const submittedRow = submitted[rowIndex];
+    if (!expectedRow || !submittedRow || expectedRow.length !== submittedRow.length) {
+      return null;
+    }
+
+    for (let columnIndex = 0; columnIndex < expectedRow.length; columnIndex += 1) {
+      const expectedValue = expectedRow[columnIndex] ?? 0;
+      const submittedValue = submittedRow[columnIndex] ?? 0;
+      if (Math.abs(expectedValue) < 1e-9) {
+        if (Math.abs(submittedValue) > 1e-9) {
+          return null;
+        }
+        continue;
+      }
+
+      const entryRatio = submittedValue / expectedValue;
+      if (ratio === null) {
+        ratio = entryRatio;
+      } else if (Math.abs(entryRatio - ratio) > 1e-6) {
+        return null;
+      }
+    }
+  }
+
+  if (ratio !== null && Number.isFinite(ratio) && Math.abs(ratio - 1) > 1e-6) {
+    return "Your matrix components are structurally on the right track - check whether you forgot to divide by the determinant value (the 1/(ad-bc) scalar).";
+  }
+
+  return null;
+}
+
+function diagnoseIntervalEndpoints(
+  candidate: string,
+  acceptedLatex: string[]
+): string | null {
+  const loosen = (value: string) =>
+    normalizeIntervalAnswer(value).replace(/[[\]]/g, (bracket) =>
+      bracket === "[" ? "(" : ")"
+    );
+  const looseCandidate = loosen(candidate);
+
+  for (const accepted of acceptedLatex) {
+    if (
+      looseCandidate === loosen(accepted) &&
+      normalizeIntervalAnswer(candidate) !== normalizeIntervalAnswer(accepted)
+    ) {
+      return "Look closely at your endpoints - is each boundary value strictly excluded ( ) or included [ ]? Match the bracket to < versus <=.";
+    }
+  }
+
+  return null;
+}
+
 function closeNumber(left: unknown, right: unknown) {
   return (
     typeof left === "number" &&
@@ -631,6 +947,19 @@ function closeNumber(left: unknown, right: unknown) {
     Number.isFinite(left) &&
     Number.isFinite(right) &&
     Math.abs(left - right) <= 1e-8
+  );
+}
+
+function isComplexLike(value: unknown): value is { re: number; im: number } {
+  return (
+    typeof value === "object" &&
+    value !== null &&
+    "re" in value &&
+    "im" in value &&
+    typeof value.re === "number" &&
+    typeof value.im === "number" &&
+    Number.isFinite(value.re) &&
+    Number.isFinite(value.im)
   );
 }
 

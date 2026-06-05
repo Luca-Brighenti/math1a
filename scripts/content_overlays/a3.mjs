@@ -1,28 +1,9 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "A3 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("A3 manual authored exam-quality pass");
 
 export const A3_AUTHORED_OVERLAYS = {
-  "A3.1-T#068": overlay({
+  "A3.1-T#065": overlay({
     lessonTitle: "A3.1 Number Systems and Why Complex Numbers Are Needed",
     lessonBodyLatex:
       "\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}",
@@ -41,7 +22,7 @@ export const A3_AUTHORED_OVERLAYS = {
       "The exam move is to identify the smallest useful system, then use the larger nesting only when needed."
   }),
 
-  "A3.1-D#069": overlay({
+  "A3.1-D#066": overlay({
     lessonTitle: "A3.1 Nested Number Systems and Closure",
     lessonBodyLatex: "i^2=-1",
     lessonBodyMarkdown:
@@ -58,11 +39,20 @@ export const A3_AUTHORED_OVERLAYS = {
       "Complex numbers are introduced so algebraic equations that fail over $\\mathbb{R}$ can be solved."
   }),
 
-  "A3.2-T#070": overlay({
+  "A3.2-T#067": overlay({
     lessonTitle: "A3.2 The Imaginary Unit and Standard Form",
     lessonBodyLatex: "z=a+bi",
     lessonBodyMarkdown:
-      "A complex number is written in standard form\n\n$$z=a+bi,$$\n\nwhere $a,b\\in\\mathbb{R}$ and $i^2=-1$. The real part is $a$ and the imaginary part is $b$. The imaginary part is the real coefficient of $i$, not the term $bi$ itself.",
+      "Forget the word 'imaginary' — there is nothing fake about these numbers.\n\n" +
+      "A complex number is just a 2D coordinate on a radar screen.\n\n" +
+      "The real part is your horizontal axis — straightforward forward progress.\n\n" +
+      "The imaginary unit $i$ is not a math error; it is a strict 90-degree rotational command.\n\n" +
+      "$$z=a+bi,\\qquad i^2=-1.$$\n\n" +
+      "Multiplying by $i$ rotates a coordinate a perfect quarter-turn around the screen.\n\n" +
+      "In a Maple-style terminal, the imaginary unit is a capital `I` — never lowercase `i` — and you read parts with `Re(z)` and `Im(z)`.\n\n" +
+      "Engineers use exactly this idea to describe AC circuits, with one part for resistance and one for the phase.",
+    visualDirective:
+      "Drag the complex coordinate node around the radar grid, then multiply by i and watch the whole vector snap a clean 90 degrees counter-clockwise.",
     workedExampleTitle: "Read real and imaginary parts",
     promptMarkdown:
       "For $z=-4+7i$, identify $\\operatorname{Re}(z)$ and $\\operatorname{Im}(z)$.",
@@ -74,7 +64,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\operatorname{Im}(z)=7$, not $7i$."
   }),
 
-  "A3.2-D#071": overlay({
+  "A3.2-D#068": overlay({
     lessonTitle: "A3.2 Definitions of $i$ and $a+bi$",
     lessonBodyLatex: "i^2=-1",
     lessonBodyMarkdown:
@@ -89,7 +79,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Reduce the exponent modulo 4 before simplifying."
   }),
 
-  "A3.2-C#072": overlay({
+  "A3.2-C#069": overlay({
     lessonTitle: "A3.2 Standard Form Computations",
     lessonBodyLatex: "i^4=1",
     lessonBodyMarkdown:
@@ -104,7 +94,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The final standard form is $2+2i$."
   }),
 
-  "A3.3-T#073": overlay({
+  "A3.3-T#070": overlay({
     lessonTitle: "A3.3 Complex Arithmetic Rules",
     lessonBodyLatex: "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
     lessonBodyMarkdown:
@@ -119,7 +109,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The standard-form answer is $14-5i$."
   }),
 
-  "A3.3-H#074": overlay({
+  "A3.3-H#071": overlay({
     lessonTitle: "A3.3 Arithmetic Laws for Complex Numbers",
     lessonBodyLatex: "z+w=w+z",
     lessonBodyMarkdown:
@@ -136,7 +126,7 @@ export const A3_AUTHORED_OVERLAYS = {
       "The extension to complex numbers preserves the algebraic laws used in polynomial work."
   }),
 
-  "A3.3-C#075": overlay({
+  "A3.3-C#072": overlay({
     lessonTitle: "A3.3 Arithmetic and Division Examples",
     lessonBodyLatex: "\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}",
     lessonBodyMarkdown:
@@ -152,11 +142,19 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Use the conjugate to force a real denominator."
   }),
 
-  "A3.4-D#076": overlay({
+  "A3.4-D#073": overlay({
     lessonTitle: "A3.4 Real Part, Imaginary Part, and Conjugate",
     lessonBodyLatex: "\\overline{a+bi}=a-bi",
     lessonBodyMarkdown:
-      "For $z=a+bi$, $\\operatorname{Re}(z)=a$, $\\operatorname{Im}(z)=b$, and the conjugate is\n\n$$\\overline{z}=a-bi.$$\n\nConjugation reflects a complex number across the real axis and satisfies $z\\overline{z}=|z|^2$.",
+      "A complex number is a 2D coordinate, and its conjugate is a physical mirror reflection.\n\n" +
+      "The conjugate flips your vertical altitude upside down across the horizontal ground line.\n\n" +
+      "Your forward progress — the real part — stays exactly the same.\n\n" +
+      "$$\\overline{a+bi}=a-bi.$$\n\n" +
+      "A number multiplied by its own conjugate always lands on a real, non-negative value, since $z\\overline{z}=|z|^2$.\n\n" +
+      "In a Maple-style terminal, reflect a number with `conjugate(z)`, and split it with `Re(z)` and `Im(z)`.\n\n" +
+      "Engineers rely on this mirror trick whenever they need to undo a phase shift in an AC circuit.",
+    visualDirective:
+      "Drag the complex coordinate node around the radar grid. Watch the shadow conjugate node perfectly mirror your movements across the horizontal real axis, tracking your exact inverse phase.",
     workedExampleTitle: "Compute a conjugate product",
     promptMarkdown: "For $z=3-4i$, find $\\overline{z}$ and $z\\overline{z}$.",
     stepsMarkdown: [
@@ -167,7 +165,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Conjugate products are real and non-negative."
   }),
 
-  "A3.4-H#077": overlay({
+  "A3.4-H#074": overlay({
     lessonTitle: "A3.4 Equality by Real and Imaginary Parts",
     lessonBodyLatex: "a+bi=c+di\\iff a=c\\text{ and }b=d",
     lessonBodyMarkdown:
@@ -183,16 +181,16 @@ export const A3_AUTHORED_OVERLAYS = {
       "Matching components is the complex-number version of vector equality."
   }),
 
-  "A3.4-C#078": overlay({
+  "A3.4-C#075": overlay({
     lessonTitle: "A3.4 Conjugate Manipulation Examples",
     lessonBodyLatex: "\\overline{zw}=\\overline{z}\\,\\overline{w}",
     lessonBodyMarkdown:
       "Conjugate examples often use the identities\n\n$$\\overline{z+w}=\\overline{z}+\\overline{w},\\quad \\overline{zw}=\\overline{z}\\,\\overline{w},\\quad z\\overline{z}=|z|^2.$$\n\nThese identities simplify division, real-imaginary equations, and polynomial root arguments.",
     workedExampleTitle: "Use conjugates in an equation",
-    promptMarkdown: "Solve $z+\overline{z}=6$ for the real part of $z$.",
+    promptMarkdown: "Solve $z+\\overline{z}=6$ for the real part of $z$.",
     stepsMarkdown: [
       "Let $z=a+bi$.",
-      "Then $z+\overline{z}=(a+bi)+(a-bi)=2a$.",
+      "Then $z+\\overline{z}=(a+bi)+(a-bi)=2a$.",
       "Set $2a=6$.",
       "Thus $a=3$."
     ],
@@ -200,11 +198,19 @@ export const A3_AUTHORED_OVERLAYS = {
       "The equation determines $\\operatorname{Re}(z)=3$ but leaves the imaginary part free."
   }),
 
-  "A3.5-T#079": overlay({
+  "A3.5-T#076": overlay({
     lessonTitle: "A3.5 Argand Diagram",
     lessonBodyLatex: "z=a+bi\\leftrightarrow(a,b)",
     lessonBodyMarkdown:
-      "The Argand diagram represents $z=a+bi$ as the point $(a,b)$ in the plane. The horizontal axis is the real axis and the vertical axis is the imaginary axis. This lets complex arithmetic be interpreted geometrically as movement, reflection, scaling, and rotation.",
+      "The Argand diagram is the radar screen itself.\n\n" +
+      "Every complex number $z=a+bi$ is just the point $(a,b)$ on that screen.\n\n" +
+      "The horizontal axis tracks the real part; the vertical axis tracks the imaginary part.\n\n" +
+      "$$z=a+bi\\ \\leftrightarrow\\ (a,b).$$\n\n" +
+      "Once a number is a point, complex arithmetic becomes physical movement — translation, reflection, scaling, and rotation.\n\n" +
+      "In a Maple-style terminal, build the point with a capital `I`, as in `3 + 4*I`, and read its axes with `Re(z)` and `Im(z)`.\n\n" +
+      "It is the same plane engineers use to plot AC signals.",
+    visualDirective:
+      "Drag the complex coordinate node around the radar grid and watch its real and imaginary axis read-outs update live as the point moves between the four quadrants.",
     workedExampleTitle: "Plot a complex number",
     promptMarkdown: "Describe where $-2+3i$ lies on the Argand diagram.",
     stepsMarkdown: [
@@ -216,7 +222,7 @@ export const A3_AUTHORED_OVERLAYS = {
       "Argand coordinates are $(\\operatorname{Re}z,\\operatorname{Im}z)$."
   }),
 
-  "A3.5-D#080": overlay({
+  "A3.5-D#077": overlay({
     lessonTitle: "A3.5 Real and Imaginary Axes",
     lessonBodyLatex: "\\operatorname{Im}(z)=0",
     lessonBodyMarkdown:
@@ -231,7 +237,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Pure imaginary numbers lie on the imaginary axis."
   }),
 
-  "A3.5-C#081": overlay({
+  "A3.5-C#078": overlay({
     lessonTitle: "A3.5 Argand Diagram Computations",
     lessonBodyLatex: "z+w\\leftrightarrow(a+c,b+d)",
     lessonBodyMarkdown:
@@ -246,11 +252,19 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Multiplication by $i$ is a $90^\\circ$ anticlockwise rotation."
   }),
 
-  "A3.6-D#082": overlay({
+  "A3.6-D#079": overlay({
     lessonTitle: "A3.6 Modulus, Argument, and Polar Form",
     lessonBodyLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
     lessonBodyMarkdown:
-      "For $z=a+bi$, the modulus is $|z|=\\sqrt{a^2+b^2}$ and an argument $\\theta$ is an angle from the positive real axis to the point. Polar form is\n\n$$z=r(\\cos\\theta+i\\sin\\theta),\\quad r=|z|.$$\n\nThe principal argument is the chosen representative in the principal interval used by the course notes.",
+      "Rectangular form tells you to walk 3 blocks east and 4 blocks north — a city-grid instruction.\n\n" +
+      "Polar form drops you into a laser turret instead.\n\n" +
+      "The argument is exactly what angle to aim; the modulus is exactly how far to fire.\n\n" +
+      "$$z=r(\\cos\\theta+i\\sin\\theta),\\qquad r=|z|.$$\n\n" +
+      "The modulus $r$ is the distance to the target, and $\\theta$ is the rotation off the positive real axis.\n\n" +
+      "In a Maple-style terminal, measure the length with `abs(z)`, read the angle with `argument(z)`, and write exact angles using `Pi`.\n\n" +
+      "It is the natural form for anything that rotates or repeats, like a turning arm or a wave.",
+    visualDirective:
+      "Toggle the console from Grid Mode to Turret Mode. Spin the argument wheel to aim the trajectory, and slide the modulus throttle to stretch the vector to its exact coordinate lock.",
     workedExampleTitle: "Convert to polar form",
     promptMarkdown: "Write $1+i$ in polar form.",
     stepsMarkdown: [
@@ -261,7 +275,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Check the quadrant before choosing the argument."
   }),
 
-  "A3.6-C#083": overlay({
+  "A3.6-C#080": overlay({
     lessonTitle: "A3.6 Polar Conversion Examples",
     lessonBodyLatex: "\\tan\\theta=\\frac{b}{a}",
     lessonBodyMarkdown:
@@ -278,12 +292,20 @@ export const A3_AUTHORED_OVERLAYS = {
       "The reference angle is $\\frac{\\pi}{4}$, but the quadrant changes the argument."
   }),
 
-  "A3.7-H#084": overlay({
+  "A3.7-H#081": overlay({
     lessonTitle: "A3.7 Polar Arithmetic, De Moivre, and Roots",
     lessonBodyLatex:
       "\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta)",
     lessonBodyMarkdown:
-      "Polar form turns multiplication into multiplying moduli and adding arguments. De Moivre's theorem says\n\n$$\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta).$$\n\nFor $n$th roots, take the $n$th root of the modulus and divide all possible arguments by $n$.",
+      "In the laser turret, multiplication becomes beautifully simple.\n\n" +
+      "To multiply two complex numbers, you add their aim angles and multiply their fire distances.\n\n" +
+      "De Moivre's theorem is just that rule applied over and over to a power:\n\n" +
+      "$$\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta).$$\n\n" +
+      "For an $n$th root, run it backwards — take the $n$th root of the modulus and divide every available argument by $n$.\n\n" +
+      "In a Maple-style terminal, lean on `abs(z)`, `argument(z)`, and exact `Pi` angles so the rotations stay precise.\n\n" +
+      "Engineers raise and rotate phasors exactly this way when stacking signal phase shifts.",
+    visualDirective:
+      "Spin the argument wheel and watch the modulus throttle: raising the vector to a power multiplies the fire distance and stacks the rotation angle every single step.",
     workedExampleTitle: "Use De Moivre's theorem",
     promptMarkdown: "Compute $(\\cos\\theta+i\\sin\\theta)^3$.",
     stepsMarkdown: [
@@ -294,7 +316,7 @@ export const A3_AUTHORED_OVERLAYS = {
       "Powers multiply arguments; roots split arguments into several possibilities."
   }),
 
-  "A3.7-C#085": overlay({
+  "A3.7-C#082": overlay({
     lessonTitle: "A3.7 Powers and Roots Examples",
     lessonBodyLatex:
       "z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right)",
@@ -310,7 +332,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Roots of unity are evenly spaced on the unit circle."
   }),
 
-  "A3.8-A#086": overlay({
+  "A3.8-A#083": overlay({
     lessonTitle: "A3.8 Trigonometric Identities from Complex Numbers",
     lessonBodyLatex: "e^{i\\theta}=\\cos\\theta+i\\sin\\theta",
     lessonBodyMarkdown:
@@ -325,7 +347,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta$."
   }),
 
-  "A3.8-C#087": overlay({
+  "A3.8-C#084": overlay({
     lessonTitle: "A3.8 Trigonometric Computation Examples",
     lessonBodyLatex: "\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta",
     lessonBodyMarkdown:
@@ -343,7 +365,7 @@ export const A3_AUTHORED_OVERLAYS = {
       "Complex-number expansions can generate standard trigonometric identities systematically."
   }),
 
-  "A3.9-A#088": overlay({
+  "A3.9-A#085": overlay({
     lessonTitle: "A3.9 Complex Loci and Geometric Operations",
     lessonBodyLatex: "|z-a|=r",
     lessonBodyMarkdown:
@@ -358,7 +380,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Modulus-from-a-point equations are distance equations."
   }),
 
-  "A3.9-C#089": overlay({
+  "A3.9-C#086": overlay({
     lessonTitle: "A3.9 Loci and Rotation Examples",
     lessonBodyLatex: "\\arg(z-a)=\\theta",
     lessonBodyMarkdown:
@@ -374,11 +396,19 @@ export const A3_AUTHORED_OVERLAYS = {
       "Always identify the reference point before sketching an argument locus."
   }),
 
-  "A3.10-T#090": overlay({
+  "A3.10-T#087": overlay({
     lessonTitle: "A3.10 Complex Polynomial Roots and Factors",
     lessonBodyLatex: "p(\\alpha)=0\\iff (z-\\alpha)\\text{ is a factor of }p(z)",
     lessonBodyMarkdown:
-      "A complex number $\\alpha$ is a root of polynomial $p$ when $p(\\alpha)=0$. The factor theorem links roots and factors:\n\n$$p(\\alpha)=0\\iff (z-\\alpha)\\text{ is a factor of }p(z).$$\n\nOver $\\mathbb{C}$, a degree $n$ polynomial has exactly $n$ roots counting multiplicity.",
+      "Solving $z^n=1$ is not just an algebra problem.\n\n" +
+      "It is dividing a full 360-degree mechanical rotation into exactly $n$ symmetrical anchor points.\n\n" +
+      "The roots of unity space themselves into a perfectly even polygon around the unit circle.\n\n" +
+      "$$z^n=1\\ \\Rightarrow\\ z=\\exp\\!\\left(\\frac{2\\pi i k}{n}\\right),\\quad k=0,1,\\ldots,n-1.$$\n\n" +
+      "That even spacing is also what keeps a spinning wheel balanced.\n\n" +
+      "In a Maple-style terminal, evaluate complex exponentials as `exp(I*theta)` and crack high-degree polynomials with `solve()`.\n\n" +
+      "This even-spacing maths is the heart of the Fast Fourier Transform, which splits a messy audio signal into clean, evenly spaced frequencies.",
+    visualDirective:
+      "Increase the polynomial degree slider on the control deck. Watch the root nodes automatically spawn and slide along the unit circle, spacing themselves perfectly evenly to maintain absolute mechanical balance.",
     workedExampleTitle: "Use the factor theorem",
     promptMarkdown: "Show that $z=i$ is a root of $z^2+1$ and state a factor.",
     stepsMarkdown: [
@@ -389,7 +419,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "A root gives a linear factor over $\\mathbb{C}$."
   }),
 
-  "A3.10-T#091": overlay({
+  "A3.10-T#088": overlay({
     lessonTitle: "A3.10 Roots and Factors",
     lessonBodyLatex: "p(z)=(z-\\alpha)q(z)",
     lessonBodyMarkdown:
@@ -405,7 +435,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Known roots are usually used to begin factorisation."
   }),
 
-  "A3.10-T#092": overlay({
+  "A3.10-T#089": overlay({
     lessonTitle: "A3.10 Real-Coefficient Factorisation",
     lessonBodyLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
     lessonBodyMarkdown:
@@ -421,7 +451,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Conjugate pairs combine to real quadratic factors."
   }),
 
-  "A3.10-H#093": overlay({
+  "A3.10-H#090": overlay({
     lessonTitle: "A3.10 Polynomial Theorem Family",
     lessonBodyLatex: "p(z)=a\\prod_{k=1}^n(z-\\alpha_k)",
     lessonBodyMarkdown:
@@ -437,7 +467,7 @@ export const A3_AUTHORED_OVERLAYS = {
       "Over $\\mathbb{C}$, quadratic irreducibility over $\\mathbb{R}$ no longer blocks factorisation."
   }),
 
-  "A3.10-C#094": overlay({
+  "A3.10-C#091": overlay({
     lessonTitle: "A3.10 Polynomial Computation Examples",
     lessonBodyLatex: "z^2-2\\operatorname{Re}(\\alpha)z+|\\alpha|^2",
     lessonBodyMarkdown:
@@ -455,11 +485,19 @@ export const A3_AUTHORED_OVERLAYS = {
       "A non-real root of a real polynomial always brings its conjugate."
   }),
 
-  "A3.11-P#095": overlay({
+  "A3.11-P#092": overlay({
     lessonTitle: "A3.11 Proof by Induction",
     lessonBodyLatex: "P(1)\\text{ and }P(k)\\Rightarrow P(k+1)",
     lessonBodyMarkdown:
-      "Proof by induction has three parts: prove a base case, assume the statement for $n=k$, and prove it for $n=k+1$. The logical structure is\n\n$$P(1)\\text{ and }P(k)\\Rightarrow P(k+1).$$\n\nIn complex-number contexts, induction is often used for powers, De Moivre-type statements, or binomial expansions.",
+      "Mathematical induction is a structural chain reaction.\n\n" +
+      "First you prove the absolute bottom step can hold your weight — the base case.\n\n" +
+      "Then you prove the engineering logic: if any given step is stable, the step immediately above it is structurally guaranteed to hold.\n\n" +
+      "$$P(1)\\ \\text{and}\\ \\bigl(P(k)\\Rightarrow P(k+1)\\bigr).$$\n\n" +
+      "Lock both rules and the entire infinite staircase is certified for use.\n\n" +
+      "In a Maple-style terminal, expand the inductive step cleanly with `expand(...)` and nest every parenthesis precisely.\n\n" +
+      "This is the same logic engineers use to verify recursive algorithms and to certify repeating loops on an automated assembly line.",
+    visualDirective:
+      "Knock over the base-case domino on the timeline. Watch the automated chain reaction seamlessly validate every subsequent integer state without requiring manual calculation.",
     workedExampleTitle: "Set up an induction proof",
     promptMarkdown:
       "State the induction structure for proving a formula for all positive integers $n$.",
@@ -472,7 +510,7 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The induction hypothesis must be used in the induction step."
   }),
 
-  "A3.11-C#096": overlay({
+  "A3.11-C#093": overlay({
     lessonTitle: "A3.11 Induction Examples",
     lessonBodyLatex: "\\sum_{r=1}^n r=\\frac{n(n+1)}{2}",
     lessonBodyMarkdown:
@@ -488,11 +526,19 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "That is the required formula with $n=k+1$."
   }),
 
-  "A3.12-H#097": overlay({
+  "A3.12-H#094": overlay({
     lessonTitle: "A3.12 Binomial Theorem",
     lessonBodyLatex: "(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r",
     lessonBodyMarkdown:
-      "For a non-negative integer $n$, the binomial theorem is\n\n$$(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r.$$\n\nIt is used in this chapter to expand complex powers and compare real and imaginary parts.",
+      "The binomial theorem is the certified blueprint for expanding any power of a sum.\n\n" +
+      "It is proved by exactly the staircase logic of induction — base case, then each step guaranteeing the next.\n\n" +
+      "$$(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r.$$\n\n" +
+      "In complex work it lets you raise $(a+bi)$ to a power, then read off the real and imaginary parts separately.\n\n" +
+      "Every coefficient is just one entry read straight off Pascal's triangle.\n\n" +
+      "In a Maple-style terminal, expand a complex power cleanly with `expand(...)`, keeping each bracket precisely nested.\n\n" +
+      "Engineers reach for this controlled expansion when verifying recursive formulas and structural loop counts.",
+    visualDirective:
+      "Step the binomial power slider upward and watch each new row of Pascal's triangle lock into place, every coefficient certified before the next row builds on it.",
     workedExampleTitle: "Expand a binomial",
     promptMarkdown: "Expand $(1+i)^3$ using the binomial theorem.",
     stepsMarkdown: [
@@ -504,7 +550,7 @@ export const A3_AUTHORED_OVERLAYS = {
       "The binomial theorem works with complex terms, then powers of $i$ simplify the result."
   }),
 
-  "A3.12-C#098": overlay({
+  "A3.12-C#095": overlay({
     lessonTitle: "A3.12 Binomial Computation Examples",
     lessonBodyLatex: "\\binom{n}{r}",
     lessonBodyMarkdown:
@@ -519,11 +565,19 @@ export const A3_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Match the power of the second term to the binomial index $r$."
   }),
 
-  "A3.13-A#099": overlay({
+  "A3.13-A#096": overlay({
     lessonTitle: "A3.13 Maple-Style Complex Number Workflow",
     lessonBodyLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
     lessonBodyMarkdown:
-      "Maple-style complex-number work supports arithmetic, polar conversion, roots, and plotting. In this app the sandbox is local and math.js-backed, so the study skill is still to state the mathematical form first, then use software as an arithmetic check.",
+      "The execution terminal does not understand context.\n\n" +
+      "You must explicitly command it to separate the real resistance from the imaginary phase shift.\n\n" +
+      "The imaginary unit is always a capital `I` — a lowercase `i` is just an undefined variable to the engine.\n\n" +
+      "$$\\texttt{Re(z)},\\quad \\texttt{Im(z)},\\quad \\texttt{abs(z)},\\quad \\texttt{argument(z)}.$$\n\n" +
+      "Format polar rotation angles with `Pi` so a precise quarter-turn never collapses into a rounding error.\n\n" +
+      "Set up the complex form by hand first, then let the terminal verify the arithmetic.\n\n" +
+      "This is the discipline that lets engineers script reliable phase and impedance calculations.",
+    visualDirective:
+      "Use the interactive console macro chart below to test your 'I' versus 'i' syntax before executing the final phase-rotation script.",
     workedExampleTitle: "Check a complex product with software",
     promptMarkdown: "Use a Maple-style workflow to check $(2+3i)(1-4i)$.",
     stepsMarkdown: [
@@ -535,11 +589,19 @@ export const A3_AUTHORED_OVERLAYS = {
       "Software checks computation; it does not replace the choice of standard, polar, or geometric form."
   }),
 
-  "A3.P-Q#100": overlay({
+  "A3.P-Q#097": overlay({
     lessonTitle: "A3 Practice Strategy",
     lessonBodyLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
     lessonBodyMarkdown:
-      "Chapter 3 practice mixes arithmetic, conjugates, Argand diagrams, polar form, powers and roots, trigonometric identities, loci, complex polynomials, induction, binomial theorem, and Maple checks. The main exam decision is the form: use standard form for arithmetic and conjugates, polar/exponential form for powers and roots, Argand form for geometry, and factor form for polynomials.",
+      "Real complex-number engineering never tests one idea in isolation.\n\n" +
+      "Chapter 3 practice is a capstone synthesis space.\n\n" +
+      "Standard-form arithmetic, conjugate reflections, polar rotations, roots of unity, and induction proofs all collide here.\n\n" +
+      "Pick the form for the job — standard form for arithmetic and conjugates, polar form for powers and roots, the Argand plane for geometry, and factor form for polynomials.\n\n" +
+      "$$z=a+bi\\ \\longleftrightarrow\\ z=r(\\cos\\theta+i\\sin\\theta).$$\n\n" +
+      "Keep terminal entries exact — capital `I`, `Re(z)`, `Im(z)`, `abs(z)`, `argument(z)`, and `Pi` for angles.\n\n" +
+      "This is how an engineer runs a full phase-tracking analysis of a system before signing it off.",
+    visualDirective:
+      "Use the interactive console macro chart below to combine standard-form, polar, and root-of-unity operations into one verified phase-rotation script.",
     workedExampleTitle: "Choose the right A3 form",
     promptMarkdown:
       "A problem asks for all fourth roots of a complex number. Which form should you use?",

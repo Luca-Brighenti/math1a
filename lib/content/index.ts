@@ -22,9 +22,6 @@ export {
 } from "./fullCourseCatalog";
 export type { FullCourseInventoryEntry } from "./fullCourseCatalog";
 export type {
-  Achievement,
-  AchievementCriterion,
-  AchievementState,
   AnswerHelp,
   AttemptResult,
   BossFight,
@@ -66,6 +63,7 @@ export type {
   SettingsSnapshot,
   SourceRef,
   StepValidationRule,
+  SubLesson,
   SubTopic,
   SyncedRecord,
   Topic,

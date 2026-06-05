@@ -5,6 +5,12 @@ import * as React from "react";
 interface MathErrorBoundaryProps {
   children: React.ReactNode;
   fallback: React.ReactNode;
+  /**
+   * A stable value (typically the LaTeX source). The boundary only clears a
+   * captured error when this value changes, so a failed render is not
+   * retried on every unrelated re-render.
+   */
+  resetKey?: string;
 }
 
 interface MathErrorBoundaryState {
@@ -22,7 +28,7 @@ export class MathErrorBoundary extends React.Component<
   }
 
   componentDidUpdate(previousProps: MathErrorBoundaryProps) {
-    if (previousProps.children !== this.props.children && this.state.hasError) {
+    if (previousProps.resetKey !== this.props.resetKey && this.state.hasError) {
       this.setState({ hasError: false });
     }
   }

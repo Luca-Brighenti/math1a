@@ -1,5 +1,4 @@
 import type {
-  Achievement,
   BossFightAttempt,
   QuestionAttempt,
   SRSCard,
@@ -15,7 +14,6 @@ export interface ProgressBackupPayload {
   attempts: QuestionAttempt[];
   srsCards: SRSCard[];
   xpEvents: XPEvent[];
-  achievements: Achievement[];
   bossFightAttempts: BossFightAttempt[];
 }
 
@@ -33,7 +31,6 @@ export function parseProgressBackup(value: string): ProgressBackupPayload {
     !parsed.progress ||
     !Array.isArray(parsed.attempts) ||
     !Array.isArray(parsed.xpEvents) ||
-    !Array.isArray(parsed.achievements) ||
     !Array.isArray(parsed.bossFightAttempts)
   ) {
     throw new Error("Invalid MATH1A progress backup.");
@@ -43,8 +40,4 @@ export function parseProgressBackup(value: string): ProgressBackupPayload {
     ...(parsed as ProgressBackupPayload),
     srsCards: Array.isArray(parsed.srsCards) ? parsed.srsCards : []
   };
-}
-
-export function makeProfileStorageKey(profileId: string) {
-  return `math1a-study-quest:profile:${profileId}`;
 }

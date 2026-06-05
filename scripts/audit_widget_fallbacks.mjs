@@ -4,12 +4,10 @@ import path from "node:path";
 const root = process.cwd();
 const registryPath = path.join(root, "components/widgets/course-widget-registry.tsx");
 const indexPath = path.join(root, "lib/content/fullCourseIndex.ts");
-const interactiveLabPath = path.join(root, "components/widgets/interactive-lab.tsx");
 const workspacePath = path.join(root, "components/game/course-learning-workspace.tsx");
 
 const registrySource = fs.readFileSync(registryPath, "utf8");
 const indexSource = fs.readFileSync(indexPath, "utf8");
-const interactiveLabSource = fs.readFileSync(interactiveLabPath, "utf8");
 const workspaceSource = fs.readFileSync(workspacePath, "utf8");
 
 const requiredBespokeKeys = [
@@ -27,7 +25,20 @@ const requiredBespokeKeys = [
   "integration-technique",
   "log-exp",
   "hyperbolic",
-  "revision-gauntlet"
+  "revision-gauntlet",
+  "revision-inequality-simulator",
+  "revision-trig-simulator",
+  "revision-functions-simulator",
+  "revision-rational-limit-simulator",
+  "revision-differentiation-simulator",
+  "revision-tangent-normal-simulator",
+  "revision-stationary-points-simulator",
+  "revision-integration-simulator",
+  "revision-substitution-simulator",
+  "revision-area-volume-simulator",
+  "revision-logarithms-simulator",
+  "revision-remainder-theorem-simulator",
+  "revision-binomial-theorem-simulator"
 ];
 
 const contentWidgetKeys = new Set(
@@ -66,10 +77,6 @@ for (const widgetKey of requiredBespokeKeys) {
       `Required exam widget is not mapped to a bespoke implementation: ${widgetKey}`
     );
   }
-}
-
-if (interactiveLabSource.includes("FullCourseTopicWidget")) {
-  failures.push("InteractiveLab still imports or renders FullCourseTopicWidget.");
 }
 
 if (workspaceSource.includes("FullCourseTopicWidget")) {

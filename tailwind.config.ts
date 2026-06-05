@@ -6,22 +6,43 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        "accent-soft": "hsl(var(--accent-soft))",
-        border: "hsl(var(--border))",
-        background: "hsl(var(--background))",
-        foreground: "hsl(var(--foreground))",
+        accent: "rgb(var(--accent-rgb) / <alpha-value>)",
+        "accent-soft": "rgb(var(--accent-soft-rgb) / <alpha-value>)",
+        border: "rgb(var(--border-rgb) / <alpha-value>)",
+        background: "rgb(var(--bg-rgb) / <alpha-value>)",
+        danger: "rgb(var(--danger-rgb) / <alpha-value>)",
+        foreground: "rgb(var(--ink-rgb) / <alpha-value>)",
+        ink: {
+          DEFAULT: "rgb(var(--ink-rgb) / <alpha-value>)",
+          muted: "rgb(var(--ink-muted-rgb) / <alpha-value>)"
+        },
+        locked: "rgb(var(--locked-rgb) / <alpha-value>)",
         primary: {
-          DEFAULT: "hsl(var(--primary))",
-          foreground: "hsl(var(--primary-foreground))"
+          DEFAULT: "rgb(var(--primary-rgb) / <alpha-value>)",
+          dark: "rgb(var(--primary-dark-rgb) / <alpha-value>)",
+          foreground: "rgb(var(--primary-ink-rgb) / <alpha-value>)"
+        },
+        review: "rgb(var(--review-rgb) / <alpha-value>)",
+        rim: "rgb(var(--rim-rgb) / <alpha-value>)",
+        success: "rgb(var(--success-rgb) / <alpha-value>)",
+        surface: {
+          DEFAULT: "rgb(var(--surface-rgb) / <alpha-value>)",
+          alt: "rgb(var(--surface-alt-rgb) / <alpha-value>)",
+          soft: "rgb(var(--surface-soft-rgb) / <alpha-value>)"
         },
         muted: {
-          DEFAULT: "hsl(var(--muted))",
-          foreground: "hsl(var(--muted-foreground))"
+          DEFAULT: "rgb(var(--surface-alt-rgb) / <alpha-value>)",
+          foreground: "rgb(var(--ink-muted-rgb) / <alpha-value>)"
         }
       },
       fontFamily: {
-        sans: ["var(--font-sans)", "Arial", "sans-serif"],
+        display: ["var(--font-display)", "var(--font-sans)", "Arial", "sans-serif"],
+        sans: ["var(--font-sans)", "Inter", "Arial", "sans-serif"],
         mono: ["var(--font-mono)", "Consolas", "monospace"]
+      },
+      boxShadow: {
+        card: "var(--card-shadow)",
+        hero: "var(--hero-shadow)"
       },
       keyframes: {
         shake: {

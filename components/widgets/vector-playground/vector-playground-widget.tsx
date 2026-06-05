@@ -41,10 +41,10 @@ export function VectorPlaygroundWidget() {
       completed={challengeComplete}
       explain={
         <p>
-          The dot product measures alignment. When <InlineMath latex="a\\cdot b=0" />,
+          The dot product measures alignment. When <InlineMath latex={"a\\cdot b=0"} />,
           the projection of <InlineMath latex="a" /> onto <InlineMath latex="b" />{" "}
           collapses and the vectors are orthogonal. The blue vector is{" "}
-          <InlineMath latex="a\\times b" />.
+          <InlineMath latex={"a\\times b"} />.
         </p>
       }
       onAwardXp={widgetXp.award}

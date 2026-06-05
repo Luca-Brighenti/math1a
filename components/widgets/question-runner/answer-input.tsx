@@ -1,5 +1,6 @@
 "use client";
 
+import { TriangleAlert } from "lucide-react";
 import * as React from "react";
 import { Math as InlineMath, MathBlock, MathText } from "@/components/math";
 import type { JsonObject, JsonValue, Question } from "@/lib/content";
@@ -8,6 +9,22 @@ import {
   mathInputToLatexPreview
 } from "@/lib/math/plainInput";
 import { cn } from "@/lib/utils";
+
+const TERMINAL_FIELD =
+  "w-full rounded-md border-2 border-rim bg-rim px-3 py-2 font-mono text-sm text-white " +
+  "caret-accent shadow-hard-sm outline-none placeholder:text-white/35 " +
+  "focus-visible:border-accent disabled:opacity-60";
+
+const MACROS: { label: string; code: string }[] = [
+  { label: "Fraction", code: "(a)/(b)" },
+  { label: "Root", code: "sqrt(x)" },
+  { label: "Exponential", code: "exp(4)" },
+  { label: "Power", code: "x^4" },
+  { label: "Vector", code: "<1,-2,3>" },
+  { label: "Matrix", code: "<<1,3>|<1,2>>" },
+  { label: "Trig", code: "sin(x)" },
+  { label: "Integral", code: "int(x^2,x)" }
+];
 
 export interface StepFeedbackState {
   fieldFeedback?: Record<string, string>;
@@ -67,7 +84,7 @@ export function AnswerInput({
       return (
         <input
           aria-label={label("Numeric answer")}
-          className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+          className={cn(TERMINAL_FIELD, "min-h-11")}
           disabled={disabled}
           inputMode="decimal"
           onChange={(event) => onAnswerChange(event.target.value)}
@@ -80,7 +97,7 @@ export function AnswerInput({
       return (
         <input
           aria-label={label("Vector answer")}
-          className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+          className={cn(TERMINAL_FIELD, "min-h-11")}
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}
           placeholder="<1,-2,3>"
@@ -92,7 +109,7 @@ export function AnswerInput({
       return (
         <textarea
           aria-label={label("Math input answer")}
-          className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+          className={cn(TERMINAL_FIELD, "min-h-24 resize-y")}
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}
           placeholder="(x^2)/(2)"
@@ -103,7 +120,7 @@ export function AnswerInput({
       return (
         <textarea
           aria-label={label("Matrix answer")}
-          className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+          className={cn(TERMINAL_FIELD, "min-h-24 resize-y")}
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}
           placeholder="<<1,0>|<0,1>>"
@@ -124,6 +141,28 @@ export function AnswerInput({
   }
 }
 
+export function SyntaxBoundaryBanner({ question }: { question: Question }) {
+  const hint = question.syntaxHint?.trim() ?? "";
+  if (hint.length === 0) {
+    return null;
+  }
+
+  return (
+    <div className="mb-3 overflow-hidden rounded-md border-2 border-amber-400 shadow-[0_0_14px_-2px_rgba(251,191,36,0.7)]">
+      {/* glowing HUD header */}
+      <div className="flex items-center gap-2 border-b-2 border-amber-400 bg-amber-400 px-3 py-1">
+        <TriangleAlert className="size-3.5 text-rim" aria-hidden="true" />
+        <span className="font-mono text-[0.62rem] font-bold uppercase tracking-[0.16em] text-rim">
+          [ Console Syntax Boundary ]
+        </span>
+      </div>
+      <p className="bg-amber-50 px-3 py-2 font-mono text-xs leading-5 text-amber-950">
+        {hint}
+      </p>
+    </div>
+  );
+}
+
 export function AnswerInputGuide({
   answer,
   question
@@ -140,61 +179,55 @@ export function AnswerInputGuide({
     return null;
   }
 
+  const contextNote = showMatrixGuide
+    ? "Maple columns: <<1,3>|<1,2>> = column <1,3> then column <1,2>."
+    : showVectorGuide
+      ? "Maple vectors use angle brackets, e.g. <1,-2,3>."
+      : MAPLE_STYLE_INPUT_DESCRIPTION;
+
   return (
-    <div className="mt-3 rounded-md border border-border bg-background px-3 py-3 text-sm">
-      <div className="grid gap-2 sm:grid-cols-3">
-        <span>
-          Fraction <code className="font-mono">(a)/(b)</code>
-        </span>
-        <span>
-          Root <code className="font-mono">sqrt(x)</code>
-        </span>
-        <span>
-          Exponential <code className="font-mono">exp(4)</code>
-        </span>
-        <span>
-          Power <code className="font-mono">x^4</code>
-        </span>
-        <span>
-          Vector <code className="font-mono">&lt;1,-2,3&gt;</code>
-        </span>
-        <span>
-          Matrix <code className="font-mono">&lt;&lt;1,3&gt;|&lt;1,2&gt;&gt;</code>
-        </span>
-        <span>
-          Trig <code className="font-mono">sin(x)</code>
-        </span>
-        <span>
-          Integral <code className="font-mono">int(x^2,x)</code>
+    <div className="mt-3 overflow-hidden rounded-md border-2 border-rim shadow-hard-sm">
+      {/* HUD header bar */}
+      <div className="flex items-center gap-2 border-b-2 border-rim bg-rim px-3 py-1.5">
+        <span className="size-2 rounded-full bg-accent" aria-hidden="true" />
+        <span className="font-mono text-[0.66rem] font-bold uppercase tracking-[0.18em] text-white/80">
+          Syntax Macros
         </span>
       </div>
-      {question.kind === "free-form-latex" &&
-      typeof answer === "string" &&
-      answer.trim().length > 0 ? (
-        <div className="mt-3 rounded border border-border bg-white px-3 py-2">
-          <span className="text-xs text-muted-foreground">Rendered preview</span>
-          <MathBlock className="mt-2" latex={mathInputToLatexPreview(answer)} />
-        </div>
-      ) : null}
-      {showMatrixGuide ? (
-        <p className="mt-3 text-xs text-muted-foreground">
-          Use Maple-style matrix columns:{" "}
-          <code className="font-mono">&lt;&lt;1,3&gt;|&lt;1,2&gt;&gt;</code> means first
-          column <code className="font-mono">&lt;1,3&gt;</code> and second column{" "}
-          <code className="font-mono">&lt;1,2&gt;</code>.
+
+      {/* hairline-partitioned macro grid */}
+      <div className="grid grid-cols-2 gap-px bg-rim/15 sm:grid-cols-4">
+        {MACROS.map((macro) => (
+          <div className="flex flex-col gap-0.5 bg-surface p-2.5" key={macro.code}>
+            <span className="text-[0.62rem] font-semibold uppercase tracking-wide text-ink-muted">
+              {macro.label}
+            </span>
+            <code className="font-mono text-xs font-bold text-primary">
+              {macro.code}
+            </code>
+          </div>
+        ))}
+      </div>
+
+      {/* contextual notes + live preview */}
+      <div className="space-y-2 border-t-2 border-rim bg-surface px-3 py-2.5">
+        {question.kind === "free-form-latex" &&
+        typeof answer === "string" &&
+        answer.trim().length > 0 ? (
+          <div className="rounded border-2 border-rim bg-rim px-3 py-2">
+            <span className="font-mono text-[0.62rem] uppercase tracking-wide text-white/45">
+              Rendered output
+            </span>
+            <MathBlock
+              className="mt-1 border-0 bg-transparent text-white"
+              latex={mathInputToLatexPreview(answer)}
+            />
+          </div>
+        ) : null}
+        <p className="font-mono text-[0.7rem] leading-5 text-ink-muted">
+          {contextNote}
         </p>
-      ) : null}
-      {showVectorGuide ? (
-        <p className="mt-3 text-xs text-muted-foreground">
-          Use Maple-style angle brackets for vectors, for example{" "}
-          <code className="font-mono">&lt;1,-2,3&gt;</code>.
-        </p>
-      ) : null}
-      {showLatexGuide ? (
-        <p className="mt-3 text-xs text-muted-foreground">
-          {MAPLE_STYLE_INPUT_DESCRIPTION}
-        </p>
-      ) : null}
+      </div>
     </div>
   );
 }
@@ -254,8 +287,9 @@ function StepDerivationInputs({
                   : `Derivation step ${index + 1}`
               }
               className={cn(
-                "min-h-20 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20",
-                recentlyIncorrect && "border-red-400 math1a-shake"
+                TERMINAL_FIELD,
+                "min-h-20 resize-y",
+                recentlyIncorrect && "border-review math1a-shake"
               )}
               onChange={(event) => {
                 const previous = isJsonObject(answer) ? answer : {};
@@ -277,7 +311,7 @@ function StepDerivationInputs({
               </div>
             ) : null}
             {fieldFeedback ? (
-              <span className="text-xs text-red-700" id={`${step.id}-feedback`}>
+              <span className="text-xs text-foreground" id={`${step.id}-feedback`}>
                 <MathText text={fieldFeedback} />
               </span>
             ) : null}

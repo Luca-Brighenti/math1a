@@ -10,8 +10,8 @@ const manifestPath = join(
 const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 const failures = [];
 
-if (manifest.totals.totalLeaves !== 357) {
-  failures.push(`Expected 357 leaves, found ${manifest.totals.totalLeaves}.`);
+if (manifest.totals.totalLeaves !== 349) {
+  failures.push(`Expected 349 leaves, found ${manifest.totals.totalLeaves}.`);
 }
 
 if (manifest.totals.generatedExamLeaves !== 0) {
@@ -48,12 +48,15 @@ const authoredChapterLeafCounts = {
   C8: 32,
   C9: 15,
   C10: 18,
-  R1: 14
+  R1: 13
 };
 
 for (const [chapterCode, expectedCount] of Object.entries(authoredChapterLeafCounts)) {
-  const chapterEntries = manifest.entries.filter(
-    (entry) => entry.chapterCode === chapterCode
+  // Revision chapters are split into dotted codes (R1.1 - R1.13).
+  const chapterEntries = manifest.entries.filter((entry) =>
+    chapterCode === "R1"
+      ? entry.chapterCode.startsWith("R1")
+      : entry.chapterCode === chapterCode
   );
   const missingAuthoredOverlay = chapterEntries.filter(
     (entry) => !entry.authoredOverlay
@@ -125,7 +128,20 @@ const requiredWidgetKeys = new Set([
   "integration-technique",
   "log-exp",
   "hyperbolic",
-  "revision-gauntlet"
+  "revision-gauntlet",
+  "revision-inequality-simulator",
+  "revision-trig-simulator",
+  "revision-functions-simulator",
+  "revision-rational-limit-simulator",
+  "revision-differentiation-simulator",
+  "revision-tangent-normal-simulator",
+  "revision-stationary-points-simulator",
+  "revision-integration-simulator",
+  "revision-substitution-simulator",
+  "revision-area-volume-simulator",
+  "revision-logarithms-simulator",
+  "revision-remainder-theorem-simulator",
+  "revision-binomial-theorem-simulator"
 ]);
 const actualWidgetKeys = new Set(
   (manifest.widgetChallenges ?? []).map((challenge) => challenge.widgetKey)

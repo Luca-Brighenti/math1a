@@ -1,33 +1,21 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "C7 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("C7 manual authored exam-quality pass");
 
 export const C7_AUTHORED_OVERLAYS = {
-  "C7.1-T#261": overlay({
+  "C7.1-T#254": overlay({
     lessonTitle: "C7.1 Cartesian Curve-Sketching Overview",
     lessonBodyLatex:
       "\\text{domain}\\to\\text{symmetry}\\to\\text{intercepts}\\to\\text{asymptotes}\\to\\text{calculus features}",
     lessonBodyMarkdown:
-      "For a Cartesian curve $y=f(x)$, build the sketch from structural information before drawing. The notes' checklist is: domain, symmetry, intercepts, vertical asymptotes, behaviour as $x\\to\\pm\\infty$, and calculus features such as stationary points, monotonicity, concavity, and tangents. A good exam sketch labels the evidence used to place the curve.",
+      "A Cartesian curve is not just a collection of points.\n\n" +
+      "It is the physical profile of a structural hull, $y=f(x)$.\n\n" +
+      "Build the hull from its structure first — domain, symmetry, intercepts, asymptotes, then the calculus features.\n\n" +
+      "An asymptote acts like an invisible wall: the curve bends to run alongside it, getting ever closer but never crossing.\n\n" +
+      "In a Maple-style terminal, render the hull with `plot(f(x), x = a..b)`, which assumes $y$ depends entirely on $x$.\n\n" +
+      "These sketched profiles are the same shapes engineers and scientists read whenever they need to see how one quantity varies with another.",
+    visualDirective:
+      "Drag the tracking node toward the vertical asymptote. Watch the telemetry scale infinitely upward as the curve is crushed against the invisible boundary wall, physically unable to breach the coordinate line.",
     workedExampleTitle: "Plan a sketch before drawing",
     promptMarkdown: "List the first decisions for sketching a Cartesian curve.",
     stepsMarkdown: [
@@ -39,7 +27,7 @@ export const C7_AUTHORED_OVERLAYS = {
       "The reliable order is domain, symmetry/intercepts, asymptotes, then derivative information."
   }),
 
-  "C7.1-D#262": overlay({
+  "C7.1-D#255": overlay({
     lessonTitle: "C7.1 Sketching Features and Asymptotes",
     lessonBodyLatex: "\\lim_{x\\to\\infty}(f(x)-(ax+b))=0",
     lessonBodyMarkdown:
@@ -55,7 +43,7 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Therefore $y=x+1$ is an oblique asymptote."
   }),
 
-  "C7.1-T#263": overlay({
+  "C7.1-T#256": overlay({
     lessonTitle: "C7.1 Cartesian Sketching Checklist",
     lessonBodyLatex: "f(-x)=f(x),\\qquad f(-x)=-f(x)",
     lessonBodyMarkdown:
@@ -70,7 +58,7 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Since $f(-x)=-f(x)$, the graph has origin symmetry."
   }),
 
-  "C7.1-T#264": overlay({
+  "C7.1-T#257": overlay({
     lessonTitle: "C7.1 Oblique Asymptotes",
     lessonBodyLatex: "\\frac{x^2-4}{x+1}=x-1-\\frac{3}{x+1}",
     lessonBodyMarkdown:
@@ -85,7 +73,7 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The oblique asymptote is $y=x-1$."
   }),
 
-  "C7.1-C#265": overlay({
+  "C7.1-C#258": overlay({
     lessonTitle: "C7.1 Cartesian Worked Sketches",
     lessonBodyLatex: "f(x)=xe^{-x^2}",
     lessonBodyMarkdown:
@@ -101,11 +89,19 @@ export const C7_AUTHORED_OVERLAYS = {
       "The sketch has origin symmetry, approaches the $x$-axis at both ends, and has one positive peak and one negative trough."
   }),
 
-  "C7.2-D#266": overlay({
+  "C7.2-D#259": overlay({
     lessonTitle: "C7.2 Parametric Curves",
     lessonBodyLatex: "(x(t),y(t))",
     lessonBodyMarkdown:
-      "A parametric curve gives both coordinates as functions of a parameter:\n\n$$x=x(t),\\qquad y=y(t).$$\n\nThe parameter can represent time, angle, or another variable. Unlike a Cartesian equation alone, a parametrisation records direction of motion and where the point is at each parameter value.",
+      "In a standard curve, $y$ reacts to $x$.\n\n" +
+      "In a parametric system, $x$ and $y$ are no longer tied directly to each other.\n\n" +
+      "They are independent horizontal and vertical thrusters, each driven by a master clock parameter $t$.\n\n" +
+      "$$x=x(t),\\qquad y=y(t).$$\n\n" +
+      "You are not plotting a static shape — you are tracking a drone's live flight path second by second, with a recorded direction of travel.\n\n" +
+      "In a Maple-style terminal, group the equations in explicit square brackets — `plot([x(t), y(t), t = a..b])`; miss the brackets and the engine crashes.\n\n" +
+      "The same idea describes any motion over time, such as a robot's tool path or an object's flight path.",
+    visualDirective:
+      "Slide the independent 'Time (t)' throttle forward. Watch the separate horizontal and vertical thruster gauges dictate the exact live coordinate of the drone, tracing its 2D flight path across the HUD.",
     workedExampleTitle: "Eliminate the parameter in projectile motion",
     promptMarkdown: "Given $x(t)=20t$ and $y(t)=50-5t^2$, find the Cartesian equation.",
     stepsMarkdown: [
@@ -116,11 +112,11 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The trajectory is $y=50-\\frac{x^2}{80}$."
   }),
 
-  "C7.2-T#267": overlay({
+  "C7.2-T#260": overlay({
     lessonTitle: "C7.2 Parametrising Conic Sections",
     lessonBodyLatex: "x=a\\cos t,\\qquad y=b\\sin t",
     lessonBodyMarkdown:
-      "The notes give standard parametrisations for conics. An ellipse\n\n$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$$\n\ncan be parametrised by\n\n$$x=a\\cos t,\qquad y=b\\sin t,\qquad 0\\le t\\le2\\pi.$$\n\nThis works because $\\cos^2t+\\sin^2t=1$.",
+      "The notes give standard parametrisations for conics. An ellipse\n\n$$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$$\n\ncan be parametrised by\n\n$$x=a\\cos t,\\qquad y=b\\sin t,\\qquad 0\\le t\\le2\\pi.$$\n\nThis works because $\\cos^2t+\\sin^2t=1$.",
     workedExampleTitle: "Verify an ellipse parametrisation",
     promptMarkdown: "Show that $x=a\\cos t$, $y=b\\sin t$ lies on the ellipse.",
     stepsMarkdown: [
@@ -131,7 +127,7 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$x^2/a^2+y^2/b^2=1$."
   }),
 
-  "C7.2-T#268": overlay({
+  "C7.2-T#261": overlay({
     lessonTitle: "C7.2 Calculus with Parametric Curves",
     lessonBodyLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
     lessonBodyMarkdown:
@@ -146,7 +142,7 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{dy}{dx}=\\frac{3t^2+2}{2t}$."
   }),
 
-  "C7.2-H#269": overlay({
+  "C7.2-H#262": overlay({
     lessonTitle: "C7.2 Parametric Derivative Formula",
     lessonBodyLatex: "\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}",
     lessonBodyMarkdown:
@@ -161,11 +157,11 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The tangent is $y=\\frac52x+3$."
   }),
 
-  "C7.2-A#270": overlay({
+  "C7.2-A#263": overlay({
     lessonTitle: "C7.2 Cycloid and Brachistochrone Context",
     lessonBodyLatex: "x=r(t-\\sin t),\\qquad y=r(1-\\cos t)",
     lessonBodyMarkdown:
-      "The cycloid is traced by a point on the rim of a circle rolling without slipping. For a circle of radius $r$ rolling along the $x$-axis, the locus is\n\n$$x=r(t-\\sin t),\qquad y=r(1-\\cos t),\qquad t\\ge0.$$\n\nThe notes connect the cycloid to the brachistochrone, the curve of fastest descent under gravity.",
+      "The cycloid is traced by a point on the rim of a circle rolling without slipping. For a circle of radius $r$ rolling along the $x$-axis, the locus is\n\n$$x=r(t-\\sin t),\\qquad y=r(1-\\cos t),\\qquad t\\ge0.$$\n\nThe notes connect the cycloid to the brachistochrone, the curve of fastest descent under gravity.",
     workedExampleTitle: "Write the cycloid parametrisation",
     promptMarkdown:
       "State the cycloid parametrisation for a rolling circle of radius $r$.",
@@ -177,11 +173,11 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$x=r(t-\\sin t)$ and $y=r(1-\\cos t)$."
   }),
 
-  "C7.2-C#271": overlay({
+  "C7.2-C#264": overlay({
     lessonTitle: "C7.2 Parametric Worked Examples",
     lessonBodyLatex: "x=t^2\\cos t,\\qquad y=t^2\\sin t",
     lessonBodyMarkdown:
-      "Parametric sketches can be built from known shapes, parameter tables, and derivative information. The spiral example\n\n$$x=t^2\\cos t,\qquad y=t^2\\sin t$$\n\nhas angle $t$ and radius $t^2$, so the point rotates while moving farther from the origin. Tables at $t=0,\\pi/2,\\pi,3\\pi/2,\\ldots$ anchor the sketch.",
+      "Parametric sketches can be built from known shapes, parameter tables, and derivative information. The spiral example\n\n$$x=t^2\\cos t,\\qquad y=t^2\\sin t$$\n\nhas angle $t$ and radius $t^2$, so the point rotates while moving farther from the origin. Tables at $t=0,\\pi/2,\\pi,3\\pi/2,\\ldots$ anchor the sketch.",
     workedExampleTitle: "Recognise a spiral from polar-style parametrics",
     promptMarkdown: "Explain why $x=t^2\\cos t$, $y=t^2\\sin t$ gives a spiral.",
     stepsMarkdown: [
@@ -192,11 +188,19 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The curve winds around the origin while moving outward."
   }),
 
-  "C7.3-D#272": overlay({
+  "C7.3-D#265": overlay({
     lessonTitle: "C7.3 Polar Coordinates",
     lessonBodyLatex: "x=r\\cos\\theta,\\qquad y=r\\sin\\theta",
     lessonBodyMarkdown:
-      "Polar coordinates describe a point by distance from the origin and angle from the positive $x$-axis. The conversion formulae are\n\n$$x=r\\cos\\theta,\qquad y=r\\sin\\theta,$$\n\n$$r=\\sqrt{x^2+y^2},\qquad \\tan\\theta=\\frac{y}{x}$$\n\nwith quadrant care. Polar coordinates are not unique because adding $2\\pi$ to the angle gives the same point.",
+      "Stop thinking in square city grids.\n\n" +
+      "Polar coordinates drop you into a rotating radar turret.\n\n" +
+      "You do not walk left or right — you spin the turret to an angle $\\theta$ and fire a laser out to a distance $r$.\n\n" +
+      "$$x=r\\cos\\theta,\\qquad y=r\\sin\\theta.$$\n\n" +
+      "A circle is not a complex equation here — it is just locking the laser distance and spinning the turret all the way around.\n\n" +
+      "In a Maple-style terminal, sweep the turret with `polarplot(r(theta), theta = a..b)` from the `plots` package, and format exact angles with `Pi`.\n\n" +
+      "Polar coordinates are the natural choice for anything organised around a centre or built from rotation, such as radar sweeps and spirals.",
+    visualDirective:
+      "Engage the turret tracking wheel. Watch the radar arm spin to the target angle, then watch the laser physically extend to lock onto the radial distance coordinate.",
     workedExampleTitle: "Convert from polar to Cartesian",
     promptMarkdown: "Convert $(2,\\pi/4)$ to Cartesian coordinates.",
     stepsMarkdown: [
@@ -207,7 +211,7 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The point is $(\\sqrt2,\\sqrt2)$."
   }),
 
-  "C7.3-T#273": overlay({
+  "C7.3-T#266": overlay({
     lessonTitle: "C7.3 Basic Polar Sketches",
     lessonBodyLatex: "r=f(\\theta)",
     lessonBodyMarkdown:
@@ -222,12 +226,12 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$x^2+(y-1)^2=1$, a circle centred at $(0,1)$."
   }),
 
-  "C7.3-T#274": overlay({
+  "C7.3-T#267": overlay({
     lessonTitle: "C7.3 Polar Curves with Calculus",
     lessonBodyLatex:
       "\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}",
     lessonBodyMarkdown:
-      "A polar curve can be treated as a parametric curve with parameter $\\theta$:\n\n$$x=r\\cos\\theta,\qquad y=r\\sin\\theta.$$\n\nDifferentiating gives\n\n$$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}.$$\n\nUse this to locate horizontal and vertical tangents after a basic sketch is already understood.",
+      "A polar curve can be treated as a parametric curve with parameter $\\theta$:\n\n$$x=r\\cos\\theta,\\qquad y=r\\sin\\theta.$$\n\nDifferentiating gives\n\n$$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}.$$\n\nUse this to locate horizontal and vertical tangents after a basic sketch is already understood.",
     workedExampleTitle: "Set up the derivative for a cardioid",
     promptMarkdown: "For $r=1-\\sin\\theta$, write $x(\\theta)$ and $y(\\theta)$.",
     stepsMarkdown: [
@@ -239,11 +243,11 @@ export const C7_AUTHORED_OVERLAYS = {
       "$x=(1-\\sin\\theta)\\cos\\theta$ and $y=(1-\\sin\\theta)\\sin\\theta$."
   }),
 
-  "C7.3-H#275": overlay({
+  "C7.3-H#268": overlay({
     lessonTitle: "C7.3 Polar Conversion and Slope Formulae",
     lessonBodyLatex: "x=r\\cos\\theta,\\quad y=r\\sin\\theta,\\quad r^2=x^2+y^2",
     lessonBodyMarkdown:
-      "The key polar formulae are the Cartesian conversions\n\n$$x=r\\cos\\theta,\qquad y=r\\sin\\theta,\qquad r^2=x^2+y^2,$$\n\nand the polar slope formula derived from parametric differentiation. Rather than memorising it alone, derive it from $x=r\\cos\\theta$ and $y=r\\sin\\theta$ so signs are correct.",
+      "The key polar formulae are the Cartesian conversions\n\n$$x=r\\cos\\theta,\\qquad y=r\\sin\\theta,\\qquad r^2=x^2+y^2,$$\n\nand the polar slope formula derived from parametric differentiation. Rather than memorising it alone, derive it from $x=r\\cos\\theta$ and $y=r\\sin\\theta$ so signs are correct.",
     workedExampleTitle: "Derive the polar slope numerator and denominator",
     promptMarkdown:
       "Differentiate $x=r\\cos\\theta$ and $y=r\\sin\\theta$ with respect to $\\theta$.",
@@ -256,7 +260,7 @@ export const C7_AUTHORED_OVERLAYS = {
       "$\\frac{dy}{dx}=\\frac{r\\cos\\theta+(dr/d\\theta)\\sin\\theta}{-r\\sin\\theta+(dr/d\\theta)\\cos\\theta}$."
   }),
 
-  "C7.3-C#276": overlay({
+  "C7.3-C#269": overlay({
     lessonTitle: "C7.3 Polar Worked Sketches",
     lessonBodyLatex: "r=1-\\sin\\theta",
     lessonBodyMarkdown:
@@ -272,11 +276,19 @@ export const C7_AUTHORED_OVERLAYS = {
       "These anchors produce a downward cardioid with a cusp at the origin."
   }),
 
-  "C7.4-A#277": overlay({
+  "C7.4-A#270": overlay({
     lessonTitle: "C7.4 Maple Plotting for Curves",
     lessonBodyLatex: "\\texttt{coords=polar}",
     lessonBodyMarkdown:
-      "Maple can plot Cartesian, parametric, and polar curves. Parametric plots use a list such as\n\n$$\\texttt{plot}([3*\\texttt{sec}(t),2*\\texttt{tan}(t),t=-Pi/2..3*Pi/2]).$$\n\nPolar plots use the option\n\n$$\\texttt{coords=polar}.$$\n\nThe notes warn that Maple allows negative $r$, so polar plots may include features that need interpretation.",
+      "The execution terminal does not have eyes.\n\n" +
+      "Feed a time-based parametric equation into a standard Cartesian plot command and the engine simply fails.\n\n" +
+      "You must explicitly declare the coordinate system before pushing the render command.\n\n" +
+      "$$\\texttt{plot}(f(x),\\ x=a..b)\\quad\\text{Cartesian},\\qquad \\texttt{coords=polar}\\quad\\text{polar}.$$\n\n" +
+      "A standard plot is `plot(f(x), x = a..b)`, a parametric plot needs bracketed lists `plot([x(t), y(t), t = a..b])`, and a polar sweep uses `polarplot(...)` from the `plots` package.\n\n" +
+      "Pick the command that matches the coordinate system, set up the curve by hand first, then render.\n\n" +
+      "This is the discipline that keeps a multi-mode plotting script from crashing the render engine.",
+    visualDirective:
+      "Use the interactive rendering macro chart below to practice formatting standard plots, bracketed parametric plots, and polar sweeps before submitting the final system visualization.",
     workedExampleTitle: "Select the polar plotting option",
     promptMarkdown: "What Maple option requests polar coordinates in a plot?",
     stepsMarkdown: [
@@ -287,12 +299,20 @@ export const C7_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Use $\\texttt{coords=polar}$."
   }),
 
-  "C7.P-Q#278": overlay({
+  "C7.P-Q#271": overlay({
     lessonTitle: "C7 Practice Strategy",
     lessonBodyLatex:
       "\\text{coordinate form}\\to\\text{features}\\to\\text{derivatives}\\to\\text{labelled sketch}",
     lessonBodyMarkdown:
-      "C7 practice is about choosing the correct representation. Cartesian curves need domain, symmetry, intercepts, asymptotes, and derivative features. Parametric curves need parameter values, direction, and $dy/dx$. Polar curves need conversion formulae, $r$-value anchors, symmetry, and occasionally the polar slope formula. The final sketch must label the mathematical evidence.",
+      "Chapter 7 practice pulls all three curve types together.\n\n" +
+      "Every curve question starts with one decision — which coordinate system is this?\n\n" +
+      "$$\\text{coordinate form}\\to\\text{features}\\to\\text{derivatives}\\to\\text{labelled sketch}.$$\n\n" +
+      "A Cartesian hull needs domain, symmetry, intercepts, asymptotes, and derivative features.\n\n" +
+      "A parametric flight path needs parameter values, direction, and $dy/dx$; a polar sweep needs conversion, $r$-anchors, and symmetry.\n\n" +
+      "In a Maple-style terminal, match the command to the system — `plot(f(x), x = a..b)`, bracketed `plot([x(t), y(t), t = a..b])`, or `polarplot(...)`.\n\n" +
+      "Matching the method to the coordinate system is what lets you work through any curve question without a mode mismatch.",
+    visualDirective:
+      "Use the interactive rendering macro chart below to identify each curve's coordinate system and run its matching standard, parametric, or polar render command.",
     workedExampleTitle: "Choose a sketching workflow",
     promptMarkdown: "Write a chapter-wide curve-sketching checklist.",
     stepsMarkdown: [

@@ -94,18 +94,26 @@ export function WidgetFrame({
 
 export function useWidgetXp(widgetKey: string, amount: number) {
   const addXPEvent = useGameStore((state) => state.addXPEvent);
+  const alreadyPersisted = useGameStore((state) =>
+    Object.values(state.xpEventsById).some(
+      (event) =>
+        event.id === `xp-widget-${widgetKey}` ||
+        event.achievementId === `widget-${widgetKey}`
+    )
+  );
   const [awarded, setAwarded] = React.useState(false);
+  const hasAwarded = awarded || alreadyPersisted;
 
   return {
-    awarded,
+    awarded: hasAwarded,
     award: React.useCallback(() => {
-      if (awarded) {
+      if (hasAwarded) {
         return;
       }
 
       const now = nowIso();
       const event: XPEvent = {
-        id: crypto.randomUUID(),
+        id: `xp-widget-${widgetKey}`,
         createdAt: now,
         updatedAt: now,
         occurredAt: now,
@@ -118,7 +126,7 @@ export function useWidgetXp(widgetKey: string, amount: number) {
 
       addXPEvent(event);
       setAwarded(true);
-    }, [addXPEvent, amount, awarded, widgetKey])
+    }, [addXPEvent, amount, hasAwarded, widgetKey])
   };
 }
 

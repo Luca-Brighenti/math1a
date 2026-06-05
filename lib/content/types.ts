@@ -54,7 +54,6 @@ export type LessonBlockKind =
   | "application";
 
 export type AttemptResult = "correct" | "incorrect" | "solution-shown";
-export type AchievementState = "locked" | "in-progress" | "unlocked";
 export type SRSCardState = "new" | "learning" | "review" | "relearning";
 export type SRSReviewGrade = 0 | 1 | 2 | 3 | 4 | 5;
 
@@ -120,6 +119,20 @@ export interface SubTopic extends SyncedRecord {
   lessonMarkdown?: string;
 }
 
+export interface SubLesson {
+  id: UUID;
+  chapterCode: string;
+  topicId: UUID;
+  code: string;
+  title: string;
+  summary?: string;
+  order: number;
+  lessonBlockIds: UUID[];
+  workedExampleIds: UUID[];
+  questionIds: UUID[];
+  quickCheckCount: number;
+}
+
 export interface LessonBlock extends SyncedRecord {
   chapterId: UUID;
   topicId: UUID;
@@ -128,7 +141,14 @@ export interface LessonBlock extends SyncedRecord {
   kind: LessonBlockKind;
   title: string;
   bodyMarkdown: string;
+  eli5Markdown?: string;
+  // Optional prior-knowledge primer rendered as a new lesson step that
+  // precedes "The Big Idea". Currently authored for revision (R1) lessons to
+  // surface domain/range, interval notation, and other prerequisites before
+  // the main concept.
+  priorKnowledgeMarkdown?: string;
   bodyLatex?: string;
+  visualDirective?: string;
   sourceRefs: SourceRef[];
   coverageStatus: CoverageStatus;
   widgetKey?: string;
@@ -261,6 +281,7 @@ export interface Question extends SyncedRecord {
   options?: MultipleChoiceOption[];
   validation: QuestionValidationRule;
   hints: string[];
+  syntaxHint: string;
   solutionMarkdown: string;
   solutionLatex?: string;
   sourceRefs: SourceRef[];
@@ -299,6 +320,7 @@ export interface ContentQualityEntry {
 export interface ChapterContentBundle {
   chapter: Chapter;
   topic: Topic;
+  subLessons: SubLesson[];
   subTopics: SubTopic[];
   lessonBlocks: LessonBlock[];
   workedExamples: WorkedExample[];
@@ -364,31 +386,6 @@ export interface XPEvent extends SyncedRecord {
   questionAttemptId?: UUID;
   achievementId?: UUID;
   occurredAt: ISODateString;
-}
-
-export interface AchievementCriterion {
-  kind:
-    | "topic-complete"
-    | "questions-correct"
-    | "streak"
-    | "xp-total"
-    | "widget-complete"
-    | "boss-fight";
-  target: number;
-  topicId?: UUID;
-  widgetId?: string;
-  metadata?: JsonObject;
-}
-
-export interface Achievement extends SyncedRecord {
-  key: string;
-  title: string;
-  description: string;
-  state: AchievementState;
-  criteria: AchievementCriterion[];
-  progress: number;
-  unlockedAt?: ISODateString;
-  xpReward: number;
 }
 
 export interface BossFight extends SyncedRecord {

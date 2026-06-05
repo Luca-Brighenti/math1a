@@ -1,32 +1,21 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "A4 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("A4 manual authored exam-quality pass");
 
 export const A4_AUTHORED_OVERLAYS = {
-  "A4.1-T#101": overlay({
+  "A4.1-T#098": overlay({
     lessonTitle: "A4.1 Linear Equations and Solution Sets",
     lessonBodyLatex: "a_1x_1+\\cdots+a_nx_n=b",
     lessonBodyMarkdown:
-      "A linear equation has each unknown only to the first power and never multiplied by another unknown. The standard model is\n\n$$a_1x_1+\\cdots+a_nx_n=b.$$\n\nThe solution set is the collection of all vectors that satisfy the equation. One equation in two unknowns usually gives a line, while one equation in three unknowns gives a plane. Systems combine these equations, so the exam question is usually asking for an intersection.",
+      "A system of linear equations is just a list of physical constraints on a system.\n\n" +
+      "Each equation is one rigid rule the system must obey.\n\n" +
+      "A linear equation keeps every unknown to the first power, never multiplied together.\n\n" +
+      "$$a_1x_1+\\cdots+a_nx_n=b.$$\n\n" +
+      "The solution set is every combination of values that satisfies all the constraints at once.\n\n" +
+      "In a Maple-style terminal, you will soon store these as matrix arrays — rows in square brackets, like `Matrix([[a, b], [c, d]])`.\n\n" +
+      "The same idea models real problems like mixing ingredients to a target or balancing currents in a circuit.",
+    visualDirective:
+      "Add and remove equations on the constraint deck and watch each one draw its line or plane — the solution is wherever every constraint surface intersects at once.",
     workedExampleTitle: "Parametrise a one-equation solution set",
     promptMarkdown: "Express the solutions of $x-2y=1$ parametrically.",
     stepsMarkdown: [
@@ -38,7 +27,7 @@ export const A4_AUTHORED_OVERLAYS = {
       "A free variable becomes a parameter; the final answer should describe every solution, not just one example."
   }),
 
-  "A4.1-D#102": overlay({
+  "A4.1-D#099": overlay({
     lessonTitle: "A4.1 Linear Equation, Solution, and System",
     lessonBodyLatex: "x\\in\\mathbb{R}^n",
     lessonBodyMarkdown:
@@ -55,7 +44,7 @@ export const A4_AUTHORED_OVERLAYS = {
       "The vector is a solution. A system test repeats this substitution in every equation."
   }),
 
-  "A4.1-C#103": overlay({
+  "A4.1-C#100": overlay({
     lessonTitle: "A4.1 Classifying Small Systems",
     lessonBodyLatex:
       "\\text{no solution}\\quad\\text{unique solution}\\quad\\text{infinitely many solutions}",
@@ -72,11 +61,19 @@ export const A4_AUTHORED_OVERLAYS = {
       "The system has infinitely many solutions: $\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\end{pmatrix}$."
   }),
 
-  "A4.2-D#104": overlay({
+  "A4.2-D#101": overlay({
     lessonTitle: "A4.2 Systems, Coefficient Matrices, and Augmented Matrices",
     lessonBodyLatex: "(A\\mid b)",
     lessonBodyMarkdown:
-      "A system of $m$ linear equations in $n$ variables can be stored as a coefficient matrix $A$, an unknown vector $x$, and a right-hand-side vector $b$:\n\n$$Ax=b.$$\n\nThe augmented matrix $(A\\mid b)$ records the coefficients and the right-hand side together. The vertical bar is a visual partition, not an extra matrix entry.",
+      "A matrix is not a mindless grid of numbers — it is a master constraint ledger.\n\n" +
+      "An augmented matrix strips away the messy variable letters and tracks only the pure load-bearing coefficients.\n\n" +
+      "Each row is a single physical rule the system must obey.\n\n" +
+      "Each column tracks how much one specific component contributes to every rule.\n\n" +
+      "$$Ax=b\\quad\\longrightarrow\\quad (A\\mid b).$$\n\n" +
+      "In a Maple-style terminal, build the ledger row by row with `Matrix([[a, b], [c, d]])`, or use the angle-bracket shorthand `<a, b ; c, d>`.\n\n" +
+      "This compact table is what lets you solve large systems by clean, mechanical bookkeeping.",
+    visualDirective:
+      "Toggle the view from Algebraic Mode to Matrix Mode. Watch how the x, y, and z variables fade out, allowing the raw coefficient weights to cleanly snap into their rigid column-and-row ledger slots.",
     workedExampleTitle: "Build an augmented matrix",
     promptMarkdown: "Write the augmented matrix for $x+2y-z=3$, $2x-y+4z=5$.",
     stepsMarkdown: [
@@ -88,7 +85,7 @@ export const A4_AUTHORED_OVERLAYS = {
       "The augmented matrix is $\\begin{pmatrix}1&2&-1&3\\\\2&-1&4&5\\end{pmatrix}$."
   }),
 
-  "A4.2-C#105": overlay({
+  "A4.2-C#102": overlay({
     lessonTitle: "A4.2 Translating Between Systems and Matrices",
     lessonBodyLatex: "\\begin{pmatrix}1&0&2&4\\\\3&-1&0&5\\end{pmatrix}",
     lessonBodyMarkdown:
@@ -104,12 +101,20 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The system is $x_1+2x_3=4$, $3x_1-x_2=5$."
   }),
 
-  "A4.3-D#106": overlay({
+  "A4.3-D#103": overlay({
     lessonTitle: "A4.3 Elementary Row Operations",
     lessonBodyLatex:
       "R_i\\leftrightarrow R_j,\\quad R_i\\mapsto \\lambda R_i,\\quad R_i\\mapsto R_i+\\lambda R_j",
     lessonBodyMarkdown:
-      "The legal elementary row operations are\n\n$$R_i\\leftrightarrow R_j,\\qquad R_i\\mapsto \\lambda R_i\\ (\\lambda\\neq0),\\qquad R_i\\mapsto R_i+\\lambda R_j.$$\n\nThey must be applied to entire rows, including the augmented column. Record each operation so the solution can be checked.",
+      "Elementary row operations — swapping, scaling, adding rows — are non-destructive tuning adjustments.\n\n" +
+      "They let you manipulate the ledger to expose its core dependencies without ever breaking the original physics.\n\n" +
+      "$$R_i\\leftrightarrow R_j,\\qquad R_i\\mapsto\\lambda R_i,\\qquad R_i\\mapsto R_i+\\lambda R_j.$$\n\n" +
+      "Every operation must sweep the whole row, including the augmented column.\n\n" +
+      "The underlying solution set never changes — you are only re-describing the same structure.\n\n" +
+      "In a Maple-style terminal, apply one with `RowOperation(A, [i, j])`, or jump straight to the answer with `ReducedRowEchelonForm(A)`.\n\n" +
+      "These moves let you simplify a messy system step by step until you can read the solution off directly.",
+    visualDirective:
+      "Drag the row-operation slider. Notice how scaling a row or adding it to another changes the raw numbers on the ledger, but the intersecting 3D solution point on the HUD remains absolutely locked in place — the physical geometry never changes.",
     workedExampleTitle: "Apply one row operation",
     promptMarkdown:
       "Apply $R_2\\mapsto R_2-2R_1$ to $\\begin{pmatrix}1&2&3\\\\2&5&8\\end{pmatrix}$.",
@@ -121,7 +126,7 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The result is $\\begin{pmatrix}1&2&3\\\\0&1&2\\end{pmatrix}$."
   }),
 
-  "A4.3-H#107": overlay({
+  "A4.3-H#104": overlay({
     lessonTitle: "A4.3 Why Row Operations Preserve Solutions",
     lessonBodyLatex: "\\text{old system}\\iff\\text{new system}",
     lessonBodyMarkdown:
@@ -138,7 +143,7 @@ export const A4_AUTHORED_OVERLAYS = {
       "The operation is reversible, so it is safe for solving a system."
   }),
 
-  "A4.3-C#108": overlay({
+  "A4.3-C#105": overlay({
     lessonTitle: "A4.3 Row Operation Practice",
     lessonBodyLatex: "R_2\\mapsto R_2+R_1",
     lessonBodyMarkdown:
@@ -155,11 +160,20 @@ export const A4_AUTHORED_OVERLAYS = {
       "The new matrix is $\\begin{pmatrix}1&2&5\\\\0&-2&11\\end{pmatrix}$."
   }),
 
-  "A4.4-D#109": overlay({
+  "A4.4-D#106": overlay({
     lessonTitle: "A4.4 Pivots, Echelon Form, RREF, and Free Variables",
     lessonBodyLatex: "\\operatorname{REF}\\to\\operatorname{RREF}",
     lessonBodyMarkdown:
-      "A leading entry is the first non-zero entry in a non-zero row. Row-echelon form places zero rows at the bottom and moves leading entries strictly to the right as you move down. Reduced row-echelon form goes further: each leading entry is $1$ and is the only non-zero entry in its column. Non-leading variables are free variables.",
+      "Gaussian elimination is sweeping a radar from the top of the ledger to the bottom.\n\n" +
+      "It isolates one variable per column until the system is completely unmasked.\n\n" +
+      "A leading entry — a pivot — is the first non-zero number in a row.\n\n" +
+      "Row-echelon form drops the zero rows to the bottom and steps the pivots strictly rightward as you go down.\n\n" +
+      "$$\\operatorname{REF}\\ \\longrightarrow\\ \\operatorname{RREF}.$$\n\n" +
+      "Reduced row-echelon form goes further — every pivot is a clean $1$ and the only non-zero entry in its column.\n\n" +
+      "In a Maple-style terminal, run the full sweep with `ReducedRowEchelonForm(A)` and read the pivot and free columns off the result.\n\n" +
+      "Any column without a pivot is a free variable — a mechanical hinge the structure can still swing on.",
+    visualDirective:
+      "Step the elimination radar down the ledger row by row. Watch each pass zero out a column below the pivot until every variable is cleanly isolated on its own staircase step.",
     workedExampleTitle: "Identify pivot and free columns",
     promptMarkdown:
       "For $\\begin{pmatrix}1&2&0&3\\\\0&0&1&4\\\\0&0&0&0\\end{pmatrix}$, identify pivot columns in the coefficient part.",
@@ -171,7 +185,7 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Columns 1 and 3 are pivot columns; variable $x_2$ is free."
   }),
 
-  "A4.4-T#110": overlay({
+  "A4.4-T#107": overlay({
     lessonTitle: "A4.4 Gaussian Elimination",
     lessonBodyLatex: "(A\\mid b)\\sim(U\\mid y)",
     lessonBodyMarkdown:
@@ -188,7 +202,7 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The echelon form is ready for back-substitution."
   }),
 
-  "A4.4-T#111": overlay({
+  "A4.4-T#108": overlay({
     lessonTitle: "A4.4 Reducing to RREF",
     lessonBodyLatex: "RREF(A\\mid b)",
     lessonBodyMarkdown:
@@ -203,7 +217,7 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The RREF is $\\begin{pmatrix}1&0&-1\\\\0&1&2\\end{pmatrix}$."
   }),
 
-  "A4.4-C#112": overlay({
+  "A4.4-C#109": overlay({
     lessonTitle: "A4.4 Solving by Elimination, RREF, and Back-Substitution",
     lessonBodyLatex: "x_1,x_2,\\ldots,x_n",
     lessonBodyMarkdown:
@@ -219,11 +233,19 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The unique solution is $(-7,7,-4)$."
   }),
 
-  "A4.5-H#113": overlay({
+  "A4.5-H#110": overlay({
     lessonTitle: "A4.5 Solubility from Echelon Form",
     lessonBodyLatex: "\\text{right-hand column leading}\\iff\\text{no solution}",
     lessonBodyMarkdown:
-      "Read consistency from the echelon form of the augmented matrix. If the augmented column is a leading column, the system has no solution. Otherwise, a pivot in every variable column gives a unique solution; at least one non-leading variable gives infinitely many solutions.",
+      "Row-echelon form is a final structural MRI of the system.\n\n" +
+      "A perfect staircase of pivot $1$s means a perfectly rigid, locked structure — a unique solution.\n\n" +
+      "A row that collapses to all zeros is a redundant constraint — a free variable acting like a mechanical hinge, giving infinitely many solutions.\n\n" +
+      "A row of zeros equalling a non-zero number says $0 = \\text{nonzero}$, which is impossible, so there is no solution.\n\n" +
+      "$$\\text{augmented column is a pivot column}\\ \\iff\\ \\text{no solution}.$$\n\n" +
+      "In a Maple-style terminal, run `LinearSolve(A, b)`; free variables come back as parameters like `_t1` and `_t2`.\n\n" +
+      "Reading off these cases tells you at a glance whether a system has one solution, infinitely many, or none.",
+    visualDirective:
+      "Analyze the three matrix holograms. Watch the rigid locked truss (unique), the swinging mechanical hinge (free variable), and the shattered beam joint (inconsistent state) based on their bottom-row echelon readouts.",
     workedExampleTitle: "Classify by pivot columns",
     promptMarkdown:
       "Classify the system with echelon augmented matrix $\\begin{pmatrix}1&2&3\\\\0&0&1\\end{pmatrix}$.",
@@ -235,7 +257,7 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The system is inconsistent and has no solution."
   }),
 
-  "A4.5-C#114": overlay({
+  "A4.5-C#111": overlay({
     lessonTitle: "A4.5 Diagnosing Unique, Infinite, and No-Solution Cases",
     lessonBodyLatex: "\\#\\text{parameters}=\\#\\text{non-leading variable columns}",
     lessonBodyMarkdown:
@@ -251,11 +273,19 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The solution set has one free parameter."
   }),
 
-  "A4.6-T#115": overlay({
+  "A4.6-T#112": overlay({
     lessonTitle: "A4.6 Systems with Indeterminate Right-Hand Sides",
     lessonBodyLatex: "Ax=b",
     lessonBodyMarkdown:
-      "When $b$ contains symbols, row-reduce the augmented matrix $(A\\mid b)$ exactly as usual. A zero row in the coefficient part produces a consistency condition on $b$. If the condition is satisfied, solve the remaining equations with the same pivot/free-variable logic.",
+      "Sometimes the right-hand side $b$ carries unknown symbols instead of fixed numbers.\n\n" +
+      "Row-reduce the augmented ledger $(A\\mid b)$ exactly as you always would.\n\n" +
+      "A zero row appearing in the coefficient part forces a consistency condition on $b$.\n\n" +
+      "$$\\text{zero row}=0\\ \\Rightarrow\\ \\text{a condition }b\\text{ must satisfy}.$$\n\n" +
+      "If that condition holds, the structure is buildable and you solve the rest with the usual pivot logic.\n\n" +
+      "In a Maple-style terminal, `LinearSolve(A, b)` carries the symbolic $b$ straight through the reduction.\n\n" +
+      "Engineers use this to find which load profiles a partly fixed structure can actually carry.",
+    visualDirective:
+      "Slide the symbolic load values on the right-hand panel. Watch the consistency gauge flip from BUILDABLE to IMPOSSIBLE the moment the load profile violates the structure's zero-row condition.",
     workedExampleTitle: "Find a consistency condition",
     promptMarkdown:
       "For $2x+3y=b_1$, $4x+6y=b_2$, find the condition on $b_1,b_2$ for consistency.",
@@ -267,7 +297,7 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The condition is $b_2=2b_1$."
   }),
 
-  "A4.6-C#116": overlay({
+  "A4.6-C#113": overlay({
     lessonTitle: "A4.6 Solving Parameter Right-Hand-Side Systems",
     lessonBodyLatex: "b_2-2b_1=0",
     lessonBodyMarkdown:
@@ -284,11 +314,19 @@ export const A4_AUTHORED_OVERLAYS = {
       "The solutions are $\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}b_1/2\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}-3/2\\\\1\\end{pmatrix}$."
   }),
 
-  "A4.7-H#117": overlay({
+  "A4.7-H#114": overlay({
     lessonTitle: "A4.7 General Solution Structure of $Ax=b$",
     lessonBodyLatex: "x=x_p+x_h",
     lessonBodyMarkdown:
-      "Homogeneous systems always contain the zero solution. If $v$ and $w$ solve $Ax=0$, then $v+w$ and $\\lambda v$ also solve $Ax=0$. For a consistent non-homogeneous system, every solution has the form\n\n$$x=x_p+x_h,$$\n\nwhere $x_p$ is one particular solution of $Ax=b$ and $x_h$ solves $Ax=0$.",
+      "Every solution of a consistent system has a rigid two-part structure.\n\n" +
+      "$$x=x_p+x_h.$$\n\n" +
+      "The particular solution $x_p$ is one fixed configuration that satisfies the loads $Ax=b$.\n\n" +
+      "The homogeneous part $x_h$ solves $Ax=0$ — it is the free play, the directions the structure can shift without breaking any constraint.\n\n" +
+      "A locked structure has only the zero homogeneous part; a hinged one carries a whole parametric family.\n\n" +
+      "In a Maple-style terminal, `LinearSolve(A, b)` returns this directly, with the free play tagged by parameters like `_t1` and `_t2`.\n\n" +
+      "This split is why a consistent system has either exactly one solution or a whole parallel family of them.",
+    visualDirective:
+      "Lock the particular-solution anchor in place, then drag the free-variable parameters. Watch the solution point glide along the homogeneous hinge directions without ever violating a constraint.",
     workedExampleTitle: "Prove the difference property",
     promptMarkdown: "If $v$ and $w$ both solve $Ax=b$, show that $v-w$ solves $Ax=0$.",
     stepsMarkdown: [
@@ -299,7 +337,7 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "So $v-w$ is a homogeneous solution."
   }),
 
-  "A4.7-C#118": overlay({
+  "A4.7-C#115": overlay({
     lessonTitle: "A4.7 Writing General Solution Sets",
     lessonBodyLatex: "x=x_p+\\lambda_1v_1+\\cdots+\\lambda_kv_k",
     lessonBodyMarkdown:
@@ -315,11 +353,19 @@ export const A4_AUTHORED_OVERLAYS = {
       "The solution set is $x=\\begin{pmatrix}2\\\\0\\end{pmatrix}+t\\begin{pmatrix}-3\\\\1\\end{pmatrix}$."
   }),
 
-  "A4.8-A#119": overlay({
+  "A4.8-A#116": overlay({
     lessonTitle: "A4.8 Linear-System Applications",
     lessonBodyLatex: "Ax=b",
     lessonBodyMarkdown:
-      "Applications in A4 all follow the same modelling pipeline: choose unknowns, translate constraints into linear equations, build $Ax=b$, solve or classify the system, then interpret the answer in the original context. Geometry, production mixtures, and input-output economics differ in story, not in algebra.",
+      "Real engineering systems — traffic grids, chemical reactions, electrical networks — are massive matrices.\n\n" +
+      "Every application follows the same pipeline: choose unknowns, translate each constraint into a linear equation, and assemble $Ax=b$.\n\n" +
+      "$$\\text{model}\\ \\longrightarrow\\ Ax=b\\ \\longrightarrow\\ \\text{solve}\\ \\longrightarrow\\ \\text{interpret}.$$\n\n" +
+      "Production mixtures, current flows, and traffic counts differ in story, never in algebra.\n\n" +
+      "You cannot route a 50-variable pipeline by hand.\n\n" +
+      "In a Maple-style terminal, build the augmented ledger and let `LinearSolve(A, b)` route the exact numerical flow.\n\n" +
+      "This is how engineers diagnose the structural integrity and flow of a full network.",
+    visualDirective:
+      "Adjust the inflow values on the network grid. Watch the matrix terminal re-route the numerical flow through every node so all the junction constraints stay balanced.",
     workedExampleTitle: "Model a mixture problem",
     promptMarkdown:
       "A plant makes product A using $2$ units of raw material and product B using $5$ units. It must use $19$ units and make $7$ products. Set up the linear system.",
@@ -331,7 +377,7 @@ export const A4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The application model is $x+y=7$, $2x+5y=19$."
   }),
 
-  "A4.8-C#120": overlay({
+  "A4.8-C#117": overlay({
     lessonTitle: "A4.8 Interpreting Application Solutions",
     lessonBodyLatex: "x\\geq0",
     lessonBodyMarkdown:
@@ -347,12 +393,20 @@ export const A4_AUTHORED_OVERLAYS = {
       "The solution is positive, so it is feasible if fractional production amounts are allowed."
   }),
 
-  "A4.9-A#121": overlay({
+  "A4.9-A#118": overlay({
     lessonTitle: "A4.9 Maple-Style Matrix Reduction Workflow",
     lessonBodyLatex:
       "\\texttt{GaussianElimination},\\quad\\texttt{ReducedRowEchelonForm}",
     lessonBodyMarkdown:
-      "The Maple workflow mirrors the hand workflow. Load the linear algebra package, build matrices columnwise, augment with $<A\\mid b>$, use `GaussianElimination` for echelon form, and use `ReducedRowEchelonForm` or `BackwardSubstitute` to read solutions. Maple is useful for checking, but you still need to interpret pivots and consistency.",
+      "The Maple matrix terminal is a master network diagnostics console.\n\n" +
+      "It mirrors the hand workflow exactly — only faster and at scale.\n\n" +
+      "Build the ledger row by row, then augment the coefficient matrix with its right-hand side.\n\n" +
+      "$$(A\\mid b)\\ \\longrightarrow\\ \\texttt{ReducedRowEchelonForm}.$$\n\n" +
+      "Use `Matrix([[a, b], [c, d]])` to enter rows, `RowOperation(A, [i, j])` for a single tuning step, and `ReducedRowEchelonForm(A)` for the full sweep.\n\n" +
+      "Read the pivots and consistency yourself — the terminal computes, but you diagnose.\n\n" +
+      "This precision is what lets engineers reduce a 50-variable network without a single arithmetic slip.",
+    visualDirective:
+      "Use the interactive console macro chart below to practice building a 3x4 augmented matrix, applying a row swap, and executing the echelon reduction before submitting the final system status.",
     workedExampleTitle: "Choose the right Maple command",
     promptMarkdown:
       "Which Maple command gives the reduced row-echelon form after an echelon reduction?",
@@ -365,11 +419,19 @@ export const A4_AUTHORED_OVERLAYS = {
       "`ReducedRowEchelonForm(%)` is the Maple-style command for the RREF check."
   }),
 
-  "A4.P-Q#122": overlay({
+  "A4.P-Q#119": overlay({
     lessonTitle: "A4.P Chapter 4 Problem Strategy",
     lessonBodyLatex: "(A\\mid b)\\to\\operatorname{REF}\\to\\operatorname{solution}",
     lessonBodyMarkdown:
-      "Chapter 4 problems mix translation, row operations, echelon classification, parameter systems, applications, and Maple checks. The reliable exam sequence is\n\n$$(A\\mid b)\\longrightarrow \\operatorname{REF}\\longrightarrow \\text{classify}\\longrightarrow \\text{solve or interpret}.$$\n\nAlways state whether the system is inconsistent, has a unique solution, or has infinitely many solutions.",
+      "Chapter 4 practice is the master network diagnostics terminal.\n\n" +
+      "Translation, row operations, echelon classification, parameter systems, and applications all converge here.\n\n" +
+      "$$(A\\mid b)\\ \\longrightarrow\\ \\operatorname{REF}\\ \\longrightarrow\\ \\text{classify}\\ \\longrightarrow\\ \\text{solve or interpret}.$$\n\n" +
+      "Always state the verdict — inconsistent, a unique solution, or infinitely many solutions.\n\n" +
+      "Treat unique as a rigid locked truss, infinite as a hinged mechanism, and none as a shattered joint.\n\n" +
+      "In a Maple-style terminal, chain `Matrix([[a, b], [c, d]])`, `RowOperation(A, [i, j])`, and `ReducedRowEchelonForm(A)` without a dropped bracket.\n\n" +
+      "This is how an engineer certifies the structural status of a full linear network before sign-off.",
+    visualDirective:
+      "Use the interactive console macro chart below to build a 3x4 augmented matrix, apply a row swap, run the echelon reduction, and read off the final unique, infinite, or inconsistent verdict.",
     workedExampleTitle: "Run the A4 checklist",
     promptMarkdown:
       "List the decision points after reducing an augmented matrix to echelon form.",

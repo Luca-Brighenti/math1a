@@ -5,12 +5,14 @@ export {
   createDefaultUserProgress,
   nowIso
 } from "./defaults";
-export {
-  createProgressBackup,
-  makeProfileStorageKey,
-  parseProgressBackup
-} from "./backup";
+export { createProgressBackup, parseProgressBackup } from "./backup";
 export type { ProgressBackupPayload } from "./backup";
+export {
+  ACTIVE_PROFILE_KEY,
+  PROFILE_LIST_KEY,
+  STORAGE_NAMESPACE,
+  makeProfileStorageKey
+} from "./storageKeys";
 export { useGameStore } from "./gameStore";
 export type { GameStoreState } from "./gameStore";
 export { useProgressStore } from "./progressStore";

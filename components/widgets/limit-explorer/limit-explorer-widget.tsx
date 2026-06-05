@@ -18,9 +18,9 @@ export function LimitExplorerWidget() {
       explain={
         <p>
           For <InlineMath latex="f(x)=2x+1" />, keeping{" "}
-          <InlineMath latex="|f(x)-3|<\\epsilon" /> is the same as{" "}
-          <InlineMath latex="2|x-1|<\\epsilon" />, so the largest safe delta is{" "}
-          <InlineMath latex="\\delta=\\epsilon/2" />.
+          <InlineMath latex={"|f(x)-3|<\\epsilon"} /> is the same as{" "}
+          <InlineMath latex={"2|x-1|<\\epsilon"} />, so the largest safe delta is{" "}
+          <InlineMath latex={"\\delta=\\epsilon/2"} />.
         </p>
       }
       onAwardXp={widgetXp.award}
@@ -45,7 +45,7 @@ export function LimitExplorerWidget() {
           />
           <div className="rounded-md border border-border bg-white p-3 text-sm">
             <p>
-              Largest <InlineMath latex="\\delta" />:{" "}
+              Largest <InlineMath latex={"\\delta"} />:{" "}
               <span className="font-mono">{roundTo(delta, 3)}</span>
             </p>
             <p className="mt-2 text-muted-foreground">

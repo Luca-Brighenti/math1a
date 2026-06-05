@@ -1,33 +1,23 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "C1 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("C1 manual authored exam-quality pass");
 
 export const C1_AUTHORED_OVERLAYS = {
-  "C1.1-D#152": overlay({
+  "C1.1-D#145": overlay({
     lessonTitle: "C1.1 Sets of Numbers, Intervals, and Subsets",
     lessonBodyLatex:
       "\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}",
     lessonBodyMarkdown:
-      "Calculus works on real numbers, so Chapter 1 starts with set notation. The usual number systems are nested as\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}.$$\n\nIntervals describe parts of the real line. Parentheses exclude endpoints, brackets include endpoints, and rays use $\\infty$ only as a direction symbol, never as an endpoint that belongs to the set.",
+      "A set is simply a collection of objects that meet a strict membership rule.\n\n" +
+      "Think of it as a security clearance group or a network membership roster.\n\n" +
+      "A union is an inclusive guest list — if you are on roster A OR roster B, you pass through the gate.\n\n" +
+      "An intersection is a dual-factor authentication check — you must simultaneously exist on BOTH lists to clear security.\n\n" +
+      "$$A\\cup B\\ \\text{means OR},\\qquad A\\cap B\\ \\text{means AND}.$$\n\n" +
+      "If the intersection is empty, the two sets have no elements in common.\n\n" +
+      "When you type a solution, write a union with a capital 'U', and keep interval brackets exact — parentheses exclude an endpoint and square brackets include it.\n\n" +
+      "A typed answer for two separated regions looks like `(-infinity, 0) U (1, infinity)`.",
+    visualDirective:
+      "Manipulate the boundary rings of Set A and Set B on the interactive Venn deck. Watch how the overlapping region representing the intersection dynamically highlights or starves on your HUD as you separate the nodes.",
     workedExampleTitle: "Translate an interval",
     promptMarkdown:
       "Write the set $\\{x\\in\\mathbb{R}: -2<x\\leq3\\}$ in interval notation.",
@@ -40,7 +30,7 @@ export const C1_AUTHORED_OVERLAYS = {
       "The exam move is to match each inequality sign to the correct endpoint symbol."
   }),
 
-  "C1.1-C#153": overlay({
+  "C1.1-C#146": overlay({
     lessonTitle: "C1.1 Working with Set and Interval Notation",
     lessonBodyLatex: "A\\subseteq B",
     lessonBodyMarkdown:
@@ -55,11 +45,19 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The solution set is $(-\\infty,-1)\\cup[2,\\infty)$."
   }),
 
-  "C1.2-T#154": overlay({
+  "C1.2-T#147": overlay({
     lessonTitle: "C1.2 Inequalities and Sign Charts",
     lessonBodyLatex: "f(x)>0",
     lessonBodyMarkdown:
-      "To solve polynomial or rational inequalities, move all terms to one side, factor, mark critical points, and test signs on the intervals. For rational inequalities, zeros of the denominator are break points but are never included in the solution set.",
+      "To solve an inequality like $\\frac{x-3}{x+1}\\ge0$, you find where the expression is positive, negative, or zero. The key fact: a fraction is positive when the top and bottom share the same sign, and negative when their signs differ.\n\n" +
+      "A sign chart is an engineering sensor array.\n\n" +
+      "It tracks exactly where your system crosses from a stable positive state into a negative failure zone.\n\n" +
+      "$$\\frac{x-3}{x+1}\\ge0.$$\n\n" +
+      "When you type the answer, write infinities with no spaces as `infinity` and `-infinity`.\n\n" +
+      "Use an open parenthesis at any denominator-zero boundary so the error point is excluded, like `(-infinity, -1) U [3, infinity)`.\n\n" +
+      "",
+    visualDirective:
+      "Hover your cursor over the interactive sign chart. Notice how the vertical asymptote at the denominator's zero (x = -1) acts like a physical barrier, throwing an error or cutting a permanent hole completely out of your continuous valid interval domain.",
     workedExampleTitle: "Solve a quadratic inequality",
     promptMarkdown: "Solve $(x-1)(x+2)>0$.",
     stepsMarkdown: [
@@ -70,7 +68,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The solution is $(-\\infty,-2)\\cup(1,\\infty)$."
   }),
 
-  "C1.2-C#155": overlay({
+  "C1.2-C#148": overlay({
     lessonTitle: "C1.2 Solving Rational Inequalities",
     lessonBodyLatex: "\\frac{x-1}{x+2}\\geq0",
     lessonBodyMarkdown:
@@ -85,7 +83,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The solution is $(-\\infty,-2)\\cup[1,\\infty)$."
   }),
 
-  "C1.3-D#156": overlay({
+  "C1.3-D#149": overlay({
     lessonTitle: "C1.3 Absolute Value as Distance and Piecewise Rule",
     lessonBodyLatex: "|x|=\\begin{cases}x,&x\\geq0\\\\-x,&x<0\\end{cases}",
     lessonBodyMarkdown:
@@ -100,7 +98,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The solution is $(1,5)$."
   }),
 
-  "C1.3-H#157": overlay({
+  "C1.3-H#150": overlay({
     lessonTitle: "C1.3 Absolute-Value Properties",
     lessonBodyLatex: "|xy|=|x||y|",
     lessonBodyMarkdown:
@@ -115,7 +113,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The solution is $(-\\infty,-1]\\cup[2,\\infty)$."
   }),
 
-  "C1.3-C#158": overlay({
+  "C1.3-C#151": overlay({
     lessonTitle: "C1.3 Absolute-Value Equations and Inequalities",
     lessonBodyLatex: "|f(x)|=a",
     lessonBodyMarkdown:
@@ -130,11 +128,19 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The solutions are $x=-7$ and $x=3$."
   }),
 
-  "C1.4-D#159": overlay({
+  "C1.4-D#152": overlay({
     lessonTitle: "C1.4 Functions, Domain, Codomain, Range, and Composition",
     lessonBodyLatex: "f:A\\to B",
     lessonBodyMarkdown:
-      "A function $f:A\\to B$ assigns every input in the domain $A$ exactly one output in the codomain $B$. The range is the set of outputs actually attained. A formula alone is not the whole function: the domain matters. Composition $f\\circ g$ is defined by $(f\\circ g)(x)=f(g(x))$ where the output of $g$ is allowed as an input to $f$.",
+      "A function is a hardcoded data-processing factory — a deterministic assembly line.\n\n" +
+      "The domain is the complete set of raw materials the factory can safely ingest at the intake valve.\n\n" +
+      "Some inputs jam the machines — no negative numbers into a square-root line, no zeros into a division press.\n\n" +
+      "The range is the catalog of completed products — the vertical coordinate heights that actually roll out of the exit gate.\n\n" +
+      "$$f:A\\to B,\\qquad \\text{domain }A,\\quad \\text{range}\\subseteq B.$$\n\n" +
+      "When you type a function, make every operator explicit — use `*` for multiplication and `^` for powers.\n\n" +
+      "Write roots cleanly as `sqrt(...)` so the parser reads them correctly.",
+    visualDirective:
+      "Fire test inputs into the processing engine slider. Watch the vertical range terminal on the right side of the screen illuminate. Notice how certain input thresholds are structurally blocked at the intake valve because they violate the machine's domain permissions.",
     workedExampleTitle: "Compute a composition",
     promptMarkdown: "Let $f(x)=x^2$ and $g(x)=x+1$. Find $(f\\circ g)(x)$.",
     stepsMarkdown: [
@@ -145,7 +151,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$(f\\circ g)(x)=(x+1)^2$."
   }),
 
-  "C1.4-C#160": overlay({
+  "C1.4-C#153": overlay({
     lessonTitle: "C1.4 Domains, Ranges, Composition, and Sketching",
     lessonBodyLatex: "\\operatorname{Dom}(f)",
     lessonBodyMarkdown:
@@ -160,7 +166,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The domain is $[1,3)\\cup(3,\\infty)$."
   }),
 
-  "C1.5-D#161": overlay({
+  "C1.5-D#154": overlay({
     lessonTitle: "C1.5 Polynomial and Rational Functions",
     lessonBodyLatex: "f(x)=\\frac{p(x)}{q(x)}",
     lessonBodyMarkdown:
@@ -175,7 +181,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The domain is $\\mathbb{R}\\setminus\\{-2,2\\}$."
   }),
 
-  "C1.5-C#162": overlay({
+  "C1.5-C#155": overlay({
     lessonTitle: "C1.5 Basic Graph Features of Rational Functions",
     lessonBodyLatex: "q(x)\\neq0",
     lessonBodyMarkdown:
@@ -191,7 +197,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The zero is $1$ and the excluded point is $-2$."
   }),
 
-  "C1.6-T#163": overlay({
+  "C1.6-T#156": overlay({
     lessonTitle: "C1.6 Trigonometric Functions and Radian Measure",
     lessonBodyLatex: "\\sin^2x+\\cos^2x=1",
     lessonBodyMarkdown:
@@ -206,7 +212,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Both values are $1/2$."
   }),
 
-  "C1.6-H#164": overlay({
+  "C1.6-H#157": overlay({
     lessonTitle: "C1.6 Trigonometric Identities",
     lessonBodyLatex: "\\tan x=\\frac{\\sin x}{\\cos x}",
     lessonBodyMarkdown:
@@ -221,7 +227,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The simplified expression is $\\sin x$."
   }),
 
-  "C1.6-C#165": overlay({
+  "C1.6-C#158": overlay({
     lessonTitle: "C1.6 Trigonometric Computation Practice",
     lessonBodyLatex: "\\sin x=\\frac{1}{2}",
     lessonBodyMarkdown:
@@ -236,7 +242,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The solutions are $x=\\pi/6,5\\pi/6$."
   }),
 
-  "C1.7-T#166": overlay({
+  "C1.7-T#159": overlay({
     lessonTitle: "C1.7 Elementary Functions",
     lessonBodyLatex: "\\text{elementary functions}",
     lessonBodyMarkdown:
@@ -251,7 +257,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The function is elementary."
   }),
 
-  "C1.8-D#167": overlay({
+  "C1.8-D#160": overlay({
     lessonTitle: "C1.8 Implicit Relations and Implicitly Defined Functions",
     lessonBodyLatex: "F(x,y)=0",
     lessonBodyMarkdown:
@@ -267,7 +273,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The full circle does not define one function $y=f(x)$."
   }),
 
-  "C1.8-C#168": overlay({
+  "C1.8-C#161": overlay({
     lessonTitle: "C1.8 Interpreting Implicit Curves",
     lessonBodyLatex: "y=\\pm\\sqrt{1-x^2}",
     lessonBodyMarkdown:
@@ -282,7 +288,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The branches are $y=\\pm\\sqrt{1-x^2}$ for $x\\in[-1,1]$."
   }),
 
-  "C1.9-D#169": overlay({
+  "C1.9-D#162": overlay({
     lessonTitle: "C1.9 Continuity at a Point and on a Domain",
     lessonBodyLatex: "\\lim_{x\\to a}f(x)=f(a)",
     lessonBodyMarkdown:
@@ -297,7 +303,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The function is not continuous at $x=1$."
   }),
 
-  "C1.9-C#170": overlay({
+  "C1.9-C#163": overlay({
     lessonTitle: "C1.9 Classifying Continuity of Elementary and Piecewise Functions",
     lessonBodyLatex: "f(a)=\\lim_{x\\to a}f(x)",
     lessonBodyMarkdown:
@@ -313,7 +319,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Continuity at the join requires $k=1$."
   }),
 
-  "C1.10-A#171": overlay({
+  "C1.10-A#164": overlay({
     lessonTitle: "C1.10 Maple Syntax for Chapter 1",
     lessonBodyLatex: "\\texttt{solve},\\quad\\texttt{plot}",
     lessonBodyMarkdown:
@@ -328,7 +334,7 @@ export const C1_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Use a plot command with an explicit $x$ range."
   }),
 
-  "C1.P-Q#172": overlay({
+  "C1.P-Q#165": overlay({
     lessonTitle: "C1.P Chapter 1 Practice Strategy",
     lessonBodyLatex:
       "\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}",

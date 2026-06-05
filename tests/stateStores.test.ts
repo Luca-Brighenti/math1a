@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import type { Achievement, BossFightAttempt, XPEvent } from "@/lib/content";
+import type { BossFightAttempt, XPEvent } from "@/lib/content";
 import { V1_STORES, V2_STORES, V3_STORES, V4_STORES } from "@/lib/storage";
 import {
   LOCAL_SETTINGS_ID,
@@ -98,18 +98,6 @@ describe("Stage 1 state stores", () => {
   it("round-trips local progress backups and exposes full-course Dexie stores", () => {
     const progress = createDefaultUserProgress("2026-05-18T00:00:00.000Z");
     const xpEvent = makeXpEvent();
-    const achievement: Achievement = {
-      id: "70000000-0000-4000-8000-000000000001",
-      createdAt: "2026-05-18T00:00:00.000Z",
-      updatedAt: "2026-05-18T00:00:00.000Z",
-      key: "backup-test",
-      title: "Backup Test",
-      description: "Round-trip fixture.",
-      criteria: [{ kind: "xp-total", target: 1 }],
-      state: "locked",
-      progress: 0,
-      xpReward: 0
-    };
     const backup = createProgressBackup({
       schemaVersion: 1,
       exportedAt: "2026-05-18T00:00:00.000Z",
@@ -118,15 +106,13 @@ describe("Stage 1 state stores", () => {
       attempts: [],
       srsCards: [],
       xpEvents: [xpEvent],
-      achievements: [achievement],
       bossFightAttempts: []
     });
 
     expect(parseProgressBackup(backup)).toMatchObject({
       activeProfileId: "student-a",
       progress,
-      xpEvents: [xpEvent],
-      achievements: [achievement]
+      xpEvents: [xpEvent]
     });
     expect(V3_STORES.chapters).toContain("code");
     expect(V3_STORES.lessonBlocks).toContain("inventoryCode");
@@ -146,7 +132,6 @@ describe("Stage 1 state stores", () => {
       progress,
       attempts: [],
       xpEvents: [],
-      achievements: [],
       bossFightAttempts: []
     });
 

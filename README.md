@@ -4,16 +4,16 @@ Gamified, local-first study app for UNSW MATH1A algebra and calculus. The app is
 
 ## Current Scope
 
-- Stage 0: PDF notes ingested into `content/raw/math1a-course-notes.md`; 357 inventory leaves tagged in `content_inventory.md`.
+- Stage 0: PDF notes ingested into `content/raw/math1a-course-notes.md`; 349 inventory leaves tagged in `content_inventory.md`.
 - Stage 1: strict TypeScript data model, Dexie schema, Zustand stores, XP rules, and SM-2 SRS.
 - Stage 2: responsive shell, KaTeX math components, step derivations, and question runner.
 - Stage 3: algebra and calculus widgets for complex numbers, vectors, matrices, systems, limits, secants, Riemann sums, implicit differentiation, related rates, and bespoke full-course labs registered by `widgetKey`.
-- Stage 4: skill tree gating, polished timed boss fights with post-submit review, achievements, local profiles, progress backup, and SRS-backed daily warmup.
-- Full product catalog: 357 inventory leaves generate chapter lessons, worked examples, practice sets, SRS-eligible mixed questions, widget challenges, and boss fights.
-- Polish gate: an authored-overlay quality manifest marks A0/C0 as reviewed references and all examinable leaves as exam-ready, with non-MCQ practice minimums enforced.
+- Stage 4: progressive lesson unlocking, the guided five-step lesson flow, achievements (visible on the home screen and XP-awarding on unlock), local profiles, and progress backup. Correct practice answers create SM-2 SRS cards; cards are reviewed by re-attempting practice questions. The standalone timed boss-fight UI has been retired; `lib/game/bossFights.ts` keeps the `scoreBossFight` helper and the `BossFight` records remain in the data model and backup schema.
+- Full product catalog: 349 inventory leaves generate chapter lessons, worked examples, practice sets, SRS-eligible mixed questions, widget challenges, and boss fights.
+- Polish gate: an authored-overlay quality manifest marks all examinable leaves as exam-ready, with non-MCQ practice minimums enforced.
 - Stage 5: tests, coverage audit, README, deployment notes, and Lighthouse verification.
 
-The current audits are intentionally strict. `coverage_audit.md` maps every inventory leaf to UI/widget/question coverage and currently reports `357 covered, 0 partial, 0 gaps`. `npm run audit:quality` fails if an examinable leaf is still generated, if non-MCQ minimums are missed, or if boss fights draw generated recall-only questions.
+The current audits are intentionally strict. `coverage_audit.md` maps every inventory leaf to UI/widget/question coverage and currently reports `349 covered, 0 partial, 0 gaps`. `npm run audit:quality` fails if an examinable leaf is still generated, if non-MCQ minimums are missed, or if boss fights draw generated recall-only questions.
 
 ## Setup
 
@@ -62,15 +62,13 @@ flowchart TD
   Quality --> QualityAudit["npm run audit:quality"]
 
   Content["lib/content/fullCourseIndex.ts"] --> AppShell["components/game/AppShell"]
-  Bundles --> ChapterHook["useChapterContent(chapterCode)"]
-  ChapterHook --> AppShell
+  Bundles -. "served as public/content JSON" .-> AppShell
   Content --> Questions["QuestionRunner"]
-  Content --> Boss["BossFightArena"]
 
   Widgets["components/widgets: registry + bespoke labs"] --> AppShell
   Math["components/math: KaTeX wrappers"] --> Questions
-  Game["lib/game: XP, achievements, boss fights"] --> AppShell
-  SRS["lib/srs: SM-2"] --> Warmup["DailyReviewRail"]
+  Game["lib/game: XP, achievements, daily warmup"] --> AppShell
+  SRS["lib/srs: SM-2"] --> Game
   State["lib/state: Zustand"] --> AppShell
   Storage["lib/storage: Dexie/IndexedDB"] --> State
 ```
@@ -90,9 +88,9 @@ Key design constraints:
 - `components/ui`: local shadcn-style primitives.
 - `components/math`: KaTeX wrappers and math error boundaries.
 - `components/widgets`: interactive topic widgets, shared answer inputs, registry-backed bespoke labs, and fallback audits.
-- `components/game`: XP bar, skill tree, achievements, daily review, boss fights, course learning workspace, shell.
-- `lib/content`: typed topics, questions, inventory parser, compact course index, generated full-course catalog, and lazy chapter bundles.
-- `lib/game`: XP formulae, achievements, boss fights, daily warmup planning.
+- `components/game`: XP bar, tabbed course browser, achievements, course learning workspace, shell.
+- `lib/content`: typed topics, questions, inventory parser, compact course index, and generated full-course catalog.
+- `lib/game`: XP formulae, achievements, boss-fight scoring, daily warmup planning.
 - `lib/srs`: SM-2 scheduling.
 - `lib/state`: Zustand stores.
 - `lib/storage`: Dexie schema and migrations.
@@ -131,7 +129,7 @@ npm test
 npm run test:e2e
 ```
 
-The coverage audit should stay at `357 covered, 0 partial, 0 gaps`, and the quality audit should report `0 generated exam leaves`. The catalog handles repeated inventory codes by stable leaf keys, so every leaf gets its own records and question IDs.
+The coverage audit should stay at `349 covered, 0 partial, 0 gaps`, and the quality audit should report `0 generated exam leaves`. The catalog handles repeated inventory codes by stable leaf keys, so every leaf gets its own records and question IDs.
 
 ## Adding Widgets
 
@@ -147,7 +145,7 @@ The coverage audit should stay at `357 covered, 0 partial, 0 gaps`, and the qual
 
 ## Local Profiles And Backups
 
-- Create or rename profiles from the right rail. Each profile is stored in browser local storage with a JSON progress backup.
+- Create or rename profiles from the Settings page. Each profile is stored in browser local storage with a JSON progress backup.
 - Export downloads a JSON file and also stores the latest backup for the active profile.
 - Import accepts a JSON file or pasted JSON text. The parser validates schema version and recovers older v1 backups that do not yet contain SRS cards.
 - Correct practice answers create local SM-2 SRS cards; Daily Warmup surfaces due cards first and adds one mastered-topic mixed question when available.

@@ -1,5 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { fullCourseLessonBlocks, fullCourseWorkedExamples } from "@/lib/content";
+import {
+  fullCourseLessonBlocks,
+  fullCourseQuestions,
+  fullCourseWorkedExamples
+} from "@/lib/content";
 
 const REQUIRED_BEGINNER_SECTIONS = [
   "What this means:",
@@ -40,30 +44,48 @@ describe("from-scratch teaching quality", () => {
     }
   });
 
-  it("keeps worked examples instructional rather than answer-only", () => {
+  it("gives every lesson an ELI5 explanation with the rendered sections", () => {
+    for (const lesson of fullCourseLessonBlocks) {
+      expect(lesson.eli5Markdown, lesson.inventoryCode).toBeTruthy();
+      // BigIdeaStep renders the "What this means" and "Why this matters"
+      // sections of the ELI5 view, so both headings must be present.
+      expect(lesson.eli5Markdown, lesson.inventoryCode).toContain("What this means:");
+      expect(lesson.eli5Markdown, lesson.inventoryCode).toContain("Why this matters:");
+    }
+  });
+
+  it("keeps worked examples to literal, unpadded mathematical steps", () => {
     for (const example of fullCourseWorkedExamples) {
-      expect(example.promptMarkdown, example.inventoryCode).toMatch(/^Goal:/);
+      expect(
+        example.promptMarkdown.trim().length,
+        example.inventoryCode
+      ).toBeGreaterThan(0);
       expect(
         example.stepsMarkdown.length,
         example.inventoryCode
-      ).toBeGreaterThanOrEqual(5);
-      expect(example.stepsMarkdown[0], `${example.inventoryCode} first step`).toContain(
-        "Read the problem"
-      );
+      ).toBeGreaterThanOrEqual(1);
+      for (const step of example.stepsMarkdown) {
+        expect(step.trim().length, `${example.inventoryCode} step`).toBeGreaterThan(0);
+      }
       expect(
-        example.stepsMarkdown.at(-1),
-        `${example.inventoryCode} final step`
-      ).toContain("Check the final line");
-      expect(
-        wordCount(example.stepsMarkdown.join(" ")),
+        example.conclusionMarkdown.trim().length,
         example.inventoryCode
-      ).toBeGreaterThanOrEqual(55);
+      ).toBeGreaterThan(0);
 
       for (const phrase of GENERIC_STUDY_SURFACE_PHRASES) {
         expect(
           `${example.promptMarkdown} ${example.stepsMarkdown.join(" ")} ${example.conclusionMarkdown}`,
           `${example.inventoryCode} ${phrase}`
         ).not.toContain(phrase);
+      }
+    }
+  });
+
+  it("gives every question a three-tier hint ladder", () => {
+    for (const question of fullCourseQuestions) {
+      expect(question.hints.length, question.id).toBe(3);
+      for (const hint of question.hints) {
+        expect(hint.trim().length, question.id).toBeGreaterThan(0);
       }
     }
   });

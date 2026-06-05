@@ -3,25 +3,71 @@
 @tailwind utilities;
 
 :root {
-  --background: 48 29% 97%;
-  --foreground: 210 18% 13%;
-  --border: 212 18% 84%;
-  --primary: 174 56% 25%;
-  --primary-foreground: 48 33% 97%;
-  --muted: 200 20% 91%;
-  --muted-foreground: 210 14% 33%;
-  --accent-soft: 42 94% 84%;
+  --bg: #f4f5f8;
+  --bg-rgb: 244 245 248;
+  --surface: #ffffff;
+  --surface-rgb: 255 255 255;
+  --surface-soft: #f8f9fe;
+  --surface-soft-rgb: 248 249 254;
+  --surface-alt: #ebedf8;
+  --surface-alt-rgb: 235 237 248;
+  --ink: #1a1c2e;
+  --ink-rgb: 26 28 46;
+  --ink-muted: #334155;
+  --ink-muted-rgb: 51 65 85;
+  --border: #e4e5f1;
+  --border-rgb: 228 229 241;
+  --primary: #5b54e8;
+  --primary-rgb: 91 84 232;
+  --primary-dark: #4840c9;
+  --primary-dark-rgb: 72 64 201;
+  --primary-ink: #ffffff;
+  --primary-ink-rgb: 255 255 255;
+  --accent: #f6b73c;
+  --accent-rgb: 246 183 60;
+  --accent-soft: #fdedcb;
+  --accent-soft-rgb: 253 237 203;
+  --success: #10b981;
+  --success-rgb: 16 185 129;
+  --review: #f97316;
+  --review-rgb: 249 115 22;
+  --danger: #ef4444;
+  --danger-rgb: 239 68 68;
+  --locked: #c7cadb;
+  --locked-rgb: 199 202 219;
+
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --primary-foreground: var(--primary-ink);
+  --muted: var(--surface-alt);
+  --muted-foreground: var(--ink-muted);
+  --card-shadow: 0 1px 2px rgba(26, 28, 46, 0.05), 0 8px 20px rgba(26, 28, 46, 0.06);
+  --hero-shadow: 0 2px 8px rgba(26, 28, 46, 0.06), 0 28px 56px rgba(58, 52, 150, 0.14);
+
+  /* Game-UI: crisp rim + heavy offset-shadow system */
+  --rim: #131124;
+  --rim-rgb: 19 17 36;
+  --shadow-hard: 5px 5px 0 0 rgb(var(--rim-rgb));
+  --shadow-hard-sm: 3px 3px 0 0 rgb(var(--rim-rgb));
 }
 
 * {
   box-sizing: border-box;
 }
 
+html {
+  background: var(--bg);
+}
+
 body {
   min-height: 100vh;
   margin: 0;
-  background: hsl(var(--background));
-  color: hsl(var(--foreground));
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans), Inter, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  text-rendering: optimizeLegibility;
 }
 
 button,
@@ -29,6 +75,116 @@ input,
 textarea,
 select {
   font: inherit;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  outline-color: var(--primary);
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-sans), Inter, Arial, sans-serif;
+  font-weight: 600;
+}
+
+/* Flat matte page surface — no gradient, keeps card bounding lines crisp. */
+.app-bg {
+  background: var(--bg);
+}
+
+/* Engineering-blueprint grid texture (sits over a gradient) */
+.tex-grid {
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.07) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Heavy, offset "sticker" shadow — replaces soft ambient blur */
+.shadow-hard {
+  box-shadow: var(--shadow-hard);
+}
+
+.shadow-hard-sm {
+  box-shadow: var(--shadow-hard-sm);
+}
+
+.glow-accent {
+  box-shadow: 0 0 24px -4px rgb(var(--accent-rgb) / 0.85);
+}
+
+/* Tactile press — lifts on hover, sinks into its shadow on click */
+.btn-tactile {
+  box-shadow: var(--shadow-hard);
+  transition:
+    transform 110ms ease,
+    box-shadow 110ms ease;
+}
+
+.btn-tactile:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 0 rgb(var(--rim-rgb));
+}
+
+.btn-tactile:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 0 rgb(var(--rim-rgb));
+}
+
+/* "Ready" state — pulsing gold rim (animates border colour, not shadow) */
+@keyframes quest-ready {
+  0%,
+  100% {
+    border-color: rgb(var(--rim-rgb));
+  }
+
+  50% {
+    border-color: rgb(var(--accent-rgb));
+  }
+}
+
+.quest-ready {
+  animation: quest-ready 2.4s ease-in-out infinite;
+}
+
+/* "In Progress" — soft neon underline */
+.neon-line-success {
+  background: rgb(var(--success-rgb));
+  box-shadow: 0 0 12px 1px rgb(var(--success-rgb) / 0.9);
+}
+
+/* Active lesson checkpoint — pulsing accent halo */
+@keyframes checkpoint-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgb(var(--accent-rgb) / 0.55);
+  }
+
+  60% {
+    box-shadow: 0 0 0 7px rgb(var(--accent-rgb) / 0);
+  }
+}
+
+.checkpoint-pulse {
+  animation: checkpoint-pulse 1.5s ease-in-out infinite;
+}
+
+.lesson-widget-shell button.bg-primary {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.lesson-widget-shell button.bg-primary:hover {
+  background: var(--surface-alt);
 }
 
 @keyframes math1a-shake {
@@ -48,6 +204,194 @@ select {
 
 .math1a-shake {
   animation: math1a-shake 160ms ease-in-out 0s 2;
+}
+
+@keyframes math1a-xp-pulse {
+  0%,
+  100% {
+    box-shadow: var(--card-shadow);
+    transform: scale(1);
+  }
+
+  45% {
+    box-shadow:
+      0 0 0 5px rgb(var(--accent-rgb) / 0.3),
+      var(--card-shadow);
+    transform: scale(1.01);
+  }
+}
+
+@keyframes math1a-correct-flash {
+  0% {
+    background: rgb(var(--success-rgb) / 0);
+    transform: translateY(0);
+  }
+
+  35% {
+    background: rgb(var(--success-rgb) / 0.16);
+    transform: translateY(-1px);
+  }
+
+  100% {
+    background: rgb(var(--success-rgb) / 0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes math1a-check-draw {
+  from {
+    opacity: 0;
+    stroke-dashoffset: 28;
+    transform: scale(0.82);
+  }
+
+  to {
+    opacity: 1;
+    stroke-dashoffset: 0;
+    transform: scale(1);
+  }
+}
+
+@keyframes math1a-quest-complete-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes math1a-selected-node {
+  0%,
+  100% {
+    box-shadow: var(--hero-shadow);
+    transform: scale(1.02);
+  }
+
+  45% {
+    box-shadow:
+      0 0 0 5px rgb(var(--primary-rgb) / 0.22),
+      var(--hero-shadow);
+    transform: scale(1.04);
+  }
+}
+
+@keyframes math1a-progress-ring-pulse {
+  0%,
+  100% {
+    box-shadow: var(--card-shadow);
+  }
+
+  45% {
+    box-shadow:
+      0 0 0 6px rgb(var(--accent-rgb) / 0.28),
+      var(--card-shadow);
+  }
+}
+
+@keyframes math1a-boss-victory {
+  0% {
+    filter: brightness(1);
+    transform: translateX(0);
+  }
+
+  18% {
+    transform: translateX(-5px);
+  }
+
+  34% {
+    transform: translateX(5px);
+  }
+
+  52% {
+    filter: brightness(1.35);
+    transform: translateX(0);
+  }
+
+  100% {
+    filter: brightness(1);
+    transform: translateX(0);
+  }
+}
+
+@keyframes math1a-trophy-reveal {
+  from {
+    opacity: 0;
+    transform: scale(0.72) rotate(-8deg);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+
+@keyframes math1a-step-unfurl {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.math1a-xp-pulse {
+  animation: math1a-xp-pulse 400ms ease-out;
+}
+
+.math1a-correct-flash {
+  animation: math1a-correct-flash 360ms ease-out;
+  border-radius: 999px;
+}
+
+.math1a-check-draw {
+  animation: math1a-check-draw 200ms ease-out both;
+  transform-origin: center;
+}
+
+.math1a-check-draw path,
+.math1a-check-draw polyline {
+  stroke-dasharray: 28;
+}
+
+.math1a-quest-complete-enter {
+  animation: math1a-quest-complete-enter 280ms ease-out both;
+}
+
+.math1a-selected-node {
+  animation: math1a-selected-node 560ms ease-out;
+}
+
+.math1a-progress-ring-pulse {
+  animation: math1a-progress-ring-pulse 560ms ease-out;
+}
+
+.math1a-boss-victory {
+  animation: math1a-boss-victory 520ms ease-out;
+}
+
+.math1a-trophy-reveal {
+  animation: math1a-trophy-reveal 380ms ease-out 160ms both;
+  transform-origin: center;
+}
+
+.math1a-step-unfurl {
+  animation: math1a-step-unfurl 240ms ease-out both;
+}
+
+[data-motion="reduced"] *,
+[data-motion="reduced"] *::before,
+[data-motion="reduced"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  scroll-behavior: auto !important;
+  transition-duration: 0.001ms !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

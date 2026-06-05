@@ -16,7 +16,7 @@ function MathFallback({ className, latex }: { className?: string; latex: string 
   return (
     <span
       className={cn(
-        "rounded border border-red-300 bg-red-50 px-1.5 py-1 text-sm text-red-800",
+        "rounded border border-review/40 bg-accent-soft/70 px-1.5 py-1 text-sm text-foreground",
         className
       )}
     >
@@ -39,7 +39,7 @@ export function Math({
   );
 
   return (
-    <MathErrorBoundary fallback={fallback}>
+    <MathErrorBoundary fallback={fallback} resetKey={latex}>
       <span
         aria-label={ariaLabel ?? `Math expression: ${latex}`}
         className={cn("inline-block align-middle", className)}
@@ -65,7 +65,7 @@ export function MathBlock({
   );
 
   return (
-    <MathErrorBoundary fallback={fallback}>
+    <MathErrorBoundary fallback={fallback} resetKey={latex}>
       <div
         aria-label={ariaLabel ?? `Math expression: ${latex}`}
         className={cn(

@@ -20,8 +20,8 @@ export function RelatedRatesWidget() {
         <p>
           The ladder length is fixed, so <InlineMath latex="x^2+y^2=25" />.
           Differentiating gives{" "}
-          <InlineMath latex="2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0" />, hence{" "}
-          <InlineMath latex="\\frac{dy}{dt}=-(x/y)\\frac{dx}{dt}" />.
+          <InlineMath latex={"2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0"} />, hence{" "}
+          <InlineMath latex={"\\frac{dy}{dt}=-(x/y)\\frac{dx}{dt}"} />.
         </p>
       }
       onAwardXp={widgetXp.award}

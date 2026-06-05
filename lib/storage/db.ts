@@ -1,6 +1,5 @@
 import Dexie, { type Table } from "dexie";
 import type {
-  Achievement,
   AnswerHelp,
   BossFight,
   BossFightAttempt,
@@ -61,6 +60,12 @@ export const V4_STORES = {
   latexInputExamples: "id, category, updatedAt"
 } as const;
 
+// v5 retires the achievements feature; the table is dropped from the schema.
+export const V5_STORES = {
+  ...V4_STORES,
+  achievements: null
+} as const;
+
 export class Math1ADatabase extends Dexie {
   chapters!: Table<Chapter, UUID>;
   topics!: Table<Topic, UUID>;
@@ -76,7 +81,6 @@ export class Math1ADatabase extends Dexie {
   questionAttempts!: Table<QuestionAttempt, UUID>;
   userProgress!: Table<UserProgress, UUID>;
   xpEvents!: Table<XPEvent, UUID>;
-  achievements!: Table<Achievement, UUID>;
   bossFights!: Table<BossFight, UUID>;
   bossFightAttempts!: Table<BossFightAttempt, UUID>;
   srsCards!: Table<SRSCard, UUID>;
@@ -99,6 +103,11 @@ export class Math1ADatabase extends Dexie {
       .stores(V4_STORES)
       .upgrade(() => {
         // v4 adds authored-overlay records and input-help metadata; progress rows are unchanged.
+      });
+    this.version(5)
+      .stores(V5_STORES)
+      .upgrade(() => {
+        // v5 removes the achievements feature; progress and XP rows are unchanged.
       });
     this.registerFutureMigrationScaffold();
   }

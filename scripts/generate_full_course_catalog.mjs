@@ -17,6 +17,7 @@ import { C8_AUTHORED_OVERLAYS, c8QuestionScenario } from "./content_overlays/c8.
 import { C9_AUTHORED_OVERLAYS, c9QuestionScenario } from "./content_overlays/c9.mjs";
 import { C10_AUTHORED_OVERLAYS, c10QuestionScenario } from "./content_overlays/c10.mjs";
 import { R1_AUTHORED_OVERLAYS, r1QuestionScenario } from "./content_overlays/r1.mjs";
+import { eli5MarkdownFor } from "./content_overlays/eli5.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -4708,6 +4709,7 @@ const C4_QUESTION_SCENARIOS = {
 const entries = parseInventory(readFileSync(inventoryPath, "utf8"));
 const chapters = buildChapters(entries);
 const records = buildRecords(entries, chapters);
+assertNoUnescapedLatex("generated catalog records", records);
 const prettierConfig = (await resolveConfig(outputPath)) ?? {};
 await writeFormattedTypescript(outputPath, renderCatalog(records), prettierConfig);
 await writeFormattedTypescript(
@@ -4738,21 +4740,26 @@ mkdirSync(bundleDir, { recursive: true });
 rmSync(publicBundleDir, { force: true, recursive: true });
 mkdirSync(publicBundleDir, { recursive: true });
 mkdirSync(publicContentDir, { recursive: true });
-for (const bundle of records.chapterBundles) {
-  await writeFormattedTypescript(
-    join(bundleDir, `${bundle.chapter.code}.ts`),
-    renderChapterBundle(bundle),
-    prettierConfig
-  );
-  writeFileSync(
-    join(publicBundleDir, `${bundle.chapter.code}.json`),
-    await format(`${JSON.stringify(bundle, null, 2)}\n`, {
-      ...prettierConfig,
-      parser: "json"
-    }),
-    "utf8"
-  );
-}
+// The bundle directories are created above, so each chapter writes to its own
+// distinct .ts/.json paths; there is no shared-file race and the formatting
+// passes can safely overlap.
+await Promise.all(
+  records.chapterBundles.map(async (bundle) => {
+    await writeFormattedTypescript(
+      join(bundleDir, `${bundle.chapter.code}.ts`),
+      renderChapterBundle(bundle),
+      prettierConfig
+    );
+    writeFileSync(
+      join(publicBundleDir, `${bundle.chapter.code}.json`),
+      await format(`${JSON.stringify(bundle, null, 2)}\n`, {
+        ...prettierConfig,
+        parser: "json"
+      }),
+      "utf8"
+    );
+  })
+);
 writeFileSync(
   join(publicContentDir, "bossFights.json"),
   await format(`${JSON.stringify(records.bossFights, null, 2)}\n`, {
@@ -4863,6 +4870,53 @@ function buildChapters(entries) {
   return [...byChapter.values()];
 }
 
+// Groups leaves by their `#### ` section into sub-lessons — the Tier-2 unit
+// that the Topic Sub-Map Hub lists and each focused 4-node workspace runs on.
+function buildSubLessons(entries, topicIdByCode, questionIdsByLeafKey) {
+  const subLessons = [];
+  const byCode = new Map();
+
+  entries.forEach((entry, index) => {
+    const code = entry.sectionCode || entry.code;
+    let sub = byCode.get(code);
+    if (!sub) {
+      const chapterCount = subLessons.filter(
+        (item) => item.chapterCode === entry.chapterCode
+      ).length;
+      sub = {
+        id: uuid(16, subLessons.length + 1),
+        chapterCode: entry.chapterCode,
+        topicId: topicIdByCode.get(entry.chapterCode),
+        code,
+        title: entry.section.split(" ").slice(1).join(" ").trim() || code,
+        summary: subLessonSummary(entry),
+        order: chapterCount + 1,
+        lessonBlockIds: [],
+        workedExampleIds: [],
+        questionIds: [],
+        quickCheckCount: 0
+      };
+      byCode.set(code, sub);
+      subLessons.push(sub);
+    }
+    sub.lessonBlockIds.push(uuid(4, index + 1));
+    sub.workedExampleIds.push(uuid(5, index + 1));
+    sub.questionIds.push(...(questionIdsByLeafKey.get(entry.leafKey) ?? []));
+  });
+
+  for (const sub of subLessons) {
+    sub.quickCheckCount = sub.questionIds.length;
+  }
+  return subLessons;
+}
+
+function subLessonSummary(entry) {
+  const description = (entry.description ?? "").trim();
+  const colonIndex = description.indexOf(":");
+  const summary = colonIndex === -1 ? description : description.slice(colonIndex + 1);
+  return summary.trim().replace(/\s+/g, " ");
+}
+
 function buildRecords(entries, chapters) {
   const chapterIdByCode = new Map();
   const topicIdByCode = new Map();
@@ -4896,7 +4950,7 @@ function buildRecords(entries, chapters) {
     const topicId = topicIdByCode.get(chapter.code);
     const previous = chapters[index - 1];
     const prerequisiteTopicIds =
-      previous && previous.strand === chapter.strand
+      previous && previous.strand === chapter.strand && chapter.strand !== "revision"
         ? [topicIdByCode.get(previous.code)].filter(Boolean)
         : [];
 
@@ -4951,6 +5005,9 @@ function buildRecords(entries, chapters) {
       const id = uuid(7, entryIndex * 10 + questionIndex + 1);
       ids.push(id);
       const built = buildQuestion(entry, id, entryIndex, questionIndex);
+      // Every question carries an explicit input-syntax footprint so the
+      // Quick Check console banner can tell students exactly how to type it.
+      built.question.syntaxHint = syntaxHintFor(built.question);
       questions.push(built.question);
       answerHelp.push(built.answerHelp);
     }
@@ -4970,7 +5027,9 @@ function buildRecords(entries, chapters) {
       kind: lessonKind(entry.contentType),
       title: authoredOverlay?.lessonTitle ?? `${entry.code} ${entry.label}`,
       bodyMarkdown: beginnerLessonBody(entry, authoredOverlay?.lessonBodyMarkdown),
+      ...(eli5BodyFor(entry) ? { eli5Markdown: eli5BodyFor(entry) } : {}),
       bodyLatex: authoredOverlay?.lessonBodyLatex ?? latexAnchor(entry),
+      visualDirective: authoredOverlay?.visualDirective ?? "",
       sourceRefs: [sourceRef(entry.sectionCode, entry.code)],
       coverageStatus: "covered",
       widgetKey: widgetKeyFor(entry),
@@ -5021,6 +5080,7 @@ function buildRecords(entries, chapters) {
     subTopic.questionIds = entry ? (questionIdsByLeafKey.get(entry.leafKey) ?? []) : [];
   });
 
+  const subLessons = buildSubLessons(entries, topicIdByCode, questionIdsByLeafKey);
   const bossFights = buildBossFights(chapters, topicIdByCode, questions);
   const questionGroups = buildQuestionGroups(chapters, topicIdByCode, questions);
   const widgetChallenges = buildWidgetChallenges(chapters, topicIdByCode);
@@ -5045,7 +5105,10 @@ function buildRecords(entries, chapters) {
       authoredOverlay: Boolean(authoredOverlay),
       authoredReview: authoredOverlay?.reviewStatus,
       authoredQuestionCount: leafQuestions.filter((question) =>
-        question.tags.includes(`authored-${entry.chapterCode.toLowerCase()}-practice`)
+        question.tags.includes(
+          // Revision chapters use dotted codes (R1.1) but share the r1 practice tag.
+          `authored-${entry.chapterCode.toLowerCase().replace(/\..*$/, "")}-practice`
+        )
       ).length,
       nonMcqCount: leafQuestions.filter((question) => question.kind !== "mcq").length,
       requiredNonMcqCount: requiredNonMcqCount(entry.priority),
@@ -5063,6 +5126,7 @@ function buildRecords(entries, chapters) {
     qualityEntries,
     questionGroups,
     questions,
+    subLessons,
     subTopics,
     topics,
     widgetChallenges,
@@ -5074,6 +5138,7 @@ function buildRecords(entries, chapters) {
     chapters: generatedChapters,
     topics,
     subTopics,
+    subLessons,
     lessonBlocks,
     workedExamples,
     practiceSets,
@@ -5191,7 +5256,7 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildC10Question(entry, id, entryIndex, questionIndex);
   }
 
-  if (entry.chapterCode === "R1") {
+  if (entry.chapterCode.startsWith("R1")) {
     return buildR1Question(entry, id, entryIndex, questionIndex);
   }
 
@@ -7509,6 +7574,7 @@ function c10Step({
 function r1Latex({
   acceptedLatex,
   entry,
+  hints,
   promptLatex,
   promptMarkdown,
   solutionLatex,
@@ -7516,14 +7582,14 @@ function r1Latex({
 }) {
   return {
     kind: "free-form-latex",
-    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptMarkdown: r1PromptText(promptMarkdown),
     promptLatex,
     validation: {
       kind: "latex",
       acceptedLatex,
       requireEquivalentExpression: false
     },
-    hints: r1Hints(entry),
+    hints: hints ?? r1Hints(entry),
     solutionMarkdown,
     solutionLatex
   };
@@ -7532,6 +7598,7 @@ function r1Latex({
 function r1Numeric({
   entry,
   expected,
+  hints,
   promptLatex,
   promptMarkdown,
   solutionLatex,
@@ -7539,14 +7606,14 @@ function r1Numeric({
 }) {
   return {
     kind: "numeric",
-    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptMarkdown: r1PromptText(promptMarkdown),
     promptLatex,
     validation: {
       kind: "numeric",
       expected,
       tolerance: 0.001
     },
-    hints: r1Hints(entry),
+    hints: hints ?? r1Hints(entry),
     solutionMarkdown,
     solutionLatex
   };
@@ -7556,6 +7623,7 @@ function r1Mcq({
   correctMarkdown,
   distractors,
   entry,
+  hints,
   id,
   promptLatex,
   promptMarkdown,
@@ -7566,7 +7634,7 @@ function r1Mcq({
   const correctOptionId = `${optionBase}-a`;
   return {
     kind: "mcq",
-    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptMarkdown: r1PromptText(promptMarkdown),
     promptLatex,
     options: [
       {
@@ -7589,7 +7657,7 @@ function r1Mcq({
       kind: "mcq",
       correctOptionIds: [correctOptionId]
     },
-    hints: r1Hints(entry),
+    hints: hints ?? r1Hints(entry),
     solutionMarkdown,
     solutionLatex
   };
@@ -7597,6 +7665,7 @@ function r1Mcq({
 
 function r1Step({
   entry,
+  hints,
   promptLatex,
   promptMarkdown,
   solutionLatex,
@@ -7605,7 +7674,7 @@ function r1Step({
 }) {
   return {
     kind: "step-derivation",
-    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptMarkdown: r1PromptText(promptMarkdown),
     promptLatex,
     validation: {
       kind: "step-derivation",
@@ -7619,126 +7688,225 @@ function r1Step({
         hintMarkdown: step.hintMarkdown
       }))
     },
-    hints: r1Hints(entry),
+    hints: hints ?? r1Hints(entry),
     solutionMarkdown,
     solutionLatex
   };
+}
+
+// Revision prompts already carry full context in their own copy, so no
+// inventory-code prefix is needed. The lesson title is already shown in the
+// surrounding UI; prefixing every prompt with "R1-Q:" is noise to a student.
+function r1PromptText(promptMarkdown) {
+  return promptMarkdown;
 }
 
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
 
+// Tier contract: [0] structural framework, [1] procedural next step,
+// [2] guided resolution. The lesson runner reveals these in order.
+function hintLadder(structural, procedural, guided) {
+  return [structural, procedural, guided];
+}
+
 function a1Hints(entry) {
-  return [
-    `Use the A1 method from ${entry.section}: write the vector, line, or plane setup before simplifying.`,
-    "Check dimension, direction, and component order before submitting."
-  ];
+  return hintLadder(
+    `Identify the vector object in ${entry.section}: a position vector, a direction, a line, or a plane - and whether it lives in R^2 or R^3.`,
+    `Write the geometric picture and the R^n component form together, then apply the operation (sum, scalar multiple, dot product) one component at a time.`,
+    `Follow the worked example: set up the components, run the operation on each, and state the result as a vector or scalar. Type vectors as <1,-2,3> and check the preview.`
+  );
 }
 
 function a2Hints(entry) {
-  return [
-    `Use the A2 method from ${entry.section}: choose dot, projection, cross, scalar triple product, or normal-vector form first.`,
-    "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
-  ];
+  return hintLadder(
+    `Decide which geometric tool ${entry.section} needs: dot product, projection, cross product, scalar triple product, or a normal-vector equation.`,
+    `Write that tool's formula with the given vectors substituted in, tracking whether the result is a scalar, vector, length, area, or volume.`,
+    `Compute it as the worked example does, then sanity-check the type and sign of the answer. Type vectors and equations in Maple-style input and check the preview.`
+  );
 }
 
 function a3Hints(entry) {
-  return [
-    `Use the A3 method from ${entry.section}: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.`,
-    "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
-  ];
+  return hintLadder(
+    `Choose the representation that fits ${entry.section}: Cartesian a+bi, modulus-argument (polar) form, or an Argand-plane picture.`,
+    `Convert to that form first, then apply the operation - multiply moduli and add arguments for products, or collect real and imaginary parts for sums.`,
+    `Work through like the example and convert back to the form the question asks for. Type complex answers in Maple-style input such as 2*exp(i*pi/3) and check the preview.`
+  );
 }
 
 function a4Hints(entry) {
-  return [
-    `Use the A4 method from ${entry.section}: form the system or augmented matrix, row-reduce carefully, then classify before solving.`,
-    "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
-  ];
+  return hintLadder(
+    `Recognise ${entry.section} as a linear-system question: write the system as an augmented matrix before doing anything else.`,
+    `Row-reduce one operation at a time toward row-echelon form; name each operation (e.g. R2 -> R2 - 2R1) and keep the rows aligned.`,
+    `Once in echelon form, back-substitute, then classify the system as unique, infinite, or inconsistent. Type matrices in Maple-style columns such as <<1,3>|<1,2>> and check the preview.`
+  );
 }
 
 function a5Hints(entry) {
-  return [
-    `Use the A5 method from ${entry.section}: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.`,
-    "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
-  ];
+  return hintLadder(
+    `Check the matrix dimensions first, then choose the operation ${entry.section} needs: product, transpose, determinant, or inverse.`,
+    `Apply that operation's rule carefully; for a 2x2 inverse, write the adjugate and the determinant separately before combining them.`,
+    `Finish the computation and divide by the determinant wherever an inverse is involved. Type matrices in Maple-style columns such as <<1,3>|<1,2>> and check the preview.`
+  );
 }
 
 function c1Hints(entry) {
-  return [
-    `Use the C1 method from ${entry.section}: check the domain first, then apply the algebra, graph, trig, or continuity rule.`,
-    "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
-  ];
+  return hintLadder(
+    `Identify what ${entry.section} is testing: set/interval notation, an inequality, or a function's domain and range.`,
+    `Translate the statement precisely - inequality signs map to bracket types, and domain restrictions come from roots, denominators, and logs.`,
+    `Solve and write the result in the requested form (interval, set-builder, or formula). Type the answer in Maple-style input and check the preview.`
+  );
 }
 
 function c2Hints(entry) {
-  return [
-    `Use the C2 method from ${entry.section}: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.`,
-    "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
-  ];
+  return hintLadder(
+    `Classify the limit in ${entry.section}: a finite point, a one-sided approach, or x -> infinity, and whether it is an indeterminate form (0/0, inf-inf, inf/inf).`,
+    `If it is indeterminate, transform before evaluating: factor and cancel, divide by the dominant power, rationalise a root difference, or bound it for the pinching theorem.`,
+    `Apply the limit laws to the transformed expression and evaluate each piece to get L. Type limits in Maple-style input and show the approach direction for one-sided limits.`
+  );
 }
 
 function c3Hints(entry) {
-  return [
-    `Use the C3 method from ${entry.section}: check continuity and interval hypotheses before naming the theorem.`,
-    "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
-  ];
+  return hintLadder(
+    `Before naming a theorem in ${entry.section}, check its hypotheses: is the function continuous, and is the interval the closed [a,b] the theorem requires?`,
+    `For a join point, test continuity directly - the left limit, the value, and the right limit must all agree.`,
+    `State the conclusion the verified theorem gives (IVT, EVT, or MVT), explicit about every precondition. Type interval and theorem statements in Maple-style input and check the preview.`
+  );
 }
 
 function c4Hints(entry) {
-  return [
-    `Use the C4 method from ${entry.section}: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.`,
-    "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
-  ];
+  return hintLadder(
+    `For ${entry.section}, decide which derivative tool the question needs: first principles (the difference quotient), a rule (product/quotient/chain), implicit differentiation, or a rate of change.`,
+    `Write that tool's formula with this question's functions substituted in before simplifying - keep every factor and sign visible.`,
+    `Work the matching example's steps: set up the quotient or rule, simplify the algebra, then isolate the derivative or target variable. Type the result in Maple-style input and check the preview.`
+  );
 }
 
 function c5Hints(entry) {
-  return [
-    `Use the C5 method from ${entry.section}: check the theorem hypotheses before using derivative information.`,
-    "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
-  ];
+  return hintLadder(
+    `In ${entry.section}, check the theorem hypotheses first - continuity, a closed interval, and differentiability - before using any derivative information.`,
+    `Set up the relevant condition: f'(c)=0 for extrema, the MVT secant-slope equation, or the L'Hopital rewrite for an indeterminate limit.`,
+    `Solve for the point or value and classify it, stating the interval used. Type theorem statements, extrema, and limits in Maple-style input and check the preview.`
+  );
 }
 
 function c6Hints(entry) {
-  return [
-    `Use the C6 method from ${entry.section}: check one-to-one behaviour, domain, and range before writing an inverse.`,
-    "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
-  ];
+  return hintLadder(
+    `For ${entry.section}, confirm the function is one-to-one on the stated domain before attempting an inverse.`,
+    `Swap x and y and solve, or use the inverse-derivative rule (f^-1)'(y)=1/f'(x); track the domain and range as they swap.`,
+    `Write the inverse and its domain explicitly, distinguishing inverse notation from a reciprocal. Type inverse formulae in Maple-style input and check the preview.`
+  );
 }
 
 function c7Hints(entry) {
-  return [
-    `Use the C7 method from ${entry.section}: identify the coordinate representation before choosing asymptote, parameter, or polar tools.`,
-    "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
-  ];
+  return hintLadder(
+    `In ${entry.section}, identify the coordinate representation: an explicit y=f(x), a parametric pair, or a polar curve.`,
+    `Extract the sketch features in order - domain, intercepts, asymptotes, stationary points, then concavity.`,
+    `Assemble the features into the sketch or the requested feature value. Type asymptotes, derivatives, and conversions in Maple-style input and check the preview.`
+  );
 }
 
 function c8Hints(entry) {
-  return [
-    `Use the C8 method from ${entry.section}: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.`,
-    "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
-  ];
+  return hintLadder(
+    `Classify the ${entry.section} task: a Riemann sum, an area interpretation, an FTC evaluation, an integration technique, or a convergence test.`,
+    `Set up the matching machinery - choose a substitution, split into parts, or write the comparison; keep the differential and limits attached.`,
+    `Evaluate and finish in the right form: a definite value, or an antiderivative with + C. Type integrals in Maple-style input and check the preview.`
+  );
 }
 
 function c9Hints(entry) {
-  return [
-    `Use the C9 method from ${entry.section}: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.`,
-    "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
-  ];
+  return hintLadder(
+    `For ${entry.section}, rewrite the expression in terms of natural ln and exp before differentiating, integrating, or taking a limit.`,
+    `Apply the log laws or logarithmic differentiation; for an indeterminate power, take ln of both sides first.`,
+    `Carry the rewrite through and convert back to the requested base. Type log/exp answers in Maple-style input, watching bases and absolute values, and check the preview.`
+  );
 }
 
 function c10Hints(entry) {
-  return [
-    `Use the C10 method from ${entry.section}: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.`,
-    "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
-  ];
+  return hintLadder(
+    `In ${entry.section}, start from the exponential definitions of sinh and cosh, or the identity cosh^2 x - sinh^2 x = 1.`,
+    `Apply the matching rule - a hyperbolic derivative/integral from the table, or an inverse-hyperbolic logarithmic form.`,
+    `Simplify to the requested form and check operator names, signs, and inverse domains. Type hyperbolic answers in Maple-style input and check the preview.`
+  );
 }
 
 function r1Hints(entry) {
-  return [
-    `Use the R1 revision method for ${entry.code}: identify the underlying algebra or calculus skill before trying to match an answer.`,
-    "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
-  ];
+  const hints = {
+    "R1-Q": [
+      "Move everything to one side and find the boundary points where the expression is zero.",
+      "Build a sign chart over the intervals cut by those boundary points.",
+      "Use open endpoints for strict inequalities; boundary points are not automatically included."
+    ],
+    "R2-Q": [
+      "Turn each exact trig value into a right-triangle side ratio before using identities.",
+      "Choose the compound-angle identity that exactly matches the requested angle.",
+      "Keep fractions exact; do not round an exact trigonometric answer."
+    ],
+    "R3-Q": [
+      "Check domains first, especially square roots and denominators.",
+      "For composition, feed the whole output of the inner function into the outer function.",
+      "Simplify only after the substitution is structurally correct."
+    ],
+    "R4-Q": [
+      "If substitution gives 0/0, factor before deciding the limit.",
+      "Cancel common factors only for nearby values, then evaluate the simplified expression.",
+      "A removable hole can still have a finite two-sided limit."
+    ],
+    "R5-Q": [
+      "Classify the derivative rule first: product, quotient, chain, or a basic rule.",
+      "Write the full rule before substituting derivatives.",
+      "State any domain restriction that the derivative inherits from the original expression."
+    ],
+    "R6-Q": [
+      "Differentiate first, then evaluate the slope at the contact point.",
+      "The normal slope is the negative reciprocal of the tangent slope.",
+      "Use point-slope form for both lines so the shared point is not lost."
+    ],
+    "R7-Q": [
+      "Stationary points start with solving f'(x)=0.",
+      "Evaluate f(x) at the candidate x-values to get full coordinates.",
+      "Use the sign of f' on each side to classify maximum or minimum."
+    ],
+    "R8-Q": [
+      "Integrate term by term and include + C immediately.",
+      "Use the given point or value condition to solve for C.",
+      "Substitute the value back into your final function to check the constant."
+    ],
+    "R9-Q": [
+      "Choose u as the inside expression whose derivative is also visible in the integrand.",
+      "Convert dx and any matching factor into du, including the scale factor.",
+      "After integrating in u, substitute the original expression back."
+    ],
+    "R10-Q": [
+      "Decide whether the area is simply $\\int f$ or whether $\\int |f|$ is required — check the sign of $f$ on the interval first.",
+      "For a volume of revolution about the $x$-axis, use $V = \\pi\\int_a^b f(x)^2\\,dx$. Don't forget the $\\pi$.",
+      "Evaluate the definite integral by computing $F(\\text{upper}) - F(\\text{lower})$ — the constant of integration cancels."
+    ],
+    "R11-Q": [
+      "Check log domains before applying any log law.",
+      "Use power, product, and quotient laws only on positive log arguments.",
+      "After solving, test the answer against the original domain."
+    ],
+    "R12-Q": [
+      "For division by x-a, the remainder is p(a).",
+      "Substitute the a-value directly; polynomial long division is unnecessary.",
+      "If p(a)=0 then x-a is a factor; otherwise the remainder is p(a)."
+    ],
+    "R13-Q": [
+      "Identify n and use the nth row of Pascal's triangle or binomial coefficients.",
+      "Let the first term's power decrease while the second term's power increases.",
+      "Check that every term has total degree n."
+    ]
+  };
+
+  return hintLadder(
+    ...(hints[entry.code] ?? [
+      "Classify the revision topic before calculating.",
+      "Write the relevant rule or setup explicitly.",
+      "Check the final answer against the original conditions."
+    ])
+  );
 }
 
 function sectionOrder(sectionCode) {
@@ -7872,12 +8040,15 @@ function promptFor(entry, kind, questionIndex) {
 }
 
 function hintsFor(entry, kind) {
-  return [
-    `Use the ${entry.contentType} role and the section ${entry.section}.`,
+  return hintLadder(
+    `Identify the concept this ${entry.contentType} tests in ${entry.section}, and the definitions or hypotheses it depends on.`,
     kind === "mcq"
-      ? "Reject any option that skips hypotheses or notation."
-      : "Write the formal object first, then simplify or compute."
-  ];
+      ? "Eliminate every option that drops a hypothesis, mis-states notation, or skips a required interval."
+      : "Write the formal object the question asks for, substitute the given values, then simplify step by step.",
+    kind === "mcq"
+      ? "Re-read the surviving option against the definition word for word - the correct choice keeps every condition and quantifier intact."
+      : "Carry the working to the end and isolate the target quantity. Type the answer in Maple-style input and check the preview."
+  );
 }
 
 function numericAnswerFor(entry, questionIndex) {
@@ -8096,7 +8267,7 @@ function buildWidgetChallenges(chapters, topicIdByCode) {
       ])
     ].filter((widgetKey) => widgetKey !== "active-recall");
 
-    if (chapter.code === "R1") {
+    if (chapter.code.startsWith("R1")) {
       keys.unshift("revision-gauntlet");
     }
 
@@ -8185,6 +8356,9 @@ function buildChapterBundles(records) {
     return {
       chapter,
       topic,
+      subLessons: records.subLessons.filter(
+        (subLesson) => subLesson.chapterCode === chapter.code
+      ),
       subTopics: records.subTopics.filter((subTopic) => subTopic.topicId === topic?.id),
       lessonBlocks: records.lessonBlocks.filter(
         (lesson) => lesson.topicId === topic?.id
@@ -8360,11 +8534,11 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.authoredQuestionCount === entry.questionCount
     ).length,
     r1AuthoredLeaves: qualityEntries.filter(
-      (entry) => entry.chapterCode === "R1" && entry.authoredOverlay
+      (entry) => entry.chapterCode.startsWith("R1") && entry.authoredOverlay
     ).length,
     r1AuthoredQuestionLeaves: qualityEntries.filter(
       (entry) =>
-        entry.chapterCode === "R1" &&
+        entry.chapterCode.startsWith("R1") &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
     generatedBossQuestions,
@@ -8534,7 +8708,7 @@ function renderCourseShellIndex(records) {
     passingScorePercent: fight.passingScorePercent
   }));
 
-  return `import type { Chapter, Topic } from "./types";
+  return `import type { Chapter, SubLesson, Topic } from "./types";
 
 export interface BossFightIndexEntry {
   id: string;
@@ -8550,6 +8724,8 @@ export interface BossFightIndexEntry {
 export const fullCourseChapters: Chapter[] = ${json(records.chapters)};
 
 export const fullCourseTopics: Topic[] = ${json(records.topics)};
+
+export const fullCourseSubLessons: SubLesson[] = ${json(records.subLessons)};
 
 export const fullCourseBossFightIndex: BossFightIndexEntry[] = ${json(bossFightIndex)};
 `;
@@ -8635,6 +8811,11 @@ function authoredOverlayFor(entry) {
 function beginnerLessonBody(entry, authoredBody) {
   const profile = chapterProfile(entry.chapterCode);
   const baseBody = (authoredBody ?? lessonBody(entry)).trim();
+
+  if (entry.chapterCode === "R1") {
+    return revisionLessonBody(entry, baseBody);
+  }
+
   return [
     `What this means:\n${baseBody}`,
     `Why this matters:\n${chapterPurpose(entry.chapterCode)}`,
@@ -8643,6 +8824,350 @@ function beginnerLessonBody(entry, authoredBody) {
     `Common trap:\n${profile.trap}`,
     `Before you practise:\nSay the idea back in plain English, write the formal anchor ${renderableAnchor(profile.formalAnchor)}, then try the worked example without looking at the solution steps.`
   ].join("\n\n");
+}
+
+function revisionLessonBody(entry, authoredBody) {
+  const guide = revisionTeachingGuide(entry);
+  return [
+    `What this means:\n${authoredBody}\n\n${guide.firstTimeAnchor}`,
+    `Why this matters:\n${guide.why}`,
+    `How to use it:\n${guide.method}`,
+    `Small example to anchor it:\n${guide.example}`,
+    `Common trap:\n${guide.trap}`,
+    `Before you practise:\n${guide.before}`
+  ].join("\n\n");
+}
+
+// Resolve the ELI5 body for any leaf: revision keeps its hand-authored guide;
+// every Algebra/Calculus sub-lesson pulls the authored ELI5 keyed by sectionCode.
+function eli5BodyFor(entry) {
+  if (entry.chapterCode === "R1") {
+    return revisionEli5Body(entry);
+  }
+  return eli5MarkdownFor(entry.sectionCode);
+}
+
+function revisionEli5Body(entry) {
+  const guide = revisionEli5Guide(entry);
+  return [
+    `What this means:\n${guide.what}`,
+    `Why this matters:\n${guide.why}`,
+    `How to use it:\n${guide.how}`,
+    `Small example to anchor it:\n${guide.example}`,
+    `Common trap:\n${guide.trap}`,
+    `Before you practise:\n${guide.before}`
+  ].join("\n\n");
+}
+
+function revisionEli5Guide(entry) {
+  const guides = {
+    "R1-Q": {
+      what: "Imagine the number line as a long hallway. An inequality tells you which parts of the hallway you are allowed to stand in. An absolute value like $|x-a|$ is just the distance between $x$ and the point $a$ — it does not care whether you walked left or right, so $|x-a|<\\delta$ means \"stay within $\\delta$ steps of $a$\", which is the open interval from $a-\\delta$ to $a+\\delta$. For a product inequality like $x(x-1)>0$, the important places are where the product becomes zero: $x=0$ and $x=1$. Those are like doors splitting the hallway into rooms, and inside each room the product cannot change sign — so one test value per room is enough.",
+      why: "This matters because almost every later topic depends on knowing which numbers are allowed: the domain of $\\sqrt{f(x)}$ needs $f(x)\\ge 0$, the domain of $1/f(x)$ needs $f(x)\\ne 0$, $\\ln f(x)$ needs $f(x)>0$. Optimisation, limits, and graph sketching all begin with one of those inequality conditions.",
+      how: "First, move everything to one side so the comparison is against zero. Second, find the boundary points: where the expression is zero (and, for a fraction, where the denominator is zero). Third, split the number line at those boundaries. Fourth, test one easy value in each interval and write down its sign. Last, keep only the intervals whose sign matches the inequality, with round brackets at any excluded boundary and square brackets at any included one.",
+      example:
+        "For $x(x-1)>0$, the boundary points are $0$ and $1$. Testing $-1$ gives $(-)(-)=+$, testing $\\tfrac12$ gives $(+)(-)=-$, and testing $2$ gives $(+)(+)=+$. Keep the $+$ intervals and exclude the boundaries (strict inequality): $(-\\infty,0)\\cup(1,\\infty)$.",
+      trap: "Two common mistakes ruin the procedure. First, multiplying both sides by something whose sign you do not know — if it is negative, the inequality direction flips. Second, including boundary points by reflex — strict inequalities exclude them, and a denominator zero is excluded no matter what the operator says.",
+      before:
+        "Out loud, name the boundary points, name the intervals they create, and decide in advance whether each boundary is included (square bracket) or excluded (round bracket) before you touch the sign test."
+    },
+    "R2-Q": {
+      what: "Picture a point moving around a circle of radius $1$. As the point rotates by angle $\\theta$, its horizontal position is $\\cos\\theta$ and its vertical position is $\\sin\\theta$. That is the *whole definition* — every other identity in this section is just a rule for how those two coordinates relate when you change the angle. When a question hands you a ratio like $\\sin A=3/5$, it is secretly handing you a right triangle (opposite $3$, hypotenuse $5$, so adjacent $4$ by Pythagoras), and that triangle lets you read off every other ratio. The compound-angle rule then lets you combine two angles without having to draw or measure the big angle directly: $\\sin(A+B)$ is built from $\\sin A, \\cos A, \\sin B, \\cos B$ — four small triangle facts.",
+      why: "This matters because exact trig values appear inside every later calculus topic — limits with $\\sin/x$, derivatives of $\\sin(\\text{stuff})$, integrals via trig substitution — and again in vectors, complex numbers (Euler's formula), and any wave or periodic model. Decimal approximations from a calculator silently lose accuracy across long calculations.",
+      how: "First, draw the reference triangle for each given trig ratio so you can read every ratio off it. Second, decide whether the target is a compound angle (use sum/difference formulas), a double angle (use $\\sin 2A$ or one of the three $\\cos 2A$ forms), an amplitude/period question ($|A|$ for amplitude, $2\\pi/|B|$ for period), or a single-sine collapse ($R=\\sqrt{a^2+b^2}$). Third, write the identity *before* substituting. Last, keep fractions and surds exact — convert to decimals only as a sanity check.",
+      example:
+        "If $\\sin A=3/5$, the triangle is $3$-$4$-$5$, so $\\cos A=4/5$. If $\\tan B=12/5$, the triangle is $5$-$12$-$13$, so $\\sin B=12/13$ and $\\cos B=5/13$. Then the identity gives $\\sin(A+B)=63/65$.",
+      trap: "Do not swap sine and cosine sides. Sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent.",
+      before:
+        "Point to each triangle side and name the ratio before putting numbers into the compound-angle formula."
+    },
+    "R3-Q": {
+      what: "A function is like a little machine. You put a number in, it does something, and a new number comes out. The domain is the list of numbers the machine can safely accept. A square-root machine refuses negative inputs, a fraction machine refuses a zero denominator, and a log machine refuses zero or negative inputs. Composition means connecting two machines: the first machine's output becomes the second machine's input. So $g(f(x))$ means do $f$ first, then feed that whole result into $g$.",
+      why: "This matters because bigger formulas are built from smaller functions. If you know which machine happens first, you can simplify without losing the domain rules.",
+      how: "First, check whether any input values are forbidden. Second, identify the inner function. Third, place the entire inner function inside the outer function. Fourth, simplify only after the substitution is correct.",
+      example:
+        "If $f(x)=x+5$ and $g(x)=x^2-3$, then $g(f(x))$ means replace the input of $g$ by $x+5$. That gives $(x+5)^2-3$, which expands to $x^2+10x+22$.",
+      trap: "Do not only substitute part of the inner function. The whole output $x+5$ must be squared, not just the $x$.",
+      before:
+        "Say the order in words: first $f$, then $g$. Then write the substitution with brackets."
+    },
+    "R4-Q": {
+      what: "A limit asks where the graph is heading as you get close to a point. It is like walking toward a doorway and asking what height the floor is approaching, even if one tile at the doorway is missing. When direct substitution gives $0/0$, the function is telling you there may be a removable hole. You are not finished. You factor the expression, cancel the common factor for nearby values, and then look again. The cancelled expression shows the height the graph is aiming for.",
+      why: "This matters because limits are the doorway into derivatives and continuity. You need to know whether a problem has a real wall, an infinite blow-up, or just a small removable hole.",
+      how: "First, try substitution. If it gives a normal number, you are done. If it gives $0/0$, factor numerator and denominator. Cancel a common factor only for the limit calculation. Then substitute into the simpler expression.",
+      example:
+        "For $\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}$, the denominator factors as $(x-2)(x-3)$. After cancelling $x-2$, nearby values behave like $1/(x-3)$. At $x=2$, that gives $-1$.",
+      trap: "Do not say the limit is zero just because the top becomes zero. The denominator also becomes zero, so the shape must be simplified first.",
+      before:
+        "Ask: is this a normal substitution, a hole, or a blow-up? Then choose the matching move."
+    },
+    "R5-Q": {
+      what: "A derivative tells how fast something is changing right now. Think of a speedometer, but for any curve. The main job is to recognise how the formula is built. If two pieces are multiplied, like $x\\ln x$, use the product rule. The product rule says each piece gets a turn changing while the other piece stays still. If one function is inside another, use the chain rule. The rules are not random tricks; they are shortcuts for the same slope idea.",
+      why: "This matters because derivatives measure velocity, growth, gradients, and turning points. Later problems depend on choosing the correct rule quickly.",
+      how: "First, name the structure: product, quotient, chain, or basic rule. Second, write the rule before doing arithmetic. Third, compute each small derivative. Fourth, substitute into the rule and simplify.",
+      example:
+        "For $h(x)=x\\ln x$, let $u=x$ and $v=\\ln x$. The product rule gives $h'(x)=1\\cdot\\ln x+x\\cdot(1/x)$. That simplifies to $1+\\ln x$.",
+      trap: "Do not differentiate $x\\ln x$ by differentiating each piece and multiplying the results. Products need $u'v+uv'$, not $u'v'$.",
+      before:
+        "Circle the operation joining the main pieces. That operation tells you which derivative rule to use."
+    },
+    "R6-Q": {
+      what: "A tangent line is the straight line that just touches the curve and follows its direction at one point. Imagine a tiny car driving on the curve; the tangent is the direction the car is facing. A normal line is a line through the same point but turned exactly sideways, making a right angle with the tangent. To find either line, you need the same two ingredients every line needs: a point and a slope. The derivative gives the tangent slope, and the normal slope is the negative reciprocal.",
+      why: "This matters because tangent and normal lines describe local behaviour. They are used in approximations, geometry, optics, and surface direction problems.",
+      how: "First, differentiate the curve. Second, plug in the contact $x$ value to get the tangent slope. Third, use the given point in point-slope form. Fourth, flip the tangent slope into the negative reciprocal for the normal line.",
+      example:
+        "For $y=4x+1/x$ at $(1,5)$, the derivative is $4-1/x^2$. At $x=1$, the tangent slope is $3$. So the tangent is $y-5=3(x-1)$, and the normal uses slope $-1/3$.",
+      trap: "Do not use the $y$ value as the slope. The slope comes from the derivative, not from the coordinate itself.",
+      before:
+        "Write point plus slope for each line: tangent uses $m_T$, normal uses $m_N=-1/m_T$."
+    },
+    "R7-Q": {
+      what: "A stationary point is a place where the curve is flat for a moment. Imagine walking over a hill. At the very top, your path stops rising and starts falling. At the bottom of a valley, it stops falling and starts rising. The derivative measures rising or falling, so a flat moment has derivative zero. But zero only finds candidates. To decide maximum or minimum, check the derivative signs around the point.",
+      why: "This matters because optimisation is about finding peaks and valleys. Many real problems ask for the biggest, smallest, fastest, cheapest, or most efficient value.",
+      how: "First, differentiate. Second, solve $f'(x)=0$. Third, plug those $x$ values into the original function to get coordinates. Fourth, test the sign of $f'$ before and after each point.",
+      example:
+        "For $y=2x^3-9x^2+12x-3$, the derivative factors as $6(x-1)(x-2)$. So $x=1$ and $x=2$ are stationary. The sign changes from positive to negative at $1$, so $(1,2)$ is a maximum. It changes from negative to positive at $2$, so $(2,1)$ is a minimum.",
+      trap: "Do not stop after solving $f'(x)=0$. That gives x-values only, and you still need coordinates and classification.",
+      before:
+        "Make a tiny sign chart for $f'$ and read it like motion: up, down, or up again."
+    },
+    "R8-Q": {
+      what: "Integration is like putting small pieces back together. If differentiation takes a function apart into its rate of change, integration rebuilds the original family of functions. The important word is family. When you integrate, you always add $+C$ because many functions can have the same derivative. A single known value, like $f(2)=3$, chooses the one function in the family that fits the problem.",
+      why: "This matters because integration recovers totals from rates: distance from velocity, amount from flow, and position from acceleration.",
+      how: "First, integrate every term. Second, write $+C$ immediately. Third, use the given point or value condition. Fourth, solve for $C$. Fifth, write the final function and check it by substituting the known value.",
+      example:
+        "If $f'(x)=3x^2-2x+1$, then $f(x)=x^3-x^2+x+C$. Using $f(2)=3$ gives $8-4+2+C=3$, so $C=-3$. The function is $x^3-x^2+x-3$.",
+      trap: "Do not forget $+C$. Without it, you only found one possible antiderivative, and it may not pass through the required point.",
+      before:
+        "After integrating, pause and ask: what information in the question tells me $C$?"
+    },
+    "R9-Q": {
+      what: "Substitution is a way to rename the messy inside part of an integral. It is like saying, this long expression is annoying, so I will call it $u$ for a while. But you must also change the measuring piece $dx$. That is what $du$ does. If $u=x^3+1$, then $du=3x^2\\,dx$. The extra factor tells you how much the measuring scale changed. Once everything is in $u$, the integral usually becomes a basic power rule.",
+      why: "This matters because many integrals are chain-rule derivatives in reverse. Substitution is the tool that reveals the simple pattern underneath.",
+      how: "First, choose the inside expression for $u$. Second, differentiate it to find $du$. Third, rewrite the matching $x$ pieces and $dx$ using $du$. Fourth, integrate in $u$. Last, substitute the original expression back.",
+      example:
+        "For $\\int x^2(x^3+1)^5\\,dx$, choose $u=x^3+1$. Since $du=3x^2\\,dx$, we have $x^2\\,dx=du/3$. The integral becomes $\\frac13\\int u^5\\,du$, which gives $\\frac{(x^3+1)^6}{18}+C$.",
+      trap: "Do not change only the bracket to $u$ and leave $dx$ untouched. The differential conversion is part of the substitution.",
+      before:
+        "Check that every part of the old integral has been translated into $u$ before integrating."
+    },
+    "R10-Q": {
+      what: "Area under a curve is like covering the shape with many thin rectangles and adding their areas. More rectangles make the estimate smoother. A definite integral is the perfect version of that adding process. Volume of revolution is similar, but each slice spins around an axis and becomes a thin disc. That is why the formula has $\\pi$ and a squared radius: each slice is a circle.",
+      why: "This matters because integrals measure real sizes: areas of regions, volumes of containers, accumulated work, and total mass.",
+      how: "First, decide the interval. Second, check whether the curve is above or below the axis. Third, set up the definite integral. For volume, square the radius function and multiply by $\\pi$. Fourth, evaluate upper limit minus lower limit.",
+      example:
+        "For the area under $2x^2-1$ from $1$ to $2$, the curve is positive on the whole interval. So the area is $\\int_1^2(2x^2-1)\\,dx=11/3$.",
+      trap: "Do not treat signed area as geometric area if the curve crosses the axis. Split the interval or use absolute value.",
+      before:
+        "Say what the slices look like: rectangles for area, discs or washers for volume."
+    },
+    "R11-Q": {
+      what: "A logarithm asks a simple question: what power do I need? For example, $\\log_2 8=3$ because $2^3=8$. Natural log works the same way, just with base $e$. Log laws are shortcuts for combining exponent questions. Products turn into sums, quotients turn into differences, and powers can move out front. But logs only accept positive inputs, so every log equation starts with a domain check.",
+      why: "This matters because logs turn multiplication and exponential growth into something easier to solve. They appear in growth, decay, pH, sound, finance, and algorithms.",
+      how: "First, check that each log input is positive. Second, use log laws to combine the right pieces. Third, if both sides are logs with the same base, use one-to-one behaviour to compare the insides. Fourth, test the answer in the original equation.",
+      example:
+        "$\\ln x=3\\ln2+2\\ln3$ becomes $\\ln x=\\ln(2^3)+\\ln(3^2)$. Then it becomes $\\ln x=\\ln(72)$, so $x=72$.",
+      trap: "Do not split a sum inside a log. $\\ln(a+b)$ is not $\\ln a+\\ln b$.",
+      before:
+        "Write the domain first. Then write which log law you are using before dropping the logs."
+    },
+    "R12-Q": {
+      what: "The remainder theorem is a shortcut for polynomial division. Imagine a polynomial as a number machine called $p(x)$. If you divide by $x-a$, the remainder is what you get by putting $a$ into the machine: $p(a)$. This works because the division can be written as $p(x)=(x-a)q(x)+r$. When $x=a$, the $(x-a)$ part becomes zero, so the quotient part disappears and only the remainder is left.",
+      why: "This matters because it lets you test factors and remainders quickly without doing long division every time.",
+      how: "First, read the divisor $x-a$ to find the value $a$. Second, substitute $a$ into the polynomial. Third, simplify. If the result is zero, the divisor is a factor. If it is not zero, that result is the remainder.",
+      example:
+        "For $p(x)=x^3-5x^2+10x-6$ divided by $x-2$, use $a=2$. Then $p(2)=8-20+20-6=2$. The remainder is $2$, so $x-2$ is not a factor.",
+      trap: "Do not substitute the wrong sign. Dividing by $x-2$ means use $2$, but dividing by $x+2$ means use $-2$.",
+      before:
+        "Point to the divisor and say the substitution value before evaluating the polynomial."
+    },
+    "R13-Q": {
+      what: "The binomial theorem is a neat way to expand powers like $(x+y)^5$ without multiplying five brackets by hand. Think of five boxes, and each box lets you choose either $x$ or $y$. A term is made by choosing how many boxes give $y$ and how many give $x$. The coefficient counts how many different ways that choice can happen. Pascal's triangle gives those counts in order.",
+      why: "This matters because binomial coefficients appear in algebra, probability, approximations, and counting problems.",
+      how: "First, identify the power $n$. Second, write the row of Pascal's triangle for that power. Third, let the power of the first term count down. Fourth, let the power of the second term count up. Fifth, attach each coefficient to the matching term.",
+      example:
+        "For $(x+y)^5$, the coefficient row is $1,5,10,10,5,1$. The powers of $x$ go $5,4,3,2,1,0$, and the powers of $y$ go $0,1,2,3,4,5$. So the expansion is $x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5$.",
+      trap: "Do not forget the middle coefficients. The powers change smoothly, but the coefficients come from counting choices.",
+      before:
+        "Check every term has total degree $n$. In $(x+y)^5$, every term's powers must add to $5$."
+    }
+  };
+
+  const guide = guides[entry.code];
+  if (guide) {
+    return guide;
+  }
+
+  const standard = revisionTeachingGuide(entry);
+  return {
+    what: standard.firstTimeAnchor,
+    why: standard.why,
+    how: standard.method,
+    example: standard.example,
+    trap: standard.trap,
+    before: standard.before
+  };
+}
+
+function revisionTeachingGuide(entry) {
+  const guides = {
+    "R1-Q": {
+      firstTimeAnchor:
+        "Memory line: boundary points -> split -> test -> keep. That same loop solves polynomial inequalities, rational inequalities, and many absolute-value inequalities once you translate them onto the number line.",
+      why: "Inequalities decide which inputs are allowed and which outputs are valid. They show up as the domains of functions, the regions where limits behave, the constraints in optimisation problems, and the shaded sides of plane sketches — so every later chapter is built on getting this procedure right.",
+      method:
+        "Bring all terms to one side so the inequality compares against zero. Find the boundary points: zeros of the expression (numerator zeros for a fraction) and any points where the expression is undefined (denominator zeros). Split the number line at those boundaries. Test one easy value in each interval and record the sign. Collect the intervals whose sign satisfies the inequality, using round brackets for excluded boundaries (strict inequality, or denominator zeros) and square brackets for included boundaries (non-strict numerator zeros).",
+      example:
+        "On $\\dfrac{x-1}{x+1}<1$, subtract $1$ to get $\\dfrac{x-1}{x+1}-1=\\dfrac{-2}{x+1}<0$. Boundary points: numerator is never zero, denominator is zero at $x=-1$ (always excluded). Test $x=-2$ in $(-\\infty,-1)$: $\\dfrac{-2}{-1}=+2$, not $<0$. Test $x=0$ in $(-1,\\infty)$: $\\dfrac{-2}{1}=-2$, satisfies $<0$. Solution: $(-1,\\infty)$.",
+      trap: "Never multiply both sides of a rational inequality by a denominator whose sign you do not know — if it is negative, the inequality direction silently flips. Combine into a single fraction first, then run the sign chart. The same caution applies to multiplying by any variable expression.",
+      before:
+        "Out loud, name the boundary points, name the intervals they create, and decide in advance whether each boundary is included or excluded based on the operator and whether it came from a numerator or denominator. Only then test signs."
+    },
+    "R2-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: sine and cosine are coordinates on the unit circle, and every identity in R1.2 is just a rule relating those coordinates. If a question gives you one trig ratio, draw the reference triangle — the rest of the ratios fall out by Pythagoras.",
+      why: "Exact trig values, compound and double angles, amplitude/period, and single-sine form are the working vocabulary for limits, derivatives, integrals of trig expressions, complex numbers (Euler's formula), vector geometry (dot products), and any periodic modelling. Getting a wrong sign or losing exactness here corrupts every downstream calculation.",
+      method:
+        "Identify what you have (a ratio, a compound angle, a transformed wave) and what you need. Draw the reference triangle to recover missing ratios. Pick the right identity for the target — compound-angle sum/difference, double-angle, or single-sine form — write it out before substituting. Keep surds and fractions exact through the calculation; only convert to a decimal as a final sanity check, not as the answer.",
+      example:
+        "For $\\cos(\\pi/12)$: rewrite $\\pi/12 = \\pi/4 - \\pi/6$, apply $\\cos(A-B) = \\cos A\\cos B + \\sin A\\sin B$, substitute the exact reference-triangle values $\\cos(\\pi/4)=\\sin(\\pi/4)=\\tfrac{\\sqrt2}{2}$, $\\cos(\\pi/6)=\\tfrac{\\sqrt3}{2}$, $\\sin(\\pi/6)=\\tfrac12$ to get $\\tfrac{\\sqrt6+\\sqrt2}{4}$.",
+      trap: "Two recurring mistakes: writing $\\sin(A+B)=\\sin A+\\sin B$ (there is no such rule — always use the compound-angle formula); and writing $R=a+b$ in the single-sine form (the correct amplitude is the hypotenuse $R=\\sqrt{a^2+b^2}$). Also: never convert to decimals when the question asks for an exact value.",
+      before:
+        "Out loud, state which identity you will use, name the reference triangle(s) that produce each ratio, and confirm the quadrant of every angle (acute = quadrant I, all ratios positive). Only then substitute."
+    },
+    "R3-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: a function is a rule with a gate on the input. Domain work is solving the gate as an inequality (which is exactly the R1.1 procedure). Composition is feeding the output of one function into the next, *inside-out*, with the inner function's domain restrictions inherited.",
+      why: "Almost every later calculus mistake starts as a function-domain mistake. The domains of derivatives, the intervals where limits are valid, the bounds on integrals, and the regions where graphs are drawn all begin with a square-root, denominator, or logarithm restriction. Get this wrong here and every downstream answer carries the error.",
+      method:
+        "First, list every domain restriction on the original expression: $\\sqrt{u}$ needs $u\\ge 0$, $1/u$ needs $u\\ne 0$, $\\ln u$ needs $u>0$. Second, solve each restriction as an inequality (sign chart). Third, intersect the conditions — every restriction must hold simultaneously. For composition $g(f(x))$, the domain is every $x$ in the domain of $f$ such that $f(x)$ is also in the domain of $g$ — both gates apply.",
+      example:
+        "For $f(x)=\\sqrt{25-x^2}$: the square root requires $25-x^2\\ge 0$, equivalently $x^2\\le 25$, i.e. $-5\\le x\\le 5$. Domain is $[-5,5]$. For composition $g(f(x))$ with $f(x)=x+5$ and $g(x)=x^2-3$: both are polynomials with domain $\\mathbb{R}$, so the composition has domain $\\mathbb{R}$, and $g(f(x))=(x+5)^2-3=x^2+10x+22$.",
+      trap: "Two recurring mistakes. First, simplifying *before* checking the domain — algebraic simplification can silently drop restrictions, e.g. $\\sqrt{x}^2$ simplifies to $x$ but the original required $x\\ge 0$. Second, confusing $f(g(x))$ with $g(f(x))$ — composition is not commutative; the *inner* function is the one written closer to $x$.",
+      before:
+        "Out loud, name every restriction on the original expression, solve each as an inequality, intersect them — only then evaluate or compose."
+    },
+    "R4-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: a limit asks where the function is *heading*, not where it lands. Every rational-function limit starts with direct substitution; if that gives $0/0$, factor and cancel; if it gives $k/0$ ($k\\ne 0$), the function blows up. For limits at infinity, compare degrees instead of factoring.",
+      why: "Rational limits are the doorway to derivatives and continuity. Every derivative is a limit of a difference quotient, and that quotient is built to *deliberately* hit $0/0$ — so cancelling the shared factor cleanly is exactly the skill you need next.",
+      method:
+        "First, always try direct substitution. If it gives a finite number, you are done. If it gives $0/0$, factor numerator and denominator, cancel the shared $(x-a)$ factor (valid because the limit ignores $x=a$), and substitute into the simplified expression. If it gives $k/0$ with $k\\ne 0$, the function has a vertical asymptote and the two-sided limit does not exist. For limits at infinity, compare degrees: lower top $\\to 0$; equal degrees $\\to$ ratio of leading coefficients; higher top $\\to \\pm\\infty$.",
+      example:
+        "For $\\lim_{x\\to 2}\\dfrac{x-2}{x^2-5x+6}$: direct substitution gives $0/0$. Factor the denominator $(x-2)(x-3)$, cancel $(x-2)$, then substitute $x=2$ into $\\dfrac{1}{x-3}$ to get $-1$. The original function is undefined at $x=2$, but the limit at $x=2$ is $-1$.",
+      trap: "Two recurring mistakes. First, reporting $0/0$ as the answer — it is an *indeterminate* flag, not a value. Second, conflating the cancelled expression with the original function: the limit is well-defined at $x=a$ after cancellation, but the original rational expression is still undefined there because of division by zero.",
+      before:
+        "Out loud, name which of the four cases applies (direct substitution, removable hole, vertical asymptote, or limit at infinity) before reaching for any algebra."
+    },
+    "R5-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: differentiation is *rule selection*. Before reaching for any derivative, classify the expression by its outer structure — basic term, sum, product, quotient, or composite — and write the rule name next to it. The actual differentiation is then mechanical.",
+      why: "Derivatives are the engine behind tangent lines, stationary points, optimisation, related rates, and curve sketching — every chapter from R1.6 onward needs them. A wrong rule selection here propagates into every downstream answer, and the most common exam mistake is not arithmetic but a missed chain-rule factor.",
+      method:
+        "First, classify the outer structure of the expression (basic, sum, product, quotient, composite). Second, write the matching rule with placeholders $u$, $v$ before substituting. Third, differentiate each piece — for composites, do not forget to multiply by the inner derivative. Fourth, simplify only after the rule expansion is structurally correct. Often a quotient simplifies to a sum or a product before any rule applies, so try a rewrite first.",
+      example:
+        "For $\\dfrac{d}{dx}(x\\cos 2x)$: outer structure is a *product*, so $(uv)'=u'v+uv'$ with $u=x$, $v=\\cos 2x$. Inner subproblem: $\\cos 2x$ is a *composite*, so $v'=-2\\sin 2x$ (chain rule with inner derivative $2$). Combine: $1\\cdot\\cos 2x + x\\cdot(-2\\sin 2x) = \\cos 2x - 2x\\sin 2x$.",
+      trap: "Three recurring mistakes. First, writing $(uv)' = u'v'$ — the product of derivatives is *not* the derivative of the product. Second, dropping the chain-rule factor — differentiating the outer function while forgetting to multiply by the inner derivative. Third, applying the quotient rule when a rewrite would convert the expression to a sum or a power (e.g. $\\dfrac{x^2+1}{x}$ is just $x+x^{-1}$).",
+      before:
+        "Out loud, name the outer structure (product? composite? sum?), write the rule with placeholders, identify each piece's derivative — only then substitute."
+    },
+    "R6-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: tangent/normal questions are *line-equation* questions in disguise. You only need a point and a slope — the derivative supplies the tangent slope, the negative reciprocal supplies the normal slope, and point-slope form does the rest.",
+      why: "Tangents and normals are the geometric language behind Newton's method, optimisation (stationary points are horizontal tangents), and curve sketching (signs of tangent slopes determine where the curve climbs). The procedure here also doubles as a check that you understand point-slope form, which appears everywhere from physics (free-flight trajectories) to computer graphics (surface normals).",
+      method:
+        "First, verify or compute the contact point $(a, f(a))$. Second, differentiate to get $f'(x)$ and evaluate at $x=a$ to find the tangent slope $m_T$. Third, take the negative reciprocal $m_N = -1/m_T$ for the normal slope (special case: $m_T = 0$ gives a vertical normal $x = a$). Fourth, substitute into point-slope form: $y - f(a) = m(x - a)$. Rearrange to the requested form (slope-intercept or standard).",
+      example:
+        "For $y = 4x + 1/x$ at $(1, 5)$: $y' = 4 - 1/x^2$, so $m_T = 4 - 1 = 3$. Then $m_N = -1/3$. Tangent: $y - 5 = 3(x - 1)$ → $y = 3x + 2$. Normal: $y - 5 = -\\dfrac{1}{3}(x - 1)$ → $x + 3y = 16$.",
+      trap: "Two recurring mistakes. First, using the $y$-value of the point as the tangent slope — the slope is the derivative at $x=a$, not $f(a)$. Second, dropping the minus sign on the normal — $1/m_T$ alone gives the reciprocal, not the negative reciprocal, and the resulting line is *not* perpendicular.",
+      before:
+        "Out loud, write four lines: the contact point, the tangent slope from $f'(a)$, the normal slope $-1/m_T$, and the point-slope equation. Then rearrange to the form the question asks for."
+    },
+    "R7-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: stationary points are roots of $f'(x)$; their *classification* (max/min/inflection) comes from the sign chart of $f'$ around each root. Multiplicity decides whether a root flips the sign — odd flips, even does not.",
+      why: "Stationary points are the engine of optimisation (find the maximum profit, the minimum cost, the largest area) and the skeleton of curve sketching (peaks, troughs, and inflections frame the whole graph). Mis-classifying a stationary inflection as a max/min — or vice versa — produces wrong answers for every optimisation question downstream.",
+      method:
+        "First, differentiate $f$ and factor $f'$ — factoring is what makes everything else easy. Second, solve $f'(x) = 0$ for the stationary $x$-values. Third, build a sign chart for $f'$ across the roots, picking one test value per interval and multiplying factor signs. Fourth, classify each root: $+ \\to -$ is a local maximum, $- \\to +$ is a local minimum, no sign change (even-multiplicity factor) is a stationary inflection. Finally, plug the stationary $x$-values back into $f$ for the $y$-coordinates.",
+      example:
+        "For $y = 2x^3 - 9x^2 + 12x - 3$: $y' = 6(x-1)(x-2)$. Roots at $x = 1, 2$. Sign chart $+, -, +$ gives local max at $(1, 2)$ and local min at $(2, 1)$. For $f'(x) = x^2(2x-1)(x-1)$: roots at $x = 0$ (double), $1/2$, $1$. The squared factor at $0$ doesn't flip sign — stationary inflection. The other two are max ($x = 1/2$) and min ($x = 1$).",
+      trap: "Two recurring mistakes. First, assuming every root of $f'$ is automatically a max or a min — even-multiplicity roots produce stationary inflections, not turning points. Second, skipping the $y$-coordinate computation: a question asking for the stationary *points* needs both coordinates, not just the $x$-values where the derivative vanishes.",
+      before:
+        "Out loud, factor $f'$, list the roots with their multiplicities, predict which roots will flip sign (odd) vs. not (even), and only then build the sign chart."
+    },
+    "R8-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: integration is *reverse differentiation*. Every integration rule is a differentiation rule read backwards. The $+C$ records the family of vertical shifts that all share the same derivative.",
+      why: "Integration reverses rates of change and accumulates quantities — area under a curve, total displacement from velocity, total charge from current, total revenue from a price rate. It is half of all of calculus, and the constant-of-integration trick (initial condition pinning down $C$) is how every real-world recovery problem works.",
+      method:
+        "First, integrate term by term using the reverse power rule $\\int x^n\\,dx = x^{n+1}/(n+1) + C$ (for $n \\ne -1$) and the special-case rules for $1/x$, $e^{ax}$, $\\sin(ax)$, $\\cos(ax)$. Include $+C$ in every indefinite-integral answer. Second, if a starting condition is given, substitute it into the general antiderivative and solve for $C$. Third, for a definite integral, evaluate the antiderivative at both endpoints and subtract — the $C$ cancels.",
+      example:
+        "For $f'(x) = 3x^2 - 2x + 1$ with $f(2) = 3$: integrate to get $f(x) = x^3 - x^2 + x + C$. Plug in $x = 2$: $8 - 4 + 2 + C = 6 + C = 3$, so $C = -3$. Final: $f(x) = x^3 - x^2 + x - 3$.",
+      trap: "Two recurring mistakes. First, dropping $+C$ on an indefinite integral — the answer is then a single function rather than the required family. Second, forgetting the chain-rule correction when integrating $e^{ax}$ or $1/(ax+b)$: the answer divides by the inner coefficient $a$. Always self-check by differentiating your antiderivative.",
+      before:
+        "Out loud, name the integration rule you will use, write the general antiderivative with $+C$, differentiate it mentally to confirm — only then apply any initial condition."
+    },
+    "R9-Q": {
+      firstTimeAnchor:
+        "For a first pass, substitution is the chain rule backwards. The inside expression becomes the new variable, but the differential must change too.",
+      why: "Substitution turns many impossible-looking integrals into a standard power, logarithm, or trig integral.",
+      method:
+        "Choose $u$ as the repeated inside expression, compute $du$, rewrite every remaining factor and limit, integrate in $u$, then substitute back if needed.",
+      example: "For $\\int x^2(x^3+1)^5dx$, choose $u=x^3+1$, so $x^2dx=du/3$.",
+      trap: "Do not change the integrand to $u$ while leaving old x-limits or unmatched x-factors behind.",
+      before:
+        "Check that every symbol in the rewritten integral is in the same variable before integrating."
+    },
+    "R10-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: area and volume questions are *slice* questions. Decide what one thin slice looks like, write its area as a function of position, then integrate that area along the relevant axis. Every formula in R1.10 comes from this one pattern.",
+      why: "These integrals quantify real-world geometric quantities — the area of a cross-section, the volume of a machined part, the capacity of a tank. The disc method also generalises to washers and shells in later chapters, so the slice-and-integrate habit pays off downstream.",
+      method:
+        "First, sketch the region or solid. Second, identify the cross-section: a thin vertical strip of height $f(x)$ (for area) or a thin disc of radius $|f(x)|$ (for volume of revolution about the $x$-axis). Third, write the slice's area as a function of $x$: $f(x)$ for a strip, $\\pi f(x)^2$ for a disc. Fourth, integrate over the interval $[a, b]$. Fifth, if computing geometric area, check whether $f$ crosses the $x$-axis on the interval — if so, split or use $|f|$.",
+      example:
+        "For $y = 2x^2 - 1$ on $[1, 2]$: $f > 0$ throughout (check at endpoints), so the geometric area equals $\\int_1^2 (2x^2-1)\\,dx = [\\tfrac{2x^3}{3} - x]_1^2 = \\tfrac{10}{3} + \\tfrac{1}{3} = \\tfrac{11}{3}$. Rotating $y = x^2 + 1$ on $[0, 1]$ about the $x$-axis: $V = \\pi\\int_0^1 (x^2+1)^2\\,dx = \\pi\\int_0^1 (x^4+2x^2+1)\\,dx = \\tfrac{28\\pi}{15}$.",
+      trap: "Two recurring mistakes. First, treating a signed integral as a geometric area when the curve dips below the $x$-axis — those negative contributions cancel positive ones. Second, forgetting the $\\pi$ on the volume formula or forgetting to *square* the function value (the disc area is $\\pi r^2$, not $\\pi r$).",
+      before:
+        "Out loud, identify the slice (strip or disc), write its area in terms of $f(x)$ and $dx$, name the interval — only then set up the integral."
+    },
+    "R11-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: $\\log_b N = p$ and $b^p = N$ say *exactly* the same thing. Rewriting back and forth between log form and exponential form is the safest first move on any logarithm problem.",
+      why: "Logs and exponentials appear in growth, decay, inverse functions, and integration. Their laws only work inside the correct domain.",
+      method:
+        "Check that every logarithm input is positive, use log laws to combine or separate terms, rewrite as an exponential equation when useful, then solve.",
+      example: "$\\ln x=3\\ln2+2\\ln3$ becomes $\\ln x=\\ln(2^3\\cdot3^2)$, so $x=72$.",
+      trap: "Do not use $\\ln(a+b)=\\ln a+\\ln b$. Log laws work for products, quotients, and powers, not sums.",
+      before:
+        "Write the domain restriction and the log law being used before dropping logarithms."
+    },
+    "R12-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: the remainder when $p(x)$ is divided by $x - a$ is just $p(a)$ — substitute and compute. The corollary (factor theorem): $(x - a)$ is a factor of $p(x)$ exactly when $p(a) = 0$. Use full long division only when the divisor is non-linear or the quotient is required.",
+      why: "Polynomial roots are the gateway to factoring cubics and quartics — which in turn unlock partial fractions, integration by partial fractions, polynomial inequalities, and curve sketching. The factor theorem is also the algorithmic basis for cyclic redundancy checks (CRCs), the error-detection codes behind every network packet.",
+      method:
+        "First, rewrite the divisor in the form $x - a$ to identify $a$ (note: $x + 2$ means $a = -2$). Second, evaluate $p(a)$ by substituting carefully — pay attention to signs on odd powers. Third, if the goal is the remainder, $p(a)$ is the answer. If the goal is to test for a factor, check whether $p(a) = 0$; if yes, $(x - a)$ is a factor and you can long-divide it out to factor $p(x)$.",
+      example:
+        "For division by $x - 2$, $a = 2$. If $p(x) = x^3 - 5x^2 + 10x - 6$, then $p(2) = 8 - 20 + 20 - 6 = 2$ — remainder is $2$, and $(x - 2)$ is not a factor. For $x - 1$: $p(1) = 1 - 5 + 10 - 6 = 0$, so $(x - 1)$ *is* a factor.",
+      trap: "Two recurring mistakes. First, getting the sign of $a$ wrong: the divisor $x + 3$ means $a = -3$, not $a = 3$. Second, computing $p(a)$ carelessly — odd powers of negative numbers stay negative, and sign errors compound through the multiplication.",
+      before:
+        "Out loud, name the value of $a$ from the divisor $x - a$, then evaluate $p(a)$ term by term, watching signs especially on odd powers of negative inputs."
+    },
+    "R13-Q": {
+      firstTimeAnchor:
+        "The single shortcut to remember: $(a + b)^n$ has $n + 1$ terms of the form $\\binom{n}{k} a^{n-k} b^k$, with the power of $a$ falling from $n$ to $0$ while the power of $b$ rises from $0$ to $n$. For small $n$ the coefficients are a row of Pascal's triangle.",
+      why: "The binomial expansion is the foundation for the binomial probability distribution ($P(k \\text{ successes}) = \\binom{n}{k} p^k (1-p)^{n-k}$), the small-$x$ approximation $(1+x)^n \\approx 1 + nx$ used throughout physics and engineering for linearisation, and the algorithmic counting of subsets in combinatorics.",
+      method:
+        "First, choose $n$ and read the row of Pascal's triangle (or compute $\\binom{n}{k}$). Second, pair each coefficient with descending powers of $a$ and ascending powers of $b$. Third, for a *specific term* problem, write the general term $\\binom{n}{k} a^{n-k} b^k$, equate the power of the variable to the target, solve for $k$, and plug back in.",
+      example:
+        "$(x + y)^5$: Pascal row is $1, 5, 10, 10, 5, 1$, giving $x^5 + 5x^4 y + 10 x^3 y^2 + 10 x^2 y^3 + 5 x y^4 + y^5$. For the coefficient of $x^{12}$ in $(2x^3 - 3)^7$: general term is $\\binom{7}{k} (2x^3)^{7-k} (-3)^k$, set $3(7-k) = 12$ to get $k = 3$, then the coefficient is $\\binom{7}{3} \\cdot 16 \\cdot (-27) = -15120$.",
+      trap: "Two recurring mistakes. First, letting both exponents increase in parallel — the two exponents must always *add to $n$*, never to $2n$. Second, dropping the sign on negative coefficients: in $(2x - 3)^n$ the $(-3)^k$ produces alternating signs in the expansion, easy to lose if you're not careful.",
+      before:
+        "Out loud, name $n$, name the row of Pascal's triangle, decide whether the question asks for a full expansion or a specific-power coefficient — and only then start writing terms."
+    }
+  };
+
+  return guides[entry.code] ?? guides["R1-Q"];
 }
 
 function lessonBody(entry) {
@@ -8742,23 +9267,139 @@ function workedSteps(entry) {
 }
 
 function beginnerExamplePrompt(entry, authoredPrompt) {
-  const prompt =
+  // The literal problem statement — no "Goal:" framing wrapper.
+  return (
     authoredPrompt ??
-    `Handle this ${entry.label.toLowerCase() || "study"} task: ${entry.description}`;
-  return `Goal: ${prompt} Read the question for the target object first, then use the steps to see how the method is built.`;
+    `Handle this ${entry.label.toLowerCase() || "study"} task: ${entry.description}`
+  );
 }
 
 function beginnerWorkedSteps(entry, authoredSteps) {
-  const profile = chapterProfile(entry.chapterCode);
-  const coreSteps = authoredSteps ?? workedSteps(entry);
-  return [
-    `Read the problem and identify the chapter idea: ${entry.description}`,
-    `Write the formal anchor before calculating: ${renderableAnchor(profile.formalAnchor)}.`,
-    "Pause before calculating: check dimensions, domains, signs, hypotheses, or endpoints so the method is valid.",
-    ...coreSteps,
-    "Explain the result in one sentence so the calculation is tied back to the original question.",
-    `Check the final line against the common trap: ${profile.trap}`
-  ];
+  if (entry.chapterCode === "R1") {
+    return revisionWorkedSteps(entry, authoredSteps);
+  }
+
+  // Only the literal, rigorous mathematical steps — no generic framing filler.
+  return authoredSteps ?? workedSteps(entry);
+}
+
+function revisionWorkedSteps(entry, authoredSteps) {
+  const steps = {
+    "R1-Q": [
+      "Rewrite the inequality as one expression compared with zero: $x(x-1)>0$.",
+      "Find the boundary points by solving $x(x-1)=0$, so the only possible sign changes are at $x=0$ and $x=1$.",
+      "Split the number line into $(-\\infty,0)$, $(0,1)$, and $(1,\\infty)$.",
+      "Test one point in each interval: at $x=-1$ the product is positive, at $x=\\frac12$ it is negative, and at $x=2$ it is positive.",
+      "Keep the intervals where the product is positive: $(-\\infty,0)$ and $(1,\\infty)$.",
+      "Exclude $0$ and $1$ because the inequality is strict and the product equals zero there."
+    ],
+    "R2-Q": [
+      "From $\\sin A=\\frac35$ and $A$ acute, draw a $3$-$4$-$5$ triangle, so $\\cos A=\\frac45$.",
+      "From $\\tan B=\\frac{12}{5}$ and $B$ acute, draw a $5$-$12$-$13$ triangle, so $\\sin B=\\frac{12}{13}$ and $\\cos B=\\frac5{13}$.",
+      "Choose the identity that matches the target angle: $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$.",
+      "Substitute the exact values: $\\sin(A+B)=\\frac35\\cdot\\frac5{13}+\\frac45\\cdot\\frac{12}{13}$.",
+      "Use the common denominator $65$: $\\frac{15}{65}+\\frac{48}{65}=\\frac{63}{65}$.",
+      "Leave the answer exact; no decimal approximation is needed."
+    ],
+    "R3-Q": [
+      "Identify the inner and outer functions: $f(x)=x+5$ and $g(u)=u^2-3$.",
+      "Composition means put the output of $f$ into the input of $g$: $g(f(x))=(x+5)^2-3$.",
+      "Keep the unexpanded form until the substitution is correct; this avoids dropping the whole square.",
+      "Expand only after composing: $(x+5)^2=x^2+10x+25$.",
+      "Subtract $3$ to finish: $x^2+10x+22$.",
+      "Check that the final expression depends on $x$, not on a new variable $u$."
+    ],
+    "R4-Q": [
+      "Direct substitution gives $\\frac{2-2}{4-10+6}=\\frac00$, so the expression must be simplified first.",
+      "Factor the denominator: $x^2-5x+6=(x-2)(x-3)$.",
+      "For the limit, cancel the common factor away from the hole: $\\frac{x-2}{(x-2)(x-3)}=\\frac1{x-3}$ for $x\\ne2$.",
+      "Remember that cancellation does not repair the original function at $x=2$; it only reveals nearby behaviour.",
+      "Substitute into the simplified expression: $\\frac1{2-3}=-1$.",
+      "State the limit as $-1$ because nearby values approach that height from both sides."
+    ],
+    "R5-Q": [
+      "Classify the expression as a product: $x\\ln x$ is $u(x)v(x)$.",
+      "Write the product rule before differentiating: $(uv)'=u'v+uv'$.",
+      "Use $u=x$, $u'=1$, $v=\\ln x$, and $v'=\\frac1x$.",
+      "Substitute into the rule: $(x\\ln x)'=1\\cdot\\ln x+x\\cdot\\frac1x$.",
+      "Simplify the second term to $1$.",
+      "The derivative is $\\ln x+1$ on the domain $x>0$."
+    ],
+    "R6-Q": [
+      "Differentiate the curve first: if $y=4x+\\frac1x$, then $\\frac{dy}{dx}=4-\\frac1{x^2}$.",
+      "At $x=1$, the given point is $(1,5)$ and the tangent slope is $m_t=4-1=3$.",
+      "The normal is perpendicular to the tangent, so its slope is the negative reciprocal: $m_n=-\\frac13$.",
+      "Use point-slope form for the tangent: $y-5=3(x-1)$, which simplifies to $y=3x+2$.",
+      "Use the same point for the normal: $y-5=-\\frac13(x-1)$.",
+      "Multiply the normal equation by $3$ and rearrange to get $x+3y=16$.",
+      "Check that the slopes multiply to $-1$, confirming the lines are perpendicular."
+    ],
+    "R7-Q": [
+      "Differentiate the function: for $y=2x^3-9x^2+12x-3$, $y'=6x^2-18x+12$.",
+      "Factor the derivative: $y'=6(x-1)(x-2)$.",
+      "Stationary points occur where $y'=0$, so $x=1$ and $x=2$.",
+      "Evaluate the function values: $y(1)=2$ and $y(2)=1$.",
+      "Use a sign chart for $y'$: positive before $1$, negative between $1$ and $2$, positive after $2$.",
+      "Classify $(1,2)$ as a local maximum and $(2,1)$ as a local minimum."
+    ],
+    "R8-Q": [
+      "Recover $f$ by integrating the derivative: $f'(x)=3x^2-2x+1$.",
+      "Integrate term by term: $f(x)=x^3-x^2+x+C$.",
+      "Use the condition $f(2)=3$ to determine the constant.",
+      "Substitute $x=2$: $8-4+2+C=3$.",
+      "Solve $6+C=3$, so $C=-3$.",
+      "Therefore $f(x)=x^3-x^2+x-3$, and checking $f(2)=3$ confirms the constant."
+    ],
+    "R9-Q": [
+      "Choose the inside expression as the substitution: $u=x^3+1$.",
+      "Differentiate it: $du=3x^2\\,dx$.",
+      "Rewrite the matching factor in the integrand: $x^2\\,dx=\\frac13du$.",
+      "Convert the whole integral: $\\int x^2(x^3+1)^5\\,dx=\\frac13\\int u^5\\,du$.",
+      "Integrate in $u$: $\\frac13\\cdot\\frac{u^6}{6}+C=\\frac{u^6}{18}+C$.",
+      "Substitute back: $\\frac{(x^3+1)^6}{18}+C$."
+    ],
+    "R10-Q": [
+      "Check the curve is above the axis on $[1,2]$: $2x^2-1>0$ throughout the interval.",
+      "Area is the definite integral $\\int_1^2 (2x^2-1)\\,dx$.",
+      "Find an antiderivative: $\\int(2x^2-1)\\,dx=\\frac{2x^3}{3}-x$.",
+      "Evaluate at the upper limit: $\\frac{16}{3}-2=\\frac{10}{3}$.",
+      "Evaluate at the lower limit: $\\frac{2}{3}-1=-\\frac13$.",
+      "Subtract lower from upper: $\\frac{10}{3}-\\left(-\\frac13\\right)=\\frac{11}{3}$."
+    ],
+    "R11-Q": [
+      "Check the domain first: $x>0$ is required because the equation contains $\\ln x$.",
+      "Use the power law: $3\\ln2=\\ln(2^3)$ and $2\\ln3=\\ln(3^2)$.",
+      "Combine the right-hand side with the product law: $\\ln(2^3)+\\ln(3^2)=\\ln(2^3\\cdot3^2)$.",
+      "Compute the inside value: $2^3\\cdot3^2=8\\cdot9=72$.",
+      "The equation is now $\\ln x=\\ln72$.",
+      "Because $\\ln$ is one-to-one on positive inputs, $x=72$, and it satisfies the domain condition."
+    ],
+    "R12-Q": [
+      "The divisor $x-2$ tells you to evaluate the polynomial at $x=2$.",
+      "Use the remainder theorem: the remainder on division by $x-a$ is $p(a)$.",
+      "Substitute $2$ into $p(x)=x^3-5x^2+10x-6$.",
+      "Compute $p(2)=8-20+20-6$.",
+      "Simplify to get $p(2)=2$.",
+      "The remainder is $2$, so $x-2$ is not a factor of this polynomial."
+    ],
+    "R13-Q": [
+      "Identify the power: $(x+y)^5$ uses row $n=5$ of Pascal's triangle.",
+      "Write the coefficients in order: $1,5,10,10,5,1$.",
+      "Let the power of $x$ count down from $5$ to $0$.",
+      "Let the power of $y$ count up from $0$ to $5$.",
+      "Pair each coefficient with its matching powers.",
+      "The expansion is $x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5$."
+    ]
+  };
+
+  // Prefer whichever step list is more thorough so that authored rewrites win
+  // when they expand the walkthrough, but the hardcoded six-step fallback is
+  // retained for leaves whose overlay still carries the older terse stub.
+  const fallback = steps[entry.code];
+  if (authoredSteps && fallback) {
+    return authoredSteps.length >= fallback.length ? authoredSteps : fallback;
+  }
+  return authoredSteps ?? fallback ?? workedSteps(entry);
 }
 
 function beginnerExampleConclusion(entry) {
@@ -8958,9 +9599,210 @@ function latexAnchor(entry) {
   return "answer";
 }
 
+function syntaxHintFor(question) {
+  const validation = question.validation;
+  switch (validation.kind) {
+    case "mcq":
+      return "";
+    case "numeric":
+      return "Enter a plain number. Decimals are allowed; do not type units.";
+    case "vector":
+      return "Use Maple angle brackets for vectors, e.g. <1, -2, 3>.";
+    case "matrix":
+      return "Use Maple column syntax for matrices, e.g. <<1,3>|<1,2>>.";
+    case "step-derivation":
+      return "Type each step in calculator syntax: x^2, (a)/(b), sqrt(x), sin(x).";
+    case "latex":
+      return latexSyntaxHint(validation);
+    default:
+      return "";
+  }
+}
+
+// Picks a syntax hint laser-targeted to the mathematical archetype of the
+// expected answer, rather than printing one generic exact-value example.
+function latexSyntaxHint(validation) {
+  const format = validation.answerFormat ?? "expression";
+  const answer = (
+    validation.acceptedLatex?.[0] ??
+    validation.normalizedAnswer ??
+    ""
+  ).trim();
+
+  if (format === "interval" || isIntervalAnswer(answer)) {
+    return "Type using interval notation. Use 'infinity' for ∞ and a capital 'U' for unions, e.g., [-5, 5] or (-infinity, 0) U (1, infinity)";
+  }
+  if (format === "inequality" || isInequalityAnswer(answer)) {
+    return "Write the inequality with a clear variable and relation, e.g., x <= 2 or -4 < x < 2";
+  }
+  if (answer.includes("\\sqrt")) {
+    // A root over an expression that still contains a variable is algebraic;
+    // a root over bare numbers is an exact trigonometric surd.
+    const withoutCommands = answer.replace(/\\[a-zA-Z]+/g, " ");
+    const hasVariable = /[a-zA-Z]/.test(withoutCommands);
+    return hasVariable
+      ? "Type using explicit calculator operators: use * for multiplication and sqrt() for roots, e.g., sqrt(25 - x^2)"
+      : "Type your exact surd expression using explicit operators, e.g., sqrt(3)/2 or (sqrt(6) + sqrt(2))/4";
+  }
+  return "Type the expression in calculator syntax: use * for multiplication, ^ for powers, and / for fractions.";
+}
+
+function isIntervalAnswer(answer) {
+  if (/\\cup/.test(answer) || /\\infty/.test(answer)) {
+    return true;
+  }
+  return (
+    /^[[(].*,.*[\])]$/.test(answer) && !/[<>]/.test(answer) && !/\\le|\\ge/.test(answer)
+  );
+}
+
+function isInequalityAnswer(answer) {
+  return /[<>]/.test(answer) || /\\le|\\ge/.test(answer);
+}
+
+// Explicit per-sub-lesson bespoke simulators (Phase 3). This map grows as each
+// topic family is built; any sub-lesson not yet listed falls through to the
+// keyword heuristics below, so the app stays green while the build is in flight.
+// Declared inside widgetKeyFor to avoid a temporal-dead-zone hazard, since
+// widgetKeyFor runs during module evaluation before a top-level const would
+// initialize.
+function sectionWidgetOverrides() {
+  return {
+    "A1.1": "a1-scalar-vector",
+    "A1.2": "a1-vector-arithmetic",
+    "A1.3": "a1-distance",
+    "A1.4": "a1-lines",
+    "A1.5": "a1-span",
+    "A2.1": "a2-length",
+    "A2.2": "a2-dot-product",
+    "A2.3": "a2-projection",
+    "A2.4": "a2-cross-product",
+    "A2.5": "a2-triple-product",
+    "A2.6": "a2-plane",
+    "A3.1": "a3-number-systems",
+    "A3.2": "a3-intro",
+    "A3.3": "a3-arithmetic",
+    "A3.4": "a3-conjugate",
+    "A3.5": "a3-argand",
+    "A3.6": "a3-polar",
+    "A3.7": "a3-powers",
+    "A3.8": "a3-trig",
+    "A3.9": "a3-loci",
+    "A3.10": "a3-roots",
+    "A3.11": "a3-induction",
+    "A3.12": "a3-binomial",
+    "A4.1": "a4-two-line-system",
+    "A4.2": "a4-matrix-notation",
+    "A4.3": "a4-row-ops",
+    "A4.4": "a4-gaussian",
+    "A4.5": "a4-solubility",
+    "A4.6": "a4-general-solution",
+    "A4.7": "a4-homogeneous",
+    "A4.8": "a4-application",
+    "A5.1": "a5-multiply",
+    "A5.2": "a5-transpose",
+    "A5.3": "a5-inverse",
+    "A5.4": "a5-determinant",
+    "C1.1": "c1-intervals",
+    "C1.2": "c1-inequalities",
+    "C1.3": "c1-absolute-value",
+    "C1.4": "c1-function-test",
+    "C1.5": "c1-rational",
+    "C1.6": "c1-trig",
+    "C1.7": "c1-transform",
+    "C1.8": "c1-implicit",
+    "C1.9": "c1-continuity",
+    "C2.1": "c2-limit-infinity",
+    "C2.2": "c2-epsilon-m",
+    "C2.3": "c2-epsilon-delta",
+    "C2.4": "c2-limit-laws",
+    "C2.5": "c2-limit-point",
+    "C3.1": "c3-combining",
+    "C3.2": "c3-interval-continuity",
+    "C3.3": "c3-ivt",
+    "C3.4": "c3-extreme-value",
+    "C4.1": "c4-secant-tangent",
+    "C4.2": "c4-rules",
+    "C4.3": "c4-product-rule-proof",
+    "C4.4": "c4-implicit-diff",
+    "C4.5": "c4-split",
+    "C4.6": "c4-linear-approx",
+    "C4.7": "c4-rates",
+    "C4.8": "c4-stationary",
+    "C5.1": "c5-mvt",
+    "C5.2": "c5-mvt-proof",
+    "C5.3": "c5-mvt-inequality",
+    "C5.4": "c5-error-bound",
+    "C5.5": "c5-sign-derivative",
+    "C5.6": "c5-concavity",
+    "C5.7": "c5-critical-points",
+    "C5.8": "c5-counting-zeros",
+    "C5.9": "c5-antiderivative",
+    "C5.10": "c5-lhopital",
+    "C6.1": "c6-solving-inverse",
+    "C6.2": "c6-one-to-one",
+    "C6.3": "c6-inverse-reflection",
+    "C6.4": "c6-inverse-theorem",
+    "C6.5": "c6-inverse-trig",
+    "C7.1": "c7-cartesian",
+    "C7.2": "c7-parametric",
+    "C7.3": "c7-polar",
+    "C8.1": "c8-riemann",
+    "C8.2": "c8-darboux",
+    "C8.3": "c8-signed-area",
+    "C8.4": "c8-additivity",
+    "C8.5": "c8-ftc1",
+    "C8.6": "c8-ftc2",
+    "C8.7": "c8-indefinite",
+    "C8.8": "c8-substitution",
+    "C8.9": "c8-by-parts",
+    "C8.10": "c8-improper",
+    "C8.11": "c8-comparison",
+    "C8.12": "c8-integral-function",
+    "C9.1": "c9-powers-logs",
+    "C9.2": "c9-natural-log",
+    "C9.3": "c9-exponential",
+    "C9.4": "c9-other-bases",
+    "C9.5": "c9-integration-ln",
+    "C9.6": "c9-log-diff",
+    "C9.7": "c9-indeterminate",
+    "C10.1": "c10-sinh-cosh",
+    "C10.2": "c10-other",
+    "C10.3": "c10-identity",
+    "C10.4": "c10-derivative",
+    "C10.5": "c10-inverse",
+    "C10.6": "c10-integration",
+    "C10.7": "c10-comparison",
+    "C10.8": "c10-catenary"
+  };
+}
+
 function widgetKeyFor(entry) {
   const text = `${entry.section} ${entry.description}`.toLowerCase();
-  if (entry.chapterCode === "R1") return "revision-gauntlet";
+  if (entry.chapterCode === "R1") {
+    // Each revision sub-lesson mounts a context-matched interactive visual
+    // instead of the generic active-recall checklist.
+    const revisionVisualWidgets = {
+      "R1.1": "revision-inequality-simulator",
+      "R1.2": "revision-trig-simulator",
+      "R1.3": "revision-functions-simulator",
+      "R1.4": "revision-rational-limit-simulator",
+      "R1.5": "revision-differentiation-simulator",
+      "R1.6": "revision-tangent-normal-simulator",
+      "R1.7": "revision-stationary-points-simulator",
+      "R1.8": "revision-integration-simulator",
+      "R1.9": "revision-substitution-simulator",
+      "R1.10": "revision-area-volume-simulator",
+      "R1.11": "revision-logarithms-simulator",
+      "R1.12": "revision-remainder-theorem-simulator",
+      "R1.13": "revision-binomial-theorem-simulator"
+    };
+    return revisionVisualWidgets[entry.sectionCode] ?? "revision-inequality-simulator";
+  }
+  const sectionOverride = sectionWidgetOverrides()[entry.sectionCode];
+  if (sectionOverride) {
+    return sectionOverride;
+  }
   if (text.includes("maple")) return "maple-sandbox";
   if (text.includes("scalar triple") || text.includes("volume"))
     return "scalar-triple-volume";
@@ -9044,7 +9886,21 @@ function requiredWidgetKeysForChapter(chapterCode) {
     C8: ["integration-technique", "riemann-sum"],
     C9: ["log-exp"],
     C10: ["hyperbolic"],
-    R1: ["revision-gauntlet"]
+    R1: [
+      "revision-inequality-simulator",
+      "revision-trig-simulator",
+      "revision-functions-simulator",
+      "revision-rational-limit-simulator",
+      "revision-differentiation-simulator",
+      "revision-tangent-normal-simulator",
+      "revision-stationary-points-simulator",
+      "revision-integration-simulator",
+      "revision-substitution-simulator",
+      "revision-area-volume-simulator",
+      "revision-logarithms-simulator",
+      "revision-remainder-theorem-simulator",
+      "revision-binomial-theorem-simulator"
+    ]
   };
 
   return required[chapterCode] ?? [];
@@ -9107,6 +9963,19 @@ function widgetTitle(widgetKey) {
     "proof-step-fill": "Proof Step-Fill Trainer",
     "related-rates": "Related Rates Scenario",
     "revision-gauntlet": "Revision Gauntlet",
+    "revision-area-volume-simulator": "Revision Area and Volume Simulator",
+    "revision-binomial-theorem-simulator": "Revision Binomial Theorem Simulator",
+    "revision-differentiation-simulator": "Revision Differentiation Simulator",
+    "revision-functions-simulator": "Revision Function Composition Simulator",
+    "revision-inequality-simulator": "Revision Inequality Simulator",
+    "revision-integration-simulator": "Revision Antiderivative Simulator",
+    "revision-logarithms-simulator": "Revision Logarithms Simulator",
+    "revision-rational-limit-simulator": "Revision Rational Limit Simulator",
+    "revision-remainder-theorem-simulator": "Revision Remainder Theorem Simulator",
+    "revision-stationary-points-simulator": "Revision Stationary Points Simulator",
+    "revision-substitution-simulator": "Revision Substitution Simulator",
+    "revision-tangent-normal-simulator": "Revision Tangent and Normal Simulator",
+    "revision-trig-simulator": "Revision Trigonometry Simulator",
     "riemann-sum": "Riemann Sum Lab",
     "scalar-triple-volume": "Scalar Triple Product and Volume Lab",
     "secant-tangent": "Secant to Tangent Explorer"
@@ -9122,24 +9991,22 @@ function shortTitle(value) {
 
 function chapterOrder(chapterCode) {
   const chapterNumber = {
-    A0: 1,
-    A1: 2,
-    A2: 3,
-    A3: 4,
-    A4: 5,
-    A5: 6,
-    C0: 7,
-    C1: 8,
-    C2: 9,
-    C3: 10,
-    C4: 11,
-    C5: 12,
-    C6: 13,
-    C7: 14,
-    C8: 15,
-    C9: 16,
-    C10: 17,
-    R1: 18
+    A1: 1,
+    A2: 2,
+    A3: 3,
+    A4: 4,
+    A5: 5,
+    C1: 6,
+    C2: 7,
+    C3: 8,
+    C4: 9,
+    C5: 10,
+    C6: 11,
+    C7: 12,
+    C8: 13,
+    C9: 14,
+    C10: 15,
+    R1: 16
   }[chapterCode];
   return chapterNumber ?? 99;
 }
@@ -9158,4 +10025,36 @@ async function writeFormattedTypescript(path, source, prettierConfig) {
     await format(source, { ...prettierConfig, parser: "typescript" }),
     "utf8"
   );
+}
+
+/**
+ * Fail the build if an authored LaTeX command lost its escaping backslash.
+ *
+ * A single-backslash command such as `\qquad` inside a `.mjs` string literal is
+ * silently collapsed by the JS parser (`"\q"` === `"q"`), so the backslash is
+ * already gone by the time the content reaches this script. Scanning the
+ * in-memory records for the bare command words — outside backtick code spans,
+ * where Maple terminal syntax is intentional — catches the corruption before
+ * anything is written to disk.
+ *
+ * @param {string} label  Human-readable source label for the error message.
+ * @param {unknown} payload  Serialisable content to scan.
+ */
+function assertNoUnescapedLatex(label, payload) {
+  // JSON.stringify renders a real backslash as "\\", so a correctly escaped
+  // command appears as "\\qquad"; only a stripped command appears bare.
+  const scannable = JSON.stringify(payload).replace(/`[^`]*`/g, "");
+  const offender = scannable.match(/(?<!\\)\b(qquad|overline|cdot)\b/);
+  if (offender) {
+    const context = scannable.slice(
+      Math.max(0, offender.index - 60),
+      offender.index + 60
+    );
+    throw new Error(
+      `Unescaped LaTeX command "${offender[1]}" found in ${label}. ` +
+        `A single-backslash command was silently stripped by the JS parser; ` +
+        `use a double backslash ("\\\\${offender[1]}") in the overlay source.\n` +
+        `  ...${context}...`
+    );
+  }
 }

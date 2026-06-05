@@ -180,8 +180,8 @@ export function StepDerivation({
       <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div aria-live="polite" className="min-h-6 text-sm">
           {status === "incorrect" ? (
-            <span className="inline-flex items-center gap-2 text-red-700">
-              <CircleAlert className="size-4" aria-hidden="true" />
+            <span className="inline-flex items-center gap-2 text-foreground">
+              <CircleAlert className="size-4 text-review" aria-hidden="true" />
               Try that step again.
             </span>
           ) : null}

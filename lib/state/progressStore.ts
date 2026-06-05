@@ -10,6 +10,7 @@ import type {
 } from "@/lib/content";
 import { calculateLevelFromTotalXp } from "@/lib/game/xp";
 import { createDefaultUserProgress, nowIso } from "./defaults";
+import { loadProgressSnapshot, persistProgressSnapshot } from "./persistence";
 
 export interface ProgressStoreState {
   progress: UserProgress;
@@ -17,6 +18,7 @@ export interface ProgressStoreState {
   srsCardsById: Record<UUID, SRSCard>;
   isHydrated: boolean;
   setHydrated: (isHydrated: boolean) => void;
+  hydrateProgress: () => Promise<void>;
   applyProgress: (progress: UserProgress) => void;
   applySrsCards: (cards: SRSCard[]) => void;
   addXp: (amount: number, updatedAt?: ISODateString) => void;
@@ -28,6 +30,11 @@ export interface ProgressStoreState {
   upsertAttempt: (attempt: QuestionAttempt) => void;
   upsertSrsCard: (card: SRSCard) => void;
   setTopicMastery: (topicId: UUID, masteryPercent: number) => void;
+  setSubLessonMastery: (
+    subLessonId: UUID,
+    masteryPercent: number,
+    rollup: { topicId: UUID; subLessonIds: UUID[] }
+  ) => void;
   unlockTopic: (topicId: UUID) => void;
   markQuestionCompleted: (questionId: UUID) => void;
   resetProgress: () => void;
@@ -41,18 +48,40 @@ function upsertUnique(values: UUID[], value: UUID) {
   return values.includes(value) ? values : [...values, value];
 }
 
-export const useProgressStore = create<ProgressStoreState>()((set) => ({
+export const useProgressStore = create<ProgressStoreState>()((set, get) => ({
   progress: createDefaultUserProgress(),
   attemptsById: {},
   srsCardsById: {},
   isHydrated: false,
   setHydrated: (isHydrated) => set({ isHydrated }),
-  applyProgress: (progress) => set({ progress }),
-  applySrsCards: (cards) =>
+  hydrateProgress: async () => {
+    try {
+      const snapshot = await loadProgressSnapshot();
+      if (snapshot) {
+        set({
+          progress: snapshot.progress,
+          attemptsById: snapshot.attemptsById,
+          srsCardsById: snapshot.srsCardsById,
+          isHydrated: true
+        });
+        return;
+      }
+    } catch {
+      // Keep the app usable if IndexedDB is temporarily unavailable.
+    }
+    set({ isHydrated: true });
+  },
+  applyProgress: (progress) => {
+    set({ progress });
+    persistProgressSnapshot(get());
+  },
+  applySrsCards: (cards) => {
     set({
       srsCardsById: Object.fromEntries(cards.map((card) => [card.id, card]))
-    }),
-  addXp: (amount, updatedAt = nowIso()) =>
+    });
+    persistProgressSnapshot(get());
+  },
+  addXp: (amount, updatedAt = nowIso()) => {
     set((state) => {
       const totalXp = Math.max(0, state.progress.totalXp + amount);
 
@@ -64,8 +93,10 @@ export const useProgressStore = create<ProgressStoreState>()((set) => ({
           updatedAt
         }
       };
-    }),
-  setStreakDays: (currentStreakDays, lastStudyDate, updatedAt = nowIso()) =>
+    });
+    persistProgressSnapshot(get());
+  },
+  setStreakDays: (currentStreakDays, lastStudyDate, updatedAt = nowIso()) => {
     set((state) => ({
       progress: {
         ...state.progress,
@@ -73,22 +104,28 @@ export const useProgressStore = create<ProgressStoreState>()((set) => ({
         lastStudyDate,
         updatedAt
       }
-    })),
-  upsertAttempt: (attempt) =>
+    }));
+    persistProgressSnapshot(get());
+  },
+  upsertAttempt: (attempt) => {
     set((state) => ({
       attemptsById: {
         ...state.attemptsById,
         [attempt.id]: attempt
       }
-    })),
-  upsertSrsCard: (card) =>
+    }));
+    persistProgressSnapshot(get());
+  },
+  upsertSrsCard: (card) => {
     set((state) => ({
       srsCardsById: {
         ...state.srsCardsById,
         [card.id]: card
       }
-    })),
-  setTopicMastery: (topicId, masteryPercent) =>
+    }));
+    persistProgressSnapshot(get());
+  },
+  setTopicMastery: (topicId, masteryPercent) => {
     set((state) => {
       const updatedAt = nowIso();
       const previous: TopicProgressSnapshot = state.progress.topicProgress[topicId] ?? {
@@ -112,16 +149,59 @@ export const useProgressStore = create<ProgressStoreState>()((set) => ({
           }
         }
       };
-    }),
-  unlockTopic: (topicId) =>
+    });
+    persistProgressSnapshot(get());
+  },
+  setSubLessonMastery: (subLessonId, masteryPercent, rollup) => {
+    set((state) => {
+      const updatedAt = nowIso();
+      const topicProgress = { ...state.progress.topicProgress };
+      const snapshotFor = (id: UUID): TopicProgressSnapshot =>
+        topicProgress[id] ?? {
+          topicId: id,
+          masteryPercent: 0,
+          correctCount: 0,
+          attemptedCount: 0
+        };
+
+      topicProgress[subLessonId] = {
+        ...snapshotFor(subLessonId),
+        masteryPercent: clampMastery(masteryPercent),
+        lastStudiedAt: updatedAt
+      };
+
+      // Cascade upward: the parent chapter mastery is the average charge
+      // across all of its sub-lessons.
+      const chapterAverage =
+        rollup.subLessonIds.length > 0
+          ? rollup.subLessonIds.reduce(
+              (sum, id) => sum + (topicProgress[id]?.masteryPercent ?? 0),
+              0
+            ) / rollup.subLessonIds.length
+          : 0;
+      topicProgress[rollup.topicId] = {
+        ...snapshotFor(rollup.topicId),
+        masteryPercent: clampMastery(chapterAverage),
+        lastStudiedAt: updatedAt
+      };
+
+      return {
+        progress: { ...state.progress, updatedAt, topicProgress }
+      };
+    });
+    persistProgressSnapshot(get());
+  },
+  unlockTopic: (topicId) => {
     set((state) => ({
       progress: {
         ...state.progress,
         updatedAt: nowIso(),
         unlockedTopicIds: upsertUnique(state.progress.unlockedTopicIds, topicId)
       }
-    })),
-  markQuestionCompleted: (questionId) =>
+    }));
+    persistProgressSnapshot(get());
+  },
+  markQuestionCompleted: (questionId) => {
     set((state) => ({
       progress: {
         ...state.progress,
@@ -131,12 +211,16 @@ export const useProgressStore = create<ProgressStoreState>()((set) => ({
           questionId
         )
       }
-    })),
-  resetProgress: () =>
+    }));
+    persistProgressSnapshot(get());
+  },
+  resetProgress: () => {
     set({
       progress: createDefaultUserProgress(nowIso()),
       attemptsById: {},
       srsCardsById: {},
-      isHydrated: false
-    })
+      isHydrated: true
+    });
+    persistProgressSnapshot(get());
+  }
 }));

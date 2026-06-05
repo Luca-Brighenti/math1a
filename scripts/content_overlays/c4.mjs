@@ -1,32 +1,21 @@
-function overlay({
-  conclusionMarkdown,
-  lessonBodyLatex,
-  lessonBodyMarkdown,
-  lessonTitle,
-  promptMarkdown,
-  stepsMarkdown,
-  workedExampleTitle
-}) {
-  return {
-    lessonBodyLatex,
-    lessonBodyMarkdown,
-    lessonTitle,
-    reviewStatus: "C4 manual authored exam-quality pass",
-    workedExample: {
-      conclusionMarkdown,
-      promptMarkdown,
-      stepsMarkdown,
-      title: workedExampleTitle
-    }
-  };
-}
+import { makeOverlay } from "./_overlay.mjs";
+
+const overlay = makeOverlay("C4 manual authored exam-quality pass");
 
 export const C4_AUTHORED_OVERLAYS = {
-  "C4.1-D#204": overlay({
+  "C4.1-D#197": overlay({
     lessonTitle: "C4.1 Tangents, Difference Quotients, and Derivatives",
     lessonBodyLatex: "f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
     lessonBodyMarkdown:
-      "The derivative is the limiting gradient of secants through a point. If $f$ is defined on an open interval containing $x$, then $f$ is differentiable at $x$ when\n\n$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$$\n\nexists. The fraction is the difference quotient. Geometrically, $f'(x)$ is the gradient of the tangent line at $x$.",
+      "A derivative is not just a slope.\n\n" +
+      "It is like a speedometer for a curve: it reads how fast the output is changing at one exact instant.\n\n" +
+      "You build it by shrinking a secant line until it skims the curve at one point.\n\n" +
+      "$$f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.$$\n\n" +
+      "That limiting gradient is the tangent line — the speed read-out at that instant.\n\n" +
+      "In a Maple-style terminal, fire the radar gun with `diff(f(x), x)`, where the second argument names the variable whose change you are tracking.\n\n" +
+      "Engineers use these instantaneous rates to find velocities and how fast quantities are changing right now.",
+    visualDirective:
+      "Slide the tracking node along the roller-coaster curve. Watch how the laser tangent line perfectly skims the hull, then force the node over a sharp corner and watch the laser glitch out where the joint is not differentiable.",
     workedExampleTitle: "Compute a derivative from the definition",
     promptMarkdown: "Use the definition to find the derivative of $f(x)=x^2$.",
     stepsMarkdown: [
@@ -37,7 +26,7 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The derivative is $f'(x)=2x$."
   }),
 
-  "C4.1-C#205": overlay({
+  "C4.1-C#198": overlay({
     lessonTitle: "C4.1 First-Principles and Tangent-Line Examples",
     lessonBodyLatex: "y-f(a)=f'(a)(x-a)",
     lessonBodyMarkdown:
@@ -52,12 +41,20 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The tangent is $y-4=\\frac18(x-16)$."
   }),
 
-  "C4.2-H#206": overlay({
+  "C4.2-H#199": overlay({
     lessonTitle: "C4.2 Differentiation Rules",
     lessonBodyLatex:
       "(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},\\qquad (f\\circ g)'=f'(g)g'",
     lessonBodyMarkdown:
-      "C4.2 replaces repeated first-principles work with rules. The core table includes constants, powers, $\\sin x$, and $e^x$. The main rules are\n\n$$(f+g)'=f'+g',\\qquad (Cf)'=Cf',$$\n\n$$(fg)'=f'g+fg',\\qquad \\left(\\frac fg\\right)'=\\frac{f'g-fg'}{g^2},$$\n\nand the chain rule\n\n$$(f\\circ g)'(x)=f'(g(x))g'(x).$$",
+      "The differentiation rules replace slow first-principles work with fast machinery.\n\n" +
+      "The star of the chapter is the chain rule, and it is just nested transmission gears.\n\n" +
+      "If gear A turns 3 times as fast as gear B, and gear B turns 2 times as fast as gear C, then gear A turns 6 times as fast as gear C.\n\n" +
+      "You simply multiply the independent gear ratios — the derivatives — together from the outside in.\n\n" +
+      "$$(f\\circ g)'(x)=f'(g(x))\\,g'(x).$$\n\n" +
+      "In a Maple-style terminal, nest every bracket carefully and put an explicit `*` between each derivative layer so the parser never mis-reads the chain.\n\n" +
+      "The same multiply-the-rates idea works for any function built from layers of functions.",
+    visualDirective:
+      "Engage the multi-gear transmission slider. Watch how the large outer gear dictates the speed of the middle gear, which in turn drives the inner core. The final output velocity on the HUD is just the direct multiplication of these nested transfer rates.",
     workedExampleTitle: "Identify the correct rule",
     promptMarkdown: "Differentiate $y=(\\sin x+1)^7$.",
     stepsMarkdown: [
@@ -68,7 +65,7 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$y'=7(\\sin x+1)^6\\cos x$."
   }),
 
-  "C4.2-C#207": overlay({
+  "C4.2-C#200": overlay({
     lessonTitle: "C4.2 Differentiating Mixed Expressions",
     lessonBodyLatex: "\\frac{d}{dx}\\left[x(x^2-4)^{1/2}\\right]",
     lessonBodyMarkdown:
@@ -83,11 +80,19 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$f'(x)=(x^2-4)^{1/2}+x^2(x^2-4)^{-1/2}$."
   }),
 
-  "C4.3-P#208": overlay({
+  "C4.3-P#201": overlay({
     lessonTitle: "C4.3 Proofs of Differentiation Rules",
     lessonBodyLatex: "\\frac{(fg)(x+h)-(fg)(x)}{h}",
     lessonBodyMarkdown:
-      "Proofs of differentiation rules return to the difference quotient. The product-rule proof adds and subtracts the same middle term:\n\n$$f(x+h)g(x+h)-f(x)g(x+h)+f(x)g(x+h)-f(x)g(x).$$\n\nThis separates the quotient into one derivative for $f$ and one derivative for $g$.",
+      "The differentiation rules are not magic — each one is a certified gear ratio you can prove from the difference quotient.\n\n" +
+      "The product-rule proof adds and subtracts the same middle term to split one tangled quotient into two clean ones.\n\n" +
+      "The chain-rule proof shows that nested gears genuinely multiply their rates.\n\n" +
+      "$$(f\\circ g)'(x)=f'(g(x))\\,g'(x).$$\n\n" +
+      "Once a rule is proven, you can trust the gear ratio and stop returning to first principles every time.\n\n" +
+      "In a Maple-style terminal, nest the brackets exactly and keep an explicit `*` between layers so a proof step never collapses on a parser error.\n\n" +
+      "This is the same trust engineers place in a gearbox spec sheet once each stage has been bench-tested.",
+    visualDirective:
+      "Step through the product-rule proof on the deck. Watch the added-and-subtracted middle term split the single tangled gear train into two independently certified ratios.",
     workedExampleTitle: "Product-rule proof split",
     promptMarkdown: "What term is added and subtracted in the product-rule proof?",
     stepsMarkdown: [
@@ -98,7 +103,7 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Add and subtract $f(x)g(x+h)$."
   }),
 
-  "C4.3-H#209": overlay({
+  "C4.3-H#202": overlay({
     lessonTitle: "C4.3 Derivatives of Sine and Rational Powers",
     lessonBodyLatex:
       "\\lim_{h\\to0}\\frac{\\sin h}{h}=1,\\qquad \\frac{d}{dx}x^q=qx^{q-1}",
@@ -114,11 +119,20 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{d}{dx}x^{1/2}=\\frac12x^{-1/2}=\\frac{1}{2\\sqrt{x}}$."
   }),
 
-  "C4.4-T#210": overlay({
+  "C4.4-T#203": overlay({
     lessonTitle: "C4.4 Implicit Differentiation",
     lessonBodyLatex: "\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}",
     lessonBodyMarkdown:
-      "Implicit differentiation treats $y$ as a function of $x$. When differentiating a term involving $y$, the chain rule contributes a factor of $\\frac{dy}{dx}$:\n\n$$\\frac{d}{dx}g(y)=g'(y)\\frac{dy}{dx}.$$\n\nAfter differentiating both sides, collect the $\\frac{dy}{dx}$ terms and solve for $\\frac{dy}{dx}$.",
+      "Sometimes you cannot cleanly isolate $y$ on one side of an equation.\n\n" +
+      "The variables are welded together like an engine piston rod and a crankshaft.\n\n" +
+      "Implicit differentiation lets you analyse the system while it is still locked together.\n\n" +
+      "Push the $x$ variable and the $y$ variable is physically forced to react.\n\n" +
+      "$$\\frac{d}{dx}g(y)=g'(y)\\,\\frac{dy}{dx}.$$\n\n" +
+      "Every $y$-term picks up that extra $\\frac{dy}{dx}$ factor from the chain rule, then you collect and solve.\n\n" +
+      "In a Maple-style terminal, write the dependent variable as `y(x)`, never bare `y`, so the engine knows it is a moving part and not a static constant.\n\n" +
+      "This is exactly what you need for curves like circles and ellipses that you cannot rearrange into $y=\\dots$ form.",
+    visualDirective:
+      "Pull the horizontal 'x' slider on the locked mechanical linkage. Notice how the vertical 'y' node is physically forced to move in response to maintain the rigid structural equation of the rods.",
     workedExampleTitle: "Differentiate the unit circle implicitly",
     promptMarkdown: "Find $\\frac{dy}{dx}$ from $x^2+y^2=1$.",
     stepsMarkdown: [
@@ -129,7 +143,7 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{dy}{dx}=-\\frac{x}{y}$."
   }),
 
-  "C4.4-C#211": overlay({
+  "C4.4-C#204": overlay({
     lessonTitle: "C4.4 Tangents to Implicit Curves",
     lessonBodyLatex: "x^3+y^3=3(x+y)",
     lessonBodyMarkdown:
@@ -144,12 +158,20 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{dy}{dx}=\\frac{y-2x}{2y-x}$."
   }),
 
-  "C4.5-H#212": overlay({
+  "C4.5-H#205": overlay({
     lessonTitle: "C4.5 Differentiability, Continuity, and Split Functions",
     lessonBodyLatex:
       "f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a",
     lessonBodyMarkdown:
-      "Differentiability is stronger than continuity. The theorem is\n\n$$f\\text{ differentiable at }a\\Rightarrow f\\text{ continuous at }a.$$\n\nThe contrapositive is also exam-useful: if $f$ is not continuous at $a$, then $f$ is not differentiable at $a$. The converse is false: $|x|$ is continuous at $0$ but not differentiable there.",
+      "Differentiability is all about smoothness — a function has to be perfectly smooth at a point to be differentiable there.\n\n" +
+      "The radar gun only works on a clean, flowing hull.\n\n" +
+      "A sharp jagged corner or a sudden fracture instantly breaks the reading.\n\n" +
+      "$$f\\text{ differentiable at }a\\ \\Rightarrow\\ f\\text{ continuous at }a.$$\n\n" +
+      "So a break in the curve guarantees a break in the derivative — but a smooth-looking corner like the graph of the absolute value can still be non-differentiable.\n\n" +
+      "In a Maple-style terminal, probe the joint with `diff(f(x), x)` and watch for an undefined crash at the corner.\n\n" +
+      "So corners and jumps tell you exactly where a derivative is not allowed to exist.",
+    visualDirective:
+      "Drag the tracking node straight at a sharp corner on the curve. Watch the tangent laser swing violently and report an undefined crash the instant the joint stops being smooth.",
     workedExampleTitle: "Use the contrapositive",
     promptMarkdown:
       "If a function has a jump discontinuity at $a$, what can you conclude about differentiability at $a$?",
@@ -161,7 +183,7 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The function is not differentiable at $a$."
   }),
 
-  "C4.5-C#213": overlay({
+  "C4.5-C#206": overlay({
     lessonTitle: "C4.5 Split-Function Differentiability Checks",
     lessonBodyLatex:
       "\\lim_{h\\to0^-}\\frac{f(a+h)-f(a)}{h}=\\lim_{h\\to0^+}\\frac{f(a+h)-f(a)}{h}",
@@ -178,11 +200,19 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Differentiability requires $b=1$ and $c=0$."
   }),
 
-  "C4.6-T#214": overlay({
+  "C4.6-T#207": overlay({
     lessonTitle: "C4.6 Linear Approximation",
     lessonBodyLatex: "f(x)\\approx f(a)+f'(a)(x-a)",
     lessonBodyMarkdown:
-      "A differentiable function is locally close to its tangent line. Near $x=a$,\n\n$$f(x)\\approx f(a)+f'(a)(x-a).$$\n\nThis approximation is useful when $x$ is close to a value where $f(a)$ and $f'(a)$ are easy to compute.",
+      "Linear approximation is just zooming in on a curved structural hull until it looks perfectly flat.\n\n" +
+      "Once a tiny patch of curve looks like a straight line, you can run cheap, fast linear calculations instead of heavy calculus.\n\n" +
+      "$$f(x)\\approx f(a)+f'(a)(x-a).$$\n\n" +
+      "The tangent line at $a$ is that flat patch, accurate as long as $x$ stays close to $a$.\n\n" +
+      "You only need one easy anchor point — $f(a)$ and $f'(a)$ — to estimate nearby values.\n\n" +
+      "In a Maple-style terminal, get the slope of the flat patch with `diff(f(x), x)` evaluated at the anchor.\n\n" +
+      "This is how calculators and quick mental estimates turn a hard function into one easy multiply-and-add.",
+    visualDirective:
+      "Activate the zoom-lens on the curve until the curved function and the linear tangent line become completely indistinguishable, proving the flat-patch approximation.",
     workedExampleTitle: "Build a tangent approximation",
     promptMarkdown: "Use a tangent line at $a=9$ to approximate $\\sqrt{9.001}$.",
     stepsMarkdown: [
@@ -193,7 +223,7 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\sqrt{9.001}\\approx3+\\frac{1}{6000}$."
   }),
 
-  "C4.6-C#215": overlay({
+  "C4.6-C#208": overlay({
     lessonTitle: "C4.6 Approximation Computations",
     lessonBodyLatex: "\\sqrt[3]{8.01}\\approx 2+\\frac{0.01}{12}",
     lessonBodyMarkdown:
@@ -208,11 +238,19 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\sqrt[3]{8.01}\\approx 2+\\frac{0.01}{12}$."
   }),
 
-  "C4.7-A#216": overlay({
+  "C4.7-A#209": overlay({
     lessonTitle: "C4.7 Derivatives as Rates of Change",
     lessonBodyLatex: "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
     lessonBodyMarkdown:
-      "A derivative with respect to time is a rate of change. Related-rates questions use the chain rule to connect rates of related variables:\n\n$$\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}.$$\n\nThe reliable setup is variables, known rates, target rate, relation equation, then differentiate.",
+      "A derivative taken with respect to time is a rate of change — how fast a quantity is moving right now.\n\n" +
+      "Related-rates problems are locked mechanisms running in real time.\n\n" +
+      "When one welded variable moves, the chain rule transmits its rate straight into the others.\n\n" +
+      "$$\\frac{dV}{dt}=\\frac{dV}{dr}\\,\\frac{dr}{dt}.$$\n\n" +
+      "The reliable setup is variables, known rates, target rate, relation equation, then differentiate with respect to time.\n\n" +
+      "In a Maple-style terminal, declare every dependent quantity as a function like `r(t)` so the engine threads the time-rate through correctly.\n\n" +
+      "Engineers run this to track fluid flooding into a conical tank reservoir and to follow the kinematics of a moving crankshaft.",
+    visualDirective:
+      "Drive the time slider forward and watch one rate feed the next: as the radius rate ticks up, the volume rate on the HUD climbs in locked proportion.",
     workedExampleTitle: "Balloon volume rate",
     promptMarkdown:
       "A sphere has $V=\\frac43\\pi r^3$ and $\\frac{dr}{dt}=6$. Find $\\frac{dV}{dt}$ when $r=20$.",
@@ -224,7 +262,7 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{dV}{dt}=9600\\pi$."
   }),
 
-  "C4.7-C#217": overlay({
+  "C4.7-C#210": overlay({
     lessonTitle: "C4.7 Related-Rates Workflows",
     lessonBodyLatex: "x^2+y^2=s^2",
     lessonBodyMarkdown:
@@ -240,11 +278,19 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "$\\frac{ds}{dt}=\\frac{30(5)+40(10)}{50}=11$."
   }),
 
-  "C4.8-D#218": overlay({
+  "C4.8-D#211": overlay({
     lessonTitle: "C4.8 Local Extrema and Stationary Points",
     lessonBodyLatex: "f'(c)=0",
     lessonBodyMarkdown:
-      "A local minimum point is lower than nearby values; a local maximum point is higher than nearby values. If $f$ is differentiable at an interior local maximum or minimum point $c$, then\n\n$$f'(c)=0.$$\n\nA point where $f'(c)=0$ is called a stationary point, but a stationary point need not be a local maximum or minimum.",
+      "A stationary point is an orbital apogee.\n\n" +
+      "It is the exact microsecond a rocket hits its absolute peak altitude.\n\n" +
+      "At that instant the vertical velocity registers as exactly zero, just before it begins to fall.\n\n" +
+      "$$f'(c)=0.$$\n\n" +
+      "A zero derivative marks every stationary point — though not every stationary point is a true maximum or minimum.\n\n" +
+      "In a Maple-style terminal, find them by combining the solver and the derivative: `solve(diff(f(x), x) = 0, x)`.\n\n" +
+      "These zero-slope points are where quantities reach their biggest or smallest values, which is the heart of every optimisation problem.",
+    visualDirective:
+      "Track the rocket trajectory up the curve and watch the velocity read-out fall to exactly 0.00 the instant it reaches the stationary apogee.",
     workedExampleTitle: "Identify stationary point candidates",
     promptMarkdown:
       "Why must an interior differentiable local extremum have horizontal tangent?",
@@ -256,7 +302,7 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "Thus $f'(c)=0$."
   }),
 
-  "C4.8-H#219": overlay({
+  "C4.8-H#212": overlay({
     lessonTitle: "C4.8 Derivative-Zero Necessary Condition",
     lessonBodyLatex:
       "c\\text{ interior local extremum and }f\\text{ differentiable at }c\\Rightarrow f'(c)=0",
@@ -273,7 +319,7 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "No. $f'(c)=0$ identifies a candidate, not a classification."
   }),
 
-  "C4.8-C#220": overlay({
+  "C4.8-C#213": overlay({
     lessonTitle: "C4.8 Finding Stationary Points",
     lessonBodyLatex: "f'(x)=20x^2(x+2)(x-3)",
     lessonBodyMarkdown:
@@ -288,11 +334,20 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "The stationary points occur at $x=-2,0,3$."
   }),
 
-  "C4.9-A#221": overlay({
+  "C4.9-A#214": overlay({
     lessonTitle: "C4.9 Maple Derivative Syntax",
     lessonBodyLatex: "\\texttt{diff}(f(x),x),\\qquad \\texttt{diff}(f(x),x\\$2)",
     lessonBodyMarkdown:
-      "Maple-style derivative syntax uses `diff`. A first derivative is entered as\n\n$$\\texttt{diff}(f(x),x)$$\n\nand an $n$th derivative as\n\n$$\\texttt{diff}(f(x),x\\$n).$$\n\nUse software output as a check, then still interpret the derivative rule and simplify the result for exam work.",
+      "Real velocity analysis demands absolute terminal precision.\n\n" +
+      "The Maple engine is a master diagnostic console — it executes exactly what you type.\n\n" +
+      "Every derivative command must name the variable whose change you are tracking.\n\n" +
+      "$$\\texttt{diff}(f(x),\\ x)\\ \\Rightarrow\\ \\text{the rate of }f\\text{ in }x.$$\n\n" +
+      "A second derivative just chains another call — `diff(f(x), x, x)`.\n\n" +
+      "Declare dependent variables as `y(x)` so implicit links survive, and chain `diff` calls without dropping a bracket.\n\n" +
+      "Set up the derivative rule by hand first, then let the console verify the result.\n\n" +
+      "Setting up the rule by hand first, then checking with the console, is what keeps your work free of slips.",
+    visualDirective:
+      "Use the interactive console macro chart below to verify your diff syntax, ensuring you properly declare your tracking variables before pushing the final script to the evaluator.",
     workedExampleTitle: "Write a Maple derivative command",
     promptMarkdown:
       "Write a Maple-style command for the second derivative of $x^3e^{5x}$.",
@@ -304,12 +359,20 @@ export const C4_AUTHORED_OVERLAYS = {
     conclusionMarkdown: "A valid command is $\\texttt{diff}(x^3*exp(5*x),x\\$2)$."
   }),
 
-  "C4.P-Q#222": overlay({
+  "C4.P-Q#215": overlay({
     lessonTitle: "C4.P Chapter 4 Exam Practice Checklist",
     lessonBodyLatex:
       "\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}",
     lessonBodyMarkdown:
-      "C4 practice mixes derivative definitions, rules, implicit differentiation, split functions, approximation, rates, stationary points, and Maple. The reliable workflow is\n\n$$\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}.$$\n\nUse first principles when requested, otherwise choose the derivative rule, interpret the result in context, and check continuity, domain, or units.",
+      "Real velocity analysis never tests one derivative in isolation.\n\n" +
+      "Chapter 4 practice is the master diagnostic console for the whole system.\n\n" +
+      "You chain `diff` commands, implicitly link welded variables, and solve for zero-velocity apogees in one flow.\n\n" +
+      "$$\\text{definition}\\to\\text{rule}\\to\\text{context}\\to\\text{check}.$$\n\n" +
+      "Use first principles when asked, otherwise pick the rule, read the result in context, and check continuity, domain, and units.\n\n" +
+      "Keep terminal entries exact — `diff(f(x), x)`, dependent variables as `y(x)`, and stationary points from `solve(diff(f(x), x) = 0, x)`.\n\n" +
+      "This is how an engineer signs off the full velocity and stability analysis of a design.",
+    visualDirective:
+      "Use the interactive console macro chart below to chain a diff command, an implicit link, and a stationary-point solve into one verified velocity-analysis script.",
     workedExampleTitle: "Choose the C4 method",
     promptMarkdown:
       "A problem asks for the rate at which a volume changes as a radius changes. What is the C4 method?",
